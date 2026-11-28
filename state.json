@@ -25,7 +25,14 @@
       "date": "2026-11-28",
       "file": "videos/2026-11-28/ep004-friends-weather.mp4",
       "title": "QHA Friends: What Is the Weather?"
+    },
+    {
+      "episode": "friends-2",
+      "date": "2026-11-28",
+      "file": "videos/2026-11-28/ep005-friends-counting.mp4",
+      "title": "QHA Friends: Let's Count to Five!",
+      "note": "Metricool run"
     }
   ],
-  "friends_next": 2
+  "friends_next": 3
 }
