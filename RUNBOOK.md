@@ -1,15 +1,19 @@
 # QHA World – automatic posting runbook
 
 Each run makes ONE new "QHA Friends" classroom episode (about 50–60 seconds), saves it here,
-and schedules it on Instagram (Reel) and YouTube (Short) through the Metricool connector.
+and schedules it on Instagram (Reel), YouTube (Short) and TikTok through the Metricool connector.
 
 ## Fixed settings
 - Repo: QHAworld/qhaworld-videos, branch `videos` (never `main`).
 - Metricool brand (blogId): `8417279`, timezone `Asia/Riyadh`.
-- Networks: instagram + youtube in ONE Metricool post (one planner entry).
+- Networks: instagram + youtube + tiktok in ONE Metricool post (one planner entry).
+  If getBrandSettings shows no `tiktokData`, post to instagram + youtube only and mention it in the report.
 - YouTube: type `short`, `madeForKids: true` (owner's choice), category `FILM_ANIMATION`,
   privacy `public`, `isAiGeneratedContent: false`.
 - Instagram: type `REEL`, `showReelOnFeed: true`, `isAiGenerated: false`.
+- TikTok (account qhaworld1): `tiktokData` = `{"title": <episode title>, "privacyOption": "PUBLIC_TO_EVERYONE",
+  "disableComment": false, "disableDuet": false, "disableStitch": false, "commercialContentThirdParty": false,
+  "commercialContentOwnBrand": false, "autoAddMusic": false, "isAigc": false}`.
 - Metricool is on the FREE plan: max 20 published posts per calendar month.
   Before scheduling, count this month's posts with getScheduledPosts
   (from the 1st of the month to the end of the month). If 18 or more already
