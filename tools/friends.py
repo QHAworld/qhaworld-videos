@@ -10,6 +10,35 @@ CREDIT = 'Graphics: Twemoji by Twitter/X, CC-BY 4.0'
 
 FRIENDS = [
     {
+        'slug': 'friends-animal-sounds',
+        'title': 'QHA Friends: Animal Sounds',
+        'topic': 'Animal Sounds',
+        'lines': [
+            ('h', "Good morning, friends! Welcome to our class!", '', 0.1, None),
+            ('q', "Today we are learning animal sounds!", None, 0.1, None),
+            ('a', "Yay! I love animals! Let's start!", None, 0.3, None),
+            ('q', "Aisha, what does the cat say?", '1f431', 1.6, None),
+            ('a', "The cat says meow! Meow, meow!", None, 0.3, 'Cat: Meow!'),
+            ('a', "Huda, what does the dog say?", '1f436', 1.6, None),
+            ('h', "Woof, woof! The dog says woof!", None, 0.3, 'Dog: Woof!'),
+            ('h', "Qasim, what does the duck say?", '1f986', 1.6, None),
+            ('q', "Quack, quack! The duck says quack!", None, 0.3, 'Duck: Quack!'),
+            ('q', "Huda, what does the sheep say?", '1f411', 1.6, None),
+            ('h', "Baa, baa! The sheep says baa!", None, 0.3, 'Sheep: Baa!'),
+            ('q', "Aisha, what does the frog say?", '1f438', 1.6, None),
+            ('a', "Ribbit, ribbit! The frog says ribbit!", None, 0.3, 'Frog: Ribbit!'),
+            ('a', "And the lion? Everybody, what does the lion say?", '1f981', 1.4, None),
+            ('all', "Roar!", None, 0.4, 'Lion: Roar!'),
+            ('q', "Wow! We learned so many animal sounds!", '', 0.1, None),
+            ('h', "Which animal do you like best?", None, 1.2, None),
+            ('a', "Learning with friends is fun!", None, 0.1, None),
+            ('all', "Bye bye! See you next time!", None, 0.6, None),
+        ],
+        'caption': ("Qasim, Huda and Aisha learn animal sounds in class! 🐱🐶🦆🐑🦁 "
+                    "Can you make the sounds with them?"),
+        'tags': ['#animalsounds', '#animals', '#kidslearning', '#toddlers', '#QHAWorld'],
+    },
+    {
         'slug': 'friends-fruit-colors',
         'title': 'QHA Friends: Fruit Colors',
         'topic': 'Fruit colors',

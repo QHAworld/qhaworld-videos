@@ -26,8 +26,112 @@ CAST = {
     'h': dict(name='Huda', spk=54, semi=3.0, x=540, skin=(241, 194, 150), shirt=YEL, hair=TEAL, style='hijab', pants=(90, 60, 120)),
     'a': dict(name='Aisha', spk=150, semi=3.5, x=880, skin=(160, 102, 70), shirt=TEAL, hair=(30, 22, 20), style='puffs', pants=RUST),
 }
-SC = 0.85           # character sprite scale
-FEET_Y = 1800
+CAST['q']['x'], CAST['a']['x'] = 205, 875
+SC = 0.82           # character sprite scale
+FEET_Y = 1850
+BOARD = (70, 290, 1010, 870)     # chalkboard x0, y0, x1, y1
+BOARD_COL = (38, 84, 66); WOOD = (150, 96, 54); WOOD_D = (112, 68, 36)
+CHALK = (244, 244, 236)
+
+
+def classroom():
+    """Colourful classroom: wall, banner, chalkboard, window, drawings, clock, shelf, floor and rug."""
+    def make():
+        ss = 2
+        im = Image.new('RGBA', (W * ss, H * ss), (0, 0, 0, 255))
+        d = ImageDraw.Draw(im)
+
+        def R(b, fill, r=0, outline=None, width=0):
+            d.rounded_rectangle([v * ss for v in b], radius=r * ss, fill=fill, outline=outline, width=width * ss)
+
+        def E(b, fill): d.ellipse([v * ss for v in b], fill=fill)
+        # wall with soft stripes
+        R((0, 0, W, 1460), (255, 236, 190))
+        for x in range(0, W, 90):
+            R((x, 0, x + 45, 1460), (255, 229, 176))
+        # lower wall + chair rail
+        R((0, 1290, W, 1460), (120, 190, 180))
+        for x in range(0, W, 60):
+            R((x + 4, 1300, x + 52, 1452), (106, 176, 166), 8)
+        R((0, 1275, W, 1300), WOOD)
+        # wooden floor
+        R((0, 1460, W, H), (205, 150, 96))
+        for k, y in enumerate(range(1460, H, 70)):
+            R((0, y, W, y + 4), (180, 126, 76))
+            off = (k % 2) * 140
+            for x in range(off, W, 280):
+                R((x, y, x + 4, y + 70), (180, 126, 76))
+        R((0, 1452, W, 1470), (160, 104, 60))
+        # rug
+        for (rx, ry, col) in [(520, 120, (226, 87, 28)), (480, 104, YEL), (430, 88, TEAL), (370, 72, (255, 248, 231))]:
+            E((540 - rx, 1850 - ry, 540 + rx, 1850 + ry), col)
+        # bunting banner with letters
+        d.line([(0, 150 * ss), (W * ss / 2, 185 * ss), (W * ss, 150 * ss)], fill=NAVY, width=4 * ss)
+        cols = [(226, 87, 28), TEAL, (255, 190, 40), (90, 60, 140), (229, 57, 53), (30, 136, 229), (67, 160, 71)]
+        f = ImageFont.truetype(F8, 40 * ss)
+        letters = 'ABCDEFGHIJ'
+        for i in range(10):
+            cx = 54 + i * 108
+            top = 150 + 35 * (1 - abs(cx - W / 2) / (W / 2))
+            d.polygon([((cx - 40) * ss, top * ss), ((cx + 40) * ss, top * ss), (cx * ss, (top + 92) * ss)], fill=cols[i % 7])
+            d.text((cx * ss, (top + 32) * ss), letters[i], font=f, fill=WHITE, anchor='mm')
+        # chalkboard with wooden frame and tray
+        x0, y0, x1, y1 = BOARD
+        R((x0 - 22, y0 - 22, x1 + 22, y1 + 22), WOOD, 18)
+        R((x0, y0, x1, y1), BOARD_COL, 8)
+        rng = np.random.default_rng(3)
+        for _ in range(40):   # faint chalk smudges
+            sx, sy = rng.uniform(x0 + 40, x1 - 40), rng.uniform(y0 + 40, y1 - 40)
+            E((sx - 60, sy - 6, sx + 60, sy + 6), (50, 98, 80))
+        R((x0 - 40, y1 + 14, x1 + 40, y1 + 40), WOOD_D, 8)
+        for (cx, col) in [(160, CHALK), (200, (255, 200, 210)), (240, (255, 230, 120))]:
+            R((cx, y1 + 2, cx + 32, y1 + 16), col, 5)
+        R((850, y1 - 6, 940, y1 + 16), (60, 60, 70), 6)   # eraser
+        R((850, y1 - 6, 940, y1 + 2), (240, 190, 70), 4)
+        # window (left)
+        R((40, 930, 330, 1220), WOOD, 14)
+        R((56, 946, 314, 1204), (160, 215, 245), 6)
+        E((210, 980, 290, 1060), (255, 205, 70))
+        for (cx, cy, s) in [(120, 1010, 1.0), (230, 1100, 0.8)]:
+            for dx, dy, dd in [(-30, 5, 50), (0, -10, 64), (32, 5, 50)]:
+                E((cx + dx * s - dd * s / 2, cy + dy * s - dd * s / 2, cx + dx * s + dd * s / 2, cy + dy * s + dd * s / 2), WHITE)
+        R((56, 1150, 314, 1204), (118, 190, 96))
+        R((180, 946, 190, 1204), WOOD); R((56, 1070, 314, 1080), WOOD)
+        R((30, 1215, 340, 1235), WOOD_D, 6)
+        # clock (centre)
+        E((480, 925, 600, 1045), NAVY); E((490, 935, 590, 1035), WHITE)
+        for k in range(12):
+            a = k * math.pi / 6
+            E((540 + 40 * math.cos(a) - 4, 985 + 40 * math.sin(a) - 4, 540 + 40 * math.cos(a) + 4, 985 + 40 * math.sin(a) + 4), NAVY)
+        d.line([(540 * ss, 985 * ss), (540 * ss, 955 * ss)], fill=NAVY, width=6 * ss)
+        d.line([(540 * ss, 985 * ss), (565 * ss, 995 * ss)], fill=ORA, width=6 * ss)
+        # kids' drawings pinned on the wall (right)
+        R((740, 940, 880, 1080), WHITE, 6); R((900, 960, 1040, 1100), WHITE, 6)
+        E((775, 970, 845, 1040), (255, 200, 60))
+        for k in range(8):
+            a = k * math.pi / 4
+            d.line([((810 + 42 * math.cos(a)) * ss, (1005 + 42 * math.sin(a)) * ss),
+                    ((810 + 60 * math.cos(a)) * ss, (1005 + 60 * math.sin(a)) * ss)], fill=(255, 170, 40), width=5 * ss)
+        R((930, 1030, 1010, 1085), (229, 57, 53)); d.polygon([(920 * ss, 1030 * ss), (970 * ss, 985 * ss), (1020 * ss, 1030 * ss)], fill=NAVY)
+        R((960, 1050, 980, 1085), YEL)
+        E((803, 932, 817, 946), (229, 57, 53)); E((963, 952, 977, 966), (30, 136, 229))
+        # bookshelf (right, behind the kids) + plant (left)
+        R((760, 1130, 1060, 1460), WOOD, 8)
+        for y in (1150, 1260, 1370):
+            R((775, y, 1045, y + 90), WOOD_D)
+            x = 785
+            for k in range(9):
+                w = 22 + (k * 7) % 14; h = 60 + (k * 13) % 26
+                R((x, y + 90 - h, x + w, y + 90), cols[(k + y) % 7], 3); x += w + 4
+        R((40, 1360, 150, 1460), (226, 87, 28), 10)
+        for (dx, dy) in [(-40, -60), (0, -90), (40, -55), (-20, -30), (25, -25)]:
+            E((95 + dx - 32, 1370 + dy - 22, 95 + dx + 32, 1370 + dy + 22), (67, 160, 71))
+        return im.resize((W, H), Image.LANCZOS)
+    return cached(('class',), make)
+
+
+def chalk(s, size, col=CHALK):
+    return text(s, size, col, F7, maxw=BOARD[2] - BOARD[0] - 80)
 
 
 # ---------- characters ----------
@@ -142,9 +246,11 @@ def wrap(s, size, maxw):
 
 def bubble(s, tail_x, all_speak=False):
     def make():
-        lines, f = wrap(s, 64, 820)
-        lh = 80
+        lines, f = wrap(s, 60, 840)
+        lh = 74
         w = int(max(f.getlength(l) for l in lines)) + 110
+        if all_speak:
+            w = max(w, 800)
         h = lh * len(lines) + 70
         ss = 3; th = 60
         im = Image.new('RGBA', (W * ss, (h + th + 20) * ss), (0, 0, 0, 0))
@@ -201,14 +307,18 @@ def render(k, out_path, stills_dir=None):
     t = INTRO
     events = []   # dict(who, text, t0, t1, prop, wait)
     voice_tracks = []
-    prop = ''
-    for i, (who, s, p, wait) in enumerate(ep['lines']):
-        if p is not None:
-            prop = p
+    prop = ''; board = ''; board_t = 0.0
+    for i, ln in enumerate(ep['lines']):
+        who, s, p, wait = ln[:4]
+        bd = ln[4] if len(ln) > 4 else None
+        if p is not None and p != prop:
+            prop = p; board = ''
+        if bd is not None:
+            board = bd; board_t = t
         speakers = 'qha' if who == 'all' else who
         sigs = [synth(w, s, tmpd, i) for w in speakers]
         dur = max(len(x) for x in sigs) / SR
-        events.append(dict(who=who, text=s, t0=t, t1=t + dur, prop=prop, wait=wait,
+        events.append(dict(who=who, text=s, t0=t, t1=t + dur, prop=prop, wait=wait, board=board, board_t=board_t,
                            question=s.rstrip().endswith('?')))
         for w, x in zip(speakers, sigs):
             voice_tracks.append((w, t, x * (0.6 if who == 'all' else 1.0)))
@@ -228,9 +338,10 @@ def render(k, out_path, stills_dir=None):
         e = env[w]; m = np.percentile(e[e > 0], 90) if (e > 0).any() else 1
         env[w] = np.convolve(np.clip(e / m, 0, 1), [0.25, 0.5, 0.25], 'same')
 
-    bg = background()
+    bg = classroom()
     nframes = int(round(total * FPS))
     blink_ph = {'q': 0.3, 'h': 1.7, 'a': 2.9}
+    BX = (BOARD[0] + BOARD[2]) / 2
 
     def frame(i):
         tt = i / FPS
@@ -240,19 +351,39 @@ def render(k, out_path, stills_dir=None):
             if e['t0'] - 0.05 <= tt:
                 cur = e
         end = events[-1]['t1'] + 0.6
-        # title (intro) / small badge
+        paste(im, pill('QHA Friends', 40, NAVY, WHITE), W / 2, 62)
+        # chalkboard content
         if tt < INTRO + 0.3:
             a = out_back(tt / 0.5); fade = clamp((INTRO + 0.3 - tt) / 0.3)
-            paste(im, text('QHA Friends', 150, NAVY), W / 2, 560, 0.6 + 0.4 * a, clamp(tt / 0.2) * fade)
-            paste(im, pill(ep['topic'], 64, ORA, WHITE), W / 2, 760, out_back((tt - 0.5) / 0.5), fade)
+            paste(im, chalk('QHA Friends', 130), BX, 500, 0.6 + 0.4 * a, clamp(tt / 0.2) * fade)
+            paste(im, chalk(ep['topic'], 84, (255, 214, 90)), BX, 680, out_back((tt - 0.5) / 0.5), fade)
         elif tt < end:
-            paste(im, pill('QHA Friends', 44, NAVY, WHITE), W / 2, 110, 1, clamp((tt - INTRO - 0.3) / 0.3))
-        # prop
+            paste(im, chalk(ep['topic'], 56, (255, 214, 90)), BX, 345, 1, clamp((tt - INTRO - 0.3) / 0.3))
         if cur and cur['prop'] and tt < end:
             first = min(e['t0'] for e in events if e['prop'] == cur['prop'])
             a = out_back((tt - first + 0.05) / 0.45)
-            bob = 10 * math.sin(tt * 2.5)
-            paste(im, icon(cur['prop'], 360), W / 2, 560 + bob, a)
+            bob = 8 * math.sin(tt * 2.5)
+            big = not cur['board']
+            paste(im, icon(cur['prop'], 300), BX, (585 if big else 545) + bob, a)
+        if cur and not cur['prop'] and INTRO < tt < end:   # recap row of everything learned
+            seen = []
+            for e in events:
+                if e['t0'] <= tt and e['prop'] and e['prop'] not in seen:
+                    seen.append(e['prop'])
+            if len(seen) >= 2:
+                first = min(e['t0'] for e in events if e['t0'] > max(x['t0'] for x in events if x['prop']))
+                n = len(seen); sz = min(170, int((BOARD[2] - BOARD[0] - 80) / (n * 1.1)))
+                for j, pcode in enumerate(seen):
+                    a = out_back((tt - first - 0.12 * j) / 0.4)
+                    x = BX + (j - (n - 1) / 2) * sz * 1.1
+                    paste(im, icon(pcode, sz), x, 580 + 10 * math.sin(tt * 3 + j), a)
+        if cur and cur['board'] and tt < end:
+            a = out_cubic((tt - cur['board_t'] - 0.2) / 0.5)
+            paste(im, chalk(cur['board'], 92), BX, 775, 0.85 + 0.15 * a, a)
+        if tt > end:
+            a = out_back((tt - end) / 0.5)
+            paste(im, chalk('Learning with friends!', 92), BX, 500, a)
+            paste(im, pill('Follow QHA World for more!', 54, ORA, WHITE), BX, 700, out_back((tt - end - 0.4) / 0.5))
         # characters
         for j, w in enumerate('qha'):
             c = CAST[w]
@@ -276,20 +407,16 @@ def render(k, out_path, stills_dir=None):
             tx = CAST[cur['who']]['x'] if cur['who'] != 'all' else W / 2
             b = bubble(cur['text'], tx, cur['who'] == 'all')
             a = out_cubic((tt - cur['t0'] + 0.05) / 0.2)
-            paste(im, b, W / 2, 1090 - b.height / 2 + 60 + 20 * (1 - a), 1, a)
+            paste(im, b, W / 2, 1185 - b.height / 2 + 20 * (1 - a), 1, a)
             if cur['question'] and tt > cur['t1'] + 0.15:
                 pa = out_back((tt - cur['t1'] - 0.15) / 0.35)
-                paste(im, pill('Can you say it?', 52, ORA, WHITE), W / 2, 790, pa)
-        # outro
-        if tt > end:
-            a = out_back((tt - end) / 0.5)
-            paste(im, text('Learning with friends!', 92, NAVY), W / 2, 600, a)
-            paste(im, pill('Follow QHA World for more!', 54, NAVY, WHITE), W / 2, 800, out_back((tt - end - 0.4) / 0.5))
+                paste(im, pill('Can you say it?', 52, ORA, WHITE), BX, 790, pa)
         return im.convert('RGB')
 
     if stills_dir:
         os.makedirs(stills_dir, exist_ok=True)
-        for tt in [1.0] + [ (e['t0'] + e['t1']) / 2 for e in events[2:5]] + [events[3]['t1'] + 0.8, total - 0.8]:
+        sel = [events[1], events[3], events[4], events[-5], events[-1]]
+        for tt in [1.0] + [(e['t0'] + e['t1']) / 2 + 0.3 for e in sel] + [events[3]['t1'] + 0.8, total - 0.8]:
             frame(int(tt * FPS)).save(os.path.join(stills_dir, f'f{tt:05.1f}.png'))
         return ep
 
