@@ -6,13 +6,14 @@ Needs: piper-tts and the voice model in $QHA_VOICES (default /home/claude/voices
 """
 import io, math, os, subprocess, sys, tempfile, wave
 import numpy as np
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from make_video import (W, H, FPS, SR, YEL, ORA, TEAL, NAVY, RUST, WHITE, CREAM, F8, F7,  # noqa: E402
                         cached, disc, text, pill, icon, paste, clamp, out_back, out_cubic, music, sfx)
 from friends import friends_episode  # noqa: E402
+import kids  # noqa: E402
 
 VOICES = os.environ.get('QHA_VOICES', '/home/claude/voices')
 MODEL = os.path.join(VOICES, 'en_US-libritts_r-medium.onnx')
@@ -45,6 +46,12 @@ def classroom():
             d.rounded_rectangle([v * ss for v in b], radius=r * ss, fill=fill, outline=outline, width=width * ss)
 
         def E(b, fill): d.ellipse([v * ss for v in b], fill=fill)
+
+        def SH(b, r=10, off=(12, 18), alpha=80, blur=14):
+            lay = Image.new('RGBA', im.size, (0, 0, 0, 0))
+            ImageDraw.Draw(lay).rounded_rectangle([(b[0] + off[0]) * ss, (b[1] + off[1]) * ss, (b[2] + off[0]) * ss,
+                                                   (b[3] + off[1]) * ss], radius=r * ss, fill=(60, 30, 10, alpha))
+            im.alpha_composite(lay.filter(ImageFilter.GaussianBlur(blur * ss)))
         # wall with soft stripes
         R((0, 0, W, 1460), (255, 236, 190))
         for x in range(0, W, 90):
@@ -54,14 +61,16 @@ def classroom():
         for x in range(0, W, 60):
             R((x + 4, 1300, x + 52, 1452), (106, 176, 166), 8)
         R((0, 1275, W, 1300), WOOD)
-        # wooden floor
+        # wooden floor in perspective (vanishing point above the board)
         R((0, 1460, W, H), (205, 150, 96))
-        for k, y in enumerate(range(1460, H, 70)):
-            R((0, y, W, y + 4), (180, 126, 76))
-            off = (k % 2) * 140
-            for x in range(off, W, 280):
-                R((x, y, x + 4, y + 70), (180, 126, 76))
-        R((0, 1452, W, 1470), (160, 104, 60))
+        vx, vy = 540, 600
+        for xb in range(-2400, 3600, 150):
+            xt = vx + (xb - vx) * (1460 - vy) / (H - vy)
+            d.line([(xt * ss, 1460 * ss), (xb * ss, H * ss)], fill=(176, 122, 72), width=3 * ss)
+        for i in range(1, 9):
+            y = 1460 + (H - 1460) * (i / 9) ** 1.5
+            d.line([(0, y * ss), (W * ss, y * ss)], fill=(186, 132, 82), width=2 * ss)
+        R((0, 1452, W, 1474), (150, 96, 54))
         # rug
         for (rx, ry, col) in [(520, 120, (226, 87, 28)), (480, 104, YEL), (430, 88, TEAL), (370, 72, (255, 248, 231))]:
             E((540 - rx, 1850 - ry, 540 + rx, 1850 + ry), col)
@@ -77,6 +86,7 @@ def classroom():
             d.text((cx * ss, (top + 32) * ss), letters[i], font=f, fill=WHITE, anchor='mm')
         # chalkboard with wooden frame and tray
         x0, y0, x1, y1 = BOARD
+        SH((x0 - 22, y0 - 22, x1 + 22, y1 + 40), 18)
         R((x0 - 22, y0 - 22, x1 + 22, y1 + 22), WOOD, 18)
         R((x0, y0, x1, y1), BOARD_COL, 8)
         rng = np.random.default_rng(3)
@@ -89,6 +99,7 @@ def classroom():
         R((850, y1 - 6, 940, y1 + 16), (60, 60, 70), 6)   # eraser
         R((850, y1 - 6, 940, y1 + 2), (240, 190, 70), 4)
         # window (left)
+        SH((40, 930, 330, 1235))
         R((40, 930, 330, 1220), WOOD, 14)
         R((56, 946, 314, 1204), (160, 215, 245), 6)
         E((210, 980, 290, 1060), (255, 205, 70))
@@ -99,6 +110,7 @@ def classroom():
         R((180, 946, 190, 1204), WOOD); R((56, 1070, 314, 1080), WOOD)
         R((30, 1215, 340, 1235), WOOD_D, 6)
         # clock (centre)
+        SH((480, 925, 600, 1045), 60, (8, 12), 70, 8)
         E((480, 925, 600, 1045), NAVY); E((490, 935, 590, 1035), WHITE)
         for k in range(12):
             a = k * math.pi / 6
@@ -106,6 +118,7 @@ def classroom():
         d.line([(540 * ss, 985 * ss), (540 * ss, 955 * ss)], fill=NAVY, width=6 * ss)
         d.line([(540 * ss, 985 * ss), (565 * ss, 995 * ss)], fill=ORA, width=6 * ss)
         # kids' drawings pinned on the wall (right)
+        SH((740, 940, 880, 1080), 6, (8, 12), 70, 8); SH((900, 960, 1040, 1100), 6, (8, 12), 70, 8)
         R((740, 940, 880, 1080), WHITE, 6); R((900, 960, 1040, 1100), WHITE, 6)
         E((775, 970, 845, 1040), (255, 200, 60))
         for k in range(8):
@@ -116,6 +129,7 @@ def classroom():
         R((960, 1050, 980, 1085), YEL)
         E((803, 932, 817, 946), (229, 57, 53)); E((963, 952, 977, 966), (30, 136, 229))
         # bookshelf (right, behind the kids) + plant (left)
+        SH((760, 1130, 1060, 1460), 8, (-14, 10))
         R((760, 1130, 1060, 1460), WOOD, 8)
         for y in (1150, 1260, 1370):
             R((775, y, 1045, y + 90), WOOD_D)
@@ -126,7 +140,19 @@ def classroom():
         R((40, 1360, 150, 1460), (226, 87, 28), 10)
         for (dx, dy) in [(-40, -60), (0, -90), (40, -55), (-20, -30), (25, -25)]:
             E((95 + dx - 32, 1370 + dy - 22, 95 + dx + 32, 1370 + dy + 22), (67, 160, 71))
-        return im.resize((W, H), Image.LANCZOS)
+        im = im.resize((W, H), Image.LANCZOS)
+        # sunlight from the window: soft rays onto the floor + warm glow
+        lay = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+        ImageDraw.Draw(lay).polygon([(60, 950), (310, 950), (900, 1920), (300, 1920)], fill=(255, 246, 210, 60))
+        im.alpha_composite(lay.filter(ImageFilter.GaussianBlur(40)))
+        a = np.asarray(im).astype(np.float32)
+        ys, xs = np.mgrid[0:H, 0:W].astype(np.float32)
+        glow = np.exp(-(((xs - 180) / 700) ** 2 + ((ys - 1050) / 900) ** 2))[..., None]
+        a[..., :3] = a[..., :3] * (0.94 + 0.12 * glow)
+        vig = 1 - 0.28 * np.clip(((xs - W / 2) / (W * 0.75)) ** 2 + ((ys - H * 0.55) / (H * 0.7)) ** 2, 0, 1)[..., None]
+        a[..., :3] *= vig
+        im = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8), 'RGBA').filter(ImageFilter.GaussianBlur(1.1))
+        return im
     return cached(('class',), make)
 
 
@@ -395,13 +421,26 @@ def render(k, out_path, stills_dir=None):
             mouth = 0 if amp < 0.12 else min(4, 1 + int(amp * 3.2))
             bt = (tt + blink_ph[w]) % 3.6
             eye = 2 if bt < 0.08 else (1 if bt < 0.14 else 0)
-            speaking = cur and tt <= cur['t1'] and (cur['who'] == w or cur['who'] == 'all')
-            bounce = -abs(math.sin(tt * 7)) * 14 if speaking else math.sin(tt * 2 + j) * 4
-            if tt > end:
-                bounce = -abs(math.sin((tt - end) * 6)) * 30
-            spr = character(w, eye, mouth)
-            cy = FEET_Y - spr.height / 2 + bounce + (1 - enter) * 700
-            paste(im, spr, c['x'], cy)
+            speaking = cur and tt <= cur['t1'] + 0.2 and (cur['who'] == w or cur['who'] == 'all')
+            bye = cur and 'bye' in cur['text'].lower() and tt >= cur['t0']
+            breathe = math.sin(tt * 2.2 + j * 1.3)
+            bounce = -abs(math.sin(tt * 6)) * 8 if speaking else breathe * 2
+            arm_l = 8 + 2 * breathe
+            arm_r = 8 + 2 * math.sin(tt * 2.0 + j)
+            if speaking:     # talking gestures with the hand nearest the middle
+                g = 22 + 16 * math.sin((tt - cur['t0']) * 4.5)
+                if c['x'] < W / 2:
+                    arm_r = g
+                elif c['x'] > W / 2:
+                    arm_l = g
+                else:
+                    arm_l = arm_r = 12 + 8 * math.sin((tt - cur['t0']) * 4.5)
+            if bye or tt > end:      # waving goodbye
+                arm_r = 150 + 18 * math.sin(tt * 9 + j)
+                bounce = -abs(math.sin(tt * 5 + j)) * 16
+            yoff = (1 - enter) * 900
+            kids.draw_kid(im, w, c['x'], FEET_Y + yoff, SC, eye, mouth, bob=bounce, head_bob=breathe * 1.5,
+                          arm_l=arm_l, arm_r=arm_r)
         # speech bubble
         if cur and tt < cur['t1'] + 0.35 + cur['wait'] and tt < end:
             tx = CAST[cur['who']]['x'] if cur['who'] != 'all' else W / 2
