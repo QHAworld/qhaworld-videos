@@ -423,7 +423,16 @@ def render(k, out_path, stills_dir=None):
             a = out_back((tt - first + 0.05) / 0.45)
             bob = 6 * math.sin(tt * 2.5)
             big = not cur['board']
-            paste(im, icon(cur['prop'], 250 if big else 210), BX, (465 if big else 430) + bob, a)
+            code, _, cnt = cur['prop'].partition('x')
+            cnt = int(cnt or 1)
+            if cnt == 1:
+                paste(im, icon(code, 250 if big else 210), BX, (465 if big else 430) + bob, a)
+            else:
+                sz = min(160, int(760 / cnt))
+                for j in range(cnt):
+                    aj = out_back((tt - first - 0.18 * j + 0.05) / 0.4)
+                    paste(im, icon(code, sz), BX + (j - (cnt - 1) / 2) * sz * 1.08,
+                          440 + 6 * math.sin(tt * 2.5 + j), aj)
         if cur and not cur['prop'] and INTRO < tt < end:   # recap row of everything learned
             seen = []
             for e in events:
@@ -435,7 +444,7 @@ def render(k, out_path, stills_dir=None):
                 for j, pcode in enumerate(seen):
                     a = out_back((tt - first - 0.12 * j) / 0.4)
                     x = BX + (j - (n - 1) / 2) * sz * 1.1
-                    paste(im, icon(pcode, sz), x, 450 + 8 * math.sin(tt * 3 + j), a)
+                    paste(im, icon(pcode.partition('x')[0], sz), x, 450 + 8 * math.sin(tt * 3 + j), a)
         if cur and cur['board'] and tt < end:
             a = out_cubic((tt - cur['board_t'] - 0.2) / 0.5)
             paste(im, chalk(cur['board'], 80), BX, 610, 0.85 + 0.15 * a, a)
