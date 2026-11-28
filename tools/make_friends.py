@@ -359,7 +359,7 @@ def synth(who, s, tmpd, idx):
 def render(k, out_path, stills_dir=None):
     ep = friends_episode(k)
     tmpd = tempfile.mkdtemp()
-    INTRO = 2.2
+    INTRO = 0.25   # no title card: the first line (a hook question) starts right away
     t = INTRO
     events = []   # dict(who, text, t0, t1, prop, wait)
     voice_tracks = []
@@ -412,12 +412,10 @@ def render(k, out_path, stills_dir=None):
         end = events[-1]['t1'] + 0.6
         paste(im, pill('QHA Friends', 40, NAVY, WHITE), W / 2, 56)
         # chalkboard content
-        if tt < INTRO + 0.3:
-            a = out_back(tt / 0.5); fade = clamp((INTRO + 0.3 - tt) / 0.3)
-            paste(im, chalk('QHA Friends', 120), BX, 420, 0.6 + 0.4 * a, clamp(tt / 0.2) * fade)
-            paste(im, chalk(ep['topic'], 80, (255, 214, 90)), BX, 570, out_back((tt - 0.5) / 0.5), fade)
+        if False:
+            pass
         elif tt < end:
-            paste(im, chalk(ep['topic'], 50, (255, 214, 90)), BX, 285, 1, clamp((tt - INTRO - 0.3) / 0.3))
+            paste(im, chalk(ep['topic'], 50, (255, 214, 90)), BX, 285)
         if cur and cur['prop'] and tt < end:
             first = min(e['t0'] for e in events if e['prop'] == cur['prop'])
             a = out_back((tt - first + 0.05) / 0.45)
@@ -460,7 +458,7 @@ def render(k, out_path, stills_dir=None):
         # the three friends at the front of the class
         for j, w in enumerate('qha'):
             x, feet, sc = POS[w]
-            enter = out_cubic((tt - 0.15 * j) / 0.6)
+            enter = 1.0
             fi = min(i, len(env[w]) - 1)
             amp = env[w][fi]
             mouth = 0 if amp < 0.12 else min(4, 1 + int(amp * 3.2))

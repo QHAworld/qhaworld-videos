@@ -53,12 +53,14 @@ and schedules it on Instagram (Reel), YouTube (Short) and TikTok through the Met
 
 ## Writing a new episode
 Add a dict to `FRIENDS` in `tools/friends.py`, same shape as the others:
-- Topic for toddlers/preschoolers, not used before (check slugs). Ideas: shapes in the classroom,
+- Topic for toddlers/preschoolers, not used before (check slugs). Mix: ~60% learning, ~25% values /
+  good manners (gentle Islamic manners welcome: Bismillah, Alhamdulillah, Salam, sharing). Ideas: shapes in the classroom,
   big and small animals, opposites, fruits and vegetables, sea animals, farm animals, flying things,
   days of the week, healthy habits (wash hands, brush teeth), helping at home, colors of nature.
 - 14–18 lines → 50–60 s. Speakers rotate: 'q' Qasim, 'h' Huda, 'a' Aisha, 'all' everyone.
   Kids ask EACH OTHER questions (line ends with '?', wait 1.6) and the next line answers with
-  a short chalk `board` text (≤ 16 characters). Start with a greeting; end with
+  a short chalk `board` text (≤ 16 characters). HOOK: line 1 is an exciting question WITH its prop
+  (no greeting first, there is no title card); the answer is line 2; the greeting comes 3rd. End with
   `('all', "Bye bye! See you next time!", None, 0.6, None)`.
 - `prop` = a Twemoji code that EXISTS in `tools/icons/` (check with ls), or 'CODExN' for N copies;
   '' to clear the board (shows a recap of all props), None to keep.
