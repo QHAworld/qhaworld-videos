@@ -59,8 +59,7 @@ Add a dict to `FRIENDS` in `tools/friends.py`, same shape as the others:
   days of the week, healthy habits (wash hands, brush teeth), helping at home, colors of nature.
 - 14–18 lines → 50–60 s. Speakers rotate: 'q' Qasim, 'h' Huda, 'a' Aisha, 'all' everyone.
   Kids ask EACH OTHER questions (line ends with '?', wait 1.6) and the next line answers with
-  a short chalk `board` text (≤ 16 characters). HOOK: line 1 is an exciting question WITH its prop
-  (no greeting first, there is no title card); the answer is line 2; the greeting comes 3rd. End with
+  a short chalk `board` text (≤ 16 characters). Start with a greeting; end with
   `('all', "Bye bye! See you next time!", None, 0.6, None)`.
 - `prop` = a Twemoji code that EXISTS in `tools/icons/` (check with ls), or 'CODExN' for N copies;
   '' to clear the board (shows a recap of all props), None to keep.
