@@ -12,7 +12,14 @@
       "date": "2026-11-28",
       "file": "videos/2026-11-28/ep002-abc-a-to-c.mp4",
       "title": "ABC with QHA: A to C"
+    },
+    {
+      "episode": "friends-0",
+      "date": "2026-11-28",
+      "file": "videos/2026-11-28/ep003-friends-animal-sounds.mp4",
+      "title": "QHA Friends: Animal Sounds",
+      "note": "replaced the 16:00 ABC post"
     }
   ],
-  "friends_next": 0
+  "friends_next": 1
 }
