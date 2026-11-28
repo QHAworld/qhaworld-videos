@@ -1,23 +1,37 @@
 # QHA World – automatic posting runbook
 
 Each run makes ONE new "QHA Friends" classroom episode (about 50–60 seconds), saves it here,
-and schedules it on Instagram (Reel), YouTube (Short) and TikTok through the Metricool connector.
+and schedules it on Instagram (Reel), YouTube (Short) and TikTok through the BUFFER connector.
+Metricool is kept for analytics/best-time data and as a BACKUP poster only. Each video is posted
+ONCE per platform – never through both Buffer and Metricool (that would make duplicates).
 
 ## Fixed settings
 - Repo: QHAworld/qhaworld-videos, branch `videos` (never `main`).
-- Metricool brand (blogId): `8417279`, timezone `Asia/Riyadh`.
-- Networks: instagram + youtube + tiktok in ONE Metricool post (one planner entry).
-  If getBrandSettings shows no `tiktokData`, post to instagram + youtube only and mention it in the report.
-- YouTube: type `short`, `madeForKids: true` (owner's choice), category `FILM_ANIMATION`,
-  privacy `public`, `isAiGeneratedContent: false`.
-- Instagram: type `REEL`, `showReelOnFeed: true`, `isAiGenerated: false`.
-- TikTok (account qhaworld1): `tiktokData` = `{"title": <episode title>, "privacyOption": "PUBLIC_TO_EVERYONE",
+### Buffer (main poster)
+- Organization "My organization": `6b0b061041bf8785cd4a4f9a`, timezone `Asia/Riyadh`. Free plan:
+  3 channels, max 10 posts waiting in the queue per channel (no monthly cap).
+- Channels (one `create_post` call each, same video URL, same `dueAt`):
+  - Instagram `qhaworld`: channelId `6b0b06968541f09ecbd59021`,
+    metadata `{"instagram": {"type": "reel", "shouldShareToFeed": true, "isAiGenerated": false}}`.
+  - YouTube `QHA World`: channelId `6b0b070f8541f09ecbd593ca`,
+    metadata `{"youtube": {"type": "short", "title": <yt_title>, "categoryId": "1", "madeForKids": true,
+    "privacy": "public", "isAiGenerated": false}}` (category 1 = Film & Animation).
+  - TikTok `qhaworld1`: channelId `6b0b06dc8541f09ecbd59235`,
+    metadata `{"tiktok": {"title": <episode title>, "isAiGenerated": false}}`.
+- All calls: `schedulingType: "automatic"`, `mode: "customScheduled"`, `dueAt` with `+03:00`,
+  `assets: [{"video": {"url": <raw.githubusercontent.com link>}}]`, `text` = yt_description.
+- If the channel IDs fail, call `get_account` + `list_channels` to find the current ones.
+
+### Metricool (analytics + backup only)
+- Brand (blogId): `8417279`, timezone `Asia/Riyadh`. FREE plan: max 20 published posts per month.
+- Use it ONLY for a network whose Buffer post failed (or if the Buffer connector is missing).
+  Then post just those networks in ONE Metricool post, after checking this month's count with
+  getScheduledPosts (1st to end of month): if 18 or more, do not schedule; report it.
+- Metricool settings when used: YouTube type `short`, `madeForKids: true`, category `FILM_ANIMATION`,
+  privacy `public`, `isAiGeneratedContent: false`; Instagram type `REEL`, `showReelOnFeed: true`,
+  `isAiGenerated: false`; TikTok `tiktokData` = `{"title": <episode title>, "privacyOption": "PUBLIC_TO_EVERYONE",
   "disableComment": false, "disableDuet": false, "disableStitch": false, "commercialContentThirdParty": false,
   "commercialContentOwnBrand": false, "autoAddMusic": false, "isAigc": false}`.
-- Metricool is on the FREE plan: max 20 published posts per calendar month.
-  Before scheduling, count this month's posts with getScheduledPosts
-  (from the 1st of the month to the end of the month). If 18 or more already
-  exist, do NOT schedule; report that the monthly limit is reached.
 
 ## Steps
 1. Setup (Python `-I` ignores PYTHON* env vars, so restore stray `.pyc` files before committing):
@@ -45,11 +59,12 @@ and schedules it on Instagram (Reel), YouTube (Short) and TikTok through the Met
 9. Public link:
    `https://raw.githubusercontent.com/QHAworld/qhaworld-videos/videos/<path>`
    Confirm it returns HTTP 200 (wait ~10 s after the push if needed).
-10. Schedule with Metricool `createScheduledPost` for today at the best time:
-   call `getBestTimeToPostByNetwork` (instagram, today from now+1h to 22:00) and pick
-   the highest value; default 18:00. Do not use a time already taken by another post today.
-   The date must be in the future.
-11. Report: title, scheduled time, Metricool planner link.
+10. Pick the time: Metricool `getBestTimeToPostByNetwork` (instagram, today from now+1h to 22:00),
+   highest value; default 18:00. Must be in the future and not clash with another post today
+   (check Buffer `list_posts` status scheduled).
+11. Schedule with Buffer `create_post` on the 3 channels (see Fixed settings). If one fails, do not
+   loop: retry it once, then post only the failed network(s) through Metricool (backup rules).
+12. Report: title, scheduled time, and for each platform whether it went via Buffer or Metricool.
 
 ## Writing a new episode
 Add a dict to `FRIENDS` in `tools/friends.py`, same shape as the others:
