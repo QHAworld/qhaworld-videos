@@ -19,7 +19,13 @@
       "file": "videos/2026-11-28/ep003-friends-animal-sounds.mp4",
       "title": "QHA Friends: Animal Sounds",
       "note": "replaced the 16:00 ABC post"
+    },
+    {
+      "episode": "friends-1",
+      "date": "2026-11-28",
+      "file": "videos/2026-11-28/ep004-friends-weather.mp4",
+      "title": "QHA Friends: What Is the Weather?"
     }
   ],
-  "friends_next": 1
+  "friends_next": 2
 }
