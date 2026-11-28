@@ -1,6 +1,17 @@
 {
-  "next_episode": 1,
+  "next_episode": 2,
   "history": [
-    {"episode": 0, "date": "2026-11-28", "file": "videos/2026-11-28/ep001-colors-quiz-1.mp4", "title": "What color is this? Colors quiz #1"}
+    {
+      "episode": 0,
+      "date": "2026-11-28",
+      "file": "videos/2026-11-28/ep001-colors-quiz-1.mp4",
+      "title": "What color is this? Colors quiz #1"
+    },
+    {
+      "episode": 1,
+      "date": "2026-11-28",
+      "file": "videos/2026-11-28/ep002-abc-a-to-c.mp4",
+      "title": "ABC with QHA: A to C"
+    }
   ]
 }
