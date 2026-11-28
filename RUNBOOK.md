@@ -66,6 +66,17 @@ ONCE per platform – never through both Buffer and Metricool (that would make d
    loop: retry it once, then post only the failed network(s) through Metricool (backup rules).
 12. Report: title, scheduled time, and for each platform whether it went via Buffer or Metricool.
 
+## Two kinds of run (both make a NEW episode – never the same video twice)
+- **Buffer run** (task "QHA World video every day (Buffer)", daily 09:37): steps 1–12 above, posted
+  through Buffer at the best evening time (default 18:00).
+- **Metricool run** (task "QHA World extra video (Metricool)", 20 days a month at 08:41): same steps 1–9,
+  then post ONE Metricool `createScheduledPost` with instagram + youtube + tiktok (settings under
+  "Metricool"), at 10:00 Asia/Riyadh (Metricool's best hour; any free time 10:00–13:00 if 10:00 is taken).
+  Monthly limit: count this month's Metricool posts with getScheduledPosts (1st to end of month); if 20 or
+  more already exist, do NOT make or post a video – report that this month's Metricool allowance is used up.
+  Do not use Buffer in this run.
+- Both runs share `state.json`, so always `git pull` before reading it and push right after updating it.
+
 ## Writing a new episode
 Add a dict to `FRIENDS` in `tools/friends.py`, same shape as the others:
 - Topic for toddlers/preschoolers, not used before (check slugs). Mix: ~60% learning, ~25% values /
