@@ -14,6 +14,7 @@ from make_video import (W, H, FPS, SR, YEL, ORA, TEAL, NAVY, RUST, WHITE, CREAM,
                         cached, disc, text, pill, icon, paste, clamp, out_back, out_cubic, music, sfx)
 from friends import friends_episode  # noqa: E402
 import kids  # noqa: E402
+import classroom as classroom_mod  # noqa: E402
 
 VOICES = os.environ.get('QHA_VOICES', '/home/claude/voices')
 MODEL = os.path.join(VOICES, 'en_US-libritts_r-medium.onnx')
@@ -157,7 +158,7 @@ def classroom():
 
 
 def chalk(s, size, col=CHALK):
-    return text(s, size, col, F7, maxw=BOARD[2] - BOARD[0] - 80)
+    return text(s, size, col, F7, maxw=860 - 80)
 
 
 # ---------- characters ----------
@@ -302,6 +303,35 @@ def bubble(s, tail_x, all_speak=False):
     return cached(('bub', s, tail_x, all_speak), make)
 
 
+def name_bubble(s, who):
+    def make():
+        lines, f = wrap(s, 58, 860)
+        lh = 70
+        w = max(int(max(f.getlength(l) for l in lines)) + 110, 520)
+        h = lh * len(lines) + 90
+        ss = 3; top_pad = 56
+        im = Image.new('RGBA', (W * ss, (h + top_pad + 24) * ss), (0, 0, 0, 0))
+        d = ImageDraw.Draw(im)
+        x0 = (W - w) / 2; x1 = x0 + w; y0 = top_pad
+        sh = Image.new('RGBA', im.size, (0, 0, 0, 0))
+        ImageDraw.Draw(sh).rounded_rectangle([(x0 + 6) * ss, (y0 + 14) * ss, (x1 + 6) * ss, (y0 + h + 14) * ss],
+                                             radius=46 * ss, fill=(0, 0, 0, 90))
+        im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(10 * ss)))
+        d.rounded_rectangle([x0 * ss, y0 * ss, x1 * ss, (y0 + h) * ss], radius=46 * ss, fill=NAVY)
+        d.rounded_rectangle([(x0 + 7) * ss, (y0 + 7) * ss, (x1 - 7) * ss, (y0 + h - 7) * ss], radius=40 * ss, fill=WHITE)
+        im = im.resize((W, h + top_pad + 24), Image.LANCZOS)
+        dr = ImageDraw.Draw(im)
+        for i, l in enumerate(lines):
+            dr.text((W / 2, y0 + h / 2 + 6 + (i - (len(lines) - 1) / 2) * lh), l, font=f, fill=NAVY, anchor='mm')
+        name = 'Everyone' if who == 'all' else CAST[who]['name']
+        col = ORA if who == 'all' else kids.KIDS[who]['shirt']
+        fg = NAVY if who == 'h' else WHITE
+        tag = pill(name, 44, col, fg)
+        im.alpha_composite(tag, (int(x0 + 40), int(y0 - tag.height / 2)))
+        return im
+    return cached(('nb', s, who), make)
+
+
 # ---------- voices ----------
 def synth(who, s, tmpd, idx):
     from piper import PiperVoice
@@ -364,10 +394,12 @@ def render(k, out_path, stills_dir=None):
         e = env[w]; m = np.percentile(e[e > 0], 90) if (e > 0).any() else 1
         env[w] = np.convolve(np.clip(e / m, 0, 1), [0.25, 0.5, 0.25], 'same')
 
-    bg = classroom()
+    bg = classroom_mod.room()
     nframes = int(round(total * FPS))
     blink_ph = {'q': 0.3, 'h': 1.7, 'a': 2.9}
-    BX = (BOARD[0] + BOARD[2]) / 2
+    BD = classroom_mod.BOARD
+    BX = (BD[0] + BD[2]) / 2
+    POS = {'q': (190, 1290, 0.56), 'h': (545, 1236, 0.50), 'a': (893, 1300, 0.58)}
 
     def frame(i):
         tt = i / FPS
@@ -376,21 +408,22 @@ def render(k, out_path, stills_dir=None):
         for e in events:
             if e['t0'] - 0.05 <= tt:
                 cur = e
+        ci = events.index(cur) if cur else -1
         end = events[-1]['t1'] + 0.6
-        paste(im, pill('QHA Friends', 40, NAVY, WHITE), W / 2, 62)
+        paste(im, pill('QHA Friends', 40, NAVY, WHITE), W / 2, 56)
         # chalkboard content
         if tt < INTRO + 0.3:
             a = out_back(tt / 0.5); fade = clamp((INTRO + 0.3 - tt) / 0.3)
-            paste(im, chalk('QHA Friends', 130), BX, 500, 0.6 + 0.4 * a, clamp(tt / 0.2) * fade)
-            paste(im, chalk(ep['topic'], 84, (255, 214, 90)), BX, 680, out_back((tt - 0.5) / 0.5), fade)
+            paste(im, chalk('QHA Friends', 120), BX, 420, 0.6 + 0.4 * a, clamp(tt / 0.2) * fade)
+            paste(im, chalk(ep['topic'], 80, (255, 214, 90)), BX, 570, out_back((tt - 0.5) / 0.5), fade)
         elif tt < end:
-            paste(im, chalk(ep['topic'], 56, (255, 214, 90)), BX, 345, 1, clamp((tt - INTRO - 0.3) / 0.3))
+            paste(im, chalk(ep['topic'], 50, (255, 214, 90)), BX, 285, 1, clamp((tt - INTRO - 0.3) / 0.3))
         if cur and cur['prop'] and tt < end:
             first = min(e['t0'] for e in events if e['prop'] == cur['prop'])
             a = out_back((tt - first + 0.05) / 0.45)
-            bob = 8 * math.sin(tt * 2.5)
+            bob = 6 * math.sin(tt * 2.5)
             big = not cur['board']
-            paste(im, icon(cur['prop'], 300), BX, (585 if big else 545) + bob, a)
+            paste(im, icon(cur['prop'], 250 if big else 210), BX, (465 if big else 430) + bob, a)
         if cur and not cur['prop'] and INTRO < tt < end:   # recap row of everything learned
             seen = []
             for e in events:
@@ -398,58 +431,71 @@ def render(k, out_path, stills_dir=None):
                     seen.append(e['prop'])
             if len(seen) >= 2:
                 first = min(e['t0'] for e in events if e['t0'] > max(x['t0'] for x in events if x['prop']))
-                n = len(seen); sz = min(170, int((BOARD[2] - BOARD[0] - 80) / (n * 1.1)))
+                n = len(seen); sz = min(150, int((BD[2] - BD[0] - 80) / (n * 1.1)))
                 for j, pcode in enumerate(seen):
                     a = out_back((tt - first - 0.12 * j) / 0.4)
                     x = BX + (j - (n - 1) / 2) * sz * 1.1
-                    paste(im, icon(pcode, sz), x, 580 + 10 * math.sin(tt * 3 + j), a)
+                    paste(im, icon(pcode, sz), x, 450 + 8 * math.sin(tt * 3 + j), a)
         if cur and cur['board'] and tt < end:
             a = out_cubic((tt - cur['board_t'] - 0.2) / 0.5)
-            paste(im, chalk(cur['board'], 92), BX, 775, 0.85 + 0.15 * a, a)
+            paste(im, chalk(cur['board'], 80), BX, 610, 0.85 + 0.15 * a, a)
         if tt > end:
             a = out_back((tt - end) / 0.5)
-            paste(im, chalk('Learning with friends!', 92), BX, 500, a)
-            paste(im, pill('Follow QHA World for more!', 54, ORA, WHITE), BX, 700, out_back((tt - end - 0.4) / 0.5))
-        # characters
+            paste(im, chalk('Learning with friends!', 84), BX, 420, a)
+            paste(im, pill('Follow QHA World for more!', 52, ORA, WHITE), BX, 580, out_back((tt - end - 0.4) / 0.5))
+        in_wait = cur and cur['question'] and cur['t1'] < tt < cur['t1'] + 0.35 + cur['wait']
+        bye = cur and 'bye' in cur['text'].lower() and tt >= cur['t0']
+        if in_wait:
+            pa = out_back((tt - cur['t1'] - 0.15) / 0.35)
+            paste(im, pill('Can you say it?', 50, ORA, WHITE), BX, 630, pa)
+        # the three friends at the front of the class
         for j, w in enumerate('qha'):
-            c = CAST[w]
-            enter = out_back((tt - 0.15 * j) / 0.6)
-            if tt > total - 1.6:
-                pass
+            x, feet, sc = POS[w]
+            enter = out_cubic((tt - 0.15 * j) / 0.6)
             fi = min(i, len(env[w]) - 1)
             amp = env[w][fi]
             mouth = 0 if amp < 0.12 else min(4, 1 + int(amp * 3.2))
             bt = (tt + blink_ph[w]) % 3.6
             eye = 2 if bt < 0.08 else (1 if bt < 0.14 else 0)
             speaking = cur and tt <= cur['t1'] + 0.2 and (cur['who'] == w or cur['who'] == 'all')
-            bye = cur and 'bye' in cur['text'].lower() and tt >= cur['t0']
             breathe = math.sin(tt * 2.2 + j * 1.3)
-            bounce = -abs(math.sin(tt * 6)) * 8 if speaking else breathe * 2
+            bounce = -abs(math.sin(tt * 6)) * 6 if speaking else breathe * 1.5
             arm_l = 8 + 2 * breathe
             arm_r = 8 + 2 * math.sin(tt * 2.0 + j)
-            if speaking:     # talking gestures with the hand nearest the middle
-                g = 22 + 16 * math.sin((tt - cur['t0']) * 4.5)
-                if c['x'] < W / 2:
-                    arm_r = g
-                elif c['x'] > W / 2:
-                    arm_l = g
+            inner_right = x < W / 2
+            if speaking:
+                if cur['question'] and cur['who'] == w:      # point up at the board
+                    g = 140 + 6 * math.sin(tt * 3)
                 else:
-                    arm_l = arm_r = 12 + 8 * math.sin((tt - cur['t0']) * 4.5)
-            if bye or tt > end:      # waving goodbye
+                    g = 24 + 16 * math.sin((tt - cur['t0']) * 4.5)
+                if inner_right:
+                    arm_r = g
+                else:
+                    arm_l = g
+            if bye or tt > end:
                 arm_r = 150 + 18 * math.sin(tt * 9 + j)
-                bounce = -abs(math.sin(tt * 5 + j)) * 16
-            yoff = (1 - enter) * 900
-            kids.draw_kid(im, w, c['x'], FEET_Y + yoff, SC, eye, mouth, bob=bounce, head_bob=breathe * 1.5,
+                bounce = -abs(math.sin(tt * 5 + j)) * 12
+            # walk in from the sides at the start
+            dx = (1 - enter) * (-700 if x < 400 else (700 if x > 700 else 0))
+            dy = (1 - enter) * (500 if 400 <= x <= 700 else 0)
+            kids.draw_kid(im, w, x + dx, feet + dy, sc, eye, mouth, bob=bounce, head_bob=breathe * 1.2,
                           arm_l=arm_l, arm_r=arm_r)
-        # speech bubble
+        # classmates (seen from behind), far row first
+        for k2, (who, x, bottom, sc) in enumerate(classroom_mod.CLASSMATES):
+            sway = math.sin(tt * 1.6 + k2 * 1.9) * 2
+            hand = None; wave = 0.0; bob = 0.0
+            if in_wait and (k2 * 7 + ci * 3) % 3 != 0 and tt > cur['t1'] + 0.2 + 0.08 * k2:
+                hand = 'up'; bob = -3
+            if cur and cur['who'] == 'all' and cur['t0'] <= tt <= cur['t1'] + 0.3:
+                bob = -abs(math.sin(tt * 7 + k2)) * 10 * sc
+            if bye or tt > end:
+                hand = 'wave'; wave = 18 * math.sin(tt * 9 + k2)
+            classroom_mod.draw_classmate(im, who, x + sway, bottom, sc, bob=bob, hand=hand, wave=wave)
+        # speech bubble with the speaker's name (bottom of the screen)
         if cur and tt < cur['t1'] + 0.35 + cur['wait'] and tt < end:
-            tx = CAST[cur['who']]['x'] if cur['who'] != 'all' else W / 2
-            b = bubble(cur['text'], tx, cur['who'] == 'all')
+            b = name_bubble(cur['text'], cur['who'])
             a = out_cubic((tt - cur['t0'] + 0.05) / 0.2)
-            paste(im, b, W / 2, 1185 - b.height / 2 + 20 * (1 - a), 1, a)
-            if cur['question'] and tt > cur['t1'] + 0.15:
-                pa = out_back((tt - cur['t1'] - 0.15) / 0.35)
-                paste(im, pill('Can you say it?', 52, ORA, WHITE), BX, 790, pa)
+            paste(im, b, W / 2, 1590 + 20 * (1 - a), 1, a)
         return im.convert('RGB')
 
     if stills_dir:
