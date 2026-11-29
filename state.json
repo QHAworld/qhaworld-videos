@@ -32,7 +32,14 @@
       "file": "videos/2026-11-28/ep005-friends-counting.mp4",
       "title": "QHA Friends: Let's Count to Five!",
       "note": "Metricool run"
+    },
+    {
+      "episode": "friends-3",
+      "date": "2026-11-29",
+      "file": "videos/2026-11-29/ep006-friends-kind-words.mp4",
+      "title": "QHA Friends: Kind Words",
+      "note": "Metricool run"
     }
   ],
-  "friends_next": 3
+  "friends_next": 4
 }
