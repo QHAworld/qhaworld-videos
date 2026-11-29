@@ -39,7 +39,14 @@
       "file": "videos/2026-11-29/ep006-friends-kind-words.mp4",
       "title": "QHA Friends: Kind Words",
       "note": "Metricool run"
+    },
+    {
+      "episode": "friends-4",
+      "date": "2026-11-29",
+      "file": "videos/2026-11-29/ep007-friends-mealtime-manners.mp4",
+      "title": "QHA Friends: Mealtime Manners",
+      "note": "Buffer run"
     }
   ],
-  "friends_next": 4
+  "friends_next": 5
 }
