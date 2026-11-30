@@ -107,7 +107,10 @@ def piano(dur, seed=0):
         sig = sum(a * np.sin(2 * np.pi * f * h * tt) * np.exp(-tt * (2.2 + h * 0.9)) for h, a in
                   [(1, 1.0), (2, 0.45), (3, 0.18), (4, 0.08)])
         sig *= np.minimum(1, tt / 0.006)
-        s = int(t0 * SR); e = min(n, s + len(sig)); out[s:e] += g * sig[:e - s]
+        s = int(t0 * SR)
+        if s >= n:
+            return
+        e = min(n, s + len(sig)); out[s:e] += g * sig[:e - s]
     bpm = 66; beat = 60 / bpm
     prog = [(48, [60, 64, 67]), (43, [59, 62, 67]), (45, [57, 60, 64]), (41, [57, 60, 65])]   # C G/B Am F
     melody = [76, 74, 72, 74, 76, 79, 77, 76, 74, 72, 71, 72, 69, 71, 72, 74]
