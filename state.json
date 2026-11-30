@@ -46,7 +46,14 @@
       "file": "videos/2026-11-29/ep007-friends-mealtime-manners.mp4",
       "title": "QHA Friends: Mealtime Manners",
       "note": "Buffer run"
+    },
+    {
+      "episode": "friends-5",
+      "date": "2026-11-30",
+      "file": "videos/2026-11-30/ep008-friends-fruit-colors.mp4",
+      "title": "QHA Friends: Fruit Colors",
+      "note": "Buffer run"
     }
   ],
-  "friends_next": 5
+  "friends_next": 6
 }
