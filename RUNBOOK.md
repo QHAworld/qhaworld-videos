@@ -1,7 +1,8 @@
 # QHA World – automatic posting runbook
 
 Each run makes ONE new "QHA Friends" classroom episode (about 50–60 seconds), saves it here,
-and schedules it on Instagram (Reel), YouTube (Short) and TikTok through the BUFFER connector.
+and schedules it on Instagram (Reel) and TikTok through the BUFFER connector, and on YouTube (Short)
+through the MAKE connector (owner request 2026-11-30; see "YouTube via Make").
 Metricool is kept for analytics/best-time data and as a BACKUP poster only. Each video is posted
 ONCE per platform – never through both Buffer and Metricool (that would make duplicates).
 
@@ -62,9 +63,10 @@ ONCE per platform – never through both Buffer and Metricool (that would make d
 10. Pick the time: Metricool `getBestTimeToPostByNetwork` (instagram, today from now+1h to 22:00),
    highest value; default 18:00. Must be in the future and not clash with another post today
    (check Buffer `list_posts` status scheduled).
-11. Schedule with Buffer `create_post` on the 3 channels (see Fixed settings). If one fails, do not
-   loop: retry it once, then post only the failed network(s) through Metricool (backup rules).
-12. Report: title, scheduled time, and for each platform whether it went via Buffer or Metricool.
+11. Schedule with Buffer `create_post` on Instagram and TikTok (see Fixed settings), and YouTube through
+   Make (see "YouTube via Make"). If one fails, do not loop: retry it once, then post only the failed
+   network(s) through the backup (YouTube: Buffer; Instagram/TikTok: Metricool, backup rules).
+12. Report: title, scheduled time, and for each platform whether it went via Buffer, Make or Metricool.
 
 ## 3D story days (owner request, 2026-11-30) – Buffer run only
 Every 3rd video is a "QHA Stories" 3D story instead of a QHA Friends classroom episode: in the Buffer run,
@@ -88,14 +90,29 @@ if neither of the last two `history` entries has an `episode` starting with `sto
    if changed), push, public link as in steps 8–9.
 7. Post like steps 10–11 but with `isAiGenerated: true` on Instagram, YouTube and TikTok (the pictures are AI-made).
 
-## YouTube daily limit in Buffer
+## YouTube via Make (Buffer run, owner request 2026-11-30)
+- Make: organization `9779363` (Free plan: 5 MB file limit, 1000 operations/month, 2 operations per upload),
+  team `3817042`, scenario **8897443** "QHA World – YouTube upload" (on-demand, active), YouTube connection
+  `13526779` "QHA". Flow: HTTP Download a file → YouTube Upload a Video (private + publishAt = goes public at that
+  time, made for kids, category 1 Film & Animation).
+- Make a size-capped copy (720x1280, < 5 MB) next to the video and commit/push it with the video:
+  `tools/yt_copy.sh videos/<today>/ep<NNN>-<slug>.mp4 videos/<today>/ep<NNN>-<slug>-yt.mp4`
+  Check its raw.githubusercontent.com link returns 200.
+- Run it: Make `scenarios_run` scenarioId 8897443, `responsive: true`, data
+  `{"video_url": <-yt.mp4 raw link>, "title": <yt_title>, "description": <yt_description>,
+  "publish_at": "<today>T<HH:MM>:00+03:00" (same time as Buffer), "ai": <true for 3D stories/AI pictures, else false>}`.
+  Success = status 1. On failure, read `executions_get-detail`, run once more; if it fails again, schedule the
+  YouTube post through Buffer instead (settings above) and say why in the report.
+- Never post the same video to YouTube through both Make and Buffer.
+
+## YouTube daily limit in Buffer (only matters when Buffer is the YouTube backup)
 Buffer allows at most 2 YouTube posts per day. Before creating the YouTube post, count today's YouTube posts in
 `list_posts` (scheduled + sent). If 2 already, schedule the YouTube post for the next day at 12:00 Asia/Riyadh and
 say so in the report (Instagram and TikTok keep today's time).
 
 ## Two kinds of run (both make a NEW episode – never the same video twice)
 - **Buffer run** (task "QHA World video every day (Buffer)", daily 09:37): steps 1–12 above, posted
-  through Buffer at the best evening time (default 18:00).
+  through Buffer (Instagram, TikTok) and Make (YouTube) at the best evening time (default 18:00).
 - **Metricool run** (task "QHA World extra video (Metricool)", 20 days a month at 08:41): same steps 1–9,
   then post ONE Metricool `createScheduledPost` with instagram + youtube + tiktok (settings under
   "Metricool"), at 10:00 Asia/Riyadh (Metricool's best hour; any free time 10:00–13:00 if 10:00 is taken).
