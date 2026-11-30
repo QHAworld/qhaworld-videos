@@ -83,6 +83,15 @@ Add a dict to `FRIENDS` in `tools/friends.py`, same shape as the others:
   good manners (gentle Islamic manners welcome: Bismillah, Alhamdulillah, Salam, sharing). Ideas: shapes in the classroom,
   big and small animals, opposites, fruits and vegetables, sea animals, farm animals, flying things,
   days of the week, healthy habits (wash hands, brush teeth), helping at home, colors of nature.
+- STORY episodes (owner request, 2026-11-30): about every 3rd new episode is a short, gentle
+  feelings story with a small problem and a happy ending (examples: `friends-saying-sorry`,
+  `friends-helping-a-friend`). Ideas: waiting your turn, a lost toy found, welcoming a new
+  classmate, being brave on the first day, helping clean up, telling the truth, cheering up a sad
+  friend. Keep it toddler-safe: no scary or dramatic moments, no one hurt badly, sadness only
+  briefly, and always end happy with the lesson on the board. Props like 1f622 (sad), 1f60a (happy),
+  1f91d (help), 1f917 (hug), 2764 (heart), 1fa79 (bandage), 1f9f1 (blocks) exist in `tools/icons/`.
+  New Twemoji icons can be added from
+  `https://raw.githubusercontent.com/jdecked/twemoji/main/assets/svg/<code>.svg`.
 - 14–18 lines → 50–60 s. Speakers rotate: 'q' Qasim, 'h' Huda, 'a' Aisha, 'all' everyone.
   Kids ask EACH OTHER questions (line ends with '?', wait 1.6) and the next line answers with
   a short chalk `board` text (≤ 16 characters). Start with a greeting; end with
