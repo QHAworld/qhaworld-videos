@@ -60,8 +60,15 @@
       "file": "videos/2026-11-30/ep009-story-lost-teddy.mp4",
       "title": "QHA Stories: The Lost Teddy",
       "note": "3D story test, posted now on owner request (AI-labelled)"
+    },
+    {
+      "episode": "story-1",
+      "date": "2026-11-30",
+      "file": "videos/2026-11-30/ep010-story-rainy-day.mp4",
+      "title": "QHA Stories: The Rainy Day",
+      "note": "3D story, posted now on owner request (AI-labelled)"
     }
   ],
   "friends_next": 6,
-  "stories_next": 1
+  "stories_next": 2
 }

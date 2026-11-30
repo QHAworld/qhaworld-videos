@@ -53,6 +53,40 @@ STORIES = [
         'caption': "Huda lost her teddy bear! 🧸 Can Qasim and Aisha help her find it? A little story about helping friends. 💛",
         'tags': ['#kidsstories', '#helping', '#kindness', '#storytime', '#QHAWorld'],
     },
+    {
+        'slug': 'story-rainy-day',
+        'title': 'QHA Stories: The Rainy Day',
+        'topic': 'The Rainy Day',
+        'places': [
+            'empty school entrance on a rainy day, wet path, puddles, raindrops, green trees, no people',
+            'empty cozy kindergarten classroom with big windows showing rain outside, warm lamps, no people',
+        ],
+        'props': {'umbrella': 'a bright yellow open umbrella, isolated on a plain white background'},
+        'scenes': [
+            {'place': 0, 'prop': None, 'lines': [
+                ('a', "Oh no! It's raining so much!"),
+                ('a', "And I forgot my umbrella at home.")]},
+            {'place': 0, 'prop': 'umbrella', 'lines': [
+                ('q', "Don't worry, Aisha! Come under my umbrella."),
+                ('q', "There is room for two!")]},
+            {'place': 0, 'prop': 'umbrella', 'lines': [
+                ('h', "Wait for me! Can I come too?"),
+                ('q', "Yes! Squeeze in, Huda! Now we are three!")]},
+            {'place': 0, 'prop': 'umbrella', 'lines': [
+                ('a', "Hee hee! Splash, splash in the puddles!"),
+                ('h', "Be careful! Let's walk slowly together.")]},
+            {'place': 1, 'prop': None, 'lines': [
+                ('h', "We made it to class! We are only a little wet."),
+                ('a', "Thank you, Qasim! You shared your umbrella.")]},
+            {'place': 1, 'prop': None, 'lines': [
+                ('q', "Alhamdulillah! Sharing makes the rain fun!"),
+                ('a', "Next time, I will share with you!"),
+                ('all', "Bye bye! See you next time!")]},
+        ],
+        'moral': 'Sharing is caring!',
+        'caption': "Aisha forgot her umbrella! ☔ Will her friends help? A little story about sharing on a rainy day. 💛",
+        'tags': ['#kidsstories', '#sharing', '#rainyday', '#storytime', '#QHAWorld'],
+    },
 ]
 
 
