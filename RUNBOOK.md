@@ -90,7 +90,7 @@ if neither of the last two `history` entries has an `episode` starting with `sto
    if changed), push, public link as in steps 8–9.
 7. Post like steps 10–11 but with `isAiGenerated: true` on Instagram, YouTube and TikTok (the pictures are AI-made).
 
-## YouTube via Make (Buffer run, owner request 2026-11-30)
+## YouTube via Make (both runs, owner request 2026-11-30)
 - Make: organization `9779363` (Free plan: 5 MB file limit, 1000 operations/month, 2 operations per upload),
   team `3817042`, scenario **8897443** "QHA World – YouTube upload" (on-demand, active), YouTube connection
   `13526779` "QHA". Flow: HTTP Download a file → YouTube Upload a Video (private + publishAt = goes public at that
@@ -114,11 +114,14 @@ say so in the report (Instagram and TikTok keep today's time).
 - **Buffer run** (task "QHA World video every day (Buffer)", daily 09:37): steps 1–12 above, posted
   through Buffer (Instagram, TikTok) and Make (YouTube) at the best evening time (default 18:00).
 - **Metricool run** (task "QHA World extra video (Metricool)", 20 days a month at 08:41): same steps 1–9,
-  then post ONE Metricool `createScheduledPost` with instagram + youtube + tiktok (settings under
-  "Metricool"), at 10:00 Asia/Riyadh (Metricool's best hour; any free time 10:00–13:00 if 10:00 is taken).
+  then post ONE Metricool `createScheduledPost` with instagram + tiktok (settings under "Metricool"),
+  at 10:00 Asia/Riyadh (Metricool's best hour; any free time 10:00–13:00 if 10:00 is taken), and post YouTube
+  through Make exactly as in "YouTube via Make" (make the -yt.mp4 copy, `publish_at` = the same time as the
+  Metricool post; owner request 2026-11-30). If the Make tools are missing or the Make run fails twice,
+  add youtube to that same Metricool post instead (settings under "Metricool") and say so.
   Monthly limit: count this month's Metricool posts with getScheduledPosts (1st to end of month); if 20 or
   more already exist, do NOT make or post a video – report that this month's Metricool allowance is used up.
-  Do not use Buffer in this run.
+  Do not use Buffer in this run. Never post YouTube through both Make and Metricool.
 - Both runs share `state.json`, so always `git pull` before reading it and push right after updating it.
 
 ## Writing a new episode
