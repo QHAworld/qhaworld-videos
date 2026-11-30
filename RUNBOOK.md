@@ -66,6 +66,33 @@ ONCE per platform – never through both Buffer and Metricool (that would make d
    loop: retry it once, then post only the failed network(s) through Metricool (backup rules).
 12. Report: title, scheduled time, and for each platform whether it went via Buffer or Metricool.
 
+## 3D story days (owner request, 2026-11-30) – Buffer run only
+Every 3rd video is a "QHA Stories" 3D story instead of a QHA Friends classroom episode: in the Buffer run,
+if neither of the last two `history` entries has an `episode` starting with `story-`, make a story.
+(The Metricool run always makes a QHA Friends episode.)
+1. Setup (extra to step 1, ~3 GB, a few minutes):
+   `pip install --break-system-packages -q torch diffusers transformers accelerate safetensors "rembg[cpu]" opencv-python-headless`
+   Models download from huggingface.co and github.com. If a download is blocked, make a QHA Friends episode instead and say so.
+2. `k = stories_next` (state.json). Story: `tools/stories3d.py` → `STORIES[k]`. If `k >= len(STORIES)`, WRITE ONE NEW
+   story with the same shape (2 places, 0–1 prop, 6 scenes, 13–15 short lines, gentle problem → kind solution → happy
+   ending, a `moral` ≤ 22 characters, caption + 5 tags incl. #QHAWorld). Same content rules as "Writing a new episode";
+   no scary or sad-for-long moments. The fixed cast (tools/cast3d/q.png, h.png, a.png) is always all three kids.
+3. Pictures (free SD-Turbo on CPU, ~25 s each; run again if it stops for time):
+   `U2NET_HOME=/home/claude/u2net python3 -I tools/gen_images.py k /tmp/pics_k 2`
+   Make a contact sheet, LOOK at it, and write `/tmp/pics_k/picks.json` (e.g. {"bg0":1,"bg1":0,"prop_x":0}) choosing
+   pictures with no people, no doubled objects, no text. If both candidates are bad, delete them and run again with 3.
+4. Video (~2 min): `python3 -I tools/make_story3d.py k /tmp/pics_k videos/<today>/ep<NNN>-<slug>.mp4`; check duration
+   35–75 s and look at 6 frames (kids visible, captions readable, prop sensible).
+5. Post text: `story_episode(k)` from tools/stories3d.py (`yt_title`, `yt_description`).
+6. state.json: `stories_next = k + 1`, history entry with `"episode": "story-<k>"`. Commit video + state.json (+ stories3d.py
+   if changed), push, public link as in steps 8–9.
+7. Post like steps 10–11 but with `isAiGenerated: true` on Instagram, YouTube and TikTok (the pictures are AI-made).
+
+## YouTube daily limit in Buffer
+Buffer allows at most 2 YouTube posts per day. Before creating the YouTube post, count today's YouTube posts in
+`list_posts` (scheduled + sent). If 2 already, schedule the YouTube post for the next day at 12:00 Asia/Riyadh and
+say so in the report (Instagram and TikTok keep today's time).
+
 ## Two kinds of run (both make a NEW episode – never the same video twice)
 - **Buffer run** (task "QHA World video every day (Buffer)", daily 09:37): steps 1–12 above, posted
   through Buffer at the best evening time (default 18:00).
