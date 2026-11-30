@@ -1,48 +1,53 @@
-"""QHA Stories (3D look): short gentle picture stories with Qasim, Huda and Aisha.
+"""QHA Stories (3D look): short gentle stories with Qasim, Huda and Aisha all on screen together.
 
-Pictures are made for free on this computer with the open SD-Turbo model (tools/gen_images.py),
-then tools/make_story3d.py adds slow camera moves, voices, captions and music.
-Each scene: prompt (what the picture shows) + lines [(who, text)], who = 'q' | 'h' | 'a' | 'all'.
+The kids are a FIXED cast (tools/cast3d/q.png, h.png, a.png – cut-out 3D-style pictures made once),
+so they look the same in every story. Per story only the backgrounds ("places") and small props are
+made with the free SD-Turbo model (tools/gen_images.py). tools/make_story3d.py animates the kids
+(breathing, swaying, blinking, bouncing and mouth moving with the voice), adds captions and music.
+
+Story shape:
+  places: list of background descriptions (no people)
+  props : dict name -> description of a small object (shown floating above the kids)
+  scenes: {'place': index, 'prop': name or None, 'lines': [(who, text), ...]}, who = 'q' | 'h' | 'a' | 'all'
 """
 
 CREDIT = 'Pictures: made with AI (SD-Turbo). Voices: Piper TTS (synthetic voices)'
 
-STYLE = ('3d pixar style cartoon render, cute, big expressive eyes, bright cheerful kindergarten '
-         'classroom, soft warm lighting, high detail')
-CHAR = {
-    'q': 'cute little boy with short black hair, light brown skin, orange and white striped t-shirt',
-    'h': 'cute little girl wearing a teal hijab and a yellow dress',
-    'a': 'cute little girl with dark brown skin and two curly hair puffs, teal t-shirt',
-}
+STYLE = '3d pixar style cartoon render, bright and cheerful, soft warm lighting, high detail'
 
 STORIES = [
     {
         'slug': 'story-lost-teddy',
         'title': 'QHA Stories: The Lost Teddy',
         'topic': 'The Lost Teddy',
+        'places': [
+            'empty bright kindergarten classroom with small tables, chairs and big windows, no people',
+            'empty cozy classroom reading corner with a bookshelf full of books and a colorful toy box, no people',
+        ],
+        'props': {'teddy': 'a small cute brown teddy bear, sitting, isolated on a plain white background'},
         'scenes': [
-            {'who': 'h', 'prompt': '{h}, sad face, empty hands, looking around',
-             'lines': [('h', "I brought my teddy bear to school today."),
-                       ('h', "But now... oh no! Where is my teddy? I can't find it!")]},
-            {'who': 'q', 'prompt': '{q}, kind gentle smile, reaching out a hand',
-             'lines': [('q', "Don't worry, Huda. We will help you look!"),
-                       ('q', "Aisha, let's look everywhere!")]},
-            {'who': 'a', 'prompt': '{a}, crouching and looking under a wooden table, curious face',
-             'lines': [('a', "Is it under the table? Hmm..."),
-                       ('a', "No, not here. Only crayons and paper.")]},
-            {'who': 'q', 'prompt': '{q}, looking inside a colorful toy box, curious face',
-             'lines': [('q', "Is it in the toy box? Let me see..."),
-                       ('q', "No, only blocks and cars.")]},
-            {'who': 'a', 'prompt': '{a}, happy, holding up a small brown teddy bear, bookshelf behind',
-             'lines': [('a', "Wait! What is that behind the books?"),
-                       ('a', "Look! I found it! Here is your teddy, Huda!")]},
-            {'who': 'h', 'prompt': '{h}, very happy, hugging a small brown teddy bear',
-             'lines': [('h', "My teddy! Thank you, Aisha! Thank you, Qasim!"),
-                       ('h', "Alhamdulillah! You are the best friends!")]},
-            {'who': 'q', 'prompt': '{q}, big happy smile, waving',
-             'lines': [('q', "Helping friends makes everyone happy!"),
-                       ('a', "When a friend needs help, we help!"),
-                       ('all', "Bye bye! See you next time!")]},
+            {'place': 0, 'prop': None, 'lines': [
+                ('h', "I brought my teddy bear to school today."),
+                ('h', "But now... oh no! Where is my teddy? I can't find it!")]},
+            {'place': 0, 'prop': None, 'lines': [
+                ('q', "Don't worry, Huda. We will help you look!"),
+                ('a', "Yes! Let's look everywhere!")]},
+            {'place': 0, 'prop': None, 'lines': [
+                ('a', "Is it under the table? Hmm..."),
+                ('a', "No, not here. Only crayons and paper.")]},
+            {'place': 1, 'prop': None, 'lines': [
+                ('q', "Is it in the toy box? Let me see..."),
+                ('q', "No, only blocks and cars.")]},
+            {'place': 1, 'prop': 'teddy', 'lines': [
+                ('a', "Wait! What is that behind the books?"),
+                ('a', "Look! I found it! Here is your teddy, Huda!")]},
+            {'place': 1, 'prop': 'teddy', 'lines': [
+                ('h', "My teddy! Thank you, Aisha! Thank you, Qasim!"),
+                ('h', "Alhamdulillah! You are the best friends!")]},
+            {'place': 1, 'prop': None, 'lines': [
+                ('q', "Helping friends makes everyone happy!"),
+                ('a', "When a friend needs help, we help!"),
+                ('all', "Bye bye! See you next time!")]},
         ],
         'moral': 'We help our friends!',
         'caption': "Huda lost her teddy bear! 🧸 Can Qasim and Aisha help her find it? A little story about helping friends. 💛",
@@ -51,8 +56,12 @@ STORIES = [
 ]
 
 
-def prompt(scene):
-    return f"{STYLE}, " + scene['prompt'].format(**CHAR)
+def place_prompt(s):
+    return f'{STYLE}, {s}'
+
+
+def prop_prompt(s):
+    return f'{STYLE}, {s}'
 
 
 def story_episode(k):
