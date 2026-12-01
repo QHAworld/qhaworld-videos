@@ -115,9 +115,13 @@ say so in the report (Instagram and TikTok keep today's time).
   "every 2 hours upload one video"): steps 1–12 above, but post RIGHT AWAY instead of at an evening time:
   Buffer `mode: "shareNow"` on Instagram and TikTok, and Make for YouTube with `publish_at` = now + 15 minutes
   (rounded to the minute, +03:00). Skip step 10 (best time). Every 3rd video is a 3D story (see "3D story days").
-  If Make fails twice and Buffer already has 2 YouTube posts today, do NOT queue YouTube for later – skip YouTube
-  for this video and say so (Instagram and TikTok still post). Keep each run under ~30 minutes; if the 3D-story
-  picture step cannot finish, make a QHA Friends episode instead.
+  **YouTube: at most 3 videos a day (owner request 2026-12-01; Instagram and TikTok get every video).**
+  Post YouTube in this run ONLY if (a) the run starts between 12:00 and 22:59 Asia/Riyadh, and (b) fewer than 3
+  `history` entries dated today have a `youtube` value other than `"skipped"` (this includes the Metricool morning
+  run). YouTube tool: Make if its tools are available (run it twice at most); otherwise Buffer, but only while
+  Buffer has fewer than 2 YouTube posts today. If none of these is possible, skip YouTube for this video – never
+  queue it for a later day. Record in the history entry `"youtube": "make" | "buffer" | "metricool" | "skipped"`.
+  Keep each run under ~30 minutes; if the 3D-story picture step cannot finish, make a QHA Friends episode instead.
 - **Metricool run** (task "QHA World extra video (Metricool)", 20 days a month at 08:41): same steps 1–9,
   then post ONE Metricool `createScheduledPost` with instagram + tiktok (settings under "Metricool"),
   at 10:00 Asia/Riyadh (Metricool's best hour; any free time 10:00–13:00 if 10:00 is taken), and post YouTube
@@ -128,6 +132,8 @@ say so in the report (Instagram and TikTok keep today's time).
   more already exist, do NOT make or post a video – report that this month's Metricool allowance is used up.
   Do not use Buffer in this run. Never post YouTube through both Make and Metricool.
 - Both runs share `state.json`, so always `git pull` before reading it and push right after updating it.
+- Both runs add `"youtube": "make" | "buffer" | "metricool" | "skipped"` to their history entry, so the 3-a-day
+  YouTube limit can be counted. The Metricool run always posts YouTube (it is one of the 3).
 
 ## Writing a new episode
 Add a dict to `FRIENDS` in `tools/friends.py`, same shape as the others:
