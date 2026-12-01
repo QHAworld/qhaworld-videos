@@ -1,0 +1,159 @@
+{
+ "slug": "ali-ep002",
+ "lang": "ur",
+ "series": "ali",
+ "episode": 2,
+ "title": "علی کا سفر",
+ "tagline": "قسط ۲ — نئے دوست",
+ "cast": "series:ali",
+ "prompts": {
+  "morning": "three small Pakistani village boys in shalwar kameez with school bags walking together on a dusty village path between green fields in the early morning, seen from behind, wide shot, golden light",
+  "bilal": "medium close-up portrait of a chubby cheerful 8 year old Pakistani boy with curly hair, blue shalwar kameez, holding an old wooden cricket bat on his shoulder, on a village path, big friendly grin, looking at the camera",
+  "usman": "medium close-up portrait of a thin shy 8 year old Pakistani boy with round glasses, grey shalwar kameez, holding two school books to his chest, on a village path, small shy smile, looking at the camera",
+  "ali": "medium close-up portrait of an 8 year old Pakistani boy with short black hair, white shalwar kameez, cloth school bag on his shoulder, in a green village field, bright hopeful face, looking at the camera",
+  "school": "a simple village school in Punjab Pakistan under a big shady tree, small boys in shalwar kameez sitting on mats with slates, a small blackboard on the tree, seen from behind, wide shot, morning light",
+  "teacher": "medium close-up portrait of a kind Pakistani Muslim school teacher in her thirties wearing eyeglasses, a plain white cotton dupatta wrapped like a hijab covering her hair and forehead, plain bare forehead, no jewellery, no makeup, under a tree in a village school, warm smile, looking at the camera"
+ },
+ "scenes": [
+  {
+   "shots": [
+    {
+     "img": "morning",
+     "card": "نئی صبح",
+     "voiceover": true,
+     "lines": [
+      [
+       "narrator",
+       "اگلی صبح علی پھر اسکول کی طرف چل پڑا۔",
+       "Agli subah Ali phir school ki taraf chal para.",
+       "The next morning, Ali set off for school again."
+      ],
+      [
+       "narrator",
+       "راستہ لمبا تھا، مگر آج راستے میں دو نئے دوست ملنے والے تھے۔",
+       "Rasta lamba tha, magar aaj raste mein do naye dost milne wale the.",
+       "The road was long, but today he would meet two new friends."
+      ]
+     ],
+     "card_en": "A new morning"
+    },
+    {
+     "img": "bilal",
+     "lines": [
+      [
+       "bilal_child",
+       "ارے! تم بھی اسکول جا رہے ہو؟ میرا نام بلال ہے۔ کرکٹ کھیلو گے؟",
+       "Arey! Tum bhi school ja rahe ho? Mera naam Bilal hai. Cricket khelo ge?",
+       "Hey! Are you going to school too? I'm Bilal. Want to play cricket?"
+      ]
+     ]
+    },
+    {
+     "img": "ali",
+     "lines": [
+      [
+       "ali_child",
+       "میں علی ہوں۔ کرکٹ بعد میں، پہلے پڑھائی!",
+       "Main Ali hoon. Cricket baad mein, pehle parhai!",
+       "I'm Ali. Cricket later, studies first!"
+      ]
+     ]
+    },
+    {
+     "img": "usman",
+     "lines": [
+      [
+       "usman_child",
+       "میں عثمان ہوں۔ جلدی چلو، دیر ہو جائے گی۔",
+       "Main Usman hoon. Jaldi chalo, der ho jaye gi.",
+       "I'm Usman. Come on, hurry, we'll be late."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "img": "school",
+     "card": "درخت والا اسکول",
+     "voiceover": true,
+     "lines": [
+      [
+       "narrator",
+       "گاؤں کا اسکول ایک بڑے درخت کے نیچے تھا۔",
+       "Gaon ka school ek bare darakht ke neeche tha.",
+       "The village school was under a big tree."
+      ],
+      [
+       "teacher",
+       "بچو، بتاؤ، بڑے ہو کر تم کیا بنو گے؟",
+       "Bachon, batao, bare ho kar tum kya bano ge?",
+       "Children, tell me, what will you become when you grow up?"
+      ]
+     ],
+     "card_en": "The school under the tree"
+    },
+    {
+     "img": "bilal",
+     "zoom": "out",
+     "lines": [
+      [
+       "bilal_child",
+       "میں کرکٹر بنوں گا، سب سے بڑا کرکٹر!",
+       "Main cricketer banoon ga, sab se bara cricketer!",
+       "I'll be a cricketer, the greatest cricketer!"
+      ]
+     ]
+    },
+    {
+     "img": "usman",
+     "zoom": "out",
+     "lines": [
+      [
+       "usman_child",
+       "میں انجینئر بنوں گا، اور گاؤں میں پکی سڑک بناؤں گا۔",
+       "Main engineer banoon ga, aur gaon mein pakki sarak banaoon ga.",
+       "I'll be an engineer, and build a paved road in our village."
+      ]
+     ]
+    },
+    {
+     "img": "ali",
+     "zoom": "out",
+     "lines": [
+      [
+       "ali_child",
+       "میں ڈاکٹر بنوں گا۔ ہمارے گاؤں میں کوئی ڈاکٹر نہیں ہے۔",
+       "Main doctor banoon ga. Hamare gaon mein koi doctor nahin hai.",
+       "I'll be a doctor. There is no doctor in our village."
+      ]
+     ]
+    },
+    {
+     "img": "teacher",
+     "lines": [
+      [
+       "teacher",
+       "شاباش! بڑے خواب کے لیے بڑی محنت کرنی پڑتی ہے۔",
+       "Shabash! Bare khwab ke liye bari mehnat karni parti hai.",
+       "Shabash! A big dream needs hard work."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "ending": [
+  "اچھے دوست اللہ کی نعمت ہیں",
+  "اگلی قسط: پہلا امتحان"
+ ],
+ "summary": "On the long walk to school Ali meets cheerful cricket-loving Bilal and shy clever Usman; under the village-school tree the teacher asks their dreams: Bilal cricketer, Usman engineer (a paved road), Ali doctor because the village has none; teacher says big dreams need hard work.",
+ "caption": "علی کا سفر — قسط ۲: نئے دوست 🤝\nAli ka Safar — Qist 2: Naye Dost\nAli's Journey, episode 2: Ali meets his best friends Bilal and Usman.",
+ "subs": "en",
+ "tagline_en": "Episode 2 — New Friends",
+ "ending_en": [
+  "Good friends are a blessing from Allah",
+  "Next episode: The First Test"
+ ]
+}
