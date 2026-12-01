@@ -161,9 +161,10 @@ def render(k, out_path, still=None):
             for li, ln_ in enumerate(sh.get('lines', [])):
                 who, s = ln_[0], ln_[1]
                 roman = ln_[2] if len(ln_) > 2 else ''
+                english = ln_[3] if len(ln_) > 3 else ''
                 x = synth(film['cast'][who], s, tmpd, f'{si}_{j}_{li}')
                 dur = len(x) / SR
-                lines.append(dict(who=who, text=s, roman=roman, t0=t, t1=t + dur)); tracks.append((t, x))
+                lines.append(dict(who=who, text=s, roman=roman, english=english, t0=t, t1=t + dur)); tracks.append((t, x))
                 t += dur + GAP
             if not lines and not sh.get('card'):
                 t += sh.get('hold', 1.5)
@@ -197,8 +198,19 @@ def render(k, out_path, still=None):
         UR = os.path.join(HERE, 'fonts', 'nastaliq.ttf')
         f_title = font(UR, 110, 700); f_tag = font(UR, 44, 400); f_card = font(UR, 84, 700)
         f_sub = font(UR, 54, 600); f_end = font(UR, 64, 700)
-    title = text_img(film['title'], f_title); tagline = text_img(film['tagline'], f_tag, (235, 225, 205))
-    ending = [text_img(s, f_end) for s in film['ending']]
+    # English subtitles (owner request 2026-12-01): Urdu voices, but every line shown in English
+    # (lines are [who, urdu, roman, english]); cards / tagline / ending use *_en fields when present.
+    EN = film.get('subs') == 'en'
+    f_sub_en = font(BODY, 54, 600)
+    title = text_img(film['title'], f_title)
+    if EN and film.get('tagline_en'):
+        tagline = text_img(film['tagline_en'], font(BODY, 52, 600), (235, 225, 205))
+    else:
+        tagline = text_img(film['tagline'], f_tag, (235, 225, 205))
+    if EN and film.get('ending_en'):
+        ending = [text_img(s, font(SERIF, 66, 700), maxw=980) for s in film['ending_en']]
+    else:
+        ending = [text_img(s, f_end) for s in film['ending']]
     vig = np.asarray(vignette(), np.float32)[..., None] / 255 * 0.7
     subs = {}
 
@@ -234,13 +246,16 @@ def render(k, out_path, still=None):
             img = shot_frame(shots[0], 0, 0) * 0.42
             im = Image.fromarray(img.astype(np.uint8)).convert('RGBA')
             a = clamp(tt / 0.6) * clamp((TITLE_T - tt) / 0.4)
-            put(im, title, W / 2, 820, a, 0.95 + 0.05 * clamp(tt / 2)); put(im, tagline, W / 2, 980, clamp((tt - 0.5) / 0.5) * clamp((TITLE_T - tt) / 0.4))
+            put(im, title, W / 2, 820, a, 0.95 + 0.05 * clamp(tt / 2)); put(im, tagline, W / 2, max(980, 820 + title.height / 2 + tagline.height / 2 + 30), clamp((tt - 0.5) / 0.5) * clamp((TITLE_T - tt) / 0.4))
             return im.convert('RGB')
         if tt >= shots[-1]['t1']:
             te = tt - shots[-1]['t1']
             im = Image.new('RGBA', (W, H), (8, 8, 10, 255))
+            ys = [860]
+            for e0, e1 in zip(ending, ending[1:]):
+                ys.append(ys[-1] + max(115, e0.height / 2 + e1.height / 2 + 30))
             for i, e in enumerate(ending):
-                put(im, e, W / 2, 860 + i * 115, clamp((te - 0.2 - 0.4 * i) / 0.6) * clamp((END_T - te) / 0.5))
+                put(im, e, W / 2, ys[i], clamp((te - 0.2 - 0.4 * i) / 0.6) * clamp((END_T - te) / 0.5))
             return im.convert('RGB')
         i = max(n for n, s in enumerate(shots) if s['t0'] <= tt)
         sh = shots[i]
@@ -261,12 +276,19 @@ def render(k, out_path, still=None):
         im = Image.fromarray(np.clip(img, 0, 255).astype(np.uint8)).convert('RGBA')
         if sh.get('card'):
             tc = tt - sh['t0']
-            key = ('card', sh['card'])
+            cen = EN and sh.get('card_en')
+            key = ('card', cen or sh['card'])
             if key not in subs:
-                subs[key] = text_img(sh['card'], f_card)
+                subs[key] = text_img(sh['card_en'], font(SERIF, 104, 700), maxw=980) if cen else text_img(sh['card'], f_card)
             put(im, subs[key], W / 2, 360, clamp(tc / 0.3) * clamp((CARD_T + 0.8 - tc) / 0.4))
         for ln in sh['lines']:
-            if ln['t0'] - 0.08 <= tt < ln['t1'] + 0.2:
+            if ln['t0'] - 0.08 <= tt < ln['t1'] + 0.2 and EN and ln.get('english'):
+                ek = ('en', ln['english'])
+                if ek not in subs:
+                    subs[ek] = text_img(ln['english'], f_sub_en, stroke=4, maxw=940)
+                a_ = clamp((tt - ln['t0'] + 0.08) / 0.15) * clamp((ln['t1'] + 0.2 - tt) / 0.15)
+                put(im, subs[ek], W / 2, SUB_Y, a_)
+            elif ln['t0'] - 0.08 <= tt < ln['t1'] + 0.2:
                 if ln['text'] not in subs:
                     subs[ln['text']] = text_img(ln['text'], f_sub, stroke=4, maxw=900)
                 a_ = clamp((tt - ln['t0'] + 0.08) / 0.15) * clamp((ln['t1'] + 0.2 - tt) / 0.15)

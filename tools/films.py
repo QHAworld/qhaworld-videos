@@ -134,27 +134,29 @@ REAL_FILMS.append({
     'cast': UR_CAST,
     'scenes': [
         {'shots': [
-            {'img': 'village', 'card': 'گاؤں', 'voiceover': True, 'lines': [
-                ('narrator', "یہ کہانی ہے علی کی۔ ایک چھوٹے سے گاؤں کا بچہ، جس کے خواب بہت بڑے تھے۔"),
-                ('narrator', "گاؤں میں نہ بجلی تھی، نہ پکی سڑک۔ مگر علی کی آنکھوں میں روشنی تھی۔")]},
+            {'img': 'village', 'card': 'گاؤں', 'card_en': 'The Village', 'voiceover': True, 'lines': [
+                ('narrator', "یہ کہانی ہے علی کی۔ ایک چھوٹے سے گاؤں کا بچہ، جس کے خواب بہت بڑے تھے۔", "", "This is the story of Ali. A boy from a small village, with very big dreams."),
+                ('narrator', "گاؤں میں نہ بجلی تھی، نہ پکی سڑک۔ مگر علی کی آنکھوں میں روشنی تھی۔", "", "The village had no electricity and no paved road. But there was light in Ali's eyes.")]},
             {'img': 'boy', 'lines': [
-                ('ali_child', "ابو، میں بڑا ہو کر ڈاکٹر بنوں گا!"),
-                ('ali_child', "پھر گاؤں کے ہر بیمار کا مفت علاج کروں گا!")]},
+                ('ali_child', "ابو، میں بڑا ہو کر ڈاکٹر بنوں گا!", "", "Abbu, when I grow up, I will be a doctor!"),
+                ('ali_child', "پھر گاؤں کے ہر بیمار کا مفت علاج کروں گا!", "", "Then I'll treat every sick person in the village for free!")]},
             {'img': 'father', 'lines': [
-                ('father', "ضرور بنو گے بیٹا۔ مگر اس کے لیے بہت پڑھنا پڑے گا۔"),
-                ('father', "میں نہیں پڑھ سکا، مگر تم ضرور پڑھو گے۔ وعدہ؟")]},
-            {'img': 'boy', 'zoom': 'out', 'lines': [('ali_child', "وعدہ ابو!")]},
+                ('father', "ضرور بنو گے بیٹا۔ مگر اس کے لیے بہت پڑھنا پڑے گا۔", "", "You surely will, son. But for that you'll have to study a lot."),
+                ('father', "میں نہیں پڑھ سکا، مگر تم ضرور پڑھو گے۔ وعدہ؟", "", "I couldn't study, but you will. Promise?")]},
+            {'img': 'boy', 'zoom': 'out', 'lines': [('ali_child', "وعدہ ابو!", "", "I promise, Abbu!")]},
         ]},
         {'shots': [
             {'img': 'path', 'voiceover': True, 'lines': [
-                ('narrator', "اسکول گاؤں سے بہت دور تھا۔ علی روز پیدل جاتا تھا۔"),
-                ('narrator', "دھوپ ہو یا بارش، وہ ایک دن بھی نہیں چھوڑتا تھا۔")]},
-            {'img': 'mother', 'lines': [('mother', "علی بیٹا، تھک گئے ہو۔ کھانا کھا لو، پھر پڑھائی کرنا۔")]},
-            {'img': 'lantern', 'lines': [('ali_child', "امی، بس یہ سبق ختم کر لوں! ابو سے وعدہ کیا ہے۔")]},
-            {'img': 'mother', 'zoom': 'out', 'lines': [('mother', "اللہ تمہیں کامیاب کرے، میرے بیٹے۔")]},
+                ('narrator', "اسکول گاؤں سے بہت دور تھا۔ علی روز پیدل جاتا تھا۔", "", "The school was far from the village. Ali walked there every day."),
+                ('narrator', "دھوپ ہو یا بارش، وہ ایک دن بھی نہیں چھوڑتا تھا۔", "", "Sun or rain, he never missed a single day.")]},
+            {'img': 'mother', 'lines': [('mother', "علی بیٹا، تھک گئے ہو۔ کھانا کھا لو، پھر پڑھائی کرنا۔", "", "Ali, son, you're tired. Eat first, then study.")]},
+            {'img': 'lantern', 'lines': [('ali_child', "امی، بس یہ سبق ختم کر لوں! ابو سے وعدہ کیا ہے۔", "", "Ammi, let me just finish this lesson! I made Abbu a promise.")]},
+            {'img': 'mother', 'zoom': 'out', 'lines': [('mother', "اللہ تمہیں کامیاب کرے، میرے بیٹے۔", "", "May Allah grant you success, my son.")]},
         ]},
     ],
     'ending': ['اور یہیں سے شروع ہوا', 'علی کا سفر'],
+    'subs': 'en', 'tagline_en': 'Episode 1 — The Village',
+    'ending_en': ['And this is where it began', "Ali's Journey"],
     'caption': ("علی کا سفر — قسط ۱: گاؤں 🌾 ایک گاؤں کے بچے کا بڑا خواب۔ Ali's Journey, episode 1: "
                 "a village boy with a big dream."),
     'tags': ['#urdu', '#urdustory', '#AliKaSafar', '#pakistan', '#QHAWorld'],

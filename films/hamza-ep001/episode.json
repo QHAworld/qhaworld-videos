@@ -26,14 +26,17 @@
       [
        "narrator",
        "یہ کراچی ہے۔ ایک بڑا شہر، اور اس میں ایک چھوٹا سا گھر۔",
-       "Yeh Karachi hai. Ek bara shehar, aur us mein ek chhota sa ghar."
+       "Yeh Karachi hai. Ek bara shehar, aur us mein ek chhota sa ghar.",
+       "This is Karachi. A big city, and in it, a small home."
       ],
       [
        "narrator",
        "یہاں رہتا ہے بارہ سال کا حمزہ۔",
-       "Yahan rehta hai barah saal ka Hamza."
+       "Yahan rehta hai barah saal ka Hamza.",
+       "Here lives twelve-year-old Hamza."
       ]
-     ]
+     ],
+     "card_en": "Karachi"
     },
     {
      "img": "ammi",
@@ -41,7 +44,8 @@
       [
        "ammi",
        "حمزہ بیٹا، جلدی کرو، اسکول کا وقت ہو گیا!",
-       "Hamza beta, jaldi karo, school ka waqt ho gaya!"
+       "Hamza beta, jaldi karo, school ka waqt ho gaya!",
+       "Hamza, son, hurry up, it's time for school!"
       ]
      ]
     },
@@ -51,7 +55,8 @@
       [
        "hamza_child",
        "امی، بس آ گیا! آج میرا حساب کا ٹیسٹ ہے۔",
-       "Ammi, bas aa gaya! Aaj mera hisaab ka test hai."
+       "Ammi, bas aa gaya! Aaj mera hisaab ka test hai.",
+       "Coming, Ammi! I have a maths test today."
       ]
      ]
     },
@@ -61,7 +66,8 @@
       [
        "sana",
        "بھائی، واپسی پر میرے لیے پنسل لانا!",
-       "Bhai, wapsi par mere liye pencil lana!"
+       "Bhai, wapsi par mere liye pencil lana!",
+       "Brother, bring me a pencil on your way back!"
       ]
      ]
     }
@@ -76,7 +82,8 @@
       [
        "narrator",
        "شام کو حمزہ اپنے ابو کی چائے کی دکان پر کام کرتا ہے۔",
-       "Shaam ko Hamza apne Abbu ki chai ki dukaan par kaam karta hai."
+       "Shaam ko Hamza apne Abbu ki chai ki dukaan par kaam karta hai.",
+       "In the evening, Hamza works at his Abbu's tea stall."
       ]
      ]
     },
@@ -86,7 +93,8 @@
       [
        "abbu",
        "بیٹا، یہ دو کپ چائے اس میز پر دے آؤ۔",
-       "Beta, yeh do cup chai us mez par de aao."
+       "Beta, yeh do cup chai us mez par de aao.",
+       "Son, take these two cups of tea to that table."
       ]
      ]
     },
@@ -97,7 +105,8 @@
       [
        "hamza_child",
        "ابو، یہ لوگ لیپ ٹاپ پر کیا کام کرتے ہیں؟",
-       "Abbu, yeh log laptop par kya kaam karte hain?"
+       "Abbu, yeh log laptop par kya kaam karte hain?",
+       "Abbu, what work do these people do on laptops?"
       ]
      ]
     },
@@ -108,7 +117,8 @@
       [
        "abbu",
        "یہ کمپیوٹر کا کام ہے بیٹا۔ پڑھو گے تو تم بھی سیکھ لو گے۔",
-       "Yeh computer ka kaam hai beta. Parho ge to tum bhi seekh lo ge."
+       "Yeh computer ka kaam hai beta. Parho ge to tum bhi seekh lo ge.",
+       "That's computer work, son. If you study, you'll learn it too."
       ]
      ]
     },
@@ -118,7 +128,8 @@
       [
        "hamza_child",
        "ابو، ایک دن میری اپنی کمپنی ہوگی!",
-       "Abbu, ek din meri apni company hogi!"
+       "Abbu, ek din meri apni company hogi!",
+       "Abbu, one day I will have my own company!"
       ]
      ]
     },
@@ -129,7 +140,8 @@
       [
        "narrator",
        "اس رات حمزہ دیر تک پڑھتا رہا۔ اس کی آنکھوں میں ایک نیا خواب تھا۔",
-       "Us raat Hamza der tak parhta raha. Us ki aankhon mein ek naya khwab tha."
+       "Us raat Hamza der tak parhta raha. Us ki aankhon mein ek naya khwab tha.",
+       "That night Hamza studied late. A new dream shone in his eyes."
       ]
      ]
     },
@@ -140,7 +152,8 @@
       [
        "ammi",
        "سو جاؤ بیٹا۔ اللہ تمہارے خواب پورے کرے۔",
-       "So jao beta. Allah tumhare khwab poore kare."
+       "So jao beta. Allah tumhare khwab poore kare.",
+       "Go to sleep, son. May Allah make your dreams come true."
       ]
      ]
     }
@@ -152,5 +165,11 @@
   "اگلی قسط: انٹرنیٹ کیفے"
  ],
  "summary": "Karachi: 12-year-old Hamza goes to school by day (Ammi and sister Sana at home) and serves tea at Abbu's roadside tea stall in the evening; he sees customers working on laptops, Abbu says study and you'll learn too; Hamza dreams of his own company and studies late; Ammi prays for him. Next: the internet cafe.",
- "caption": "حمزہ کی کمپنی — قسط ۱: چائے کی دکان ☕ ایک چھوٹے سے گھر سے بڑے خواب تک کی کہانی۔\nHamza ki Company — Qist 1: Chai ki dukaan. Ek chhote se ghar se bare khwab tak ki kahani.\nHamza's Company, episode 1: a tea-stall boy in Karachi dreams of his own company."
+ "caption": "حمزہ کی کمپنی — قسط ۱: چائے کی دکان ☕ ایک چھوٹے سے گھر سے بڑے خواب تک کی کہانی۔\nHamza ki Company — Qist 1: Chai ki dukaan. Ek chhote se ghar se bare khwab tak ki kahani.\nHamza's Company, episode 1: a tea-stall boy in Karachi dreams of his own company.",
+ "subs": "en",
+ "tagline_en": "Episode 1 — The Tea Stall",
+ "ending_en": [
+  "Dream, then work hard",
+  "Next episode: The Internet Cafe"
+ ]
 }

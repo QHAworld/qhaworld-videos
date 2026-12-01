@@ -24,20 +24,27 @@
      "lines": [
       [
        "narrator",
-       "یہ کہانی ہے راشد کی۔ ایک چھوٹا سا کسان، ایک خشک کھیت، اور بہت سا قرض۔"
+       "یہ کہانی ہے راشد کی۔ ایک چھوٹا سا کسان، ایک خشک کھیت، اور بہت سا قرض۔",
+       "",
+       "This is the story of Rashid. A small farmer, a dry field, and a lot of debt."
       ],
       [
        "narrator",
-       "اس سال بارش نہیں ہوئی تھی۔"
+       "اس سال بارش نہیں ہوئی تھی۔",
+       "",
+       "That year, there was no rain."
       ]
-     ]
+     ],
+     "card_en": "The Dry Field"
     },
     {
      "img": "rashid",
      "lines": [
       [
        "rashid",
-       "یا اللہ، اس بار بھی فصل نہ ہوئی تو بچوں کی فیس کیسے دوں گا؟"
+       "یا اللہ، اس بار بھی فصل نہ ہوئی تو بچوں کی فیس کیسے دوں گا؟",
+       "",
+       "O Allah, if the crop fails again, how will I pay the children's school fees?"
       ]
      ]
     },
@@ -46,7 +53,9 @@
      "lines": [
       [
        "saima",
-       "ہمت نہ ہاریں۔ اللہ محنت کرنے والوں کا ساتھ دیتا ہے۔"
+       "ہمت نہ ہاریں۔ اللہ محنت کرنے والوں کا ساتھ دیتا ہے۔",
+       "",
+       "Don't lose heart. Allah helps those who work hard."
       ]
      ]
     },
@@ -55,7 +64,9 @@
      "lines": [
       [
        "kamran",
-       "ابو، میں بھی اسکول کے بعد آپ کے ساتھ کھیت میں کام کروں گا!"
+       "ابو، میں بھی اسکول کے بعد آپ کے ساتھ کھیت میں کام کروں گا!",
+       "",
+       "Abbu, after school I'll work in the field with you too!"
       ]
      ]
     }
@@ -68,7 +79,9 @@
      "lines": [
       [
        "chacha",
-       "راشد پتر، پرانے طریقے بدلنے ہوں گے۔ شہر میں زراعت کا افسر نئے طریقے سکھاتا ہے۔"
+       "راشد پتر، پرانے طریقے بدلنے ہوں گے۔ شہر میں زراعت کا افسر نئے طریقے سکھاتا ہے۔",
+       "",
+       "Rashid, my son, the old ways must change. The agriculture officer in the city teaches new methods."
       ]
      ]
     },
@@ -78,7 +91,9 @@
      "lines": [
       [
        "rashid",
-       "چاچا جی، کل صبح ہی شہر جاؤں گا۔"
+       "چاچا جی، کل صبح ہی شہر جاؤں گا۔",
+       "",
+       "Chacha ji, I'll go to the city first thing tomorrow."
       ]
      ]
     },
@@ -88,7 +103,9 @@
      "lines": [
       [
        "narrator",
-       "اگلی صبح، راشد ایک نئی امید لے کر نکلا۔"
+       "اگلی صبح، راشد ایک نئی امید لے کر نکلا۔",
+       "",
+       "The next morning, Rashid set out with new hope."
       ]
      ]
     }
@@ -100,5 +117,11 @@
   "اگلی قسط: شہر کا سفر"
  ],
  "summary": "Drought year: Rashid has a dry field and debt; Saima encourages him, Kamran wants to help; Chacha Fazal tells him to learn new methods from the agriculture officer in the city; Rashid sets out at dawn.",
- "caption": "محنتی کسان — قسط ۱: خشک کھیت 🌾 ایک کسان کی محنت اور امید کی کہانی۔ The Hardworking Farmer, episode 1."
+ "caption": "محنتی کسان — قسط ۱: خشک کھیت 🌾 ایک کسان کی محنت اور امید کی کہانی۔ The Hardworking Farmer, episode 1.",
+ "subs": "en",
+ "tagline_en": "Episode 1 — The Dry Field",
+ "ending_en": [
+  "Hard work is never wasted",
+  "Next episode: The Journey to the City"
+ ]
 }

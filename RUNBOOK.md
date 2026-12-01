@@ -83,11 +83,16 @@ paused; their tools stay in the repo.)
    12–14 short Urdu lines so the video is 35–60 s; open with a narrator line; `voiceover: true` for narrator lines and
    for wide shots, backs or side views), `ending` (two short lines, the last one "اگلی قسط: …"), `summary` (one English
    line), `caption`.
-   INDIA + PAKISTAN (owner request 2026-12-01): every line is `[who, "<Urdu script>", "<Roman Urdu>"]` – the Roman line
-   (simple spelling, e.g. "Abbu, main doctor banoon ga!") is shown under the Urdu subtitle so viewers in India who
-   don't read Urdu script can follow. Use everyday Hindustani words understood in both countries (e.g. "school",
+   INDIA + PAKISTAN (owner request 2026-12-01): every line also has a Roman Urdu version (simple spelling, e.g. "Abbu,
+   main doctor banoon ga!"; kept in episode.json, no longer shown on screen – see ENGLISH SUBTITLES below). Use everyday Hindustani words understood in both countries (e.g. "school",
    "doctor", "pani"); avoid very Persian/Arabic-heavy words. `caption` = Urdu line + Roman Urdu line + one English
    line.
+   ENGLISH SUBTITLES (owner request 2026-12-01: "speaking in Urdu but the subtitles in English for all videos"):
+   every line is `[who, "<Urdu script>", "<Roman Urdu>", "<English subtitle>"]` and episode.json has `"subs": "en"`,
+   `tagline_en` ('Episode <n> — <English short title>'), `ending_en` (two lines, the last "Next episode: …") and
+   `card_en` next to each `card`. The voices still speak the Urdu line; the video shows ONLY the English line
+   (natural, short English, keep Pakistani words like Abbu, Ammi, Insha'Allah, charpai). The series title stays in Urdu.
+   Check frames: English subtitles readable.
    Story rules: continue exactly from the log; one small step of the stage per episode (stages are long – spread them
    out); warm, hopeful, honest hard work; problems allowed, sadness short; involve the parents/family where it fits;
    Pakistani Muslim family life shown respectfully (modest clothes, dupatta for women, NO bindi or Hindu jewellery);
