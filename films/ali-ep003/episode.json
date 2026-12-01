@@ -1,0 +1,165 @@
+{
+ "slug": "ali-ep003",
+ "lang": "ur",
+ "series": "ali",
+ "episode": 3,
+ "title": "علی کا سفر",
+ "tagline": "قسط ۳ — پہلا امتحان",
+ "tagline_en": "Episode 3 — The First Test",
+ "subs": "en",
+ "cast": "series:ali",
+ "prompts": {
+  "lantern": "an 8 year old Pakistani boy with short black hair, white shalwar kameez, sitting on a charpai at night in a simple mud-brick village courtyard, reading a school book by the light of an old kerosene lantern, seen from the side, wide shot, warm lantern glow, dark blue night",
+  "mother": "medium close-up portrait of a Pakistani Muslim village mother in her thirties, plain cream cotton dupatta wrapped like a hijab covering her hair and forehead, clean plain forehead with no marks, no jewellery, no makeup, in a mud-brick village courtyard in the evening, holding a glass of milk, gentle loving smile, looking at the camera",
+  "ali": "medium close-up portrait of an 8 year old Pakistani boy with short black hair, white shalwar kameez, holding a school book, in a mud-brick village courtyard at night lit by a warm lantern, determined hopeful face, looking at the camera",
+  "bilal": "medium close-up portrait of a chubby cheerful 8 year old Pakistani boy with curly hair, blue shalwar kameez, holding an old wooden cricket bat, standing at a wooden village gate in the evening, playful grin, looking at the camera",
+  "test": "a simple village school in Punjab Pakistan under a big shady tree, small boys in shalwar kameez sitting on mats writing on paper during a test, seen from behind, wide shot, quiet morning light",
+  "teacher": "medium close-up portrait of a kind Pakistani Muslim school teacher in her thirties wearing eyeglasses, a plain white cotton dupatta wrapped like a hijab covering her hair and forehead, plain bare forehead, no jewellery, no makeup, holding a stack of test papers under a tree in a village school, proud smile, looking at the camera",
+  "usman": "medium close-up portrait of a thin shy 8 year old Pakistani boy with round glasses, grey shalwar kameez, holding a test paper, under a tree in a village school, happy shy smile, looking at the camera",
+  "father": "medium close-up portrait of a Pakistani farmer father in his forties with a short black beard and a white turban, plain kurta, standing in a green wheat field at sunset, proud happy smile with tears in his eyes, looking at the camera"
+ },
+ "scenes": [
+  {
+   "shots": [
+    {
+     "img": "lantern",
+     "card": "امتحان سے پہلے",
+     "card_en": "Before the test",
+     "voiceover": true,
+     "lines": [
+      [
+       "narrator",
+       "کل اسکول میں پہلا امتحان تھا۔",
+       "Kal school mein pehla imtihan tha.",
+       "Tomorrow was the first test at school."
+      ],
+      [
+       "narrator",
+       "علی رات دیر تک لالٹین کی روشنی میں پڑھتا رہا۔",
+       "Ali raat der tak lalten ki roshni mein parhta raha.",
+       "Ali studied late into the night by the lantern."
+      ]
+     ]
+    },
+    {
+     "img": "bilal",
+     "lines": [
+      [
+       "bilal_child",
+       "علی! آؤ، تھوڑی سی کرکٹ کھیل لیں!",
+       "Ali! Aao, thori si cricket khel lein!",
+       "Ali! Come on, let's play a little cricket!"
+      ]
+     ]
+    },
+    {
+     "img": "ali",
+     "lines": [
+      [
+       "ali_child",
+       "آج نہیں بلال، کل امتحان ہے۔ تم بھی پڑھ لو!",
+       "Aaj nahin Bilal, kal imtihan hai. Tum bhi parh lo!",
+       "Not today, Bilal, the test is tomorrow. You should study too!"
+      ]
+     ]
+    },
+    {
+     "img": "mother",
+     "lines": [
+      [
+       "mother",
+       "بیٹا، دودھ پی لو، اور سونے سے پہلے دعا پڑھ لینا۔",
+       "Beta, doodh pi lo, aur sone se pehle dua parh lena.",
+       "Son, drink your milk, and say your dua before you sleep."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "img": "test",
+     "card": "امتحان کا دن",
+     "card_en": "Test day",
+     "voiceover": true,
+     "lines": [
+      [
+       "narrator",
+       "اگلے دن درخت کے نیچے سب بچے خاموشی سے لکھ رہے تھے۔",
+       "Agle din darakht ke neeche sab bache khamoshi se likh rahe the.",
+       "The next day, under the tree, all the children wrote quietly."
+      ]
+     ]
+    },
+    {
+     "img": "teacher",
+     "lines": [
+      [
+       "teacher",
+       "نتیجہ سنو! علی اوّل، اور عثمان دوم!",
+       "Nateeja suno! Ali awwal, aur Usman doem!",
+       "Here are the results! Ali is first, and Usman is second!"
+      ]
+     ]
+    },
+    {
+     "img": "usman",
+     "lines": [
+      [
+       "usman_child",
+       "مبارک ہو علی! اگلی بار میں تم سے آگے نکلوں گا۔",
+       "Mubarak ho Ali! Agli baar main tum se aage nikloon ga.",
+       "Congratulations, Ali! Next time I'll beat you."
+      ]
+     ]
+    },
+    {
+     "img": "bilal",
+     "zoom": "out",
+     "lines": [
+      [
+       "bilal_child",
+       "اور میں؟ بس پاس ہو گیا! اب مجھے بھی پڑھاؤ گے؟",
+       "Aur main? Bas pass ho gaya! Ab mujhe bhi parhao ge?",
+       "And me? I just passed! Will you help me study too?"
+      ]
+     ]
+    },
+    {
+     "img": "ali",
+     "zoom": "out",
+     "lines": [
+      [
+       "ali_child",
+       "ضرور! ہم تینوں مل کر پڑھیں گے۔",
+       "Zaroor! Hum teenon mil kar parhein ge.",
+       "Of course! The three of us will study together."
+      ]
+     ]
+    },
+    {
+     "img": "father",
+     "lines": [
+      [
+       "father",
+       "شاباش میرے بیٹے! تمہاری محنت رنگ لائی، الحمدللہ!",
+       "Shabash mere bete! Tumhari mehnat rang layi, Alhamdulillah!",
+       "Well done, my son! Your hard work paid off, Alhamdulillah!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "ending": [
+  "محنت کبھی ضائع نہیں جاتی",
+  "اگلی قسط: ابّو کی قربانی"
+ ],
+ "ending_en": [
+  "Hard work is never wasted",
+  "Next episode: Abbu's Sacrifice"
+ ],
+ "summary": "Night before the first school test Ali studies by lantern, turns down Bilal's cricket and tells him to study, mother brings milk and reminds him of dua; next day Ali comes first and Usman second (promising friendly rivalry), Bilal barely passes and asks Ali for help – the three will study together; father is proud.",
+ "caption": "علی کا سفر — قسط ۳: پہلا امتحان 📚\nAli ka Safar — Qist 3: Pehla Imtihan\nAli's Journey, episode 3: Ali's first test – and a promise to study together."
+}
