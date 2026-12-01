@@ -82,7 +82,12 @@ paused; their tools stay in the repo.)
    `prompts` {shot: picture description – paste the character's `look` text into it}, `scenes` (2 scenes × 3–4 shots,
    12–14 short Urdu lines so the video is 35–60 s; open with a narrator line; `voiceover: true` for narrator lines and
    for wide shots, backs or side views), `ending` (two short lines, the last one "اگلی قسط: …"), `summary` (one English
-   line), `caption` (Urdu + one English line).
+   line), `caption`.
+   INDIA + PAKISTAN (owner request 2026-12-01): every line is `[who, "<Urdu script>", "<Roman Urdu>"]` – the Roman line
+   (simple spelling, e.g. "Abbu, main doctor banoon ga!") is shown under the Urdu subtitle so viewers in India who
+   don't read Urdu script can follow. Use everyday Hindustani words understood in both countries (e.g. "school",
+   "doctor", "pani"); avoid very Persian/Arabic-heavy words. `caption` = Urdu line + Roman Urdu line + one English
+   line.
    Story rules: continue exactly from the log; one small step of the stage per episode (stages are long – spread them
    out); warm, hopeful, honest hard work; problems allowed, sadness short; involve the parents/family where it fits;
    Pakistani Muslim family life shown respectfully (modest clothes, dupatta for women, NO bindi or Hindu jewellery);
@@ -99,7 +104,8 @@ paused; their tools stay in the repo.)
    `"youtube": "compilation"`; update `series` in state.json. Commit episode.json + chosen pictures (NOT cand/), the
    video, the log and state.json; push; check the raw link (200).
 6. Post right away on Instagram (Reel) and TikTok through Buffer (shareNow), `isAiGenerated: true`; text = caption +
-   "A short film made with AI pictures and AI voices." + the series tags.
+   "A short film made with AI pictures and AI voices." + the series tags (they include #hindi #urdu #india #pakistan).
+   Note: TikTok is still banned in India, so Indian viewers come through Instagram and YouTube.
 7. YouTube compilations: one series per compilation (all clips `<key>-…`), `madeForKids: false`, title
    "<SERIES title> | <English title> | episodes X–Y | QHA World".
 

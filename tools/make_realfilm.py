@@ -24,7 +24,7 @@ TITLE_T = 2.4
 CARD_T = 1.4          # chapter card on its own shot
 END_T = 3.2
 XF = 0.25             # cross-fade between shots
-SUB_Y = 1700
+SUB_Y = 1640
 
 
 def faces_in(img):
@@ -156,10 +156,12 @@ def render(k, out_path, still=None):
             t0 = t; lines = []
             if sh.get('card') and not sh.get('lines'):
                 t += CARD_T
-            for li, (who, s) in enumerate(sh.get('lines', [])):
+            for li, ln_ in enumerate(sh.get('lines', [])):
+                who, s = ln_[0], ln_[1]
+                roman = ln_[2] if len(ln_) > 2 else ''
                 x = synth(film['cast'][who], s, tmpd, f'{si}_{j}_{li}')
                 dur = len(x) / SR
-                lines.append(dict(who=who, text=s, t0=t, t1=t + dur)); tracks.append((t, x))
+                lines.append(dict(who=who, text=s, roman=roman, t0=t, t1=t + dur)); tracks.append((t, x))
                 t += dur + GAP
             if not lines and not sh.get('card'):
                 t += sh.get('hold', 1.5)
@@ -265,7 +267,14 @@ def render(k, out_path, still=None):
             if ln['t0'] - 0.08 <= tt < ln['t1'] + 0.2:
                 if ln['text'] not in subs:
                     subs[ln['text']] = text_img(ln['text'], f_sub, stroke=4, maxw=900)
-                put(im, subs[ln['text']], W / 2, SUB_Y, clamp((tt - ln['t0'] + 0.08) / 0.15) * clamp((ln['t1'] + 0.2 - tt) / 0.15))
+                a_ = clamp((tt - ln['t0'] + 0.08) / 0.15) * clamp((ln['t1'] + 0.2 - tt) / 0.15)
+                sub = subs[ln['text']]
+                put(im, sub, W / 2, SUB_Y, a_)
+                if ln.get('roman'):                     # Roman Urdu line below: readable in Pakistan and India
+                    rk = ('roman', ln['roman'])
+                    if rk not in subs:
+                        subs[rk] = text_img(ln['roman'], font(BODY, 40, 600), (255, 236, 160), stroke=3, maxw=940)
+                    put(im, subs[rk], W / 2, SUB_Y + sub.height / 2 + subs[rk].height / 2 - 6, a_)
         return im.convert('RGB')
 
     if still is not None:

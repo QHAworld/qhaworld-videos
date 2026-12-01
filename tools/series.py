@@ -14,7 +14,7 @@ V_F = 'ur_PK-aegis_female-medium.onnx'   # Urdu female voice (MIT)
 SERIES = {
     'ali': {
         'title': 'علی کا سفر', 'english': "Ali's Journey",
-        'tags': ['#urdu', '#urdustory', '#AliKaSafar', '#pakistan', '#QHAWorld'],
+        'tags': ['#urdu', '#hindi', '#AliKaSafar', '#pakistan', '#india', '#hindistory', '#urdustory', '#QHAWorld'],
         'premise': 'A poor farmer\'s son from a Punjab village becomes a doctor and gives back to his village.',
         'characters': {
             'narrator': dict(voice=(V_M, -1.5, 1.08)),
@@ -40,7 +40,7 @@ SERIES = {
     },
     'kisan': {
         'title': 'محنتی کسان', 'english': 'The Hardworking Farmer',
-        'tags': ['#urdu', '#urdustory', '#MehntiKisan', '#pakistan', '#QHAWorld'],
+        'tags': ['#urdu', '#hindi', '#MehntiKisan', '#pakistan', '#india', '#hindistory', '#urdustory', '#QHAWorld'],
         'premise': 'Rashid, a small farmer with debt and a dry field, turns his land into a model farm by hard work, '
                    'learning and honesty, and lifts his whole village.',
         'characters': {
@@ -64,7 +64,7 @@ SERIES = {
     },
     'hamza': {
         'title': 'حمزہ کی کمپنی', 'english': "Hamza's Company",
-        'tags': ['#urdu', '#urdustory', '#HamzaKiCompany', '#pakistan', '#QHAWorld'],
+        'tags': ['#urdu', '#hindi', '#HamzaKiCompany', '#pakistan', '#india', '#hindistory', '#urdustory', '#QHAWorld'],
         'premise': 'Hamza, a boy from a small flat in Karachi who sells tea after school, learns computers, works '
                    'honestly and hard, fails and tries again, and builds a company that gives hundreds of people jobs.',
         'characters': {
@@ -90,7 +90,7 @@ SERIES = {
     },
     'zainab': {
         'title': 'زینب — گاؤں سے چیمپئن تک', 'english': 'Zainab: From Village to Champion',
-        'tags': ['#urdu', '#urdustory', '#ZainabChampion', '#pakistan', '#QHAWorld'],
+        'tags': ['#urdu', '#hindi', '#ZainabChampion', '#pakistan', '#india', '#hindistory', '#urdustory', '#QHAWorld'],
         'premise': 'Zainab, a village girl who runs faster than everyone, trains with courage and her family\'s '
                    'support, faces doubts and injuries, and becomes a national and international athletics champion.',
         'characters': {
