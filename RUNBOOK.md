@@ -150,7 +150,8 @@ Buffer runs that start at 13:xx, 17:xx and 21:xx Asia/Riyadh, AFTER the normal v
    that have no `compiled_in` field yet. Use at most 8; if fewer than 2, skip the compilation and say so.
    ONE LANGUAGE PER COMPILATION: take the language of the oldest uncompiled clip and use only clips of that
    language (Urdu = `"lang": "ur"`). For an Urdu compilation the YouTube title is
-   "<Urdu topics> | Urdu for kids | QHA World" and the description starts in Urdu.
+   "<Urdu topics> | Urdu for kids | QHA World" and the description starts in Urdu. The title-card line passed
+   to make_compilation.py must be in English letters (e.g. "Urdu: Fruit Colors & more") – its font has no Urdu.
 2. `python3 -I tools/make_compilation.py videos/<today>/comp<NN>-<today>.mp4 "<title line>" <clip files...>`
    (NN = number of compilations so far + 1, zero-padded to 2; title line ≤ 46 characters, e.g. "Fruit Colors,
    The Rainy Day & more"). It makes a WIDE 1920x1080 video (so YouTube treats it as a normal long video, not a
