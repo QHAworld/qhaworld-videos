@@ -87,6 +87,46 @@ STORIES = [
         'caption': "Aisha forgot her umbrella! ☔ Will her friends help? A little story about sharing on a rainy day. 💛",
         'tags': ['#kidsstories', '#sharing', '#rainyday', '#storytime', '#QHAWorld'],
     },
+    {
+        'slug': 'story-little-seed',
+        'title': 'QHA Stories: The Little Seed',
+        'topic': 'The Little Seed',
+        'places': [
+            'empty sunny school vegetable garden with small soil beds, a wooden fence and green bushes, no people',
+            'empty sunny school garden with rows of small green plants and colorful flowers, blue sky, no people',
+        ],
+        'props': {'sprout': 'a small terracotta flower pot with a tiny green sprout with two leaves, isolated on a plain white background'},
+        'scenes': [
+            {'place': 0, 'prop': None, 'lines': [
+                ('h', "Look! I planted a little seed in this pot."),
+                ('a', "Bismillah! Let's give it some water."),
+            ]},
+            {'place': 0, 'prop': None, 'lines': [
+                ('q', "Hmm. I don't see a plant yet."),
+                ('q', "Why is it not growing, Huda?"),
+            ]},
+            {'place': 0, 'prop': None, 'lines': [
+                ('h', "Seeds need time, Qasim. We have to be patient."),
+                ('a', "And sunshine, and a little water every day."),
+            ]},
+            {'place': 0, 'prop': None, 'lines': [
+                ('q', "Every day I will give it a little drink!"),
+                ('h', "And we will wait and wait."),
+            ]},
+            {'place': 1, 'prop': 'sprout', 'lines': [
+                ('a', "Wow! Look! Two tiny green leaves!"),
+                ('q', "It grew! Our little seed grew!"),
+            ]},
+            {'place': 1, 'prop': None, 'lines': [
+                ('h', "Alhamdulillah! Waiting was worth it."),
+                ('q', "Being patient is good, just like the seed!"),
+                ('all', "Bye bye! See you next time!"),
+            ]},
+        ],
+        'moral': 'Be patient!',
+        'caption': "Qasim, Huda and Aisha plant a little seed 🌱 Why isn't it growing yet? A gentle story about being patient. ☀️💧",
+        'tags': ['#kidsstories', '#patience', '#gardening', '#storytime', '#QHAWorld'],
+    },
 ]
 
 
