@@ -304,6 +304,20 @@
     "instagram": "6b0f1b987b49d47061885c5d"
    },
    "tiktok": "NOT POSTED: TikTok daily API posting limit (\"wait 24 hours\"); Buffer post 6b0f1ba3710f7c470f01baf5 in error"
+  },
+  {
+   "episode": "hamza-4",
+   "lang": "ur",
+   "date": "2026-12-01",
+   "file": "videos/2026-12-01/ep028-hamza-ep004-sunday-lesson.mp4",
+   "title": "حمزہ کی کمپنی — قسط ۴: اتوار کا سبق",
+   "note": "series hamza episode 4 (English subtitles); pictures reused from hamza-ep003 because torch could not be installed this run (pip download stalled), Buffer run",
+   "youtube": "compilation",
+   "posted": "2026-12-01T23:08+03:00",
+   "buffer": {
+    "instagram": "6b0f292cbda41dabf8b4ecfc"
+   },
+   "tiktok": "NOT POSTED: TikTok daily API posting limit (\"wait 24 hours\"); Buffer post 6b0f2937bda41dabf8b4f188 in error"
   }
  ],
  "friends_next": 6,
@@ -348,7 +362,7 @@
  "friends_ur_next": 2,
  "ur_plan_next": 1,
  "series": {
-  "turn": "hamza",
+  "turn": "zainab",
   "ali": {
    "next": 5
   },
@@ -356,7 +370,7 @@
    "next": 5
   },
   "hamza": {
-   "next": 4
+   "next": 5
   },
   "zainab": {
    "next": 4
