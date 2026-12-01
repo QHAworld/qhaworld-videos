@@ -25,8 +25,8 @@ CARD_T = 1.4          # chapter card on its own shot
 END_T = 3.2
 XF = 0.25             # cross-fade between shots
 SUB_Y = 1640
-# Fake mouth movement is OFF (owner 2026-12-01: 'mouth is not working properly'); QHA_MOUTH=1 turns it on.
-MOUTH = os.environ.get('QHA_MOUTH') == '1'
+# Mouth movement ON (owner 2026-12-01: characters must speak with their mouths); QHA_MOUTH=0 turns it off.
+MOUTH = os.environ.get('QHA_MOUTH', '1') != '0'
 
 
 def faces_in(img):
