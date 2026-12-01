@@ -1,0 +1,157 @@
+{
+ "slug": "zainab-ep001",
+ "lang": "ur",
+ "series": "zainab",
+ "episode": 1,
+ "title": "زینب — گاؤں سے چیمپئن تک",
+ "tagline": "قسط ۱ — کھیتوں میں دوڑ",
+ "cast": "series:zainab",
+ "prompts": {
+  "village": "a small green village in Punjab Pakistan in the morning, wheat fields, mud houses, a dirt road, trees, wide shot, no people",
+  "run": "a 10 year old Pakistani village girl with a long braid, simple red shalwar kameez and white scarf, running barefoot fast through green wheat fields, seen from the side, wide shot, morning light",
+  "zainab": "medium close-up portrait of a 10 year old Pakistani village girl with a long braid, simple red shalwar kameez and white scarf over her hair, no jewellery, standing in a green field, happy proud smile, looking at the camera",
+  "amma": "medium close-up portrait of a Pakistani Muslim mother in her late thirties, wearing a large purple cotton dupatta wrapped like a hijab covering her hair and forehead, plain clean forehead, simple brown shalwar kameez, no jewellery, no makeup, in the courtyard of a simple brick house, warm caring smile, looking at the camera",
+  "shop": "a small village general store in Punjab Pakistan in the evening, shelves with jars and sacks, a wooden counter, warm light, wide shot, no people",
+  "abba": "medium close-up portrait of Zainab's father, a Pakistani village shopkeeper in his forties with a short black beard and a brown waistcoat over a white kurta, behind the counter of his small shop, kind smile, looking at the camera",
+  "night": "a simple village house courtyard at night in Pakistan, a wooden charpai bed, a lantern, starry sky, a small girl lying on the charpai looking at the stars, seen from the side, wide shot"
+ },
+ "scenes": [
+  {
+   "shots": [
+    {
+     "img": "village",
+     "card": "پنجاب کا ایک گاؤں",
+     "voiceover": true,
+     "lines": [
+      [
+       "narrator",
+       "یہ پنجاب کا ایک چھوٹا سا گاؤں ہے۔ ہرے کھیت اور کچی سڑکیں۔",
+       "Yeh Punjab ka ek chhota sa gaon hai. Hare khet aur kachi sarkein."
+      ],
+      [
+       "narrator",
+       "یہاں رہتی ہے دس سال کی زینب۔",
+       "Yahan rehti hai das saal ki Zainab."
+      ]
+     ]
+    },
+    {
+     "img": "run",
+     "voiceover": true,
+     "lines": [
+      [
+       "narrator",
+       "زینب کو دوڑنا بہت پسند ہے۔ وہ ننگے پاؤں کھیتوں میں ہوا کی طرح دوڑتی ہے۔",
+       "Zainab ko daurna bohat pasand hai. Woh nange paon kheton mein hawa ki tarah daurti hai."
+      ]
+     ]
+    },
+    {
+     "img": "amma",
+     "lines": [
+      [
+       "amma",
+       "زینب! کہاں ہو؟ پانی کا گھڑا لے آؤ بیٹی!",
+       "Zainab! Kahan ho? Pani ka ghara le aao beti!"
+      ]
+     ]
+    },
+    {
+     "img": "zainab",
+     "lines": [
+      [
+       "zainab_child",
+       "اماں، ابھی آئی! دیکھیں، میں کتنی تیز ہوں!",
+       "Amma, abhi aayi! Dekhein, main kitni tez hoon!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "img": "shop",
+     "voiceover": true,
+     "lines": [
+      [
+       "narrator",
+       "شام کو زینب ابا کی دکان پر پہنچی۔",
+       "Shaam ko Zainab Abba ki dukaan par pahunchi."
+      ]
+     ]
+    },
+    {
+     "img": "abba",
+     "lines": [
+      [
+       "abba",
+       "آج پھر دوڑ رہی تھی؟ پاؤں میں مٹی ہی مٹی ہے!",
+       "Aaj phir daur rahi thi? Paon mein mitti hi mitti hai!"
+      ]
+     ]
+    },
+    {
+     "img": "zainab",
+     "zoom": "out",
+     "lines": [
+      [
+       "zainab_child",
+       "ابا، آج میں نے لڑکوں کو بھی ہرا دیا!",
+       "Abba, aaj main ne larkon ko bhi hara diya!"
+      ]
+     ]
+    },
+    {
+     "img": "abba",
+     "zoom": "out",
+     "lines": [
+      [
+       "abba",
+       "شاباش! لیکن پہلے اسکول کا کام، پھر دوڑ۔",
+       "Shabash! Lekin pehle school ka kaam, phir daur."
+      ]
+     ]
+    },
+    {
+     "img": "night",
+     "voiceover": true,
+     "lines": [
+      [
+       "narrator",
+       "رات کو زینب چارپائی پر لیٹی تاروں کو دیکھتی رہی۔",
+       "Raat ko Zainab charpai par leti taaron ko dekhti rahi."
+      ]
+     ]
+    },
+    {
+     "img": "zainab",
+     "lines": [
+      [
+       "zainab_child",
+       "اماں، کیا میں ایک دن سب سے تیز دوڑوں گی؟",
+       "Amma, kya main ek din sab se tez dauroon gi?"
+      ]
+     ]
+    },
+    {
+     "img": "amma",
+     "zoom": "out",
+     "lines": [
+      [
+       "amma",
+       "ان شاء اللہ بیٹی۔ محنت کرو، اللہ ساتھ ہے۔",
+       "Insha'Allah beti. Mehnat karo, Allah saath hai."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "ending": [
+  "خواب دیکھو، دوڑتی رہو",
+  "اگلی قسط: اسکول کی دوڑ"
+ ],
+ "summary": "Punjab village: 10-year-old Zainab loves running barefoot through the wheat fields; Amma calls her to fetch water; at Abba's small shop she says she beat the boys, Abba says shabash but schoolwork first; at night on the charpai she asks Amma if she will be the fastest one day, Amma says Insha'Allah, work hard. Next: the school race.",
+ "caption": "زینب — قسط ۱: کھیتوں میں دوڑ 🏃‍♀️ ایک گاؤں کی بیٹی کا چیمپئن بننے کا خواب۔\nZainab — Qist 1: Kheton mein daur. Ek gaon ki beti ka champion banne ka khwab.\nZainab: From Village to Champion, episode 1: a village girl who runs like the wind."
+}

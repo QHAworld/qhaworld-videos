@@ -142,6 +142,15 @@
         "instagram": "6b0e805ddc7b624937adcbc5",
         "tiktok": "6b0e806815153606512f0a41"
       }
+    },
+    {
+      "episode": "zainab-1",
+      "lang": "ur",
+      "date": "2026-12-01",
+      "file": "videos/2026-12-01/ep017-zainab-ep001-running-fields.mp4",
+      "title": "زینب — قسط ۱: کھیتوں میں دوڑ",
+      "note": "series zainab episode 1 (realistic AI pictures), Buffer run",
+      "youtube": "compilation"
     }
   ],
   "friends_next": 6,
@@ -150,7 +159,7 @@
   "friends_ur_next": 2,
   "ur_plan_next": 1,
   "series": {
-    "turn": "zainab",
+    "turn": "ali",
     "ali": {
       "next": 2
     },
@@ -161,7 +170,7 @@
       "next": 2
     },
     "zainab": {
-      "next": 1
+      "next": 2
     }
   }
 }
