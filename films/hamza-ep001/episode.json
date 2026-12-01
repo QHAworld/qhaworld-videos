@@ -1,0 +1,156 @@
+{
+ "slug": "hamza-ep001",
+ "lang": "ur",
+ "series": "hamza",
+ "episode": 1,
+ "title": "حمزہ کی کمپنی",
+ "tagline": "قسط ۱ — چائے کی دکان",
+ "cast": "series:hamza",
+ "prompts": {
+  "city": "a busy street in Karachi Pakistan in the evening, old apartment buildings with balconies, rickshaws, a small roadside tea stall with plastic chairs, wide shot",
+  "hamza": "medium close-up portrait of a 12 year old Pakistani city boy with neat short hair, blue school uniform shirt, in a small simple apartment, bright hopeful face, looking at the camera",
+  "ammi": "medium close-up portrait of Hamza's mother, a Pakistani Muslim woman in her forties, light blue cotton dupatta covering her hair, simple clothes, no jewellery, no makeup, in a small simple kitchen, warm caring smile, looking at the camera",
+  "sana": "medium close-up portrait of Sana, a 10 year old Pakistani girl, pink dress and white scarf over her hair, no jewellery, in a small simple apartment, cheerful smile, looking at the camera",
+  "abbu": "medium close-up portrait of Hamza's father, a Pakistani man in his fifties with grey moustache, white kurta, standing at his small roadside tea stall with a kettle, tired kind smile, looking at the camera",
+  "stall": "a 12 year old Pakistani boy carrying a tray with small cups of tea at a roadside tea stall in Karachi in the evening, men sitting on plastic chairs, seen from the side, wide shot",
+  "night": "a 12 year old Pakistani boy studying with books at a small table under a desk lamp at night in a small simple room, seen from the side, wide shot"
+ },
+ "scenes": [
+  {
+   "shots": [
+    {
+     "img": "city",
+     "card": "کراچی",
+     "voiceover": true,
+     "lines": [
+      [
+       "narrator",
+       "یہ کراچی ہے۔ ایک بڑا شہر، اور اس میں ایک چھوٹا سا گھر۔",
+       "Yeh Karachi hai. Ek bara shehar, aur us mein ek chhota sa ghar."
+      ],
+      [
+       "narrator",
+       "یہاں رہتا ہے بارہ سال کا حمزہ۔",
+       "Yahan rehta hai barah saal ka Hamza."
+      ]
+     ]
+    },
+    {
+     "img": "ammi",
+     "lines": [
+      [
+       "ammi",
+       "حمزہ بیٹا، جلدی کرو، اسکول کا وقت ہو گیا!",
+       "Hamza beta, jaldi karo, school ka waqt ho gaya!"
+      ]
+     ]
+    },
+    {
+     "img": "hamza",
+     "lines": [
+      [
+       "hamza_child",
+       "امی، بس آ گیا! آج میرا حساب کا ٹیسٹ ہے۔",
+       "Ammi, bas aa gaya! Aaj mera hisaab ka test hai."
+      ]
+     ]
+    },
+    {
+     "img": "sana",
+     "lines": [
+      [
+       "sana",
+       "بھائی، واپسی پر میرے لیے پنسل لانا!",
+       "Bhai, wapsi par mere liye pencil lana!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "img": "stall",
+     "voiceover": true,
+     "lines": [
+      [
+       "narrator",
+       "شام کو حمزہ اپنے ابو کی چائے کی دکان پر کام کرتا ہے۔",
+       "Shaam ko Hamza apne Abbu ki chai ki dukaan par kaam karta hai."
+      ]
+     ]
+    },
+    {
+     "img": "abbu",
+     "lines": [
+      [
+       "abbu",
+       "بیٹا، یہ دو کپ چائے اس میز پر دے آؤ۔",
+       "Beta, yeh do cup chai us mez par de aao."
+      ]
+     ]
+    },
+    {
+     "img": "hamza",
+     "zoom": "out",
+     "lines": [
+      [
+       "hamza_child",
+       "ابو، یہ لوگ لیپ ٹاپ پر کیا کام کرتے ہیں؟",
+       "Abbu, yeh log laptop par kya kaam karte hain?"
+      ]
+     ]
+    },
+    {
+     "img": "abbu",
+     "zoom": "out",
+     "lines": [
+      [
+       "abbu",
+       "یہ کمپیوٹر کا کام ہے بیٹا۔ پڑھو گے تو تم بھی سیکھ لو گے۔",
+       "Yeh computer ka kaam hai beta. Parho ge to tum bhi seekh lo ge."
+      ]
+     ]
+    },
+    {
+     "img": "hamza",
+     "lines": [
+      [
+       "hamza_child",
+       "ابو، ایک دن میری اپنی کمپنی ہوگی!",
+       "Abbu, ek din meri apni company hogi!"
+      ]
+     ]
+    },
+    {
+     "img": "night",
+     "voiceover": true,
+     "lines": [
+      [
+       "narrator",
+       "اس رات حمزہ دیر تک پڑھتا رہا۔ اس کی آنکھوں میں ایک نیا خواب تھا۔",
+       "Us raat Hamza der tak parhta raha. Us ki aankhon mein ek naya khwab tha."
+      ]
+     ]
+    },
+    {
+     "img": "ammi",
+     "zoom": "out",
+     "lines": [
+      [
+       "ammi",
+       "سو جاؤ بیٹا۔ اللہ تمہارے خواب پورے کرے۔",
+       "So jao beta. Allah tumhare khwab poore kare."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "ending": [
+  "خواب دیکھو، محنت کرو",
+  "اگلی قسط: انٹرنیٹ کیفے"
+ ],
+ "summary": "Karachi: 12-year-old Hamza goes to school by day (Ammi and sister Sana at home) and serves tea at Abbu's roadside tea stall in the evening; he sees customers working on laptops, Abbu says study and you'll learn too; Hamza dreams of his own company and studies late; Ammi prays for him. Next: the internet cafe.",
+ "caption": "حمزہ کی کمپنی — قسط ۱: چائے کی دکان ☕ ایک چھوٹے سے گھر سے بڑے خواب تک کی کہانی۔\nHamza ki Company — Qist 1: Chai ki dukaan. Ek chhote se ghar se bare khwab tak ki kahani.\nHamza's Company, episode 1: a tea-stall boy in Karachi dreams of his own company."
+}
