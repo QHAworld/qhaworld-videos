@@ -1,0 +1,119 @@
+{
+ "slug": "hamza-ep004",
+ "lang": "ur",
+ "series": "hamza",
+ "episode": 4,
+ "title": "حمزہ کی کمپنی",
+ "tagline": "قسط ۴ — اتوار کا سبق",
+ "tagline_en": "Episode 4 — The Sunday Lesson",
+ "subs": "en",
+ "cast": "series:hamza",
+ "prompts": {
+  "cafe_sweep": "a 12 year old Pakistani city boy with neat short hair, blue school uniform shirt, sweeping the floor with a broom inside a small internet cafe in Karachi in the morning, old desktop computers on wooden desks, sunlight through the window, seen from the side, wide shot",
+  "keys": "close-up of a child's hand pressing a key on an old beige computer keyboard with one finger, shallow depth of field, soft blurred background, warm light, no face, no text",
+  "stall_evening": "a small roadside tea stall in a Karachi street in the evening, steaming kettle, glass tea cups on a wooden counter, warm yellow light, people walking in the background, wide shot, no text",
+  "paper_kb": "a 12 year old Pakistani city boy with neat short hair, blue school uniform shirt, sitting on the floor of a small flat at night drawing squares with a pencil on a big sheet of white paper, warm lamp light, seen from the side, wide shot",
+  "hamza_lamp": "medium close-up portrait of a 12 year old Pakistani city boy with neat short hair, blue school uniform shirt, in a small flat at night, warm lamp light, kind proud smile, looking at the camera"
+ },
+ "scenes": [
+  {
+   "shots": [
+    {
+     "img": "cafe_sweep",
+     "card": "اتوار کا سبق",
+     "card_en": "The Sunday Lesson",
+     "voiceover": true,
+     "lines": [
+      ["narrator", "اتوار کی صبح حمزہ سب سے پہلے کیفے پہنچا، اور جھاڑو لگانے لگا۔", "Itwaar ki subah Hamza sab se pehle cafe pohncha, aur jhaaru lagane laga.", "On Sunday morning Hamza reached the cafe first and started sweeping."]
+     ]
+    },
+    {
+     "img": "bashir",
+     "lines": [
+      ["bashir", "شاباش! صفائی ہو گئی۔ آؤ، آج ٹائپنگ سیکھتے ہیں۔", "Shabash! Safai ho gayi. Aao, aaj typing seekhte hain.", "Well done! The cleaning is finished. Come, today we learn typing."]
+     ]
+    },
+    {
+     "img": "keys",
+     "voiceover": true,
+     "lines": [
+      ["narrator", "حمزہ نے ایک انگلی سے، بہت آہستہ، اپنا نام لکھا۔", "Hamza ne ek ungli se, bahut aahista, apna naam likha.", "With one finger, very slowly, Hamza typed his name."]
+     ]
+    },
+    {
+     "img": "hamza",
+     "lines": [
+      ["hamza_child", "چاچا، میری انگلیاں تو بہت دھیرے چلتی ہیں!", "Chacha, meri ungliyan to bahut dheere chalti hain!", "Chacha, my fingers move so slowly!"]
+     ]
+    },
+    {
+     "img": "bashir",
+     "zoom": "out",
+     "lines": [
+      ["bashir", "ہر ماہر پہلے نیا ہوتا ہے۔ روز مشق کرو۔", "Har mahir pehle naya hota hai. Roz mashq karo.", "Every expert was once a beginner. Practise every day."]
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "img": "stall_evening",
+     "voiceover": true,
+     "lines": [
+      ["narrator", "شام کو وہ دوڑتا ہوا ابو کی دکان پر آیا۔", "Shaam ko woh daurta hua Abbu ki dukaan par aaya.", "In the evening he came running to Abbu's stall."]
+     ]
+    },
+    {
+     "img": "hamza",
+     "zoom": "out",
+     "lines": [
+      ["hamza_child", "ابو! آج میں نے کمپیوٹر پر اپنا نام لکھا!", "Abbu! Aaj maine computer par apna naam likha!", "Abbu! Today I typed my name on a computer!"]
+     ]
+    },
+    {
+     "img": "abbu",
+     "lines": [
+      ["abbu", "ماشاءاللہ! چائے والے کا بیٹا کمپیوٹر چلا رہا ہے!", "MashaAllah! Chai wale ka beta computer chala raha hai!", "MashaAllah! The tea seller's son is using a computer!"]
+     ]
+    },
+    {
+     "img": "paper_kb",
+     "voiceover": true,
+     "lines": [
+      ["narrator", "رات کو حمزہ نے کاغذ پر کی بورڈ بنایا، اور مشق کرنے لگا۔", "Raat ko Hamza ne kaghaz par keyboard banaya, aur mashq karne laga.", "At night Hamza drew a keyboard on paper and began to practise."]
+     ]
+    },
+    {
+     "img": "sana",
+     "lines": [
+      ["sana", "بھائی، مجھے بھی اپنا نام لکھنا سکھاؤ نا!", "Bhai, mujhe bhi apna naam likhna sikhao na!", "Brother, teach me to type my name too!"]
+     ]
+    },
+    {
+     "img": "ammi",
+     "lines": [
+      ["ammi", "علم بانٹنے سے بڑھتا ہے، بیٹا۔", "Ilm baantne se barhta hai, beta.", "Knowledge grows when you share it, son."]
+     ]
+    },
+    {
+     "img": "hamza_lamp",
+     "zoom": "out",
+     "lines": [
+      ["hamza_child", "ضرور سنا! آؤ، پہلے حرف 'ایس' ڈھونڈتے ہیں۔", "Zaroor Sana! Aao, pehle harf 'S' dhoondte hain.", "Of course, Sana! Come, first let's find the letter S."]
+     ]
+    }
+   ]
+  }
+ ],
+ "ending": [
+  "ہر ماہر پہلے نیا ہوتا ہے",
+  "اگلی قسط: کاغذ کا کی بورڈ"
+ ],
+ "ending_en": [
+  "Every expert was once a beginner",
+  "Next episode: The Paper Keyboard"
+ ],
+ "summary": "Sunday lesson: Hamza sweeps Bashir Chacha's cafe first, then Bashir teaches him typing; he types his name slowly with one finger and Bashir says every expert was once a beginner, practise daily; he runs to tell Abbu, who is proud that the tea seller's son uses a computer; at night he draws a keyboard on paper to practise, Sana asks to learn too, Ammi says knowledge grows when shared, and Hamza starts teaching her. Next: the paper keyboard.",
+ "caption": "حمزہ کی کمپنی — قسط ۴: اتوار کا سبق ⌨️ ہر ماہر پہلے نیا ہوتا ہے۔\nHamza ki Company — Qist 4: Itwaar ka sabaq. Har mahir pehle naya hota hai.\nHamza's Company, episode 4: Hamza's first typing lesson – every expert was once a beginner."
+}
