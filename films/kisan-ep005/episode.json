@@ -1,0 +1,173 @@
+{
+ "slug": "kisan-ep005",
+ "lang": "ur",
+ "series": "kisan",
+ "episode": 5,
+ "title": "محنتی کسان",
+ "tagline": "قسط ۵ — قطرہ قطرہ",
+ "tagline_en": "Episode 5 — Drop by Drop",
+ "subs": "en",
+ "cast": "series:kisan",
+ "prompts": {
+  "lamp": "a small oil lamp burning on a wooden table at night inside a simple village mud house, a notebook and a few coins and paper money beside it, warm dim light, no people",
+  "rashid_night": "medium close-up portrait of Rashid, a strong Pakistani farmer in his late thirties with a black beard, brown turban, white kurta, sun-tanned face, sitting by an oil lamp at night inside a mud house, thoughtful worried face, looking at the camera",
+  "saima": "medium close-up portrait of Saima, a Pakistani Muslim farmer's wife in her thirties, plain green cotton dupatta covering her hair, simple clothes, no jewellery, no makeup, inside a village mud house at night, lamp light, gentle smile, looking at the camera",
+  "kamran": "medium close-up portrait of Kamran, a 10 year old Pakistani boy with short black hair, plain brown shalwar kameez, holding a small round clay money pot in both hands, inside a village house, shy proud smile, looking at the camera",
+  "pipe_shop": "a roll of thin black plastic irrigation pipe and small plastic fittings on the counter of a small hardware shop in a Pakistani town bazaar, daylight, no people, no text",
+  "rashid_field": "medium close-up portrait of Rashid, a strong Pakistani farmer in his late thirties with a black beard, brown turban, white kurta, sun-tanned face, standing in a farm field with young green wheat plants, carrying a roll of black pipe on his shoulder, determined smile, looking at the camera",
+  "pipe_rows": "a thin black drip irrigation pipe laid along straight rows of young green wheat plants in a Pakistani farm field, low angle, morning sun, no people",
+  "chacha": "medium close-up portrait of Chacha Fazal, an old Pakistani farmer with a long white beard and a white turban, white kurta, standing at the edge of a green farm field, smiling kindly, looking at the camera",
+  "soil": "close-up of two hands holding dark moist soil with a tiny green wheat sprout, farm field background, no faces"
+ },
+ "scenes": [
+  {
+   "shots": [
+    {
+     "img": "lamp",
+     "card": "قطرہ قطرہ",
+     "card_en": "Drop by Drop",
+     "voiceover": true,
+     "lines": [
+      [
+       "narrator",
+       "اس شام راشد گھر لوٹا تو دل میں ایک ہی فکر تھی۔",
+       "Us shaam Rashid ghar lauta to dil mein ek hi fikr thi.",
+       "That evening Rashid came home with only one worry."
+      ]
+     ]
+    },
+    {
+     "img": "rashid_night",
+     "lines": [
+      [
+       "rashid",
+       "پائپ کے لیے تین ہزار روپے چاہئیں۔ میرے پاس صرف آدھے ہیں۔",
+       "Pipe ke liye teen hazaar rupay chahiye. Mere paas sirf aadhe hain.",
+       "The pipe costs three thousand rupees. I only have half."
+      ]
+     ]
+    },
+    {
+     "img": "saima",
+     "lines": [
+      [
+       "saima",
+       "پریشان نہ ہوں۔ دودھ بیچ کر میں نے کچھ پیسے بچائے ہیں۔",
+       "Pareshaan na hon. Doodh bech kar main ne kuch paise bachaaye hain.",
+       "Don't worry. I've saved a little from selling milk."
+      ]
+     ]
+    },
+    {
+     "img": "kamran",
+     "lines": [
+      [
+       "kamran",
+       "ابو، یہ میری گلک بھی لے لیں۔ عید کے پیسے ہیں۔",
+       "Abbu, yeh meri gullak bhi le lein. Eid ke paise hain.",
+       "Abbu, take my money pot too. It's my Eid money."
+      ]
+     ]
+    },
+    {
+     "img": "rashid_night",
+     "zoom": "in",
+     "lines": [
+      [
+       "rashid",
+       "میرے بیٹے، تم نے آج باپ کا دل جیت لیا۔",
+       "Mere bete, tum ne aaj baap ka dil jeet liya.",
+       "My son, today you've won your father's heart."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "img": "pipe_shop",
+     "voiceover": true,
+     "lines": [
+      [
+       "narrator",
+       "اگلی صبح راشد شہر گیا اور پتلے پائپ کا ایک بنڈل لے آیا۔",
+       "Agli subah Rashid shehar gaya aur patle pipe ka ek bundle le aaya.",
+       "Next morning Rashid went to town and brought back a roll of thin pipe."
+      ]
+     ]
+    },
+    {
+     "img": "rashid_field",
+     "lines": [
+      [
+       "rashid",
+       "کامران، چلو! ہر قطار کے ساتھ پائپ بچھانا ہے۔",
+       "Kamran, chalo! Har qataar ke saath pipe bichhaana hai.",
+       "Come on, Kamran! We lay the pipe along every row."
+      ]
+     ]
+    },
+    {
+     "img": "soil",
+     "voiceover": true,
+     "lines": [
+      [
+       "kamran",
+       "ابو، سوراخ بالکل پودوں کے پاس آ رہے ہیں!",
+       "Abbu, sooraakh bilkul paudon ke paas aa rahe hain!",
+       "Abbu, the holes are right next to the plants!"
+      ]
+     ]
+    },
+    {
+     "img": "chacha",
+     "lines": [
+      [
+       "chacha",
+       "شاباش راشد! اب دیکھتے ہیں تمہارا قطرہ قطرہ کیا کرتا ہے۔",
+       "Shabaash Rashid! Ab dekhte hain tumhara qatra qatra kya karta hai.",
+       "Well done, Rashid! Now let's see what your drop by drop can do."
+      ]
+     ]
+    },
+    {
+     "img": "rashid_field",
+     "zoom": "in",
+     "lines": [
+      [
+       "rashid",
+       "ان شاء اللہ چاچا جی، کل صبح پانی چھوڑیں گے۔",
+       "Insha'Allah chacha ji, kal subah pani chhoren ge.",
+       "Insha'Allah, Chacha ji, tomorrow morning we'll let the water run."
+      ]
+     ]
+    },
+    {
+     "img": "pipe_rows",
+     "zoom": "out",
+     "voiceover": true,
+     "lines": [
+      [
+       "narrator",
+       "شام تک پورے کھیت میں پائپ بچھ چکا تھا۔ اب پانی کا انتظار تھا۔",
+       "Shaam tak poore khet mein pipe bichh chuka tha. Ab pani ka intezaar tha.",
+       "By evening the pipe ran through the whole field. Now they waited for the water."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "ending": [
+  "گھر والے ساتھ ہوں تو ہر بوجھ ہلکا ہو جاتا ہے",
+  "اگلی قسط: پہلا پانی"
+ ],
+ "ending_en": [
+  "When the family stands together, every load gets lighter",
+  "Next episode: The First Water"
+ ],
+ "summary": "Rashid is short of money for the drip pipe; Saima adds her milk savings and Kamran gives his Eid money pot; Rashid buys a roll of pipe in town and lays it along every row with Kamran; Chacha Fazal says well done; the water will be let in tomorrow. Next: the first water.",
+ "caption": "محنتی کسان — قسط ۵: قطرہ قطرہ 💧🌱\nMehnti Kisan — Qist 5: Qatra qatra. Ghar waale saath hon to har bojh halka ho jaata hai.\nThe Hardworking Farmer, episode 5: the whole family saves together for the drip pipe – and Kamran gives his Eid money.",
+ "pictures_note": "pictures reused from kisan-ep001..ep004 (torch could not be installed in time this run)"
+}

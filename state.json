@@ -346,6 +346,15 @@
     "instagram": "6b0f46f7f77e1a4f4a886d78"
    },
    "tiktok": "NOT POSTED: TikTok daily API posting limit (\"wait 24 hours\"); Buffer post 6b0f47024d8d8b8a733d5d8b in error"
+  },
+  {
+   "episode": "kisan-5",
+   "lang": "ur",
+   "date": "2026-12-02",
+   "file": "videos/2026-12-02/ep031-kisan-ep005-drop-by-drop.mp4",
+   "title": "محنتی کسان — قسط ۵: قطرہ قطرہ",
+   "note": "series kisan episode 5 (English subtitles); pictures reused from kisan-ep001..ep004 because torch could not be installed in time (slow pip download), Buffer run",
+   "youtube": "compilation"
   }
  ],
  "friends_next": 6,
@@ -390,12 +399,12 @@
  "friends_ur_next": 2,
  "ur_plan_next": 1,
  "series": {
-  "turn": "kisan",
+  "turn": "hamza",
   "ali": {
    "next": 6
   },
   "kisan": {
-   "next": 5
+   "next": 6
   },
   "hamza": {
    "next": 5
