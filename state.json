@@ -104,7 +104,8 @@
       "file": "videos/2026-12-01/ep014-ali-ep01-village.mp4",
       "title": "علی کا سفر — قسط ۱: گاؤں",
       "note": "Ali ka Safar series, episode 1 (realistic AI pictures)",
-      "youtube": "compilation"
+      "youtube": "compilation",
+      "compiled_in": "videos/2026-12-01/comp01-2026-12-01.mp4"
     },
     {
       "episode": "friends-ur-1",
@@ -169,7 +170,8 @@
       "buffer": {
         "instagram": "6b0e9c1191177e9c04eb5443",
         "tiktok": "6b0e9c1c91177e9c04eb5c76"
-      }
+      },
+      "compiled_in": "videos/2026-12-01/comp01-2026-12-01.mp4"
     },
     {
       "episode": "kisan-2",
@@ -178,12 +180,28 @@
       "file": "videos/2026-12-01/ep019-kisan-ep002-city-journey.mp4",
       "title": "محنتی کسان — قسط ۲: شہر کا سفر",
       "note": "series kisan episode 2 (realistic AI pictures, English subtitles), Buffer run",
-      "youtube": "compilation"
+      "youtube": "compilation",
+      "posted": "2026-12-01T14:04+03:00",
+      "buffer": {
+        "instagram": "6b0ea9d03e0f4d90993dd9b4",
+        "tiktok": "6b0ea9db3e0f4d90993ddda8"
+      }
     }
   ],
   "friends_next": 6,
   "stories_next": 3,
-  "compilations": [],
+  "compilations": [
+    {
+      "file": "videos/2026-12-01/comp01-2026-12-01.mp4",
+      "date": "2026-12-01",
+      "title": "علی کا سفر | Ali's Journey | episodes 1–2 | QHA World",
+      "clips": [
+        "ali-1",
+        "ali-2"
+      ],
+      "youtube": "buffer"
+    }
+  ],
   "friends_ur_next": 2,
   "ur_plan_next": 1,
   "series": {
