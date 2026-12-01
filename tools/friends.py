@@ -356,8 +356,52 @@ FRIENDS = [
 ]
 
 
-def friends_episode(k):
+def friends_episode(k, lang='en'):
+    if lang == 'ur':
+        return friends_episode_ur(k)
     ep = dict(FRIENDS[k % len(FRIENDS)])
+    tags = ' '.join(ep['tags'])
+    ep['yt_title'] = f"{ep['title']} 🌍 QHA World #shorts"
+    ep['yt_description'] = (f"{ep['caption']}\n\nNew learning videos every day on QHA World!\n\n"
+                            f"{CREDIT}\nVoices: Piper TTS (synthetic voices)\n\n{tags} #shorts")
+    return ep
+
+
+# ---------- Urdu episodes (owner request 2026-12-01) ----------
+# Same shape as FRIENDS, plus 'lang': 'ur'. Lines and board text in Urdu script; questions end with '؟'.
+# Rendered with: python3 -I tools/make_friends.py K OUT.mp4 --lang ur
+FRIENDS_UR = [
+    {
+        'slug': 'friends-ur-fruit-colors',
+        'lang': 'ur',
+        'title': 'QHA Friends Urdu: پھلوں کے رنگ',
+        'topic': 'پھلوں کے رنگ',
+        'lines': [
+            ('h', "السلام علیکم دوستو! میں ہدیٰ ہوں۔", '', 0.1, None),
+            ('q', "میں قاسم ہوں!", None, 0.1, None),
+            ('a', "اور میں عائشہ ہوں! آؤ پھلوں کے رنگوں کا کھیل کھیلیں!", None, 0.3, None),
+            ('q', "عائشہ، یہ سیب کس رنگ کا ہے؟", '1f34e', 1.6, None),
+            ('a', "لال! سیب لال ہے!", None, 0.3, 'لال سیب'),
+            ('a', "ہدیٰ، کیلا کس رنگ کا ہے؟", '1f34c', 1.6, None),
+            ('h', "پیلا! کیلا پیلا ہوتا ہے۔", None, 0.3, 'پیلا کیلا'),
+            ('h', "قاسم، انگور کس رنگ کے ہیں؟", '1f347', 1.6, None),
+            ('q', "ہمم... جامنی! جامنی انگور!", None, 0.3, 'جامنی انگور'),
+            ('q', "سب بتاؤ، مالٹا کس رنگ کا ہے؟", '1f34a', 1.6, None),
+            ('all', "نارنجی!", None, 0.3, 'نارنجی'),
+            ('a', "ہدیٰ، تربوز باہر سے کس رنگ کا ہوتا ہے؟", '1f349', 1.6, None),
+            ('h', "ہرا! اور اندر سے لال اور مزیدار!", None, 0.3, 'ہرا تربوز'),
+            ('q', "کتنے رنگ برنگے پھل!", '', 0.2, None),
+            ('a', "آپ کو کون سا پھل سب سے اچھا لگتا ہے؟", None, 1.2, None),
+            ('all', "اللہ حافظ! پھر ملیں گے!", None, 0.6, None),
+        ],
+        'caption': "قاسم، ہدیٰ اور عائشہ کے ساتھ پھلوں کے رنگ سیکھیں! 🍎🍌🍇 Learn fruit colors in Urdu!",
+        'tags': ['#urdu', '#urdukids', '#learnurdu', '#colors', '#QHAWorld'],
+    },
+]
+
+
+def friends_episode_ur(k):
+    ep = dict(FRIENDS_UR[k % len(FRIENDS_UR)])
     tags = ' '.join(ep['tags'])
     ep['yt_title'] = f"{ep['title']} 🌍 QHA World #shorts"
     ep['yt_description'] = (f"{ep['caption']}\n\nNew learning videos every day on QHA World!\n\n"

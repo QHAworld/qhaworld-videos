@@ -18,6 +18,29 @@ import classroom as classroom_mod  # noqa: E402
 
 VOICES = os.environ.get('QHA_VOICES', '/home/claude/voices')
 MODEL = os.path.join(VOICES, 'en_US-libritts_r-medium.onnx')
+# Urdu (episodes with 'lang': 'ur'): Piper ur_PK voices (MIT licence), Noto Nastaliq Urdu font (OFL)
+LANG = 'en'
+UR_FONT = os.path.join(HERE, 'fonts', 'nastaliq.ttf')
+UR_VOICE = {'q': ('ur_PK-fasih-medium.onnx', 5.0), 'h': ('ur_PK-aegis_female-medium.onnx', 2.5),
+            'a': ('ur_PK-aegis_female-medium.onnx', 4.5)}
+
+
+def pill_ur(s, size, bg, fg):
+    def make():
+        f = ImageFont.truetype(UR_FONT, int(size * 0.8))
+        l, t, r, b = f.getbbox(s, direction='rtl', language='ur')
+        w, h = r - l + 110, max(b - t + 40, size + 50)
+        ss = 4
+        im = Image.new('RGBA', (w * ss, h * ss), (0, 0, 0, 0))
+        ImageDraw.Draw(im).rounded_rectangle([0, 0, w * ss - 1, h * ss - 1], radius=h * ss // 2, fill=bg)
+        im = im.resize((w, h), Image.LANCZOS)
+        ImageDraw.Draw(im).text((w / 2, h / 2), s, font=f, fill=fg, anchor='mm', direction='rtl', language='ur')
+        return im
+    return cached(('pur', s, size, bg, fg), make)
+
+
+def rtl_kw():
+    return {'direction': 'rtl', 'language': 'ur'} if LANG == 'ur' else {}
 
 SKY_TOP = (150, 210, 240); SKY_BOT = (255, 244, 214); GRASS = (118, 190, 96); GRASS2 = (92, 165, 80)
 INK = (40, 30, 40)
@@ -158,6 +181,8 @@ def classroom():
 
 
 def chalk(s, size, col=CHALK):
+    if LANG == 'ur' and any('\u0600' <= ch <= '\u06ff' for ch in s):
+        return text(s, int(size * 0.8), col, UR_FONT, maxw=860 - 80, rtl=True)
     return text(s, size, col, F7, maxw=860 - 80)
 
 
@@ -259,7 +284,7 @@ def background():
 
 
 def wrap(s, size, maxw):
-    f = ImageFont.truetype(F8, size)
+    f = ImageFont.truetype(UR_FONT, int(size * 0.78)) if LANG == 'ur' else ImageFont.truetype(F8, size)
     lines, cur = [], ''
     for w in s.split():
         t = (cur + ' ' + w).strip()
@@ -298,7 +323,7 @@ def bubble(s, tail_x, all_speak=False):
         im = im.resize((W, h + th + 20), Image.LANCZOS)
         dr = ImageDraw.Draw(im)
         for i, l in enumerate(lines):
-            dr.text((bx, 35 + lh * i + lh / 2), l, font=f, fill=NAVY, anchor='mm')
+            dr.text((bx, 35 + lh * i + lh / 2), l, font=f, fill=NAVY, anchor='mm', **rtl_kw())
         return im
     return cached(('bub', s, tail_x, all_speak), make)
 
@@ -322,7 +347,7 @@ def name_bubble(s, who):
         im = im.resize((W, h + top_pad + 24), Image.LANCZOS)
         dr = ImageDraw.Draw(im)
         for i, l in enumerate(lines):
-            dr.text((W / 2, y0 + h / 2 + 6 + (i - (len(lines) - 1) / 2) * lh), l, font=f, fill=NAVY, anchor='mm')
+            dr.text((W / 2, y0 + h / 2 + 6 + (i - (len(lines) - 1) / 2) * lh), l, font=f, fill=NAVY, anchor='mm', **rtl_kw())
         name = 'Everyone' if who == 'all' else CAST[who]['name']
         col = ORA if who == 'all' else kids.KIDS[who]['shirt']
         fg = NAVY if who == 'h' else WHITE
@@ -337,12 +362,26 @@ def synth(who, s, tmpd, idx):
     from piper import PiperVoice
     from piper.config import SynthesisConfig
     global _voice
+    c = CAST[who]
+    if LANG == 'ur':
+        name, semi = UR_VOICE[who]
+        vs = globals().setdefault('_ur_voices', {})
+        if name not in vs:
+            vs[name] = PiperVoice.load(os.path.join(VOICES, name))
+        c = dict(c, semi=semi)
+        raw = os.path.join(tmpd, f'r{idx}{who}.wav'); out = os.path.join(tmpd, f'v{idx}{who}.wav')
+        with wave.open(raw, 'wb') as w:
+            vs[name].synthesize_wav(s, w, syn_config=SynthesisConfig(length_scale=1.0))
+        return _post(raw, out, c)
     if '_voice' not in globals():
         _voice = PiperVoice.load(MODEL)
-    c = CAST[who]
     raw = os.path.join(tmpd, f'r{idx}{who}.wav'); out = os.path.join(tmpd, f'v{idx}{who}.wav')
     with wave.open(raw, 'wb') as w:
         _voice.synthesize_wav(s, w, syn_config=SynthesisConfig(speaker_id=c['spk'], length_scale=0.95))
+    return _post(raw, out, c)
+
+
+def _post(raw, out, c):
     with wave.open(raw) as w:
         sr = w.getframerate()
     ratio = 2 ** (c['semi'] / 12)
@@ -356,8 +395,10 @@ def synth(who, s, tmpd, idx):
 
 
 # ---------- render ----------
-def render(k, out_path, stills_dir=None):
-    ep = friends_episode(k)
+def render(k, out_path, stills_dir=None, lang='en'):
+    global LANG
+    ep = friends_episode(k, lang)
+    LANG = ep.get('lang', 'en')
     tmpd = tempfile.mkdtemp()
     INTRO = 2.2
     t = INTRO
@@ -375,7 +416,7 @@ def render(k, out_path, stills_dir=None):
         sigs = [synth(w, s, tmpd, i) for w in speakers]
         dur = max(len(x) for x in sigs) / SR
         events.append(dict(who=who, text=s, t0=t, t1=t + dur, prop=prop, wait=wait, board=board, board_t=board_t,
-                           question=s.rstrip().endswith('?')))
+                           question=s.rstrip().endswith(('?', '\u061f'))))
         for w, x in zip(speakers, sigs):
             voice_tracks.append((w, t, x * (0.6 if who == 'all' else 1.0)))
         t += dur + 0.35 + wait
@@ -456,7 +497,7 @@ def render(k, out_path, stills_dir=None):
         bye = cur and 'bye' in cur['text'].lower() and tt >= cur['t0']
         if in_wait:
             pa = out_back((tt - cur['t1'] - 0.15) / 0.35)
-            paste(im, pill('Can you say it?', 50, ORA, WHITE), BX, 630, pa)
+            paste(im, pill_ur('آپ بتائیں؟', 50, ORA, WHITE) if LANG == 'ur' else pill('Can you say it?', 50, ORA, WHITE), BX, 630, pa)
         # the three friends at the front of the class
         for j, w in enumerate('qha'):
             x, feet, sc = POS[w]
@@ -566,6 +607,10 @@ def render(k, out_path, stills_dir=None):
 
 
 if __name__ == '__main__':
-    k = int(sys.argv[1]); out = sys.argv[2]
-    stills = sys.argv[4] if len(sys.argv) > 4 and sys.argv[3] == '--stills' else None
-    print(render(k, out, stills)['title'])
+    args = sys.argv[1:]
+    lang = 'en'
+    if '--lang' in args:
+        i = args.index('--lang'); lang = args[i + 1]; del args[i:i + 2]
+    k = int(args[0]); out = args[1]
+    stills = args[3] if len(args) > 3 and args[2] == '--stills' else None
+    print(render(k, out, stills, lang)['title'])
