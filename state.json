@@ -74,9 +74,19 @@
       "file": "videos/2026-11-30/ep011-the-bench.mp4",
       "title": "The Bench (short film)",
       "note": "realistic AI short film for older/family audience, posted on owner request (AI-labelled, not made for kids)"
+    },
+    {
+      "episode": "friends-ur-0",
+      "lang": "ur",
+      "date": "2026-12-01",
+      "file": "videos/2026-12-01/ep012-friends-ur-fruit-colors.mp4",
+      "title": "QHA Friends Urdu: پھلوں کے رنگ",
+      "note": "first Urdu episode, posted on owner request",
+      "youtube": "compilation"
     }
   ],
   "friends_next": 6,
   "stories_next": 2,
-  "compilations": []
+  "compilations": [],
+  "friends_ur_next": 1
 }
