@@ -245,6 +245,15 @@
     "instagram": "6b0ee0faf3c1cbe2b7415f48",
     "tiktok": "6b0ee116c4b03d54f500094e"
    }
+  },
+  {
+   "episode": "hamza-3",
+   "lang": "ur",
+   "date": "2026-12-01",
+   "file": "videos/2026-12-01/ep024-hamza-ep003-piggy-bank-coins.mp4",
+   "title": "حمزہ کی کمپنی — قسط ۳: گُلّک کے سکے",
+   "note": "series hamza episode 3 (realistic AI pictures, English subtitles), Buffer run",
+   "youtube": "compilation"
   }
  ],
  "friends_next": 6,
@@ -276,7 +285,7 @@
  "friends_ur_next": 2,
  "ur_plan_next": 1,
  "series": {
-  "turn": "hamza",
+  "turn": "zainab",
   "ali": {
    "next": 4
   },
@@ -284,7 +293,7 @@
    "next": 4
   },
   "hamza": {
-   "next": 3
+   "next": 4
   },
   "zainab": {
    "next": 3

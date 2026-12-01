@@ -1,0 +1,113 @@
+{
+ "slug": "hamza-ep003",
+ "lang": "ur",
+ "series": "hamza",
+ "episode": 3,
+ "title": "حمزہ کی کمپنی",
+ "tagline": "قسط ۳ — گُلّک کے سکے",
+ "tagline_en": "Episode 3 — Coins in the Piggy Bank",
+ "subs": "en",
+ "cast": "series:hamza",
+ "prompts": {
+  "gullak": "a small round clay piggy bank (gullak) on a wooden shelf in a simple Karachi flat, a few silver coins beside it, warm lamp light, still life, no people, no text",
+  "cups": "a 12 year old Pakistani city boy with neat short hair, blue school uniform shirt, washing small glass tea cups in a bucket at a roadside tea stall in the evening, seen from the side, wide shot, warm yellow light",
+  "canteen": "a 12 year old Pakistani city boy with neat short hair, blue school uniform shirt, standing in a school yard in Karachi holding one coin in his hand, other children buying snacks at a small stall in the background, seen from the side, wide shot",
+  "hamza_night": "medium close-up portrait of a 12 year old Pakistani city boy with neat short hair, blue school uniform shirt, sitting on the floor of a small flat at night with coins in his hands, warm lamp light, hopeful face, looking at the camera",
+  "sana_coin": "medium close-up portrait of Sana, a 10 year old Pakistani girl, pink dress and white scarf over her hair, holding out one coin in her open hand, sweet smile, small flat at night, looking at the camera",
+  "cafe_day": "inside a small internet cafe in Karachi in the morning, rows of old desktop computers on wooden desks, a broom leaning on the wall, sunlight through the window, wide shot, no people, no text"
+ },
+ "scenes": [
+  {
+   "shots": [
+    {
+     "img": "gullak",
+     "card": "گُلّک کے سکے",
+     "card_en": "Coins in the Piggy Bank",
+     "voiceover": true,
+     "lines": [
+      ["narrator", "حمزہ کی گُلّک چھوٹی تھی، مگر خواب بڑا تھا۔", "Hamza ki gullak chhoti thi, magar khwab bara tha.", "Hamza's piggy bank was small, but his dream was big."]
+     ]
+    },
+    {
+     "img": "cups",
+     "voiceover": true,
+     "lines": [
+      ["narrator", "اب وہ ہر شام ابو کی دکان پر گلاس بھی دھوتا تھا۔", "Ab woh har shaam Abbu ki dukaan par glass bhi dhota tha.", "Now every evening he also washed the glasses at Abbu's stall."]
+     ]
+    },
+    {
+     "img": "abbu",
+     "lines": [
+      ["abbu", "یہ لو بیٹا، دس روپے۔ محنت کی کمائی میں برکت ہوتی ہے۔", "Yeh lo beta, das rupay. Mehnat ki kamai mein barkat hoti hai.", "Here, son, ten rupees. Money earned by hard work is blessed."]
+     ]
+    },
+    {
+     "img": "canteen",
+     "voiceover": true,
+     "lines": [
+      ["narrator", "اسکول میں سب سموسے لے رہے تھے۔ حمزہ نے سکہ جیب میں رکھ لیا۔", "School mein sab samose le rahe the. Hamza ne sikka jeb mein rakh liya.", "At school everyone was buying samosas. Hamza kept his coin in his pocket."]
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "img": "hamza_night",
+     "lines": [
+      ["hamza_child", "ایک سو بیس روپے… کمپیوٹر کلاس کے لیے تو بہت کم ہیں۔", "Ek sau bees rupay… computer class ke liye to bahut kam hain.", "A hundred and twenty rupees… that's far too little for a computer class."]
+     ]
+    },
+    {
+     "img": "sana_coin",
+     "lines": [
+      ["sana", "بھائی، یہ میرا سکہ بھی لے لو۔ پھر مجھے بھی سکھانا!", "Bhai, yeh mera sikka bhi le lo. Phir mujhe bhi sikhana!", "Brother, take my coin too. Then teach me as well!"]
+     ]
+    },
+    {
+     "img": "ammi",
+     "lines": [
+      ["ammi", "صبر کرو بیٹا۔ قطرہ قطرہ دریا بنتا ہے۔", "Sabr karo beta. Qatra qatra darya banta hai.", "Be patient, son. Drop by drop, a river is made."]
+     ]
+    },
+    {
+     "img": "cafe_day",
+     "voiceover": true,
+     "lines": [
+      ["narrator", "اتوار کو حمزہ پھر بشیر چاچا کے کیفے گیا۔", "Itwaar ko Hamza phir Bashir Chacha ke cafe gaya.", "On Sunday, Hamza went to Bashir Chacha's cafe again."]
+     ]
+    },
+    {
+     "img": "hamza",
+     "lines": [
+      ["hamza_child", "چاچا، میں صفائی کر دوں گا۔ بدلے میں مجھے کمپیوٹر سکھا دیں؟", "Chacha, main safai kar doon ga. Badle mein mujhe computer sikha dein?", "Chacha, I'll do the cleaning. Will you teach me computers in return?"]
+     ]
+    },
+    {
+     "img": "bashir",
+     "zoom": "out",
+     "lines": [
+      ["bashir", "محنتی لڑکا ہو! ٹھیک ہے، ہر اتوار ایک گھنٹہ تمہارا۔", "Mehnati larka ho! Theek hai, har itwaar ek ghanta tumhara.", "You're a hard-working boy! All right, one hour every Sunday is yours."]
+     ]
+    },
+    {
+     "img": "hamza",
+     "zoom": "out",
+     "lines": [
+      ["hamza_child", "شکریہ چاچا! گُلّک بھی بھرے گی، اور میں سیکھوں گا بھی!", "Shukriya Chacha! Gullak bhi bhare gi, aur main seekhun ga bhi!", "Thank you, Chacha! The piggy bank will fill up, and I'll learn too!"]
+     ]
+    }
+   ]
+  }
+ ],
+ "ending": [
+  "قطرہ قطرہ دریا بنتا ہے",
+  "اگلی قسط: اتوار کا سبق"
+ ],
+ "ending_en": [
+  "Drop by drop, a river is made",
+  "Next episode: The Sunday Lesson"
+ ],
+ "summary": "Hamza saves for his dream: he washes glasses at the tea stall and Abbu pays him ten rupees, he skips samosas at school; at night he counts 120 rupees, too little for a computer class; Sana gives him her coin, Ammi says drop by drop a river is made; on Sunday he offers to clean Bashir Chacha's cafe and Bashir gives him one free hour of learning every Sunday. Next: the Sunday lesson.",
+ "caption": "حمزہ کی کمپنی — قسط ۳: گُلّک کے سکے 🪙 قطرہ قطرہ دریا بنتا ہے۔\nHamza ki Company — Qist 3: Gullak ke sikke. Qatra qatra darya banta hai.\nHamza's Company, episode 3: Hamza saves coin by coin for his computer dream."
+}
