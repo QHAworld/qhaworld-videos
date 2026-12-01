@@ -98,6 +98,32 @@ Urdu episodes ("Urdu episodes" below) go to Instagram and TikTok like the others
 - state.json: `friends_ur_next = k + 1`; history entry `"episode": "friends-ur-<k>"`, `"lang": "ur"`.
   `isAiGenerated: false` (drawn, not AI pictures), like English QHA Friends episodes.
 
+## "Ali ka Safar" – Urdu life-journey series (owner request 2026-12-01; task "Ali ka Safar daily episode")
+One episode a day, realistic film style, Urdu. Ali grows up: village → school (friends BILAL – cheerful, funny,
+loves cricket – and USMAN – quiet, clever, glasses) → college → university → job → giving back.
+1. `e = ali_next` (state.json). Outline: `tools/films.py` `ALI_SERIES[e-1]` (if past the end, continue the story
+   yourself in the same spirit and say so). Voices: `UR_CAST` (child voices until college, grown-up voices after).
+2. Write the episode as a new `REAL_FILMS` entry (slug `ali-epNN`, `'lang': 'ur'`, title 'علی کا سفر',
+   tagline 'قسط <Urdu number> — <short title>') with 2 scenes × 3–4 shots, 11–13 short Urdu lines (35–55 s), a
+   narrator line to open, and an `ending` of two short lines (the last one names the next episode). Warm and
+   hopeful; sad moments only briefly; Pakistani Muslim family life shown respectfully (no bindi or Hindu jewellery;
+   modest clothes; dupatta for women). Keep faces looking at the camera for speaking shots; use `voiceover: True`
+   for narrator lines and for shots seen from behind or from the side.
+3. Pictures: realistic SD-Turbo, 512x768, prompt prefix "cinematic film still, realistic photo, 35mm, warm
+   natural light, detailed, " + one person per close-up (two-person pictures often fail). Keep Ali, Bilal and
+   Usman described the same way every episode (age, clothes) so they stay recognisable. 2–3 candidates per
+   shot; make a contact sheet and LOOK; reject doubled faces/limbs, text, wrong culture details.
+4. Upscale the chosen shots 4x with Swin2SR (`caidas/swin2SR-realworld-sr-x4-64-bsrgan-psnr`, ~4 min each; tile in
+   200-pixel strips) and save as JPEG quality 92 in `films/ali-epNN/<shot>.jpg`.
+5. `python3 -I tools/make_realfilm.py <index in REAL_FILMS> videos/<today>/ep<NNN>-ali-epNN-<slug>.mp4`; check
+   35–75 s and look at 6 frames (Urdu subtitles readable, mouths on lips).
+6. state.json: `ali_next = e + 1`; history entry `"episode": "ali-<e>"`, `"lang": "ur"`, `"youtube": "compilation"`.
+   Commit (films/ali-epNN, tools/films.py, the video, state.json), push, check the raw link (200).
+7. Post right away on Instagram (Reel) and TikTok through Buffer (shareNow) with `isAiGenerated: true`; caption in
+   Urdu + one English line, "A short film made with AI pictures and AI voices.", tags incl. #AliKaSafar #QHAWorld.
+8. YouTube: no single video; "ali-" clips go only into their own compilations (never mixed with lessons),
+   `madeForKids: false`, title "Ali ka Safar | علی کا سفر | episodes X–Y | QHA World".
+
 ## 3D story days (owner request, 2026-11-30) – Buffer run only
 Every 3rd video is a "QHA Stories" 3D story (see "Rotation" above).
 (The Metricool run always makes a QHA Friends episode.)
