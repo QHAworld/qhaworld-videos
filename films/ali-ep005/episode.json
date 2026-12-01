@@ -1,0 +1,106 @@
+{
+ "slug": "ali-ep005",
+ "lang": "ur",
+ "series": "ali",
+ "episode": 5,
+ "title": "علی کا سفر",
+ "tagline": "قسط ۵ — بارش اور ٹوٹی چھت",
+ "tagline_en": "Episode 5 — Rain and the Broken Roof",
+ "subs": "en",
+ "cast": "series:ali",
+ "prompts": {
+  "rain": "heavy monsoon rain falling at night on a small mud-brick village house with a flat roof of wooden beams and straw in Punjab, a warm lantern glow in the doorway, wide shot, dark blue night, wet courtyard with puddles, no people",
+  "ali": "medium close-up portrait of an 8 year old Pakistani boy with short black hair, white shalwar kameez, inside a dim mud-brick room at night lit by a kerosene lantern, holding school books tightly to his chest, worried face, looking at the camera",
+  "mother": "medium close-up portrait of a Pakistani Muslim village mother in her thirties, plain cream cotton dupatta wrapped like a hijab covering her hair and forehead, clean plain forehead with no marks, no jewellery, no makeup, inside a dim mud-brick room at night lit by a lantern, calm caring face, looking at the camera",
+  "bucket": "close-up of a metal bucket on a mud floor catching drops of rain water leaking from a wooden ceiling, a kerosene lantern nearby, night, warm light, shallow depth of field",
+  "roof": "a Pakistani farmer father with a short black beard and a white turban and two other village men in plain kurtas fixing a flat mud and straw roof of a village house in the morning after rain, seen from behind, wide shot, clear blue sky, wet green fields",
+  "father": "medium close-up portrait of a Pakistani farmer father in his forties with a short black beard and a white turban, plain kurta with mud on his sleeves, standing in a sunny village courtyard after rain, warm proud smile, looking at the camera",
+  "books": "close-up of open school books with plain pages drying in the morning sun on a woven charpai in a village courtyard, a few drops of water on the paper, warm sunlight, shallow depth of field, no writing",
+  "usman": "medium close-up portrait of a thin shy 8 year old Pakistani boy with round glasses, grey shalwar kameez, standing in a sunny wet village courtyard in the morning, gentle smile, looking at the camera"
+ },
+ "scenes": [
+  {
+   "shots": [
+    {
+     "img": "rain",
+     "card": "ساون کی رات",
+     "card_en": "A monsoon night",
+     "voiceover": true,
+     "lines": [
+      ["narrator", "ساون کی ایک رات زور کی بارش شروع ہو گئی۔", "Saawan ki ek raat zor ki baarish shuru ho gayi.", "One monsoon night, heavy rain began to fall."]
+     ]
+    },
+    {
+     "img": "bucket",
+     "voiceover": true,
+     "lines": [
+      ["narrator", "پرانی چھت سے پانی ٹپکنے لگا، بالکل علی کی کتابوں کے پاس۔", "Purani chhat se pani tapakne laga, bilkul Ali ki kitabon ke paas.", "Water dripped from the old roof, right next to Ali's books."]
+     ]
+    },
+    {
+     "img": "ali",
+     "lines": [
+      ["ali_child", "امّی! میری کتابیں! ابّو کی بکری والی کتابیں!", "Ammi! Meri kitabein! Abbu ki bakri wali kitabein!", "Ammi! My books! The books Abbu sold the goat for!"]
+     ]
+    },
+    {
+     "img": "mother",
+     "lines": [
+      ["mother", "گھبراؤ نہیں بیٹا، انہیں صندوق میں رکھ دو۔", "Ghabrao nahin beta, inhein sandooq mein rakh do.", "Don't worry, son. Put them in the trunk."],
+      ["mother", "اور یہ بالٹی یہاں رکھو، اللہ خیر کرے گا۔", "Aur yeh balti yahan rakho, Allah khair kare ga.", "And put this bucket here. Allah will keep us safe."]
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "img": "roof",
+     "card": "اگلی صبح",
+     "card_en": "Next morning",
+     "voiceover": true,
+     "lines": [
+      ["narrator", "صبح بلال اور عثمان کے ابّو بھی مدد کو آ گئے۔", "Subah Bilal aur Usman ke Abbu bhi madad ko aa gaye.", "In the morning, Bilal's and Usman's fathers came to help too."],
+      ["narrator", "سب نے مل کر چھت پر نئی مٹی اور تنکے ڈالے۔", "Sab ne mil kar chhat par nayi mitti aur tinke daale.", "Together they put fresh mud and straw on the roof."]
+     ]
+    },
+    {
+     "img": "father",
+     "lines": [
+      ["father", "گاؤں میں یہی تو برکت ہے، کوئی اکیلا نہیں۔", "Gaon mein yehi to barkat hai, koi akela nahin.", "That's the blessing of a village. No one is alone."]
+     ]
+    },
+    {
+     "img": "books",
+     "voiceover": true,
+     "lines": [
+      ["narrator", "علی نے کتابیں دھوپ میں سکھائیں۔ ایک بھی صفحہ خراب نہیں ہوا۔", "Ali ne kitabein dhoop mein sukhayin. Ek bhi safha kharab nahin hua.", "Ali dried his books in the sun. Not a single page was ruined."]
+     ]
+    },
+    {
+     "img": "usman",
+     "lines": [
+      ["usman_child", "علی، آج ہماری چھت والی پڑھائی بھی ہو جائے؟", "Ali, aaj hamari chhat wali parhai bhi ho jaye?", "Ali, shall we study on the new roof today?"]
+     ]
+    },
+    {
+     "img": "ali",
+     "zoom": "out",
+     "lines": [
+      ["ali_child", "ہاں! نئی چھت، نیا سبق، الحمدللہ!", "Haan! Nayi chhat, naya sabaq, Alhamdulillah!", "Yes! A new roof, a new lesson. Alhamdulillah!"]
+     ]
+    }
+   ]
+  }
+ ],
+ "ending": [
+  "مل کر کام کریں تو ہر مشکل آسان ہے",
+  "اگلی قسط: عثمان کی ٹوٹی عینک"
+ ],
+ "ending_en": [
+  "Working together makes every hardship easier",
+  "Next episode: Usman's Broken Glasses"
+ ],
+ "summary": "A monsoon night: the old roof leaks next to Ali's precious books; Ammi has him put them in the trunk and places a bucket; next morning Bilal's and Usman's fathers help Abbu repair the roof with fresh mud and straw ('no one is alone in a village'); Ali dries his books in the sun, not a page ruined; the boys plan to study on the new roof.",
+ "caption": "علی کا سفر — قسط ۵: بارش اور ٹوٹی چھت 🌧️🏠\nAli ka Safar — Qist 5: Baarish aur Tooti Chhat\nAli's Journey, episode 5: a monsoon night, a leaking roof, and a village that helps."
+}

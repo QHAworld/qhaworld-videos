@@ -332,6 +332,15 @@
     "instagram": "6b0f347b0a0698b02eae5635"
    },
    "tiktok": "NOT POSTED: TikTok daily API posting limit (\"wait 24 hours\"); Buffer post 6b0f3486a060e5ae21336cd9 in error"
+  },
+  {
+   "episode": "ali-5",
+   "lang": "ur",
+   "date": "2026-12-02",
+   "file": "videos/2026-12-02/ep030-ali-ep005-rain-and-the-broken-roof.mp4",
+   "title": "علی کا سفر — قسط ۵: بارش اور ٹوٹی چھت",
+   "note": "series ali episode 5 (realistic AI pictures, English subtitles; mother and Usman pictures reused from ep003/ep004 because new candidates had forehead marks), Buffer run",
+   "youtube": "compilation"
   }
  ],
  "friends_next": 6,
@@ -376,9 +385,9 @@
  "friends_ur_next": 2,
  "ur_plan_next": 1,
  "series": {
-  "turn": "ali",
+  "turn": "kisan",
   "ali": {
-   "next": 5
+   "next": 6
   },
   "kisan": {
    "next": 5
