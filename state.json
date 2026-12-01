@@ -1,100 +1,105 @@
 {
- "next_episode": 2,
- "history": [
-  {
-   "episode": 0,
-   "date": "2026-11-28",
-   "file": "videos/2026-11-28/ep001-colors-quiz-1.mp4",
-   "title": "What color is this? Colors quiz #1"
-  },
-  {
-   "episode": 1,
-   "date": "2026-11-28",
-   "file": "videos/2026-11-28/ep002-abc-a-to-c.mp4",
-   "title": "ABC with QHA: A to C"
-  },
-  {
-   "episode": "friends-0",
-   "date": "2026-11-28",
-   "file": "videos/2026-11-28/ep003-friends-animal-sounds.mp4",
-   "title": "QHA Friends: Animal Sounds",
-   "note": "replaced the 16:00 ABC post"
-  },
-  {
-   "episode": "friends-1",
-   "date": "2026-11-28",
-   "file": "videos/2026-11-28/ep004-friends-weather.mp4",
-   "title": "QHA Friends: What Is the Weather?"
-  },
-  {
-   "episode": "friends-2",
-   "date": "2026-11-28",
-   "file": "videos/2026-11-28/ep005-friends-counting.mp4",
-   "title": "QHA Friends: Let's Count to Five!",
-   "note": "Metricool run"
-  },
-  {
-   "episode": "friends-3",
-   "date": "2026-11-29",
-   "file": "videos/2026-11-29/ep006-friends-kind-words.mp4",
-   "title": "QHA Friends: Kind Words",
-   "note": "Metricool run"
-  },
-  {
-   "episode": "friends-4",
-   "date": "2026-11-29",
-   "file": "videos/2026-11-29/ep007-friends-mealtime-manners.mp4",
-   "title": "QHA Friends: Mealtime Manners",
-   "note": "Buffer run"
-  },
-  {
-   "episode": "friends-5",
-   "date": "2026-11-30",
-   "file": "videos/2026-11-30/ep008-friends-fruit-colors.mp4",
-   "title": "QHA Friends: Fruit Colors",
-   "note": "Buffer run"
-  },
-  {
-   "episode": "story-0",
-   "date": "2026-11-30",
-   "file": "videos/2026-11-30/ep009-story-lost-teddy.mp4",
-   "title": "QHA Stories: The Lost Teddy",
-   "note": "3D story test, posted now on owner request (AI-labelled)"
-  },
-  {
-   "episode": "story-1",
-   "date": "2026-11-30",
-   "file": "videos/2026-11-30/ep010-story-rainy-day.mp4",
-   "title": "QHA Stories: The Rainy Day",
-   "note": "3D story, posted now on owner request (AI-labelled)"
-  },
-  {
-   "episode": "film-0",
-   "date": "2026-11-30",
-   "file": "videos/2026-11-30/ep011-the-bench.mp4",
-   "title": "The Bench (short film)",
-   "note": "realistic AI short film for older/family audience, posted on owner request (AI-labelled, not made for kids)"
-  },
-  {
-   "episode": "friends-ur-0",
-   "lang": "ur",
-   "date": "2026-12-01",
-   "file": "videos/2026-12-01/ep012-friends-ur-fruit-colors.mp4",
-   "title": "QHA Friends Urdu: پھلوں کے رنگ",
-   "note": "first Urdu episode, posted on owner request",
-   "youtube": "compilation"
-  },
-  {
-   "episode": "story-2",
-   "date": "2026-12-01",
-   "file": "videos/2026-12-01/ep013-story-little-seed.mp4",
-   "title": "QHA Stories: The Little Seed",
-   "note": "Buffer run (3D story, AI-labelled), posted now",
-   "youtube": "compilation"
-  }
- ],
- "friends_next": 6,
- "stories_next": 3,
- "compilations": [],
- "friends_ur_next": 1
+  "next_episode": 2,
+  "history": [
+    {
+      "episode": 0,
+      "date": "2026-11-28",
+      "file": "videos/2026-11-28/ep001-colors-quiz-1.mp4",
+      "title": "What color is this? Colors quiz #1"
+    },
+    {
+      "episode": 1,
+      "date": "2026-11-28",
+      "file": "videos/2026-11-28/ep002-abc-a-to-c.mp4",
+      "title": "ABC with QHA: A to C"
+    },
+    {
+      "episode": "friends-0",
+      "date": "2026-11-28",
+      "file": "videos/2026-11-28/ep003-friends-animal-sounds.mp4",
+      "title": "QHA Friends: Animal Sounds",
+      "note": "replaced the 16:00 ABC post"
+    },
+    {
+      "episode": "friends-1",
+      "date": "2026-11-28",
+      "file": "videos/2026-11-28/ep004-friends-weather.mp4",
+      "title": "QHA Friends: What Is the Weather?"
+    },
+    {
+      "episode": "friends-2",
+      "date": "2026-11-28",
+      "file": "videos/2026-11-28/ep005-friends-counting.mp4",
+      "title": "QHA Friends: Let's Count to Five!",
+      "note": "Metricool run"
+    },
+    {
+      "episode": "friends-3",
+      "date": "2026-11-29",
+      "file": "videos/2026-11-29/ep006-friends-kind-words.mp4",
+      "title": "QHA Friends: Kind Words",
+      "note": "Metricool run"
+    },
+    {
+      "episode": "friends-4",
+      "date": "2026-11-29",
+      "file": "videos/2026-11-29/ep007-friends-mealtime-manners.mp4",
+      "title": "QHA Friends: Mealtime Manners",
+      "note": "Buffer run"
+    },
+    {
+      "episode": "friends-5",
+      "date": "2026-11-30",
+      "file": "videos/2026-11-30/ep008-friends-fruit-colors.mp4",
+      "title": "QHA Friends: Fruit Colors",
+      "note": "Buffer run"
+    },
+    {
+      "episode": "story-0",
+      "date": "2026-11-30",
+      "file": "videos/2026-11-30/ep009-story-lost-teddy.mp4",
+      "title": "QHA Stories: The Lost Teddy",
+      "note": "3D story test, posted now on owner request (AI-labelled)"
+    },
+    {
+      "episode": "story-1",
+      "date": "2026-11-30",
+      "file": "videos/2026-11-30/ep010-story-rainy-day.mp4",
+      "title": "QHA Stories: The Rainy Day",
+      "note": "3D story, posted now on owner request (AI-labelled)"
+    },
+    {
+      "episode": "film-0",
+      "date": "2026-11-30",
+      "file": "videos/2026-11-30/ep011-the-bench.mp4",
+      "title": "The Bench (short film)",
+      "note": "realistic AI short film for older/family audience, posted on owner request (AI-labelled, not made for kids)"
+    },
+    {
+      "episode": "friends-ur-0",
+      "lang": "ur",
+      "date": "2026-12-01",
+      "file": "videos/2026-12-01/ep012-friends-ur-fruit-colors.mp4",
+      "title": "QHA Friends Urdu: پھلوں کے رنگ",
+      "note": "first Urdu episode, posted on owner request",
+      "youtube": "compilation"
+    },
+    {
+      "episode": "story-2",
+      "date": "2026-12-01",
+      "file": "videos/2026-12-01/ep013-story-little-seed.mp4",
+      "title": "QHA Stories: The Little Seed",
+      "note": "Buffer run (3D story, AI-labelled), posted now",
+      "youtube": "compilation",
+      "posted": "2026-12-01T07:20+03:00",
+      "buffer": {
+        "instagram": "6b0e4af2ea667602cb87469c",
+        "tiktok": "6b0e4afdea667602cb874e53"
+      }
+    }
+  ],
+  "friends_next": 6,
+  "stories_next": 3,
+  "compilations": [],
+  "friends_ur_next": 1
 }
