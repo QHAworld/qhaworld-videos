@@ -25,6 +25,8 @@ CARD_T = 1.4          # chapter card on its own shot
 END_T = 3.2
 XF = 0.25             # cross-fade between shots
 SUB_Y = 1640
+# Fake mouth movement is OFF (owner 2026-12-01: 'mouth is not working properly'); QHA_MOUTH=1 turns it on.
+MOUTH = os.environ.get('QHA_MOUTH') == '1'
 
 
 def faces_in(img):
@@ -216,7 +218,7 @@ def render(k, out_path, still=None):
         fc = speaker_face(sh, pic)
         talking = any(ln['t0'] - 0.05 <= tt <= ln['t1'] + 0.05 for ln in sh['lines'])
         if fc is not None:
-            if talking and not sh.get('voiceover'):
+            if talking and MOUTH and not sh.get('voiceover'):
                 arr = mouth(arr, fc, env[min(f, nf - 1)], rnd[min(f, nf - 1)])
             bl = max([0] + [1 - abs(tt - b) / 0.1 for b in blinks if abs(tt - b) < 0.1])
             arr = blink(arr, fc, bl)
