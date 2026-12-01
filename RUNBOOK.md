@@ -84,8 +84,9 @@ Urdu episodes ("Urdu episodes" below) go to Instagram and TikTok like the others
   done; done
   ```
 - `k = friends_ur_next` (state.json). Script: `tools/friends.py` → `FRIENDS_UR[k]`. If `k >= len(FRIENDS_UR)`, WRITE
-  ONE NEW Urdu episode (same shape, `'lang': 'ur'`): pick a topic already done in English that has no Urdu version
-  yet (or a new one), write natural, simple Pakistani Urdu for small children in Urdu script, questions end with
+  ONE NEW Urdu episode (same shape, `'lang': 'ur'`) on a BRAND-NEW topic: never one already done in English or
+  in Urdu (check every slug and topic in FRIENDS and FRIENDS_UR – owner request 2026-12-01: no Urdu versions of
+  English episodes). Write natural, simple Pakistani Urdu for small children in Urdu script, questions end with
   `؟`, board text ≤ 16 characters in Urdu, start with "السلام علیکم" and end with
   `('all', "اللہ حافظ! پھر ملیں گے!", None, 0.6, None)`. Title "QHA Friends Urdu: <Urdu topic>"; caption in
   Urdu plus one short English line; tags include #urdu #urdukids #QHAWorld.
