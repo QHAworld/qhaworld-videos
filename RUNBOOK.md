@@ -68,11 +68,9 @@ ONCE per platform – never through both Buffer and Metricool (that would make d
    network(s) through the backup (YouTube: Buffer; Instagram/TikTok: Metricool, backup rules).
 12. Report: title, scheduled time, and for each platform whether it went via Buffer, Make or Metricool.
 
-## Rotation: English lesson → Urdu lesson → 3D story (owner request 2026-12-01)
-Decide what this run makes from the last `history` entries:
-- if neither of the last two entries is a `story-…` → make a **3D story** (English, see "3D story days");
-- else if the last non-story entry is English (no `"lang": "ur"`) → make an **Urdu QHA Friends episode**;
-- else → make an **English QHA Friends episode**.
+## Rotation: URDU ONLY, one video every hour (owner request 2026-12-01, replaces the earlier rotation)
+Every run makes a new **Urdu QHA Friends episode** (see "Urdu episodes") on a brand-new topic. No new English
+lessons and no English 3D stories for now (the English tools stay in the repo).
 Urdu episodes ("Urdu episodes" below) go to Instagram and TikTok like the others and into Urdu-only compilations.
 
 ## Urdu episodes (owner request 2026-12-01)
@@ -137,8 +135,8 @@ Buffer allows at most 2 YouTube posts per day. Before creating the YouTube post,
 say so in the report (Instagram and TikTok keep today's time).
 
 ## Two kinds of run (both make a NEW episode – never the same video twice)
-- **Buffer run** (task "QHA World video every 2 hours (Buffer)", every 2 hours, owner request 2026-12-01:
-  "every 2 hours upload one video"): steps 1–12 above, but post RIGHT AWAY instead of at an evening time:
+- **Buffer run** (task "QHA World video every hour (Buffer)", every hour, owner request 2026-12-01:
+  "upload every hour on TikTok and Insta in Urdu"): steps 1–12 above, but post RIGHT AWAY instead of at an evening time:
   Buffer `mode: "shareNow"` on Instagram and TikTok only (no YouTube for single videos). Skip step 10 (best time). Every 3rd video is a 3D story (see "3D story days").
   **YouTube gets NO single videos any more – only 3 long compilations a day (see "YouTube compilations").**
   Record `"youtube": "compilation"` in the history entry. Keep each run under ~40 minutes; if the 3D-story
