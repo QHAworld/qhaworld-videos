@@ -1,0 +1,115 @@
+{
+ "slug": "kisan-ep004",
+ "lang": "ur",
+ "series": "kisan",
+ "episode": 4,
+ "title": "محنتی کسان",
+ "tagline": "قسط ۴ — افسر کا دورہ",
+ "tagline_en": "Episode 4 — The Officer's Visit",
+ "subs": "en",
+ "cast": "series:kisan",
+ "prompts": {
+  "road": "a dusty dirt road between green farm fields in a Pakistani village in the morning, a man on a small motorbike far away, trees and a brick farmhouse, wide shot, warm light",
+  "officer": "medium close-up portrait of a young Pakistani agriculture officer with glasses, short black hair, neat light blue shirt, holding a notebook, standing in a green farm field, friendly smile, looking at the camera",
+  "rashid_field": "medium close-up portrait of Rashid, a strong Pakistani farmer in his late thirties with a black beard, brown turban, white kurta, sun-tanned face, standing in a farm field with small green wheat plants, proud hopeful face, looking at the camera",
+  "soil": "close-up of two hands holding dark moist soil with a tiny green wheat sprout, farm field background, morning light, no faces",
+  "chacha": "medium close-up portrait of Chacha Fazal, an old Pakistani farmer with a long white beard and a white turban, white kurta, standing at the edge of a green farm field, curious kind face, looking at the camera",
+  "saima": "medium close-up portrait of Saima, a Pakistani Muslim farmer's wife in her thirties, plain green cotton dupatta covering her hair, simple clothes, no jewellery, no makeup, holding a steel tray with cups of tea outside a village house, warm smile, looking at the camera",
+  "kamran": "medium close-up portrait of Kamran, a 10 year old Pakistani boy with short black hair, plain brown shalwar kameez, standing in a green farm field, curious excited face, looking at the camera",
+  "rows": "long straight rows of young green wheat plants in a Pakistani farm field, morning sun, wide shot, no people"
+ },
+ "scenes": [
+  {
+   "shots": [
+    {
+     "img": "road",
+     "card": "افسر کا دورہ",
+     "card_en": "The Officer's Visit",
+     "voiceover": true,
+     "lines": [
+      ["narrator", "ایک ہفتے بعد، کچی سڑک پر ایک موٹر سائیکل آتی دکھائی دی۔", "Ek hafte baad, kachi sarak par ek motorcycle aati dikhaai di.", "A week later, a motorbike came down the dirt road."]
+     ]
+    },
+    {
+     "img": "officer",
+     "lines": [
+      ["officer", "السلام علیکم راشد صاحب! وعدے کے مطابق آ گیا ہوں۔", "Assalam o alaikum Rashid sahib! Waade ke mutabiq aa gaya hoon.", "Assalamu alaikum, Rashid sahib! I came, just as I promised."]
+     ]
+    },
+    {
+     "img": "rashid_field",
+     "lines": [
+      ["rashid", "وعلیکم السلام! آئیے صاحب، دیکھیے ہمارا کھیت۔", "Wa alaikum assalam! Aaiye sahib, dekhiye hamara khet.", "Wa alaikum assalam! Come, sir, look at our field."]
+     ]
+    },
+    {
+     "img": "soil",
+     "voiceover": true,
+     "lines": [
+      ["officer", "ماشاءاللہ! مٹی میں نمی ہے اور پودے مضبوط ہیں۔", "MashaAllah! Mitti mein nami hai aur paude mazboot hain.", "MashaAllah! The soil is moist and the plants are strong."]
+     ]
+    },
+    {
+     "img": "officer",
+     "zoom": "in",
+     "lines": [
+      ["officer", "لیکن گھڑوں سے پانی ڈالنا بہت محنت ہے۔ ایک آسان طریقہ ہے۔", "Lekin gharon se pani daalna bahut mehnat hai. Ek aasaan tareeqa hai.", "But carrying water in pots is hard work. There is an easier way."]
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "img": "kamran",
+     "lines": [
+      ["kamran", "کون سا طریقہ، صاحب جی؟", "Kaun sa tareeqa, sahib ji?", "What way, sir?"]
+     ]
+    },
+    {
+     "img": "officer",
+     "zoom": "out",
+     "lines": [
+      ["officer", "ایک پتلا پائپ، جس میں چھوٹے چھوٹے سوراخ ہوں۔ پانی قطرہ قطرہ جڑوں تک جائے گا۔", "Ek patla pipe, jis mein chhote chhote sooraakh hon. Pani qatra qatra jaron tak jaayega.", "A thin pipe with tiny holes. The water goes drop by drop to the roots."]
+     ]
+    },
+    {
+     "img": "chacha",
+     "lines": [
+      ["chacha", "قطرہ قطرہ؟ اس سے پورا کھیت کیسے بھرے گا؟", "Qatra qatra? Is se poora khet kaise bharega?", "Drop by drop? How will that water a whole field?"]
+     ]
+    },
+    {
+     "img": "officer",
+     "lines": [
+      ["officer", "چاچا جی، کھیت کو نہیں، پودے کو پانی چاہیے۔ آدھا پانی، دگنی فصل۔", "Chacha ji, khet ko nahin, paude ko pani chahiye. Aadha pani, dugni fasal.", "Chacha ji, it's the plant that needs water, not the field. Half the water, double the crop."]
+     ]
+    },
+    {
+     "img": "saima",
+     "lines": [
+      ["saima", "صاحب، پہلے چائے پی لیجیے۔ آپ نے ہمیں نئی امید دی ہے۔", "Sahib, pehle chai pi lijiye. Aap ne humein nayi umeed di hai.", "Sir, please have some tea first. You've given us new hope."]
+     ]
+    },
+    {
+     "img": "rashid_field",
+     "zoom": "in",
+     "lines": [
+      ["rashid", "ان شاء اللہ، میں یہ پائپ خود لگاؤں گا۔ پیسے تھوڑے ہیں، ہمت بہت ہے۔", "Insha'Allah, main yeh pipe khud lagaoon ga. Paise thore hain, himmat bahut hai.", "Insha'Allah, I'll lay the pipe myself. We have little money, but lots of courage."]
+     ]
+    },
+    {
+     "img": "rows",
+     "voiceover": true,
+     "lines": [
+      ["narrator", "اس رات راشد دیر تک حساب لگاتا رہا، پائپ کے لیے پیسے کیسے جمع ہوں۔", "Us raat Rashid der tak hisaab lagaata raha, pipe ke liye paise kaise jama hon.", "That night Rashid sat up late, working out how to save money for the pipe."]
+     ]
+    }
+   ]
+  }
+ ],
+ "ending": ["علم اور محنت مل جائیں تو راستہ بنتا ہے", "اگلی قسط: قطرہ قطرہ پانی"],
+ "ending_en": ["When knowledge meets hard work, a way opens", "Next episode: Drop by Drop"],
+ "summary": "The agriculture officer visits as promised, praises the strong sprouts and explains drip irrigation (a thin pipe with small holes, water drop by drop to the roots); Chacha Fazal doubts, Saima serves tea, Rashid resolves to lay the pipe himself and sits up late counting money. Next: drop by drop.",
+ "caption": "محنتی کسان — قسط ۴: افسر کا دورہ 🌱💧\nMehnti Kisan — Qist 4: Afsar ka daura. Ilm aur mehnat mil jaayen to raasta banta hai.\nThe Hardworking Farmer, episode 4: the officer visits and shows a new way to save water – drop by drop."
+}
