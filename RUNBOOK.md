@@ -111,8 +111,13 @@ Buffer allows at most 2 YouTube posts per day. Before creating the YouTube post,
 say so in the report (Instagram and TikTok keep today's time).
 
 ## Two kinds of run (both make a NEW episode – never the same video twice)
-- **Buffer run** (task "QHA World video every day (Buffer)", daily 09:37): steps 1–12 above, posted
-  through Buffer (Instagram, TikTok) and Make (YouTube) at the best evening time (default 18:00).
+- **Buffer run** (task "QHA World video every 2 hours (Buffer)", every 2 hours, owner request 2026-12-01:
+  "every 2 hours upload one video"): steps 1–12 above, but post RIGHT AWAY instead of at an evening time:
+  Buffer `mode: "shareNow"` on Instagram and TikTok, and Make for YouTube with `publish_at` = now + 15 minutes
+  (rounded to the minute, +03:00). Skip step 10 (best time). Every 3rd video is a 3D story (see "3D story days").
+  If Make fails twice and Buffer already has 2 YouTube posts today, do NOT queue YouTube for later – skip YouTube
+  for this video and say so (Instagram and TikTok still post). Keep each run under ~30 minutes; if the 3D-story
+  picture step cannot finish, make a QHA Friends episode instead.
 - **Metricool run** (task "QHA World extra video (Metricool)", 20 days a month at 08:41): same steps 1–9,
   then post ONE Metricool `createScheduledPost` with instagram + tiktok (settings under "Metricool"),
   at 10:00 Asia/Riyadh (Metricool's best hour; any free time 10:00–13:00 if 10:00 is taken), and post YouTube
