@@ -68,9 +68,34 @@ ONCE per platform – never through both Buffer and Metricool (that would make d
    network(s) through the backup (YouTube: Buffer; Instagram/TikTok: Metricool, backup rules).
 12. Report: title, scheduled time, and for each platform whether it went via Buffer, Make or Metricool.
 
+## Rotation: English lesson → Urdu lesson → 3D story (owner request 2026-12-01)
+Decide what this run makes from the last `history` entries:
+- if neither of the last two entries is a `story-…` → make a **3D story** (English, see "3D story days");
+- else if the last non-story entry is English (no `"lang": "ur"`) → make an **Urdu QHA Friends episode**;
+- else → make an **English QHA Friends episode**.
+Urdu episodes ("Urdu episodes" below) go to Instagram and TikTok like the others and into Urdu-only compilations.
+
+## Urdu episodes (owner request 2026-12-01)
+- Extra setup: download the two Urdu voices (MIT licence) next to the English one:
+  ```
+  cd /home/claude/voices
+  for v in aegis_female fasih; do for f in ur_PK-$v-medium.onnx ur_PK-$v-medium.onnx.json; do
+    [ -s $f ] || curl -sfL -o $f https://huggingface.co/rhasspy/piper-voices/resolve/main/ur/ur_PK/$v/medium/$f
+  done; done
+  ```
+- `k = friends_ur_next` (state.json). Script: `tools/friends.py` → `FRIENDS_UR[k]`. If `k >= len(FRIENDS_UR)`, WRITE
+  ONE NEW Urdu episode (same shape, `'lang': 'ur'`): pick a topic already done in English that has no Urdu version
+  yet (or a new one), write natural, simple Pakistani Urdu for small children in Urdu script, questions end with
+  `؟`, board text ≤ 16 characters in Urdu, start with "السلام علیکم" and end with
+  `('all', "اللہ حافظ! پھر ملیں گے!", None, 0.6, None)`. Title "QHA Friends Urdu: <Urdu topic>"; caption in
+  Urdu plus one short English line; tags include #urdu #urdukids #QHAWorld.
+- Video: `python3 -I tools/make_friends.py k videos/<today>/ep<NNN>-friends-ur-<slug>.mp4 --lang ur`
+  (post text: `friends_episode(k, 'ur')`). Check frames: Urdu text right-to-left and readable.
+- state.json: `friends_ur_next = k + 1`; history entry `"episode": "friends-ur-<k>"`, `"lang": "ur"`.
+  `isAiGenerated: false` (drawn, not AI pictures), like English QHA Friends episodes.
+
 ## 3D story days (owner request, 2026-11-30) – Buffer run only
-Every 3rd video is a "QHA Stories" 3D story instead of a QHA Friends classroom episode: in the Buffer run,
-if neither of the last two `history` entries has an `episode` starting with `story-`, make a story.
+Every 3rd video is a "QHA Stories" 3D story (see "Rotation" above).
 (The Metricool run always makes a QHA Friends episode.)
 1. Setup (extra to step 1, ~3 GB, a few minutes):
    `pip install --break-system-packages -q torch diffusers transformers accelerate safetensors "rembg[cpu]" opencv-python-headless`
@@ -123,6 +148,9 @@ YouTube gets 3 LONG videos a day, each joining the videos already posted on Inst
 Buffer runs that start at 13:xx, 17:xx and 21:xx Asia/Riyadh, AFTER the normal video of that run is posted.
 1. Clips = `history` entries (oldest first) whose `file` exists, whose `episode` does not start with `film-`, and
    that have no `compiled_in` field yet. Use at most 8; if fewer than 2, skip the compilation and say so.
+   ONE LANGUAGE PER COMPILATION: take the language of the oldest uncompiled clip and use only clips of that
+   language (Urdu = `"lang": "ur"`). For an Urdu compilation the YouTube title is
+   "<Urdu topics> | Urdu for kids | QHA World" and the description starts in Urdu.
 2. `python3 -I tools/make_compilation.py videos/<today>/comp<NN>-<today>.mp4 "<title line>" <clip files...>`
    (NN = number of compilations so far + 1, zero-padded to 2; title line ≤ 46 characters, e.g. "Fruit Colors,
    The Rainy Day & more"). It makes a WIDE 1920x1080 video (so YouTube treats it as a normal long video, not a
