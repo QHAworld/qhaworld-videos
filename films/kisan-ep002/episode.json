@@ -1,0 +1,182 @@
+{
+ "slug": "kisan-ep002",
+ "lang": "ur",
+ "series": "kisan",
+ "episode": 2,
+ "title": "محنتی کسان",
+ "tagline": "قسط ۲ — شہر کا سفر",
+ "tagline_en": "Episode 2 — The Journey to the City",
+ "subs": "en",
+ "cast": "series:kisan",
+ "prompts": {
+  "bus": "an old colourful Pakistani passenger bus driving on a country road towards a city at morning, fields on both sides, wide shot",
+  "city": "medium close-up portrait of Rashid, a strong Pakistani farmer in his late thirties with a black beard, brown turban, white kurta, sun-tanned face, standing on a busy Pakistani city street with rickshaws behind him, confused curious face, looking at the camera",
+  "office": "a plain old government office building in a Pakistani city with a green gate and trees in front, daytime, wide shot, no people",
+  "officer": "medium close-up portrait of a young Pakistani agriculture officer with glasses, light blue shirt, holding a notebook, sitting at a wooden desk in a simple office, friendly helpful smile, looking at the camera",
+  "rashid_office": "medium close-up portrait of Rashid, a strong Pakistani farmer in his late thirties with a black beard, brown turban, white kurta, sun-tanned face, sitting in a simple office, hopeful grateful face, looking at the camera",
+  "evening": "a simple brick house in a Pakistani village at sunset, a charpai in the courtyard, a lantern glowing, warm evening light, wide shot, no people",
+  "noor": "medium close-up portrait of Noor, an 8 year old Pakistani Muslim girl, plain white scarf covering her hair and forehead, simple plain yellow cotton dress, no jewellery, no necklace, clean face, in a village courtyard at evening, excited happy smile, looking at the camera",
+  "seeds": "medium close-up portrait of Rashid, a strong Pakistani farmer in his late thirties with a black beard, brown turban, white kurta, sun-tanned face, holding an open cloth bag of wheat seeds in a village courtyard at evening, happy smile, looking at the camera",
+  "saima": "medium close-up portrait of Saima, a Pakistani Muslim farmer's wife in her thirties, plain green cotton dupatta covering her hair, simple clothes, no jewellery, no makeup, in a village courtyard at evening, warm thankful smile, looking at the camera"
+ },
+ "scenes": [
+  {
+   "shots": [
+    {
+     "img": "bus",
+     "card": "شہر کا سفر",
+     "card_en": "The Journey to the City",
+     "voiceover": true,
+     "lines": [
+      [
+       "narrator",
+       "راشد پہلی بار اکیلا بس میں شہر جا رہا تھا۔",
+       "Rashid pehli baar akela bus mein shehar ja raha tha.",
+       "For the first time, Rashid was going to the city alone by bus."
+      ],
+      [
+       "narrator",
+       "جیب میں صرف کرائے کے پیسے تھے، اور دل میں امید۔",
+       "Jeb mein sirf kiraye ke paise the, aur dil mein umeed.",
+       "He had only the bus fare in his pocket, and hope in his heart."
+      ]
+     ]
+    },
+    {
+     "img": "city",
+     "lines": [
+      [
+       "rashid",
+       "اتنا شور! زراعت کا دفتر کہاں ہوگا؟",
+       "Itna shor! Zaraat ka daftar kahan hoga?",
+       "So much noise! Where could the agriculture office be?"
+      ]
+     ]
+    },
+    {
+     "img": "office",
+     "voiceover": true,
+     "lines": [
+      [
+       "narrator",
+       "بہت لوگوں سے پوچھنے کے بعد، وہ آخر دفتر پہنچ گیا۔",
+       "Bahut logon se poochhne ke baad, woh aakhir daftar pahunch gaya.",
+       "After asking many people, he finally reached the office."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "img": "officer",
+     "lines": [
+      [
+       "officer",
+       "آئیے بھائی صاحب، بیٹھیے۔ بتائیے، کیا مسئلہ ہے؟",
+       "Aaiye bhai sahib, baithiye. Bataiye, kya masla hai?",
+       "Come in, brother, have a seat. Tell me, what's the problem?"
+      ]
+     ]
+    },
+    {
+     "img": "rashid_office",
+     "lines": [
+      [
+       "rashid",
+       "صاحب، بارش نہیں ہوئی۔ کھیت سوکھ گیا، اور قرض بڑھ رہا ہے۔",
+       "Sahib, baarish nahin hui. Khet sookh gaya, aur qarz barh raha hai.",
+       "Sir, there was no rain. My field dried up, and my debt keeps growing."
+      ]
+     ]
+    },
+    {
+     "img": "officer",
+     "zoom": "out",
+     "lines": [
+      [
+       "officer",
+       "فکر نہ کریں۔ کم پانی والے بیج بھی ہیں، اور پانی بچانے کے طریقے بھی۔",
+       "Fikr na karein. Kam pani wale beej bhi hain, aur pani bachane ke tareeqe bhi.",
+       "Don't worry. There are seeds that need less water, and ways to save water too."
+      ],
+      [
+       "officer",
+       "یہ بیج ادھار لے جائیں۔ اگلے ہفتے میں خود آپ کا کھیت دیکھنے آؤں گا۔",
+       "Yeh beej udhaar le jaayein. Agle hafte main khud aap ka khet dekhne aaoon ga.",
+       "Take these seeds on loan. Next week I'll come myself to see your field."
+      ]
+     ]
+    },
+    {
+     "img": "rashid_office",
+     "zoom": "out",
+     "lines": [
+      [
+       "rashid",
+       "اللہ آپ کو خوش رکھے، صاحب!",
+       "Allah aap ko khush rakhe, sahib!",
+       "May Allah bless you, sir!"
+      ]
+     ]
+    },
+    {
+     "img": "evening",
+     "voiceover": true,
+     "lines": [
+      [
+       "narrator",
+       "شام کو گھر میں سب راشد کا انتظار کر رہے تھے۔",
+       "Shaam ko ghar mein sab Rashid ka intezaar kar rahe the.",
+       "In the evening, everyone at home was waiting for Rashid."
+      ]
+     ]
+    },
+    {
+     "img": "noor",
+     "lines": [
+      [
+       "noor",
+       "ابو آ گئے! ابو، شہر سے کیا لائے؟",
+       "Abbu aa gaye! Abbu, shehar se kya laaye?",
+       "Abbu is back! Abbu, what did you bring from the city?"
+      ]
+     ]
+    },
+    {
+     "img": "seeds",
+     "lines": [
+      [
+       "rashid",
+       "نئے بیج، بیٹی! اور ایک نئی امید!",
+       "Naye beej, beti! Aur ek nayi umeed!",
+       "New seeds, my daughter! And new hope!"
+      ]
+     ]
+    },
+    {
+     "img": "saima",
+     "lines": [
+      [
+       "saima",
+       "الحمدللہ! کل سے ہم سب مل کر کام کریں گے۔",
+       "Alhamdulillah! Kal se hum sab mil kar kaam karenge.",
+       "Alhamdulillah! From tomorrow, we'll all work together."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "ending": [
+  "علم سے نئے راستے کھلتے ہیں",
+  "اگلی قسط: نئے بیج"
+ ],
+ "ending_en": [
+  "Knowledge opens new paths",
+  "Next episode: The New Seeds"
+ ],
+ "summary": "Rashid takes the bus to the city, finds the agriculture office; the young officer explains drought-tolerant seeds and water saving, lends him seeds and promises to visit the field next week; at home Noor, Saima and the family welcome him with new hope. Next: the new seeds.",
+ "caption": "محنتی کسان — قسط ۲: شہر کا سفر 🚌🌾\nMehnti Kisan — Qist 2: Shehar ka safar. Ilm se naye raaste khulte hain.\nThe Hardworking Farmer, episode 2: Rashid goes to the city to learn new farming methods."
+}
