@@ -175,6 +175,10 @@ def render(k, out_path, still=None):
 
     f_title = font(SERIF, 150, 700); f_tag = font(BODY, 52, 400); f_card = font(SERIF, 120, 700)
     f_sub = font(BODY, 56, 600); f_end = font(SERIF, 84, 700)
+    if film.get('lang') == 'ur':                       # Urdu film: Noto Nastaliq Urdu for all text
+        UR = os.path.join(HERE, 'fonts', 'nastaliq.ttf')
+        f_title = font(UR, 110, 700); f_tag = font(UR, 44, 400); f_card = font(UR, 84, 700)
+        f_sub = font(UR, 54, 600); f_end = font(UR, 64, 700)
     title = text_img(film['title'], f_title); tagline = text_img(film['tagline'], f_tag, (235, 225, 205))
     ending = [text_img(s, f_end) for s in film['ending']]
     vig = np.asarray(vignette(), np.float32)[..., None] / 255 * 0.7

@@ -36,24 +36,29 @@ def font(path, size, weight=None):
     return f
 
 
+def is_urdu(s):
+    return any('\u0600' <= ch <= '\u06ff' for ch in s)
+
+
 def text_img(s, f, col=(255, 255, 255), stroke=0, maxw=940, spacing=10):
+    kw = {'direction': 'rtl', 'language': 'ur'} if is_urdu(s) else {}
     words, lines, cur = s.split(), [], ''
     for wd in words:
         t = (cur + ' ' + wd).strip()
-        if f.getlength(t) <= maxw or not cur:
+        if f.getlength(t, **kw) <= maxw or not cur:
             cur = t
         else:
             lines.append(cur); cur = wd
     lines.append(cur)
     asc, desc = f.getmetrics()
     lh = asc + desc + spacing
-    w = int(max(f.getlength(l) for l in lines)) + 2 * stroke + 40
+    w = int(max(f.getlength(l, **kw) for l in lines)) + 2 * stroke + 40
     h = lh * len(lines) + 2 * stroke + 20
     im = Image.new('RGBA', (w, h), (0, 0, 0, 0))
     d = ImageDraw.Draw(im)
     for i, l in enumerate(lines):
         d.text((w / 2, 10 + stroke + i * lh), l, font=f, fill=col, anchor='ma', stroke_width=stroke,
-               stroke_fill=(0, 0, 0, 220))
+               stroke_fill=(0, 0, 0, 220), **kw)
     return im
 
 
@@ -76,11 +81,18 @@ def synth(c, s, tmpd, tag):
     from piper import PiperVoice
     from piper.config import SynthesisConfig
     global _voice
-    if _voice is None:
-        _voice = PiperVoice.load(MODEL)
     raw = os.path.join(tmpd, f'r{tag}.wav'); out = os.path.join(tmpd, f'v{tag}.wav')
-    with wave.open(raw, 'wb') as w:
-        _voice.synthesize_wav(s, w, syn_config=SynthesisConfig(speaker_id=c['spk'], length_scale=c['speed']))
+    if c.get('model'):
+        vs = globals().setdefault('_voices', {})
+        if c['model'] not in vs:
+            vs[c['model']] = PiperVoice.load(os.path.join(VOICES, c['model']))
+        with wave.open(raw, 'wb') as w:
+            vs[c['model']].synthesize_wav(s, w, syn_config=SynthesisConfig(length_scale=c['speed']))
+    else:
+        if _voice is None:
+            _voice = PiperVoice.load(MODEL)
+        with wave.open(raw, 'wb') as w:
+            _voice.synthesize_wav(s, w, syn_config=SynthesisConfig(speaker_id=c['spk'], length_scale=c['speed']))
     with wave.open(raw) as w:
         sr = w.getframerate()
     ratio = 2 ** (c['semi'] / 12)

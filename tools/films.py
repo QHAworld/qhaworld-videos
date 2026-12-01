@@ -82,3 +82,68 @@ REAL_FILMS = [
         'tags': ['#family', '#grandpa', '#lifelessons', '#shortfilm', '#ai'],
     },
 ]
+
+# ---------- "Ali ka Safar" – Urdu life-journey series (owner request 2026-12-01) ----------
+# From the village to school, college, university, a job and beyond. One episode per video, realistic film
+# style (tools/make_realfilm.py). Pictures: films/<slug>/<shot>.jpg (SD-Turbo, chosen by looking at candidates).
+UR_CAST = {
+    'narrator': dict(model='ur_PK-fasih-medium.onnx', semi=-1.5, speed=1.08),
+    'father': dict(model='ur_PK-fasih-medium.onnx', semi=-3.0, speed=1.05),
+    'mother': dict(model='ur_PK-aegis_female-medium.onnx', semi=-0.5, speed=1.02),
+    'ali_child': dict(model='ur_PK-fasih-medium.onnx', semi=5.5, speed=0.98),
+}
+ALI_SERIES = [   # episode outline (the run writes each episode's shots and lines from this)
+    'Village: Ali, a farmer\'s son, dreams of becoming a doctor',
+    'First day at school: a long walk, a kind teacher',
+    'No shoes, no problem: Ali studies under the tree',
+    'Exam day: Ali comes first in class',
+    'Father sells his bicycle to buy Ali\'s books',
+    'Matric result: the whole village celebrates',
+    'Leaving the village for college in the city',
+    'Hostel nights: missing mother\'s food',
+    'The hard teacher who believed in him',
+    'Entry test: the hardest day',
+    'University: the village boy in a big hall',
+    'Part-time job at night, studies by day',
+    'Friend in need: Ali helps another village student',
+    'Graduation: father in the front row',
+    'First interview: rejected, but not broken',
+    'First job: the white coat',
+    'First salary: gifts for mother and father',
+    'Ali builds a school in his village',
+    'Mother\'s dua comes true',
+    'Ali teaches a new village boy to dream',
+]
+REAL_FILMS.append({
+    'slug': 'ali-ep01',
+    'lang': 'ur',
+    'title': 'علی کا سفر',
+    'tagline': 'قسط ۱ — گاؤں',
+    'cast': UR_CAST,
+    'scenes': [
+        {'shots': [
+            {'img': 'village', 'card': 'گاؤں', 'voiceover': True, 'lines': [
+                ('narrator', "یہ کہانی ہے علی کی۔ ایک چھوٹے سے گاؤں کا بچہ، جس کے خواب بہت بڑے تھے۔"),
+                ('narrator', "گاؤں میں نہ بجلی تھی، نہ پکی سڑک۔ مگر علی کی آنکھوں میں روشنی تھی۔")]},
+            {'img': 'boy', 'lines': [
+                ('ali_child', "ابو، میں بڑا ہو کر ڈاکٹر بنوں گا!"),
+                ('ali_child', "پھر گاؤں کے ہر بیمار کا مفت علاج کروں گا!")]},
+            {'img': 'father', 'lines': [
+                ('father', "ضرور بنو گے بیٹا۔ مگر اس کے لیے بہت پڑھنا پڑے گا۔"),
+                ('father', "میں نہیں پڑھ سکا، مگر تم ضرور پڑھو گے۔ وعدہ؟")]},
+            {'img': 'boy', 'zoom': 'out', 'lines': [('ali_child', "وعدہ ابو!")]},
+        ]},
+        {'shots': [
+            {'img': 'path', 'voiceover': True, 'lines': [
+                ('narrator', "اسکول گاؤں سے بہت دور تھا۔ علی روز پیدل جاتا تھا۔"),
+                ('narrator', "دھوپ ہو یا بارش، وہ ایک دن بھی نہیں چھوڑتا تھا۔")]},
+            {'img': 'mother', 'lines': [('mother', "علی بیٹا، تھک گئے ہو۔ کھانا کھا لو، پھر پڑھائی کرنا۔")]},
+            {'img': 'lantern', 'lines': [('ali_child', "امی، بس یہ سبق ختم کر لوں! ابو سے وعدہ کیا ہے۔")]},
+            {'img': 'mother', 'zoom': 'out', 'lines': [('mother', "اللہ تمہیں کامیاب کرے، میرے بیٹے۔")]},
+        ]},
+    ],
+    'ending': ['اور یہیں سے شروع ہوا', 'علی کا سفر'],
+    'caption': ("علی کا سفر — قسط ۱: گاؤں 🌾 ایک گاؤں کے بچے کا بڑا خواب۔ Ali's Journey, episode 1: "
+                "a village boy with a big dream."),
+    'tags': ['#urdu', '#urdustory', '#AliKaSafar', '#pakistan', '#QHAWorld'],
+})
