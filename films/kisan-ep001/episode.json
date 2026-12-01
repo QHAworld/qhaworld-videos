@@ -1,0 +1,104 @@
+{
+ "slug": "kisan-ep001",
+ "lang": "ur",
+ "series": "kisan",
+ "episode": 1,
+ "title": "محنتی کسان",
+ "tagline": "قسط ۱ — خشک کھیت",
+ "cast": "series:kisan",
+ "prompts": {
+  "field": "a dry cracked farm field in a Pakistani village under a hot pale sky, one lonely farmer standing far away looking at the sky, wide shot",
+  "rashid": "medium close-up portrait of Rashid, a strong Pakistani farmer in his late thirties with a black beard, brown turban, white kurta, sun-tanned face, standing in a dry field, worried thoughtful face, looking at the camera",
+  "saima": "medium close-up portrait of Saima, a Pakistani Muslim farmer's wife in her thirties, plain green cotton dupatta covering her hair and forehead, simple clothes, no jewellery, no makeup, standing at the door of a simple brick village house, calm encouraging smile",
+  "kamran": "medium close-up portrait of Kamran, Rashid's 10 year old son, short hair, brown shalwar kameez, in a village courtyard, determined happy face",
+  "chacha": "medium close-up portrait of Chacha Fazal, an old Pakistani farmer with a long white beard and a white turban, sitting on a charpai under a tree in a village, wise kind face",
+  "dawn": "a Pakistani farmer with a brown turban walking on a village road at sunrise with a cloth bag, seen from behind, golden light, wide shot"
+ },
+ "scenes": [
+  {
+   "shots": [
+    {
+     "img": "field",
+     "card": "خشک کھیت",
+     "voiceover": true,
+     "lines": [
+      [
+       "narrator",
+       "یہ کہانی ہے راشد کی۔ ایک چھوٹا سا کسان، ایک خشک کھیت، اور بہت سا قرض۔"
+      ],
+      [
+       "narrator",
+       "اس سال بارش نہیں ہوئی تھی۔"
+      ]
+     ]
+    },
+    {
+     "img": "rashid",
+     "lines": [
+      [
+       "rashid",
+       "یا اللہ، اس بار بھی فصل نہ ہوئی تو بچوں کی فیس کیسے دوں گا؟"
+      ]
+     ]
+    },
+    {
+     "img": "saima",
+     "lines": [
+      [
+       "saima",
+       "ہمت نہ ہاریں۔ اللہ محنت کرنے والوں کا ساتھ دیتا ہے۔"
+      ]
+     ]
+    },
+    {
+     "img": "kamran",
+     "lines": [
+      [
+       "kamran",
+       "ابو، میں بھی اسکول کے بعد آپ کے ساتھ کھیت میں کام کروں گا!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "img": "chacha",
+     "lines": [
+      [
+       "chacha",
+       "راشد پتر، پرانے طریقے بدلنے ہوں گے۔ شہر میں زراعت کا افسر نئے طریقے سکھاتا ہے۔"
+      ]
+     ]
+    },
+    {
+     "img": "rashid",
+     "zoom": "out",
+     "lines": [
+      [
+       "rashid",
+       "چاچا جی، کل صبح ہی شہر جاؤں گا۔"
+      ]
+     ]
+    },
+    {
+     "img": "dawn",
+     "voiceover": true,
+     "lines": [
+      [
+       "narrator",
+       "اگلی صبح، راشد ایک نئی امید لے کر نکلا۔"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "ending": [
+  "محنت کبھی ضائع نہیں جاتی",
+  "اگلی قسط: شہر کا سفر"
+ ],
+ "summary": "Drought year: Rashid has a dry field and debt; Saima encourages him, Kamran wants to help; Chacha Fazal tells him to learn new methods from the agriculture officer in the city; Rashid sets out at dawn.",
+ "caption": "محنتی کسان — قسط ۱: خشک کھیت 🌾 ایک کسان کی محنت اور امید کی کہانی۔ The Hardworking Farmer, episode 1."
+}

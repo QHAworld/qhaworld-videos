@@ -126,8 +126,18 @@ def cam(arr, focus, p, zoom_in=True):
 
 
 def render(k, out_path, still=None):
-    film = REAL_FILMS[k]
-    fdir = os.path.join(ROOT, 'films', film['slug'])
+    """k = index in REAL_FILMS, or a path to an episode.json (series episodes; pictures next to it)."""
+    import json
+    if isinstance(k, str) and k.endswith('.json'):
+        film = json.load(open(k, encoding='utf-8'))
+        fdir = os.path.dirname(os.path.abspath(k))
+        if isinstance(film.get('cast'), str):          # e.g. "series:kisan" -> voices from tools/series.py
+            from series import cast as series_cast
+            film['cast'] = series_cast(film['cast'].split(':', 1)[1])
+        k = sum(map(ord, film['slug'])) % 97
+    else:
+        film = REAL_FILMS[k]
+        fdir = os.path.join(ROOT, 'films', film['slug'])
     pics = {}
     tmpd = tempfile.mkdtemp()
     shots, tracks = [], []
@@ -137,6 +147,10 @@ def render(k, out_path, still=None):
             if sh['img'] not in pics:
                 p = os.path.join(fdir, sh['img'] + '.jpg')
                 im = Image.open(p if os.path.exists(p) else p[:-4] + '.png').convert('RGB')
+                if im.width < 1500:                    # not upscaled: enlarge 3x (Lanczos) and sharpen a little
+                    from PIL import ImageFilter
+                    im = im.resize((im.width * 3, im.height * 3), Image.LANCZOS).filter(
+                        ImageFilter.UnsharpMask(radius=2.5, percent=70, threshold=2))
                 arr = np.asarray(im)
                 pics[sh['img']] = dict(arr=arr, faces=faces_in(im))
             t0 = t; lines = []
@@ -294,4 +308,5 @@ def render(k, out_path, still=None):
 
 if __name__ == '__main__':
     still = (float(sys.argv[4]), sys.argv[5]) if len(sys.argv) > 5 and sys.argv[3] == '--still' else None
-    print(render(int(sys.argv[1]), sys.argv[2], still)['title'])
+    a = sys.argv[1]
+    print(render(a if a.endswith('.json') else int(a), sys.argv[2], still)['title'])
