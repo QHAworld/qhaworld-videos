@@ -115,25 +115,36 @@ say so in the report (Instagram and TikTok keep today's time).
   "every 2 hours upload one video"): steps 1–12 above, but post RIGHT AWAY instead of at an evening time:
   Buffer `mode: "shareNow"` on Instagram and TikTok, and Make for YouTube with `publish_at` = now + 15 minutes
   (rounded to the minute, +03:00). Skip step 10 (best time). Every 3rd video is a 3D story (see "3D story days").
-  **YouTube: at most 3 videos a day (owner request 2026-12-01; Instagram and TikTok get every video).**
-  Post YouTube in this run ONLY if (a) the run starts between 12:00 and 22:59 Asia/Riyadh, and (b) fewer than 3
-  `history` entries dated today have a `youtube` value other than `"skipped"` (this includes the Metricool morning
-  run). YouTube tool: Make if its tools are available (run it twice at most); otherwise Buffer, but only while
-  Buffer has fewer than 2 YouTube posts today. If none of these is possible, skip YouTube for this video – never
-  queue it for a later day. Record in the history entry `"youtube": "make" | "buffer" | "metricool" | "skipped"`.
-  Keep each run under ~30 minutes; if the 3D-story picture step cannot finish, make a QHA Friends episode instead.
-- **Metricool run** (task "QHA World extra video (Metricool)", 20 days a month at 08:41): same steps 1–9,
-  then post ONE Metricool `createScheduledPost` with instagram + tiktok (settings under "Metricool"),
-  at 10:00 Asia/Riyadh (Metricool's best hour; any free time 10:00–13:00 if 10:00 is taken), and post YouTube
-  through Make exactly as in "YouTube via Make" (make the -yt.mp4 copy, `publish_at` = the same time as the
-  Metricool post; owner request 2026-11-30). If the Make tools are missing or the Make run fails twice,
-  add youtube to that same Metricool post instead (settings under "Metricool") and say so.
-  Monthly limit: count this month's Metricool posts with getScheduledPosts (1st to end of month); if 20 or
-  more already exist, do NOT make or post a video – report that this month's Metricool allowance is used up.
-  Do not use Buffer in this run. Never post YouTube through both Make and Metricool.
+  **YouTube gets NO single videos any more – only 3 long compilations a day (see "YouTube compilations").**
+  Record `"youtube": "compilation"` in the history entry. Keep each run under ~40 minutes; if the 3D-story
+  picture step cannot finish, make a QHA Friends episode instead.
+
+## YouTube compilations (owner request 2026-12-01)
+YouTube gets 3 LONG videos a day, each joining the videos already posted on Instagram/TikTok. Do this in the
+Buffer runs that start at 13:xx, 17:xx and 21:xx Asia/Riyadh, AFTER the normal video of that run is posted.
+1. Clips = `history` entries (oldest first) whose `file` exists, whose `episode` does not start with `film-`, and
+   that have no `compiled_in` field yet. Use at most 8; if fewer than 2, skip the compilation and say so.
+2. `python3 -I tools/make_compilation.py videos/<today>/comp<NN>-<today>.mp4 "<title line>" <clip files...>`
+   (NN = number of compilations so far + 1, zero-padded to 2; title line ≤ 46 characters, e.g. "Fruit Colors,
+   The Rainy Day & more"). It makes a WIDE 1920x1080 video (so YouTube treats it as a normal long video, not a
+   Short). Look at 3 frames.
+3. YouTube title (≤ 100 chars): "<2–3 episode topics> & more | Learn with Qasim, Huda & Aisha | QHA World".
+   Description: one friendly sentence, then the list of episode titles, then "New videos every day on QHA World!",
+   the credit lines (Twemoji CC-BY 4.0; Piper TTS synthetic voices; "Pictures: made with AI (SD-Turbo)" if a
+   story is included), and 5 hashtags incl. #QHAWorld. `madeForKids: true`, category Film & Animation,
+   `isAiGenerated` true if any `story-` clip is included.
+4. Commit + push the compilation; set `compiled_in` on each used history entry and append to
+   `state.json` `compilations`: {"file", "date", "title", "clips": [...], "youtube": "<tool>"}. Check the raw link (200).
+5. Post right away (publish now). Tool: Buffer `create_post` on the YouTube channel with
+   `metadata.youtube.type: "regularVideo"` (title, categoryId "1", madeForKids true, privacy public,
+   isAiGenerated) if Buffer has fewer than 2 YouTube posts today (count list_posts); otherwise ONE Metricool
+   `createScheduledPost` with only youtube (`youtubeData.type: "video"`, category FILM_ANIMATION, madeForKids
+   true, isAiGeneratedContent) a few minutes from now, if this month has fewer than 20 Metricool posts;
+   otherwise skip and say so (the clips stay for the next compilation). Never post one compilation through two tools.
+   (Make cannot be used: its free plan has a 5 MB file limit.)
+- **Metricool run**: DISABLED 2026-12-01 (Instagram/TikTok now get a video every 2 hours; Metricool's 20 posts a
+  month are kept for the third daily YouTube compilation).
 - Both runs share `state.json`, so always `git pull` before reading it and push right after updating it.
-- Both runs add `"youtube": "make" | "buffer" | "metricool" | "skipped"` to their history entry, so the 3-a-day
-  YouTube limit can be counted. The Metricool run always posts YouTube (it is one of the 3).
 
 ## Writing a new episode
 Add a dict to `FRIENDS` in `tools/friends.py`, same shape as the others:
