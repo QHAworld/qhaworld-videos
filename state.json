@@ -318,6 +318,15 @@
     "instagram": "6b0f292cbda41dabf8b4ecfc"
    },
    "tiktok": "NOT POSTED: TikTok daily API posting limit (\"wait 24 hours\"); Buffer post 6b0f2937bda41dabf8b4f188 in error"
+  },
+  {
+   "episode": "zainab-4",
+   "lang": "ur",
+   "date": "2026-12-01",
+   "file": "videos/2026-12-01/ep029-zainab-ep004-what-the-village-says.mp4",
+   "title": "زینب — قسط ۴: گاؤں کی باتیں",
+   "note": "series zainab episode 4 (realistic AI pictures, English subtitles), Buffer run",
+   "youtube": "compilation"
   }
  ],
  "friends_next": 6,
@@ -362,7 +371,7 @@
  "friends_ur_next": 2,
  "ur_plan_next": 1,
  "series": {
-  "turn": "zainab",
+  "turn": "ali",
   "ali": {
    "next": 5
   },
@@ -373,7 +382,7 @@
    "next": 5
   },
   "zainab": {
-   "next": 4
+   "next": 5
   }
  }
 }

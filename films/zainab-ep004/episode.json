@@ -1,0 +1,62 @@
+{
+ "slug": "zainab-ep004",
+ "lang": "ur",
+ "series": "zainab",
+ "episode": 4,
+ "title": "زینب — گاؤں سے چیمپئن تک",
+ "tagline": "قسط ۴ — گاؤں کی باتیں",
+ "tagline_en": "Episode 4 — What the Village Says",
+ "cast": "series:zainab",
+ "subs": "en",
+ "prompts": {
+  "lane": "a narrow mud-brick lane in a Punjab village in the afternoon, two village women in long shalwar kameez with dupattas covering their hair talking near a wooden door, seen from behind, a buffalo far away, warm sunlight, wide shot",
+  "zainab_think": "medium close-up portrait of a 10 year old Pakistani village girl with a long braid, simple red shalwar kameez and white scarf over her hair, no jewellery, sitting in a brick house courtyard in the evening, thoughtful worried face, looking at the camera",
+  "roof": "a Pakistani village man in a brown waistcoat sitting alone on a flat mud rooftop at night, seen from behind, looking at a starry sky over dark wheat fields, quiet and calm, wide shot"
+ },
+ "scenes": [
+  {
+   "shots": [
+    {"img": "lane", "card": "اگلے دن", "card_en": "The next day", "voiceover": true, "lines": [
+     ["narrator", "زینب کی جیت کی خبر پورے گاؤں میں پھیل گئی۔", "Zainab ki jeet ki khabar poore gaon mein phail gayi.", "News of Zainab's win spread across the whole village."],
+     ["narrator", "لیکن کچھ لوگ کہنے لگے: لڑکیوں کا دوڑنا ٹھیک نہیں۔", "Lekin kuch log kehne lage: larkiyon ka daurna theek nahin.", "But some people said: running isn't right for girls."]
+    ]},
+    {"img": "zainab_sad", "lines": [
+     ["zainab_child", "اماں، کیا لڑکیاں نہیں دوڑ سکتیں؟", "Amma, kya larkiyan nahin daur saktin?", "Amma, can't girls run?"]
+    ]},
+    {"img": "amma", "lines": [
+     ["amma", "بیٹی، لوگوں کی باتوں سے دل چھوٹا نہ کرو۔", "Beti, logon ki baaton se dil chhota na karo.", "Daughter, don't lose heart over what people say."],
+     ["amma", "اللہ نے تمہیں یہ طاقت دی ہے۔", "Allah ne tumhein ye taaqat di hai.", "Allah gave you this strength."]
+    ]},
+    {"img": "zainab_think", "lines": [
+     ["zainab_child", "پھر ابا کیا کہیں گے؟", "Phir Abba kya kahenge?", "But what will Abba say?"]
+    ]}
+   ]
+  },
+  {
+   "shots": [
+    {"img": "courtyard_eve", "card": "رات کو", "card_en": "That night", "voiceover": true, "lines": [
+     ["narrator", "رات کو ابا دکان سے واپس آئے۔ وہ چپ چاپ تھے۔", "Raat ko Abba dukaan se wapas aaye. Woh chup chaap thay.", "At night Abba came back from the shop. He was quiet."]
+    ]},
+    {"img": "abba", "lines": [
+     ["abba", "آج دکان پر لوگ تمہاری باتیں کر رہے تھے۔", "Aaj dukaan par log tumhari baatein kar rahe thay.", "Today at the shop, people were talking about you."]
+    ]},
+    {"img": "zainab_sad", "zoom": "out", "lines": [
+     ["zainab_child", "ابا، کیا میں دوڑنا چھوڑ دوں؟", "Abba, kya main daurna chhor doon?", "Abba, should I stop running?"]
+    ]},
+    {"img": "abba", "zoom": "out", "lines": [
+     ["abba", "نہیں بیٹی۔ مجھے سوچنے دو۔", "Nahin beti. Mujhe sochne do.", "No, my daughter. Let me think."]
+    ]},
+    {"img": "roof", "voiceover": true, "lines": [
+     ["narrator", "اس رات ابا دیر تک چھت پر بیٹھے سوچتے رہے۔", "Us raat Abba der tak chhat par baithe sochte rahe.", "That night, Abba sat on the roof, thinking for a long time."]
+    ]},
+    {"img": "amma", "zoom": "out", "lines": [
+     ["amma", "میں دعا کروں گی، سب ٹھیک ہو جائے گا۔", "Main dua karoon gi, sab theek ho jaye ga.", "I will pray. Everything will be alright."]
+    ]}
+   ]
+  }
+ ],
+ "ending": ["لوگوں کی باتیں، ابا کی سوچ", "اگلی قسط: ابا کا فیصلہ"],
+ "ending_en": ["People talk, Abba thinks", "Next episode: Abba's Decision"],
+ "summary": "News of Zainab's school-race win spreads, but some villagers say running isn't right for girls; Zainab asks Amma if girls can't run and Amma tells her not to lose heart, Allah gave her this strength; at night Abba says people at the shop were talking, Zainab asks if she should stop, Abba says no, let me think, and sits long on the roof while Amma prays. Next: Abba's decision.",
+ "caption": "زینب — قسط ۴: گاؤں کی باتیں 🏃‍♀️ کیا لڑکیاں نہیں دوڑ سکتیں؟\nZainab — Qist 4: Gaon ki baatein. Kya larkiyan nahin daur saktin?\nZainab: From Village to Champion, episode 4: the village talks, and Abba has a big decision to make."
+}
