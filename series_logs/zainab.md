@@ -1,2 +1,3 @@
 # زینب (zainab) – episode log
 1. Punjab village: 10-year-old Zainab loves running barefoot through the wheat fields; Amma calls her to fetch water; at Abba's small shop she says she beat the boys, Abba says shabash but schoolwork first; at night on the charpai she asks Amma if she will be the fastest one day, Amma says Insha'Allah, work hard. Next: the school race. (ep017)
+2. The teacher announces a school race on Friday; Zainab wants to run but some girls laugh because she has no shoes; at home Amma asks why she is quiet; Abba says you run with courage, not shoes, and promises to bring shoes from the city; next morning after Fajr Zainab practises on the dirt road and Amma prays for her. Next: race day. (ep021)

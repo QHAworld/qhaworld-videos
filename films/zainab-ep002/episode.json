@@ -1,0 +1,171 @@
+{
+ "slug": "zainab-ep002",
+ "lang": "ur",
+ "series": "zainab",
+ "episode": 2,
+ "title": "زینب — گاؤں سے چیمپئن تک",
+ "tagline": "قسط ۲ — دوڑ کا اعلان",
+ "tagline_en": "Episode 2 — The Race Is Announced",
+ "cast": "series:zainab",
+ "subs": "en",
+ "prompts": {
+  "school": "a simple village primary school for girls in Punjab Pakistan in the morning, brick building, small playground with a dirt track, trees, wide shot, no people",
+  "zainab": "medium close-up portrait of a 10 year old Pakistani village girl with a long braid, simple red shalwar kameez and white scarf over her hair, no jewellery, sitting in a simple village classroom, excited eager face, looking at the camera",
+  "class": "a simple village classroom in Pakistan, wooden desks, a blackboard, schoolgirls in white headscarves and blue uniforms sitting seen from behind, wide shot",
+  "courtyard": "a simple brick house courtyard in a Punjab village at sunset, a wooden charpai, a clay water pot, a small tree, warm light, wide shot, no people",
+  "zainab_sad": "medium close-up portrait of a 10 year old Pakistani village girl with a long braid, simple red shalwar kameez and white scarf over her hair, no jewellery, sitting on a charpai in a courtyard at sunset, thoughtful worried face, looking at the camera",
+  "amma": "medium close-up portrait of a Pakistani Muslim mother in her late thirties, wearing a large purple cotton dupatta wrapped like a hijab covering her hair and forehead, plain clean forehead, simple brown shalwar kameez, no jewellery, no makeup, in the courtyard of a simple brick house at sunset, gentle caring face, looking at the camera",
+  "abba": "medium close-up portrait of Zainab's father, a Pakistani village shopkeeper in his forties with a short black beard and a brown waistcoat over a white kurta, in the courtyard of his brick house at sunset, warm encouraging smile, looking at the camera",
+  "dawn": "a 10 year old Pakistani village girl with a long braid, simple red shalwar kameez and white scarf over her hair, no jewellery, running on an empty dirt village road at dawn, misty fields, sunrise, seen from the side, wide shot"
+ },
+ "scenes": [
+  {
+   "shots": [
+    {
+     "img": "school",
+     "card": "گاؤں کا اسکول",
+     "card_en": "The village school",
+     "voiceover": true,
+     "lines": [
+      [
+       "narrator",
+       "اگلی صبح زینب اسکول گئی۔",
+       "Agli subah Zainab school gayi.",
+       "The next morning, Zainab went to school."
+      ],
+      [
+       "narrator",
+       "استانی جی نے اعلان کیا: جمعہ کو اسکول میں دوڑ ہوگی!",
+       "Ustani ji ne elaan kiya: Jumma ko school mein daur hogi!",
+       "The teacher announced: there will be a race at school on Friday!"
+      ]
+     ]
+    },
+    {
+     "img": "zainab",
+     "lines": [
+      [
+       "zainab_child",
+       "دوڑ؟ میں ضرور حصہ لوں گی!",
+       "Daur? Main zaroor hissa loon gi!",
+       "A race? I will definitely take part!"
+      ]
+     ]
+    },
+    {
+     "img": "class",
+     "voiceover": true,
+     "lines": [
+      [
+       "narrator",
+       "کچھ لڑکیاں ہنس پڑیں۔ زینب کے پاس تو جوتے بھی نہیں تھے۔",
+       "Kuch larkiyan hans parein. Zainab ke paas to joote bhi nahin thay.",
+       "Some girls laughed. Zainab didn't even have shoes."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "img": "courtyard",
+     "voiceover": true,
+     "lines": [
+      [
+       "narrator",
+       "شام کو گھر میں زینب بہت چپ چپ تھی۔",
+       "Shaam ko ghar mein Zainab bohat chup chup thi.",
+       "In the evening at home, Zainab was very quiet."
+      ]
+     ]
+    },
+    {
+     "img": "amma",
+     "lines": [
+      [
+       "amma",
+       "کیا بات ہے بیٹی؟ آج اتنی چپ کیوں ہو؟",
+       "Kya baat hai beti? Aaj itni chup kyun ho?",
+       "What's wrong, my daughter? Why so quiet today?"
+      ]
+     ]
+    },
+    {
+     "img": "zainab_sad",
+     "lines": [
+      [
+       "zainab_child",
+       "اماں، جمعہ کو دوڑ ہے، اور میرے پاس جوتے نہیں۔",
+       "Amma, Jumma ko daur hai, aur mere paas joote nahin.",
+       "Amma, the race is on Friday, and I have no shoes."
+      ]
+     ]
+    },
+    {
+     "img": "abba",
+     "lines": [
+      [
+       "abba",
+       "بیٹی، جوتوں سے نہیں، ہمت سے دوڑتے ہیں۔",
+       "Beti, jooton se nahin, himmat se daurte hain.",
+       "My daughter, you don't run with shoes, you run with courage."
+      ],
+      [
+       "abba",
+       "پھر بھی، کل میں شہر سے تمہارے لیے جوتے لاؤں گا۔",
+       "Phir bhi, kal main shehar se tumhare liye joote laoon ga.",
+       "Still, tomorrow I will bring you shoes from the city."
+      ]
+     ]
+    },
+    {
+     "img": "zainab",
+     "zoom": "out",
+     "lines": [
+      [
+       "zainab_child",
+       "سچ ابا؟ شکریہ! میں روز صبح مشق کروں گی!",
+       "Sach Abba? Shukriya! Main roz subah mashq karoon gi!",
+       "Really, Abba? Thank you! I will practise every morning!"
+      ]
+     ]
+    },
+    {
+     "img": "dawn",
+     "voiceover": true,
+     "lines": [
+      [
+       "narrator",
+       "اگلی صبح فجر کے بعد زینب کچی سڑک پر دوڑ رہی تھی۔",
+       "Agli subah Fajr ke baad Zainab kachi sarak par daur rahi thi.",
+       "The next morning after Fajr, Zainab was running on the dirt road."
+      ]
+     ]
+    },
+    {
+     "img": "amma",
+     "zoom": "out",
+     "lines": [
+      [
+       "amma",
+       "اللہ تمہیں کامیاب کرے، میری بیٹی۔",
+       "Allah tumhein kamyab kare, meri beti.",
+       "May Allah give you success, my daughter."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "ending": [
+  "ہمت ہو تو راستہ ملتا ہے",
+  "اگلی قسط: دوڑ کا دن"
+ ],
+ "ending_en": [
+  "With courage, you find the way",
+  "Next episode: Race Day"
+ ],
+ "summary": "The teacher announces a school race on Friday; Zainab wants to run but some girls laugh because she has no shoes; at home Amma asks why she is quiet; Abba says you run with courage, not shoes, and promises to bring shoes from the city; next morning after Fajr Zainab practises on the dirt road and Amma prays for her. Next: race day.",
+ "caption": "زینب — قسط ۲: دوڑ کا اعلان 🏃‍♀️ جوتے نہیں، مگر ہمت ہے!\nZainab — Qist 2: Daur ka elaan. Joote nahin, magar himmat hai!\nZainab: From Village to Champion, episode 2: no shoes, but plenty of courage."
+}

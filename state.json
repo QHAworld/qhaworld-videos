@@ -200,6 +200,15 @@
         "instagram": "6b0eb7aed3a2bc2b537b6661",
         "tiktok": "6b0eb7b90267431cef6fa8d6"
       }
+    },
+    {
+      "episode": "zainab-2",
+      "lang": "ur",
+      "date": "2026-12-01",
+      "file": "videos/2026-12-01/ep021-zainab-ep002-race-announced.mp4",
+      "title": "زینب — گاؤں سے چیمپئن تک — قسط ۲: دوڑ کا اعلان",
+      "note": "series zainab episode 2 (realistic AI pictures, English subtitles), Buffer run",
+      "youtube": "compilation"
     }
   ],
   "friends_next": 6,
@@ -219,7 +228,7 @@
   "friends_ur_next": 2,
   "ur_plan_next": 1,
   "series": {
-    "turn": "zainab",
+    "turn": "ali",
     "ali": {
       "next": 3
     },
@@ -230,7 +239,7 @@
       "next": 3
     },
     "zainab": {
-      "next": 2
+      "next": 3
     }
   }
 }
