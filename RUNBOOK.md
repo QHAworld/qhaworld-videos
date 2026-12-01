@@ -81,6 +81,11 @@ Urdu episodes ("Urdu episodes" below) go to Instagram and TikTok like the others
     [ -s $f ] || curl -sfL -o $f https://huggingface.co/rhasspy/piper-voices/resolve/main/ur/ur_PK/$v/medium/$f
   done; done
   ```
+- TOPIC PLAN (720 episodes = one month, owner request 2026-12-01): `tools/urdu_plan.py` `PLAN` lists 720 topics
+  `(category, topic)`. When writing a new Urdu episode, take `PLAN[ur_plan_next]` (state.json), then set
+  `ur_plan_next += 1`. If that topic was already made (English or Urdu), take the next one. Alphabet episodes show the
+  letter and 3 words on the board; number episodes count props (e.g. '1f34ex5'); quiz episodes ask 5 questions about
+  that category. When the plan is finished, tell the owner in the report and choose new topics yourself.
 - `k = friends_ur_next` (state.json). Script: `tools/friends.py` → `FRIENDS_UR[k]`. If `k >= len(FRIENDS_UR)`, WRITE
   ONE NEW Urdu episode (same shape, `'lang': 'ur'`) on a BRAND-NEW topic: never one already done in English or
   in Urdu (check every slug and topic in FRIENDS and FRIENDS_UR – owner request 2026-12-01: no Urdu versions of
