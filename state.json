@@ -259,6 +259,15 @@
     "instagram": "6b0eeeaa9d53154a94302b78"
    },
    "tiktok": "NOT POSTED: TikTok daily API posting limit (\"wait 24 hours\"); Buffer post 6b0eeeb59d53154a94303052 in error"
+  },
+  {
+   "episode": "zainab-3",
+   "lang": "ur",
+   "date": "2026-12-01",
+   "file": "videos/2026-12-01/ep025-zainab-ep003-race-day.mp4",
+   "title": "زینب — قسط ۳: دوڑ کا دن",
+   "note": "series zainab episode 3 (realistic AI pictures, English subtitles), Buffer run",
+   "youtube": "compilation"
   }
  ],
  "friends_next": 6,
@@ -290,7 +299,7 @@
  "friends_ur_next": 2,
  "ur_plan_next": 1,
  "series": {
-  "turn": "zainab",
+  "turn": "ali",
   "ali": {
    "next": 4
   },
@@ -301,7 +310,7 @@
    "next": 4
   },
   "zainab": {
-   "next": 3
+   "next": 4
   }
  }
 }

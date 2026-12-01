@@ -1,0 +1,65 @@
+{
+ "slug": "zainab-ep003",
+ "lang": "ur",
+ "series": "zainab",
+ "episode": 3,
+ "title": "زینب — گاؤں سے چیمپئن تک",
+ "tagline": "قسط ۳ — دوڑ کا دن",
+ "tagline_en": "Episode 3 — Race Day",
+ "cast": "series:zainab",
+ "subs": "en",
+ "prompts": {
+  "courtyard_eve": "a simple brick house courtyard in a Punjab village in the evening, a wooden charpai, a clay water pot, a lantern glowing, warm light, wide shot, no people",
+  "abba_shoes": "medium close-up portrait of Zainab's father, a Pakistani village shopkeeper in his forties with a short black beard and a brown waistcoat over a white kurta, holding up a pair of plain white canvas shoes, in a brick house courtyard in the evening, proud happy smile, looking at the camera",
+  "shoes": "close-up of a pair of new plain white canvas running shoes lying on a woven wooden charpai, evening lantern light, no people, no logos",
+  "zainab_happy": "medium close-up portrait of a 10 year old Pakistani village girl with a long braid, simple red shalwar kameez and white scarf over her hair, no jewellery, in a brick house courtyard in the evening, very happy bright smile, looking at the camera",
+  "track": "a village girls primary school playground in Punjab Pakistan, a dirt running track with a white chalk start line, schoolgirls in white headscarves and blue uniforms standing in a row seen from behind, trees, morning sun, wide shot",
+  "zainab_start": "medium close-up portrait of a 10 year old Pakistani village girl with a long braid, simple red shalwar kameez and white scarf over her hair, no jewellery, standing on a dirt school playground in the morning, focused determined face, looking at the camera",
+  "race": "a 10 year old Pakistani village girl with a long braid, red shalwar kameez, white scarf and white canvas shoes, running fast on a dirt school track, dust behind her, trees, morning sun, seen from the side, wide shot"
+ },
+ "scenes": [
+  {
+   "shots": [
+    {"img": "courtyard_eve", "card": "جمعرات کی شام", "card_en": "Thursday evening", "voiceover": true, "lines": [
+     ["narrator", "جمعرات کی شام ابا شہر سے واپس آئے۔", "Jumeraat ki shaam Abba shehar se wapas aaye.", "On Thursday evening, Abba came back from the city."]
+    ]},
+    {"img": "abba_shoes", "lines": [
+     ["abba", "زینب! دیکھو، تمہارے لیے کیا لایا ہوں!", "Zainab! Dekho, tumhare liye kya laya hoon!", "Zainab! Look what I brought for you!"]
+    ]},
+    {"img": "shoes", "voiceover": true, "lines": [
+     ["narrator", "سفید جوتے! زینب کی آنکھیں چمک اٹھیں۔", "Safed joote! Zainab ki aankhein chamak uthein.", "White shoes! Zainab's eyes lit up."]
+    ]},
+    {"img": "zainab_happy", "lines": [
+     ["zainab_child", "شکریہ ابا! کل میں پوری جان سے دوڑوں گی!", "Shukriya Abba! Kal main poori jaan se dauroon gi!", "Thank you, Abba! Tomorrow I'll run with all my heart!"]
+    ]},
+    {"img": "amma", "lines": [
+     ["amma", "پہلے بسم اللہ پڑھنا، پھر دوڑنا۔", "Pehle Bismillah parhna, phir daurna.", "First say Bismillah, then run."]
+    ]}
+   ]
+  },
+  {
+   "shots": [
+    {"img": "track", "card": "جمعہ — دوڑ کا دن", "card_en": "Friday — race day", "voiceover": true, "lines": [
+     ["narrator", "جمعہ کا دن آ گیا۔ سب لڑکیاں لائن پر کھڑی تھیں۔", "Jumme ka din aa gaya. Sab larkiyan line par khari thein.", "Friday came. All the girls stood at the line."]
+    ]},
+    {"img": "zainab_start", "lines": [
+     ["zainab_child", "بسم اللہ... اب میں تیار ہوں۔", "Bismillah... ab main tayyar hoon.", "Bismillah... now I'm ready."]
+    ]},
+    {"img": "race", "voiceover": true, "lines": [
+     ["narrator", "سیٹی بجی! زینب ہوا کی طرح دوڑی۔", "Seeti baji! Zainab hawa ki tarah dauri.", "The whistle blew! Zainab ran like the wind."],
+     ["narrator", "اور سب سے پہلے لائن پار کر گئی!", "Aur sab se pehle line paar kar gayi!", "And she crossed the line first!"]
+    ]},
+    {"img": "zainab_happy", "zoom": "out", "lines": [
+     ["zainab_child", "اماں! ابا! میں جیت گئی!", "Amma! Abba! Main jeet gayi!", "Amma! Abba! I won!"]
+    ]},
+    {"img": "abba", "zoom": "out", "lines": [
+     ["abba", "شاباش میری شیرنی! بس محنت جاری رکھو۔", "Shabash meri sherni! Bas mehnat jaari rakho.", "Well done, my lioness! Just keep working hard."]
+    ]}
+   ]
+  }
+ ],
+ "ending": ["پہلی جیت، پہلا قدم", "اگلی قسط: گاؤں کی باتیں"],
+ "ending_en": ["First win, first step", "Next episode: What the Village Says"],
+ "summary": "Thursday evening Abba brings plain white shoes from the city; Zainab promises to run with all her heart and Amma reminds her to say Bismillah; on Friday at the school race Zainab says Bismillah, runs like the wind and crosses the line first; Abba says shabash my lioness, keep working hard. Next: what the village says.",
+ "caption": "زینب — قسط ۳: دوڑ کا دن 🏃‍♀️ پہلی جیت، پہلا قدم!\nZainab — Qist 3: Daur ka din. Pehli jeet, pehla qadam!\nZainab: From Village to Champion, episode 3: new shoes, Bismillah, and her first win."
+}
