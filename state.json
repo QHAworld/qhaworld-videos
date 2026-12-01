@@ -273,6 +273,15 @@
     "instagram": "6b0f01e8688e0d541844337f",
     "tiktok": "6b0f01f4c12d035e0982758b"
    }
+  },
+  {
+   "episode": "ali-4",
+   "lang": "ur",
+   "date": "2026-12-01",
+   "file": "videos/2026-12-01/ep026-ali-ep004-abbus-sacrifice.mp4",
+   "title": "علی کا سفر — قسط ۴: ابّو کی قربانی",
+   "note": "series ali episode 4 (realistic AI pictures, English subtitles), Buffer run",
+   "youtube": "compilation"
   }
  ],
  "friends_next": 6,
@@ -304,9 +313,9 @@
  "friends_ur_next": 2,
  "ur_plan_next": 1,
  "series": {
-  "turn": "ali",
+  "turn": "kisan",
   "ali": {
-   "next": 4
+   "next": 5
   },
   "kisan": {
    "next": 4

@@ -1,0 +1,105 @@
+{
+ "slug": "ali-ep004",
+ "lang": "ur",
+ "series": "ali",
+ "episode": 4,
+ "title": "علی کا سفر",
+ "tagline": "قسط ۴ — ابّو کی قربانی",
+ "tagline_en": "Episode 4 — Abbu's Sacrifice",
+ "subs": "en",
+ "cast": "series:ali",
+ "prompts": {
+  "goat": "a Pakistani farmer father in his forties with a short black beard and a white turban, plain kurta, walking away down a dusty village path at early morning, leading a white goat on a rope towards a small village market, seen from behind, wide shot, soft golden morning light, mud-brick houses",
+  "ali": "medium close-up portrait of an 8 year old Pakistani boy with short black hair, white shalwar kameez, standing at the wooden door of a mud-brick village house in the morning, worried sad face, looking at the camera",
+  "mother": "medium close-up portrait of a Pakistani Muslim village mother in her thirties, plain cream cotton dupatta wrapped like a hijab covering her hair and forehead, clean plain forehead with no marks, no jewellery, no makeup, in a mud-brick village courtyard in the morning, gentle caring face, looking at the camera",
+  "father": "medium close-up portrait of a Pakistani farmer father in his forties with a short black beard and a white turban, plain kurta, standing in a simple village courtyard in the evening, holding a bundle of school books tied with string, warm tired kind smile, looking at the camera",
+  "books": "close-up of a small stack of new school books covered in plain brown paper with no writing, a new wooden pencil box and a blank notebook on a woven charpai, warm evening light, shallow depth of field",
+  "bilal": "medium close-up portrait of a chubby cheerful 8 year old Pakistani boy with curly hair, blue shalwar kameez, sitting on a charpai holding a notebook in a village courtyard in the evening, curious happy face, looking at the camera",
+  "study": "three small Pakistani village boys in shalwar kameez sitting together on a woven charpai in a mud-brick courtyard at dusk, studying books by an old kerosene lantern, seen from behind, wide shot, warm lantern glow"
+ },
+ "scenes": [
+  {
+   "shots": [
+    {
+     "img": "goat",
+     "card": "صبح سویرے",
+     "card_en": "Early morning",
+     "voiceover": true,
+     "lines": [
+      ["narrator", "صبح سویرے ابّو اپنی سفید بکری لے کر بازار کی طرف چل پڑے۔", "Subah savere Abbu apni safed bakri le kar bazaar ki taraf chal pare.", "Early in the morning, Abbu set off to the market with his white goat."],
+      ["narrator", "وہی بکری جسے وہ بہت پیار کرتے تھے۔", "Wohi bakri jise woh bohat pyar karte the.", "The same goat he loved so much."]
+     ]
+    },
+    {
+     "img": "ali",
+     "lines": [
+      ["ali_child", "امّی، ابّو ہماری بکری کیوں بیچ رہے ہیں؟", "Ammi, Abbu hamari bakri kyun bech rahe hain?", "Ammi, why is Abbu selling our goat?"]
+     ]
+    },
+    {
+     "img": "mother",
+     "lines": [
+      ["mother", "بیٹا، تمہاری نئی کتابوں اور وردی کے لیے پیسے چاہیے تھے۔", "Beta, tumhari nayi kitabon aur wardi ke liye paise chahiye the.", "Son, we needed money for your new books and uniform."],
+      ["mother", "ابّو کہتے ہیں، بکری پھر آ جائے گی، تعلیم کا وقت نہیں۔", "Abbu kehte hain, bakri phir aa jaye gi, taleem ka waqt nahin.", "Abbu says we can get another goat, but school time won't wait."]
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "img": "books",
+     "card": "شام کو",
+     "card_en": "That evening",
+     "voiceover": true,
+     "lines": [
+      ["narrator", "شام کو ابّو نئی کتابیں لے کر گھر آئے۔", "Shaam ko Abbu nayi kitabein le kar ghar aaye.", "In the evening, Abbu came home with new books."]
+     ]
+    },
+    {
+     "img": "father",
+     "lines": [
+      ["father", "یہ لو بیٹا، دل لگا کر پڑھنا۔", "Yeh lo beta, dil laga kar parhna.", "Here you go, son. Study with all your heart."],
+      ["father", "تم پڑھو گے تو ہمارا پورا گاؤں آگے بڑھے گا۔", "Tum parho ge to hamara poora gaon aage barhe ga.", "If you study, our whole village will move forward."]
+     ]
+    },
+    {
+     "img": "ali",
+     "zoom": "out",
+     "lines": [
+      ["ali_child", "ابّو، میں وعدہ کرتا ہوں، آپ کی قربانی ضائع نہیں ہو گی!", "Abbu, main wada karta hoon, aap ki qurbani zaya nahin ho gi!", "Abbu, I promise your sacrifice won't be wasted!"]
+     ]
+    },
+    {
+     "img": "study",
+     "voiceover": true,
+     "lines": [
+      ["narrator", "اسی رات علی نے بلال اور عثمان کے ساتھ پڑھائی شروع کی۔", "Usi raat Ali ne Bilal aur Usman ke saath parhai shuru ki.", "That night, Ali started studying with Bilal and Usman."]
+     ]
+    },
+    {
+     "img": "bilal",
+     "lines": [
+      ["bilal_child", "واہ علی! نئی کتابوں کی خوشبو کتنی اچھی ہے!", "Wah Ali! Nayi kitabon ki khushboo kitni achhi hai!", "Wow, Ali! New books smell so good!"]
+     ]
+    },
+    {
+     "img": "ali",
+     "lines": [
+      ["ali_child", "تو چلو، آج سے روز مل کر پڑھیں گے!", "To chalo, aaj se roz mil kar parhein ge!", "Then let's study together every day from now on!"]
+     ]
+    }
+   ]
+  }
+ ],
+ "ending": [
+  "والدین کی قربانی سب سے قیمتی تحفہ ہے",
+  "اگلی قسط: بارش اور ٹوٹی چھت"
+ ],
+ "ending_en": [
+  "A parent's sacrifice is the most precious gift",
+  "Next episode: Rain and the Broken Roof"
+ ],
+ "summary": "Abbu sells his beloved white goat at the market to pay for Ali's new books and uniform; Ammi explains ('a goat can come again, school time won't wait'); in the evening Abbu brings the books, Ali promises the sacrifice won't be wasted; that night Ali, Bilal and Usman start studying together every day.",
+ "caption": "علی کا سفر — قسط ۴: ابّو کی قربانی 🐐📚\nAli ka Safar — Qist 4: Abbu ki Qurbani\nAli's Journey, episode 4: Abbu sells his beloved goat so Ali can study."
+}
