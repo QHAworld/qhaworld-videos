@@ -103,7 +103,7 @@ paused; their tools stay in the repo.)
 7. YouTube compilations: one series per compilation (all clips `<key>-…`), `madeForKids: false`, title
    "<SERIES title> | <English title> | episodes X–Y | QHA World".
 
-## Urdu episodes (owner request 2026-12-01)
+## Urdu lessons (PAUSED 2026-12-01 – only used if the owner asks for lessons again)
 - Extra setup: download the two Urdu voices (MIT licence) next to the English one:
   ```
   cd /home/claude/voices
@@ -128,7 +128,7 @@ paused; their tools stay in the repo.)
 - state.json: `friends_ur_next = k + 1`; history entry `"episode": "friends-ur-<k>"`, `"lang": "ur"`.
   `isAiGenerated: false` (drawn, not AI pictures), like English QHA Friends episodes.
 
-## "Ali ka Safar" – Urdu life-journey series (owner request 2026-12-01; task "Ali ka Safar daily episode")
+## (OLD – replaced by "Story series" above; do not follow) "Ali ka Safar" first plan
 One episode a day, realistic film style, Urdu. Ali grows up: village → school (friends BILAL – cheerful, funny,
 loves cricket – and USMAN – quiet, clever, glasses) → college → university → job → giving back.
 1. `e = ali_next` (state.json). Outline: `tools/films.py` `ALI_SERIES[e-1]` (if past the end, continue the story
