@@ -239,7 +239,12 @@
    "title": "محنتی کسان — قسط ۳: نئے بیج",
    "note": "series kisan episode 3 (realistic AI pictures, English subtitles), Buffer run",
    "youtube": "compilation",
-   "compiled_in": "videos/2026-12-01/comp02-2026-12-01.mp4"
+   "compiled_in": "videos/2026-12-01/comp02-2026-12-01.mp4",
+   "posted": "2026-12-01T18:00+03:00",
+   "buffer": {
+    "instagram": "6b0ee0faf3c1cbe2b7415f48",
+    "tiktok": "6b0ee116c4b03d54f500094e"
+   }
   }
  ],
  "friends_next": 6,
@@ -264,7 +269,8 @@
     "kisan-2",
     "kisan-3"
    ],
-   "youtube": "buffer"
+   "youtube": "buffer",
+   "buffer_id": "6b0ee2028083b9c2f07e809b"
   }
  ],
  "friends_ur_next": 2,
