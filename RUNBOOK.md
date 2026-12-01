@@ -68,10 +68,40 @@ ONCE per platform – never through both Buffer and Metricool (that would make d
    network(s) through the backup (YouTube: Buffer; Instagram/TikTok: Metricool, backup rules).
 12. Report: title, scheduled time, and for each platform whether it went via Buffer, Make or Metricool.
 
-## Rotation: URDU ONLY, one video every hour (owner request 2026-12-01, replaces the earlier rotation)
-Every run makes a new **Urdu QHA Friends episode** (see "Urdu episodes") on a brand-new topic. No new English
-lessons and no English 3D stories for now (the English tools stay in the repo).
-Urdu episodes ("Urdu episodes" below) go to Instagram and TikTok like the others and into Urdu-only compilations.
+## Rotation: FOUR URDU STORY SERIES, one episode every hour (owner request 2026-12-01, replaces Urdu lessons)
+Every run makes the next episode of the series whose turn it is: `state.json` `series.turn`, order
+ali → kisan → hamza → zainab → ali … (`tools/series.py` ORDER). After posting set `series.turn` to the next one
+and `series.<key>.next += 1`. Follow "Story series" below. (Urdu lessons, English lessons and 3D stories are
+paused; their tools stay in the repo.)
+
+## Story series (tools/series.py, owner request 2026-12-01: up to 720 episodes per series)
+1. `key = series.turn`, `e = series[key].next`. Read `SERIES[key]` (premise, characters with look + voice, stages)
+   and `series_logs/<key>.md` (one line per earlier episode). Current stage: `stage(key, e)`.
+2. Write `films/<key>-ep<e:03d>/episode.json` (copy the shape of `films/kisan-ep001/episode.json`): `slug`, `lang: "ur"`,
+   `series`, `episode`, `title` = SERIES title, `tagline` = 'قسط <Urdu number> — <short title>', `cast` = "series:<key>",
+   `prompts` {shot: picture description – paste the character's `look` text into it}, `scenes` (2 scenes × 3–4 shots,
+   12–14 short Urdu lines so the video is 35–60 s; open with a narrator line; `voiceover: true` for narrator lines and
+   for wide shots, backs or side views), `ending` (two short lines, the last one "اگلی قسط: …"), `summary` (one English
+   line), `caption` (Urdu + one English line).
+   Story rules: continue exactly from the log; one small step of the stage per episode (stages are long – spread them
+   out); warm, hopeful, honest hard work; problems allowed, sadness short; involve the parents/family where it fits;
+   Pakistani Muslim family life shown respectfully (modest clothes, dupatta for women, NO bindi or Hindu jewellery);
+   no violence, no romance beyond a respectful family marriage; no real brands or real people.
+3. Pictures: `python3 -I tools/gen_shots.py films/<slug>/episode.json 3` (portraits are made square automatically –
+   this avoids doubled faces; run again if it stops for time), then `--sheet` and LOOK at the sheet. For each shot copy
+   the best candidate to `films/<slug>/<shot>.png`: one person per close-up, no doubled faces/limbs, no text, no
+   forehead jewellery/bindi, the character matches the `look`. If all candidates of a shot are bad, delete them and
+   make 3 more once; if still bad, reuse a good picture from the same episode or a wide shot with `voiceover`.
+   No upscaling (too slow for hourly runs) – make_realfilm enlarges small pictures itself.
+4. `python3 -I tools/make_realfilm.py films/<slug>/episode.json videos/<today>/ep<NNN>-<slug>.mp4`; check 30–75 s and
+   look at 6 frames (Urdu subtitles readable, mouths on lips).
+5. Append `<e>. <summary> (ep<NNN>)` to `series_logs/<key>.md`; history entry `"episode": "<key>-<e>"`, `"lang": "ur"`,
+   `"youtube": "compilation"`; update `series` in state.json. Commit episode.json + chosen pictures (NOT cand/), the
+   video, the log and state.json; push; check the raw link (200).
+6. Post right away on Instagram (Reel) and TikTok through Buffer (shareNow), `isAiGenerated: true`; text = caption +
+   "A short film made with AI pictures and AI voices." + the series tags.
+7. YouTube compilations: one series per compilation (all clips `<key>-…`), `madeForKids: false`, title
+   "<SERIES title> | <English title> | episodes X–Y | QHA World".
 
 ## Urdu episodes (owner request 2026-12-01)
 - Extra setup: download the two Urdu voices (MIT licence) next to the English one:
