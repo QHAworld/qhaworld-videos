@@ -1,0 +1,186 @@
+{
+ "slug": "hamza-ep002",
+ "lang": "ur",
+ "series": "hamza",
+ "episode": 2,
+ "title": "حمزہ کی کمپنی",
+ "tagline": "قسط ۲ — انٹرنیٹ کیفے",
+ "tagline_en": "Episode 2 — The Internet Cafe",
+ "subs": "en",
+ "cast": "series:hamza",
+ "prompts": {
+  "street": "a narrow street in Karachi Pakistan in the afternoon, small shops with glass doors, a small internet cafe with computers visible through the window, motorbikes parked, wide shot, no readable signs",
+  "window": "a 12 year old Pakistani city boy with neat short hair, blue school uniform shirt, school bag on his back, looking through the glass window of a small internet cafe with computer screens inside, seen from the side, wide shot",
+  "bashir": "medium close-up portrait of Bashir Chacha, a plump friendly Pakistani man in his forties with a short black beard, grey shalwar kameez, sitting at the counter of a small internet cafe with computers behind him, friendly smile, looking at the camera",
+  "hamza_cafe": "medium close-up portrait of a 12 year old Pakistani city boy with neat short hair, blue school uniform shirt, inside a small internet cafe with glowing computer screens behind him, amazed excited face, looking at the camera",
+  "computer": "a 12 year old Pakistani boy in a blue school uniform shirt sitting at an old desktop computer in a small internet cafe, hand on the mouse, glowing screen, seen from behind over his shoulder, wide shot, no text",
+  "stall_eve": "a small roadside tea stall in Karachi in the evening with a kettle on a stove, plastic chairs, warm yellow light, wide shot, no people"
+ },
+ "scenes": [
+  {
+   "shots": [
+    {
+     "img": "street",
+     "card": "انٹرنیٹ کیفے",
+     "card_en": "The Internet Cafe",
+     "voiceover": true,
+     "lines": [
+      [
+       "narrator",
+       "اسکول سے واپسی پر حمزہ ایک نئی گلی سے گزرا۔",
+       "School se wapsi par Hamza ek nayi gali se guzra.",
+       "On the way home from school, Hamza took a new street."
+      ],
+      [
+       "narrator",
+       "وہاں ایک چھوٹا سا انٹرنیٹ کیفے تھا۔",
+       "Wahan ek chhota sa internet cafe tha.",
+       "There was a small internet cafe there."
+      ]
+     ]
+    },
+    {
+     "img": "window",
+     "voiceover": true,
+     "lines": [
+      [
+       "hamza_child",
+       "اتنے سارے کمپیوٹر! اندر کیا ہو رہا ہے؟",
+       "Itne saare computer! Andar kya ho raha hai?",
+       "So many computers! What's going on inside?"
+      ]
+     ]
+    },
+    {
+     "img": "bashir",
+     "lines": [
+      [
+       "bashir",
+       "آؤ بیٹا، اندر آ جاؤ۔ ڈرو نہیں۔",
+       "Aao beta, andar aa jao. Daro nahin.",
+       "Come in, son. Don't be shy."
+      ]
+     ]
+    },
+    {
+     "img": "hamza_cafe",
+     "lines": [
+      [
+       "hamza_child",
+       "چاچا، میرے پاس پیسے نہیں ہیں۔ میں بس دیکھ رہا تھا۔",
+       "Chacha, mere paas paise nahin hain. Main bas dekh raha tha.",
+       "Chacha, I don't have money. I was just looking."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "img": "bashir",
+     "zoom": "out",
+     "lines": [
+      [
+       "bashir",
+       "کوئی بات نہیں۔ دس منٹ مفت، دیکھو یہ ماؤس ایسے چلتا ہے۔",
+       "Koi baat nahin. Das minute muft, dekho yeh mouse aise chalta hai.",
+       "No problem. Ten minutes free. Look, the mouse moves like this."
+      ]
+     ]
+    },
+    {
+     "img": "computer",
+     "voiceover": true,
+     "lines": [
+      [
+       "narrator",
+       "حمزہ نے پہلی بار کمپیوٹر کو ہاتھ لگایا۔ اس کا دل زور سے دھڑکا۔",
+       "Hamza ne pehli baar computer ko haath lagaya. Us ka dil zor se dharka.",
+       "Hamza touched a computer for the first time. His heart beat fast."
+      ]
+     ]
+    },
+    {
+     "img": "hamza_cafe",
+     "zoom": "out",
+     "lines": [
+      [
+       "hamza_child",
+       "چاچا، اس میں تو پوری دنیا ہے!",
+       "Chacha, is mein to poori duniya hai!",
+       "Chacha, the whole world is inside this!"
+      ]
+     ]
+    },
+    {
+     "img": "stall_eve",
+     "voiceover": true,
+     "lines": [
+      [
+       "narrator",
+       "شام کو حمزہ دوڑتا ہوا ابو کی دکان پر پہنچا۔",
+       "Shaam ko Hamza daurta hua Abbu ki dukaan par pahuncha.",
+       "In the evening, Hamza ran to Abbu's tea stall."
+      ]
+     ]
+    },
+    {
+     "img": "hamza",
+     "lines": [
+      [
+       "hamza_child",
+       "ابو، آج میں نے کمپیوٹر چلایا! میں یہ سیکھنا چاہتا ہوں۔",
+       "Abbu, aaj main ne computer chalaya! Main yeh seekhna chahta hoon.",
+       "Abbu, today I used a computer! I want to learn it."
+      ]
+     ]
+    },
+    {
+     "img": "abbu",
+     "lines": [
+      [
+       "abbu",
+       "شاباش بیٹا۔ مگر شوق کے لیے محنت اور بچت دونوں چاہئیں۔",
+       "Shabash beta. Magar shauq ke liye mehnat aur bachat dono chahiye.",
+       "Well done, son. But a dream needs hard work and saving, both."
+      ]
+     ]
+    },
+    {
+     "img": "sana",
+     "lines": [
+      [
+       "sana",
+       "بھائی، میری پنسل؟ اور مجھے بھی کمپیوٹر دکھانا!",
+       "Bhai, meri pencil? Aur mujhe bhi computer dikhana!",
+       "Brother, my pencil? And show me the computer too!"
+      ]
+     ]
+    },
+    {
+     "img": "ammi",
+     "zoom": "out",
+     "lines": [
+      [
+       "ammi",
+       "اللہ برکت دے۔ آج سے ایک گُلّک تمہاری۔",
+       "Allah barkat de. Aaj se ek gullak tumhari.",
+       "May Allah bless it. From today, a piggy bank is yours."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "ending": [
+  "ایک چھوٹا قدم، ایک بڑا خواب",
+  "اگلی قسط: گُلّک کے سکے"
+ ],
+ "ending_en": [
+  "One small step, one big dream",
+  "Next episode: Coins in the Piggy Bank"
+ ],
+ "summary": "On the way home from school Hamza finds an internet cafe; kind owner Bashir Chacha gives him ten free minutes and shows him the mouse; Hamza touches a computer for the first time and is amazed; at the tea stall he tells Abbu he wants to learn computers, Abbu says a dream needs hard work and saving; Sana asks for her pencil; Ammi gives him a piggy bank. Next: saving coins.",
+ "caption": "حمزہ کی کمپنی — قسط ۲: انٹرنیٹ کیفے 💻 پہلی بار کمپیوٹر، اور ایک نیا شوق۔\nHamza ki Company — Qist 2: Internet cafe. Pehli baar computer, aur ek naya shauq.\nHamza's Company, episode 2: Hamza touches a computer for the first time."
+}

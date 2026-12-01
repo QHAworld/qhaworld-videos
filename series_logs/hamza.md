@@ -1,2 +1,3 @@
 # حمزہ کی کمپنی (hamza) – episode log
 1. Karachi: 12-year-old Hamza goes to school by day (Ammi and sister Sana at home) and serves tea at Abbu's roadside tea stall in the evening; sees customers on laptops, Abbu says study and you'll learn too; Hamza dreams of his own company and studies late; Ammi prays for him. Next: the internet cafe. (ep016)
+2. On the way home from school Hamza finds an internet cafe; kind owner Bashir Chacha gives him ten free minutes and shows him the mouse; Hamza touches a computer for the first time and is amazed; at the tea stall he tells Abbu he wants to learn computers, Abbu says a dream needs hard work and saving; Sana asks for her pencil; Ammi gives him a piggy bank. Next: saving coins. (ep020)

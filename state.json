@@ -186,6 +186,15 @@
         "instagram": "6b0ea9d03e0f4d90993dd9b4",
         "tiktok": "6b0ea9db3e0f4d90993ddda8"
       }
+    },
+    {
+      "episode": "hamza-2",
+      "lang": "ur",
+      "date": "2026-12-01",
+      "file": "videos/2026-12-01/ep020-hamza-ep002-internet-cafe.mp4",
+      "title": "حمزہ کی کمپنی — قسط ۲: انٹرنیٹ کیفے",
+      "note": "series hamza episode 2 (realistic AI pictures, English subtitles), Buffer run",
+      "youtube": "compilation"
     }
   ],
   "friends_next": 6,
@@ -205,7 +214,7 @@
   "friends_ur_next": 2,
   "ur_plan_next": 1,
   "series": {
-    "turn": "hamza",
+    "turn": "zainab",
     "ali": {
       "next": 3
     },
@@ -213,7 +222,7 @@
       "next": 3
     },
     "hamza": {
-      "next": 2
+      "next": 3
     },
     "zainab": {
       "next": 2

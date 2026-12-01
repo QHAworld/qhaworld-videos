@@ -75,6 +75,7 @@ SERIES = {
             'abbu': dict(voice=(V_M, -2.5, 1.05), look='Hamza\'s father, a Pakistani man in his fifties with grey moustache, small tea stall, white kurta'),
             'sana': dict(voice=(V_F, 3.0, 1.0), look='Sana, Hamza\'s 10 year old sister, pink dress and white scarf'),
             'raza': dict(voice=(V_M, -0.5, 0.97), look='Raza, Hamza\'s loyal friend, tall young Pakistani man with a beard, checked shirt'),
+            'bashir': dict(voice=(V_M, -1.5, 1.0), look='Bashir Chacha, the internet cafe owner, a plump friendly Pakistani man in his forties with a short black beard, grey shalwar kameez'),
             'boss': dict(voice=(V_M, -2.0, 1.05), look='Mr. Siddiqui, an old Pakistani businessman with white hair, grey suit, kind eyes'),
         },
         'stages': [
