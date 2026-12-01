@@ -113,8 +113,7 @@ say so in the report (Instagram and TikTok keep today's time).
 ## Two kinds of run (both make a NEW episode – never the same video twice)
 - **Buffer run** (task "QHA World video every 2 hours (Buffer)", every 2 hours, owner request 2026-12-01:
   "every 2 hours upload one video"): steps 1–12 above, but post RIGHT AWAY instead of at an evening time:
-  Buffer `mode: "shareNow"` on Instagram and TikTok, and Make for YouTube with `publish_at` = now + 15 minutes
-  (rounded to the minute, +03:00). Skip step 10 (best time). Every 3rd video is a 3D story (see "3D story days").
+  Buffer `mode: "shareNow"` on Instagram and TikTok only (no YouTube for single videos). Skip step 10 (best time). Every 3rd video is a 3D story (see "3D story days").
   **YouTube gets NO single videos any more – only 3 long compilations a day (see "YouTube compilations").**
   Record `"youtube": "compilation"` in the history entry. Keep each run under ~40 minutes; if the 3D-story
   picture step cannot finish, make a QHA Friends episode instead.
