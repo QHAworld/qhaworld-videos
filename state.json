@@ -96,11 +96,21 @@
         "instagram": "6b0e4af2ea667602cb87469c",
         "tiktok": "6b0e4afdea667602cb874e53"
       }
+    },
+    {
+      "episode": "ali-1",
+      "lang": "ur",
+      "date": "2026-12-01",
+      "file": "videos/2026-12-01/ep014-ali-ep01-village.mp4",
+      "title": "علی کا سفر — قسط ۱: گاؤں",
+      "note": "Ali ka Safar series, episode 1 (realistic AI pictures)",
+      "youtube": "compilation"
     }
   ],
   "friends_next": 6,
   "stories_next": 3,
   "compilations": [],
   "friends_ur_next": 1,
-  "ur_plan_next": 0
+  "ur_plan_next": 0,
+  "ali_next": 2
 }
