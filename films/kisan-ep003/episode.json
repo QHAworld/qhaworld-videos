@@ -1,0 +1,110 @@
+{
+ "slug": "kisan-ep003",
+ "lang": "ur",
+ "series": "kisan",
+ "episode": 3,
+ "title": "محنتی کسان",
+ "tagline": "قسط ۳ — نئے بیج",
+ "tagline_en": "Episode 3 — The New Seeds",
+ "subs": "en",
+ "cast": "series:kisan",
+ "prompts": {
+  "dawn": "a dry brown farm field in a Pakistani village at sunrise, a small brick farmhouse and a tall tree at the edge, golden morning light, wide shot, no people",
+  "rashid_field": "medium close-up portrait of Rashid, a strong Pakistani farmer in his late thirties with a black beard, brown turban, white kurta, sun-tanned face, standing in a ploughed farm field at sunrise, determined hopeful face, looking at the camera",
+  "kamran": "medium close-up portrait of Kamran, a 10 year old Pakistani boy with short black hair, plain brown shalwar kameez, holding a small cloth bag, standing in a farm field in the morning, eager smile, looking at the camera",
+  "sowing": "hands of a farmer scattering wheat seeds into dark ploughed soil in a field, close-up, morning light, no faces",
+  "chacha": "medium close-up portrait of Chacha Fazal, an old Pakistani farmer with a long white beard and a white turban, white kurta, standing at the edge of a farm field, wise kind smile, looking at the camera",
+  "saima": "medium close-up portrait of Saima, a Pakistani Muslim farmer's wife in her thirties, plain green cotton dupatta covering her hair, simple clothes, no jewellery, no makeup, holding a clay water pot in a farm field, gentle smile, looking at the camera",
+  "noor": "medium close-up portrait of Noor, an 8 year old Pakistani Muslim girl, plain white scarf covering her hair and forehead, simple plain yellow cotton dress, no jewellery, no necklace, clean face, in a farm field in the morning, curious happy face, looking at the camera",
+  "sprouts": "tiny green wheat sprouts coming out of dark brown soil in a farm field, morning dew, close-up, soft light, no people"
+ },
+ "scenes": [
+  {
+   "shots": [
+    {
+     "img": "dawn",
+     "card": "نئے بیج",
+     "card_en": "The New Seeds",
+     "voiceover": true,
+     "lines": [
+      ["narrator", "اگلی صبح، فجر کے بعد، سارا گھر کھیت میں تھا۔", "Agli subah, fajr ke baad, saara ghar khet mein tha.", "The next morning, after Fajr, the whole family was in the field."]
+     ]
+    },
+    {
+     "img": "rashid_field",
+     "lines": [
+      ["rashid", "بسم اللہ! آج ہم نئے طریقے سے بیج بوئیں گے۔", "Bismillah! Aaj hum naye tareeqe se beej boyenge.", "Bismillah! Today we'll sow the seeds in a new way."],
+      ["rashid", "قطاروں میں، تھوڑے فاصلے پر، جیسے صاحب نے بتایا تھا۔", "Qataaron mein, thore faasle par, jaise sahib ne bataya tha.", "In rows, a little apart, just like the officer told us."]
+     ]
+    },
+    {
+     "img": "kamran",
+     "lines": [
+      ["kamran", "ابو، میں بھی بیج ڈالوں گا! مجھے سکھائیں۔", "Abbu, main bhi beej daaloon ga! Mujhe sikhaayein.", "Abbu, I'll sow seeds too! Teach me."]
+     ]
+    },
+    {
+     "img": "sowing",
+     "voiceover": true,
+     "lines": [
+      ["rashid", "ایک مٹھی، آہستہ آہستہ۔ ایک دانہ بھی ضائع نہ ہو۔", "Ek mutthi, aahista aahista. Ek daana bhi zaaya na ho.", "One handful, slowly, slowly. Not a single grain should be wasted."]
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "img": "chacha",
+     "lines": [
+      ["chacha", "راشد، یہ قطاریں کیسی؟ ہمارے باپ دادا تو ایسے نہیں بوتے تھے۔", "Rashid, yeh qataarein kaisi? Hamare baap dada to aise nahin bote the.", "Rashid, what are these rows? Our forefathers never sowed like this."]
+     ]
+    },
+    {
+     "img": "rashid_field",
+     "zoom": "out",
+     "lines": [
+      ["rashid", "چاچا جی، اس طرح پانی کم لگتا ہے اور ہر پودے کو جگہ ملتی ہے۔", "Chacha ji, is tarah pani kam lagta hai aur har paude ko jagah milti hai.", "Chacha ji, this way it needs less water, and every plant gets room."]
+     ]
+    },
+    {
+     "img": "saima",
+     "lines": [
+      ["saima", "پانی لے آئی ہوں۔ تھوڑا تھوڑا، صرف جڑوں پر۔", "Pani le aayi hoon. Thora thora, sirf jaron par.", "I've brought the water. Just a little, only at the roots."]
+     ]
+    },
+    {
+     "img": "chacha",
+     "zoom": "out",
+     "lines": [
+      ["chacha", "اچھا! دیکھتے ہیں تمہارا نیا طریقہ کیا رنگ لاتا ہے۔", "Achha! Dekhte hain tumhara naya tareeqa kya rang laata hai.", "Alright! Let's see what your new way brings."]
+     ]
+    },
+    {
+     "img": "sprouts",
+     "voiceover": true,
+     "lines": [
+      ["narrator", "دس دن بعد، سوکھی زمین سے ننھی ننھی سبز کونپلیں نکل آئیں۔", "Das din baad, sookhi zameen se nanhi nanhi sabz konpalein nikal aayin.", "Ten days later, tiny green shoots came up from the dry earth."]
+     ]
+    },
+    {
+     "img": "noor",
+     "lines": [
+      ["noor", "ابو! ابو! دیکھیں، ہمارا کھیت ہرا ہو رہا ہے!", "Abbu! Abbu! Dekhein, hamara khet hara ho raha hai!", "Abbu! Abbu! Look, our field is turning green!"]
+     ]
+    },
+    {
+     "img": "rashid_field",
+     "zoom": "in",
+     "lines": [
+      ["rashid", "الحمدللہ! یہ تو صرف شروعات ہے، بیٹی۔", "Alhamdulillah! Yeh to sirf shuruaat hai, beti.", "Alhamdulillah! This is only the beginning, my daughter."]
+     ]
+    }
+   ]
+  }
+ ],
+ "ending": ["محنت کا بیج کبھی ضائع نہیں ہوتا", "اگلی قسط: افسر کا دورہ"],
+ "ending_en": ["Seeds of hard work are never wasted", "Next episode: The Officer's Visit"],
+ "summary": "The family sows the borrowed low-water seeds in rows after Fajr; Kamran learns to sow, Saima waters only the roots, Chacha Fazal doubts the new way; ten days later green shoots come up and Noor runs to tell Abbu. Next: the officer's visit.",
+ "caption": "محنتی کسان — قسط ۳: نئے بیج 🌱🌾\nMehnti Kisan — Qist 3: Naye beej. Mehnat ka beej kabhi zaaya nahin hota.\nThe Hardworking Farmer, episode 3: the family sows the new seeds the new way – and the field turns green."
+}
