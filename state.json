@@ -105,12 +105,21 @@
       "title": "علی کا سفر — قسط ۱: گاؤں",
       "note": "Ali ka Safar series, episode 1 (realistic AI pictures)",
       "youtube": "compilation"
+    },
+    {
+      "episode": "friends-ur-1",
+      "lang": "ur",
+      "date": "2026-12-01",
+      "file": "videos/2026-12-01/ep014-friends-ur-letter-alif.mp4",
+      "title": "QHA Friends Urdu: حرف ا (الف)",
+      "note": "Buffer run (Urdu, plan topic 0: alphabet ا), posted now",
+      "youtube": "compilation"
     }
   ],
   "friends_next": 6,
   "stories_next": 3,
   "compilations": [],
-  "friends_ur_next": 1,
-  "ur_plan_next": 0,
+  "friends_ur_next": 2,
+  "ur_plan_next": 1,
   "ali_next": 2
 }
