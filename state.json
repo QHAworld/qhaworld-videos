@@ -143,7 +143,8 @@
    "buffer": {
     "instagram": "6b0e805ddc7b624937adcbc5",
     "tiktok": "6b0e806815153606512f0a41"
-   }
+   },
+   "compiled_in": "videos/2026-12-01/comp03-2026-12-01.mp4"
   },
   {
    "episode": "zainab-1",
@@ -201,7 +202,8 @@
    "buffer": {
     "instagram": "6b0eb7aed3a2bc2b537b6661",
     "tiktok": "6b0eb7b90267431cef6fa8d6"
-   }
+   },
+   "compiled_in": "videos/2026-12-01/comp03-2026-12-01.mp4"
   },
   {
    "episode": "zainab-2",
@@ -258,7 +260,8 @@
    "buffer": {
     "instagram": "6b0eeeaa9d53154a94302b78"
    },
-   "tiktok": "NOT POSTED: TikTok daily API posting limit (\"wait 24 hours\"); Buffer post 6b0eeeb59d53154a94303052 in error"
+   "tiktok": "NOT POSTED: TikTok daily API posting limit (\"wait 24 hours\"); Buffer post 6b0eeeb59d53154a94303052 in error",
+   "compiled_in": "videos/2026-12-01/comp03-2026-12-01.mp4"
   },
   {
    "episode": "zainab-3",
@@ -313,6 +316,17 @@
    ],
    "youtube": "buffer",
    "buffer_id": "6b0ee2028083b9c2f07e809b"
+  },
+  {
+   "file": "videos/2026-12-01/comp03-2026-12-01.mp4",
+   "date": "2026-12-01",
+   "title": "حمزہ کی کمپنی | Hamza's Company | episodes 1–3 | QHA World",
+   "clips": [
+    "hamza-1",
+    "hamza-2",
+    "hamza-3"
+   ],
+   "youtube": "metricool"
   }
  ],
  "friends_ur_next": 2,
