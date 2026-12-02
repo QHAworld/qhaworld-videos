@@ -1,0 +1,192 @@
+{
+ "slug": "kisan-ep006",
+ "lang": "ur",
+ "series": "kisan",
+ "episode": 6,
+ "title": "محنتی کسان",
+ "tagline": "قسط ۶ — پہلا پانی",
+ "tagline_en": "Episode 6 — The First Water",
+ "subs": "en",
+ "cast": "series:kisan",
+ "prompts": {
+  "dawn": "a small brick tubewell room with a water outlet and a metal valve at the edge of a green Pakistani farm field at sunrise, morning mist, young green wheat rows, no people, no text",
+  "rashid_valve": "medium close-up portrait of Rashid, a strong Pakistani farmer in his late thirties with a black beard, brown turban, white kurta, sun-tanned face, standing beside a brick tubewell at sunrise, hopeful smile, looking at the camera",
+  "saima_field": "medium close-up portrait of Saima, a Pakistani Muslim farmer's wife in her thirties, plain green cotton dupatta covering her hair, simple clothes, no jewellery, no makeup, standing at the edge of a green farm field in morning light, calm gentle smile, looking at the camera",
+  "kamran_joint": "medium close-up portrait of Kamran, a 10 year old Pakistani boy with short black hair, plain brown shalwar kameez, kneeling in a farm field holding a black plastic pipe, excited face, looking at the camera",
+  "drip": "extreme close-up of a thin black drip irrigation pipe with a small water drop falling onto wet soil at the root of a young green wheat plant, morning light, shallow depth of field, no people, no text"
+ },
+ "pictures_note": "pipe_rows and chacha reused from kisan-ep005, noor from kisan-ep003",
+ "scenes": [
+  {
+   "shots": [
+    {
+     "img": "dawn",
+     "card": "پہلا پانی",
+     "card_en": "The First Water",
+     "voiceover": true,
+     "lines": [
+      [
+       "narrator",
+       "فجر کی نماز کے بعد سارا گھر کھیت پر جمع تھا۔",
+       "Fajr ki namaz ke baad saara ghar khet par jama tha.",
+       "After the Fajr prayer, the whole family gathered at the field."
+      ]
+     ]
+    },
+    {
+     "img": "rashid_valve",
+     "lines": [
+      [
+       "rashid",
+       "بسم اللہ! آج پہلی بار پائپ میں پانی چھوڑتے ہیں۔",
+       "Bismillah! Aaj pehli baar pipe mein pani chhorte hain.",
+       "Bismillah! Today we let water into the pipe for the first time."
+      ]
+     ]
+    },
+    {
+     "img": "noor",
+     "lines": [
+      [
+       "noor",
+       "ابو، کیا پانی سچ مچ قطرہ قطرہ نکلے گا؟",
+       "Abbu, kya pani sach much qatra qatra niklega?",
+       "Abbu, will the water really come out drop by drop?"
+      ]
+     ]
+    },
+    {
+     "img": "saima_field",
+     "lines": [
+      [
+       "saima",
+       "صبر کرو نور، ابھی خود دیکھ لینا۔",
+       "Sabr karo Noor, abhi khud dekh lena.",
+       "Be patient, Noor. You'll see it yourself."
+      ]
+     ]
+    },
+    {
+     "img": "pipe_rows",
+     "voiceover": true,
+     "lines": [
+      [
+       "narrator",
+       "راشد نے والو کھولا، مگر آخری قطاروں تک پانی نہ پہنچا۔",
+       "Rashid ne valve khola, magar aakhri qataaron tak pani na pahuncha.",
+       "Rashid opened the valve, but the water didn't reach the last rows."
+      ]
+     ]
+    },
+    {
+     "img": "kamran_joint",
+     "lines": [
+      [
+       "kamran",
+       "ابو! یہاں جوڑ ڈھیلا ہے، پانی باہر بہہ رہا ہے!",
+       "Abbu! Yahan jor dheela hai, pani baahar beh raha hai!",
+       "Abbu! This joint is loose, the water is running out!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "img": "rashid_valve",
+     "zoom": "in",
+     "lines": [
+      [
+       "rashid",
+       "شاباش کامران! تمہاری نظر تیز ہے۔ چلو، اسے کس کر باندھیں۔",
+       "Shabaash Kamran! Tumhari nazar tez hai. Chalo, ise kas kar baandhen.",
+       "Well done, Kamran! Sharp eyes. Come, let's tie it tight."
+      ]
+     ]
+    },
+    {
+     "img": "drip",
+     "voiceover": true,
+     "lines": [
+      [
+       "narrator",
+       "جوڑ کسا گیا، اور پھر ہر پودے کی جڑ پر ٹپ ٹپ قطرے گرنے لگے۔",
+       "Jor kasa gaya, aur phir har paude ki jar par tap tap qatre girne lage.",
+       "The joint was fixed, and drops began to fall at the root of every plant."
+      ]
+     ]
+    },
+    {
+     "img": "noor",
+     "zoom": "in",
+     "lines": [
+      [
+       "noor",
+       "ایک، دو، تین… ابو، پودے پانی پی رہے ہیں!",
+       "Ek, do, teen… Abbu, paude pani pee rahe hain!",
+       "One, two, three… Abbu, the plants are drinking!"
+      ]
+     ]
+    },
+    {
+     "img": "chacha",
+     "lines": [
+      [
+       "chacha",
+       "پچاس سال کھیتی کی، مگر اتنے کم پانی سے پورا کھیت کبھی نہیں دیکھا۔",
+       "Pachaas saal kheti ki, magar itne kam pani se poora khet kabhi nahin dekha.",
+       "Fifty years of farming, and I've never seen a whole field watered with so little."
+      ]
+     ]
+    },
+    {
+     "img": "saima_field",
+     "zoom": "in",
+     "lines": [
+      [
+       "saima",
+       "الحمدللہ! اب ٹیوب ویل کا پانی آدھا لگے گا۔",
+       "Alhamdulillah! Ab tubewell ka pani aadha lagega.",
+       "Alhamdulillah! Now we'll need only half the tubewell water."
+      ]
+     ]
+    },
+    {
+     "img": "rashid_valve",
+     "lines": [
+      [
+       "rashid",
+       "یہ ہم سب کی محنت ہے۔ اللہ اس میں برکت دے۔",
+       "Yeh hum sab ki mehnat hai. Allah is mein barkat de.",
+       "This is all of our hard work. May Allah bless it."
+      ]
+     ]
+    },
+    {
+     "img": "pipe_rows",
+     "zoom": "out",
+     "voiceover": true,
+     "lines": [
+      [
+       "narrator",
+       "اس دن کھیت میں پانی بھی بچا، اور امید بھی بڑھی۔",
+       "Us din khet mein pani bhi bacha, aur umeed bhi barhi.",
+       "That day the field saved water, and hope grew too."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "ending": [
+  "تھوڑا پانی، سمجھ داری سے — بڑی برکت",
+  "اگلی قسط: چاچا فضل کی درخواست"
+ ],
+ "ending_en": [
+  "A little water, used wisely, brings great blessing",
+  "Next episode: Chacha Fazal's Request"
+ ],
+ "summary": "After Fajr the family lets water into the drip pipe for the first time; the last rows stay dry until Kamran spots a loose joint; they tie it tight and drops fall at every root; Noor counts the drops, Chacha Fazal is amazed, Saima says they now need only half the tubewell water. Next: Chacha Fazal's request.",
+ "caption": "محنتی کسان — قسط ۶: پہلا پانی 💧🌾\nMehnti Kisan — Qist 6: Pehla pani. Thora pani, samajhdaari se — bari barkat.\nThe Hardworking Farmer, episode 6: the first water runs through the drip pipe – and Kamran saves the day."
+}

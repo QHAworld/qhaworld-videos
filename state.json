@@ -402,6 +402,15 @@
     "instagram": "6b0f7fd6c64318af525cea67"
    },
    "tiktok": "NOT POSTED: TikTok daily API posting limit (\"wait 24 hours\"); Buffer post 6b0f7fe15cc14d2c86b8aa72 in error"
+  },
+  {
+   "episode": "kisan-6",
+   "lang": "ur",
+   "date": "2026-12-02",
+   "file": "videos/2026-12-02/ep035-kisan-ep006-first-water.mp4",
+   "title": "محنتی کسان — قسط ۶: پہلا پانی",
+   "note": "series kisan episode 6 (realistic AI pictures, English subtitles; pipe_rows and chacha reused from ep005, noor from ep003), Buffer run",
+   "youtube": "compilation"
   }
  ],
  "friends_next": 6,
@@ -446,12 +455,12 @@
  "friends_ur_next": 2,
  "ur_plan_next": 1,
  "series": {
-  "turn": "kisan",
+  "turn": "hamza",
   "ali": {
    "next": 7
   },
   "kisan": {
-   "next": 6
+   "next": 7
   },
   "hamza": {
    "next": 6
