@@ -1,0 +1,102 @@
+{
+ "slug": "zainab-ep006",
+ "lang": "ur",
+ "series": "zainab",
+ "episode": 6,
+ "title": "زینب — گاؤں سے چیمپئن تک",
+ "tagline": "قسط ۶ — ایک اجنبی کی نظر",
+ "tagline_en": "Episode 6 — A Stranger Is Watching",
+ "cast": "series:zainab",
+ "subs": "en",
+ "prompts": {
+  "road_run": "wide shot from behind of a 10 year old Pakistani village girl with a long braid in a simple red shalwar kameez and white scarf running on a straight dirt road between green wheat fields at sunrise, a man on an old bicycle riding behind her, golden mist, far away figures, no faces visible",
+  "coach": "medium close-up portrait of Coach Akhtar, a fit Pakistani man in his fifties with short grey hair and a grey moustache, dark blue tracksuit, a whistle on a cord around his neck, standing at the edge of a green wheat field at sunrise, kind serious expression, looking at the camera",
+  "stopwatch": "close-up of a man's hand holding an old silver mechanical stopwatch, green wheat field blurred in the background, morning sunlight, shallow depth of field, no text"
+ },
+ "scenes": [
+  {
+   "shots": [
+    {
+     "img": "road_run",
+     "card": "صبح کی دوڑ",
+     "card_en": "The morning run",
+     "voiceover": true,
+     "lines": [
+      ["narrator", "ہر صبح کی طرح زینب کچی سڑک پر دوڑ رہی تھی۔", "Har subah ki tarah Zainab kachi sarak par daur rahi thi.", "Like every morning, Zainab was running on the dirt road."],
+      ["narrator", "پر آج سڑک کے کنارے ایک آدمی کھڑا دیکھ رہا تھا۔", "Par aaj sarak ke kinare ek aadmi khara dekh raha tha.", "But today, a man stood by the roadside, watching."]
+     ]
+    },
+    {
+     "img": "coach",
+     "lines": [
+      ["coach", "السلام علیکم! یہ بچی آپ کی بیٹی ہے؟", "Assalamu alaikum! Yeh bachi aap ki beti hai?", "Assalamu alaikum! Is this girl your daughter?"]
+     ]
+    },
+    {
+     "img": "abba",
+     "lines": [
+      ["abba", "وعلیکم السلام۔ جی، یہ میری بیٹی زینب ہے۔", "Wa alaikum assalam. Ji, yeh meri beti Zainab hai.", "Wa alaikum assalam. Yes, this is my daughter, Zainab."]
+     ]
+    },
+    {
+     "img": "coach",
+     "zoom": "out",
+     "lines": [
+      ["coach", "میرا نام اختر ہے۔ میں شہر میں بچوں کو دوڑ سکھاتا ہوں۔", "Mera naam Akhtar hai. Main shehar mein bachon ko daur sikhata hoon.", "My name is Akhtar. I coach young runners in the city."],
+      ["coach", "بیٹی، ذرا اس درخت تک دوبارہ دوڑو۔", "Beti, zara us darakht tak dobara dauro.", "Beti, run to that tree once more."]
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "img": "zainab_happy",
+     "lines": [
+      ["zainab_child", "جی ٹھیک ہے! بسم اللہ!", "Ji theek hai! Bismillah!", "Okay! Bismillah!"]
+     ]
+    },
+    {
+     "img": "stopwatch",
+     "card": "چند لمحے بعد",
+     "card_en": "A few moments later",
+     "voiceover": true,
+     "lines": [
+      ["narrator", "کوچ اختر نے گھڑی دیکھی، اور حیران رہ گئے۔", "Coach Akhtar ne ghari dekhi, aur hairan reh gaye.", "Coach Akhtar looked at his stopwatch and was amazed."]
+     ]
+    },
+    {
+     "img": "coach",
+     "zoom": "in",
+     "lines": [
+      ["coach", "سبحان اللہ! اس بچی میں بڑی طاقت ہے۔", "SubhanAllah! Is bachi mein bari taaqat hai.", "SubhanAllah! This girl has a real gift."],
+      ["coach", "آپ اجازت دیں تو میں اسے ٹریننگ دوں گا۔", "Aap ijazat dein to main isay training doon ga.", "With your permission, I would like to train her."]
+     ]
+    },
+    {
+     "img": "abba",
+     "zoom": "in",
+     "lines": [
+      ["abba", "پہلے مجھے اس کی اماں سے بات کرنی ہے۔", "Pehle mujhe is ki Amma se baat karni hai.", "First, I must talk to her mother."]
+     ]
+    },
+    {
+     "img": "zainab_think",
+     "lines": [
+      ["zainab_child", "ابا، اماں مان جائیں گی نا؟", "Abba, Amma maan jayengi na?", "Abba, Amma will say yes, won't she?"]
+     ]
+    }
+   ]
+  }
+ ],
+ "ending": [
+  "ایک اجنبی، ایک نیا راستہ",
+  "اگلی قسط: اماں کی رائے"
+ ],
+ "ending_en": [
+  "A stranger, a new path",
+  "Next episode: What Amma Thinks"
+ ],
+ "summary": "On the morning run, Coach Akhtar, a city running coach, watches Zainab by the roadside, greets Abba and asks her to run to the tree again; he times her with his stopwatch, is amazed, says SubhanAllah she has a real gift and asks permission to train her; Abba says he must first talk to her mother, and Zainab hopes Amma will say yes. Next: what Amma thinks.",
+ "caption": "زینب — قسط ۶: ایک اجنبی کی نظر 🏃‍♀️⏱️ اس بچی میں بڑی طاقت ہے!\nZainab — Qist 6: Ek ajnabi ki nazar. Is bachi mein bari taaqat hai!\nZainab: From Village to Champion, episode 6: a city coach sees Zainab run and wants to train her."
+}
