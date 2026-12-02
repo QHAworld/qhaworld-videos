@@ -388,6 +388,15 @@
     "instagram": "6b0f6ea04d8d8b8a734f7e3e"
    },
    "tiktok": "NOT POSTED: TikTok daily API posting limit (\"wait 24 hours\"); Buffer post 6b0f6eaaa547c92df82ba8f2 in error"
+  },
+  {
+   "episode": "ali-6",
+   "lang": "ur",
+   "date": "2026-12-02",
+   "file": "videos/2026-12-02/ep034-ali-ep006-usmans-broken-glasses.mp4",
+   "title": "علی کا سفر — قسط ۶: عثمان کی ٹوٹی عینک",
+   "note": "series ali episode 6 (realistic AI pictures, English subtitles; teacher portrait reused from ep003, mother from ep005), Buffer run",
+   "youtube": "compilation"
   }
  ],
  "friends_next": 6,
@@ -432,9 +441,9 @@
  "friends_ur_next": 2,
  "ur_plan_next": 1,
  "series": {
-  "turn": "ali",
+  "turn": "kisan",
   "ali": {
-   "next": 6
+   "next": 7
   },
   "kisan": {
    "next": 6
