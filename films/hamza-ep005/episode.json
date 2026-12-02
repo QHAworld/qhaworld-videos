@@ -1,0 +1,117 @@
+{
+ "slug": "hamza-ep005",
+ "lang": "ur",
+ "series": "hamza",
+ "episode": 5,
+ "title": "حمزہ کی کمپنی",
+ "tagline": "قسط ۵ — کاغذ کا کی بورڈ",
+ "tagline_en": "Episode 5 — The Paper Keyboard",
+ "subs": "en",
+ "cast": "series:hamza",
+ "prompts": {
+  "paper_night": "a 12 year old Pakistani city boy with neat short hair, blue school uniform shirt, sitting on the floor of a small simple flat at night pressing his fingers on a keyboard drawn in pencil on a big sheet of white paper, warm lamp light, seen from the side, wide shot, no text",
+  "cafe_wide": "inside a small old internet cafe in Karachi on a sunny morning, rows of old beige desktop computers on wooden desks, plastic chairs, sunlight through a dusty window, empty, wide shot, no people, no text",
+  "fingers": "close-up of a child's two hands with all fingers resting on an old beige computer keyboard, typing, shallow depth of field, soft blurred background, warm light, no face, no text"
+ },
+ "scenes": [
+  {
+   "shots": [
+    {
+     "img": "paper_night",
+     "card": "کاغذ کا کی بورڈ",
+     "card_en": "The Paper Keyboard",
+     "voiceover": true,
+     "lines": [
+      ["narrator", "ہر رات چائے کی دکان کے بعد، حمزہ کاغذ کے کی بورڈ پر مشق کرتا۔", "Har raat chai ki dukaan ke baad, Hamza kaghaz ke keyboard par mashq karta.", "Every night after the tea stall, Hamza practised on his paper keyboard."]
+     ]
+    },
+    {
+     "img": "sana",
+     "lines": [
+      ["sana", "بھائی، 'اے' کہاں ہے؟", "Bhai, 'A' kahan hai?", "Brother, where is the A?"]
+     ]
+    },
+    {
+     "img": "hamza_lamp",
+     "zoom": "out",
+     "lines": [
+      ["hamza_child", "یہاں، بائیں طرف! چھوٹی انگلی 'اے' پر رکھو۔", "Yahan, baayen taraf! Chhoti ungli 'A' par rakho.", "Here, on the left! Put your little finger on A."]
+     ]
+    },
+    {
+     "img": "ammi",
+     "lines": [
+      ["ammi", "پہلے دودھ پی لو، پھر مشق کرنا۔", "Pehle doodh pee lo, phir mashq karna.", "Drink your milk first, then practise."]
+     ]
+    },
+    {
+     "img": "abbu",
+     "lines": [
+      ["abbu", "اتنی رات کو کیا ہو رہا ہے، بچو؟", "Itni raat ko kya ho raha hai, bachcho?", "What's going on so late, children?"]
+     ]
+    },
+    {
+     "img": "hamza",
+     "lines": [
+      ["hamza_child", "ابو، میں بغیر کمپیوٹر کے ٹائپنگ سیکھ رہا ہوں!", "Abbu, main baghair computer ke typing seekh raha hoon!", "Abbu, I'm learning to type without a computer!"]
+     ]
+    },
+    {
+     "img": "abbu",
+     "zoom": "out",
+     "lines": [
+      ["abbu", "شاباش بیٹا! محنت کبھی ضائع نہیں ہوتی، ان شاء اللہ۔", "Shabash beta! Mehnat kabhi zaya nahin hoti, Insha'Allah.", "Well done, son! Hard work is never wasted, Insha'Allah."]
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "img": "cafe_wide",
+     "voiceover": true,
+     "lines": [
+      ["narrator", "اتوار کو کیفے میں، حمزہ نے پہلی بار دسوں انگلیوں سے ٹائپ کیا۔", "Itwaar ko cafe mein, Hamza ne pehli baar dason ungliyon se type kiya.", "On Sunday at the cafe, Hamza typed with all ten fingers for the first time."]
+     ]
+    },
+    {
+     "img": "fingers",
+     "voiceover": true,
+     "lines": [
+      ["narrator", "آہستہ آہستہ، مگر بٹن دیکھے بغیر۔", "Aahista aahista, magar button dekhe baghair.", "Slowly, but without looking at the keys."]
+     ]
+    },
+    {
+     "img": "bashir",
+     "lines": [
+      ["bashir", "واہ حمزہ! ایک ہفتے میں اتنا کیسے سیکھ لیا؟", "Wah Hamza! Ek hafte mein itna kaise seekh liya?", "Wow, Hamza! How did you learn so much in one week?"]
+     ]
+    },
+    {
+     "img": "hamza",
+     "zoom": "out",
+     "lines": [
+      ["hamza_child", "چاچا، ہر رات کاغذ پر مشق کی!", "Chacha, har raat kaghaz par mashq ki!", "Chacha, I practised on paper every night!"]
+     ]
+    },
+    {
+     "img": "bashir",
+     "zoom": "out",
+     "lines": [
+      ["bashir", "اگلے اتوار، تم ایک گاہک کا اصلی خط ٹائپ کرو گے!", "Agle itwaar, tum ek gahak ka asli khat type karo ge!", "Next Sunday, you'll type a real letter for a customer!"]
+     ]
+    }
+   ]
+  }
+ ],
+ "ending": [
+  "مشق سے ہی ہنر آتا ہے",
+  "اگلی قسط: پہلا خط"
+ ],
+ "ending_en": [
+  "Practice is what brings skill",
+  "Next episode: The First Letter"
+ ],
+ "summary": "The paper keyboard: every night after the tea stall Hamza practises on his paper keyboard and teaches Sana where the keys are; Ammi brings milk, Abbu finds them up late and says hard work is never wasted; on Sunday Hamza types with all ten fingers without looking, Bashir Chacha is amazed and says next Sunday Hamza will type a real letter for a customer. Next: the first letter.",
+ "caption": "حمزہ کی کمپنی — قسط ۵: کاغذ کا کی بورڈ ⌨️ مشق سے ہی ہنر آتا ہے۔\nHamza ki Company — Qist 5: Kaghaz ka keyboard. Mashq se hi hunar aata hai.\nHamza's Company, episode 5: no computer at home, so Hamza practises on a keyboard drawn on paper – practice is what brings skill."
+}
