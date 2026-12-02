@@ -1,0 +1,150 @@
+{
+ "slug": "zainab-ep005",
+ "lang": "ur",
+ "series": "zainab",
+ "episode": 5,
+ "title": "زینب — گاؤں سے چیمپئن تک",
+ "tagline": "قسط ۵ — ابا کا فیصلہ",
+ "tagline_en": "Episode 5 — Abba's Decision",
+ "cast": "series:zainab",
+ "subs": "en",
+ "prompts": {
+  "dawn": "a small brick house courtyard in a Punjab village at dawn, soft pink sky, a wooden charpai, a clay water pot, a neem tree, nobody, peaceful, wide shot",
+  "zainab_happy": "medium close-up portrait of a 10 year old Pakistani village girl with a long braid, simple red shalwar kameez and white scarf over her hair, no jewellery, standing in a brick house courtyard in the early morning, big happy hopeful smile, looking at the camera",
+  "road": "an empty straight dirt road between green wheat fields in a Punjab village at sunrise, an old bicycle leaning on a wooden post at the roadside, golden morning light, mist, nobody, wide shot"
+ },
+ "scenes": [
+  {
+   "shots": [
+    {
+     "img": "dawn",
+     "card": "فجر کے بعد",
+     "card_en": "After Fajr",
+     "voiceover": true,
+     "lines": [
+      [
+       "narrator",
+       "اگلی صبح فجر کے بعد ابا نے زینب کو آواز دی۔",
+       "Agli subah Fajr ke baad Abba ne Zainab ko awaaz di.",
+       "The next morning after Fajr, Abba called Zainab."
+      ]
+     ]
+    },
+    {
+     "img": "abba",
+     "lines": [
+      [
+       "abba",
+       "بیٹی، میں نے ساری رات سوچا۔",
+       "Beti, main ne saari raat socha.",
+       "My daughter, I thought about it all night."
+      ],
+      [
+       "abba",
+       "میری بیٹی دوڑے گی۔",
+       "Meri beti daure gi.",
+       "My daughter will run."
+      ]
+     ]
+    },
+    {
+     "img": "zainab_think",
+     "lines": [
+      [
+       "zainab_child",
+       "سچ ابا؟ اور لوگوں کی باتیں؟",
+       "Sach Abba? Aur logon ki baatein?",
+       "Really, Abba? And what people say?"
+      ]
+     ]
+    },
+    {
+     "img": "abba",
+     "zoom": "out",
+     "lines": [
+      [
+       "abba",
+       "لوگ باتیں کریں گے، تم محنت کرنا۔",
+       "Log baatein karenge, tum mehnat karna.",
+       "People will talk. You just work hard."
+      ],
+      [
+       "abba",
+       "پر پڑھائی پہلے، اور سر پر دوپٹہ۔",
+       "Par parhai pehle, aur sar par dupatta.",
+       "But school comes first, and keep your dupatta on."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "img": "zainab_happy",
+     "lines": [
+      [
+       "zainab_child",
+       "وعدہ ابا! میں آپ کا سر اونچا کروں گی۔",
+       "Wada Abba! Main aap ka sar ooncha karoon gi.",
+       "I promise, Abba! I'll make you proud."
+      ]
+     ]
+    },
+    {
+     "img": "amma",
+     "lines": [
+      [
+       "amma",
+       "الحمدللہ! میری دعا قبول ہو گئی۔",
+       "Alhamdulillah! Meri dua qabool ho gayi.",
+       "Alhamdulillah! My prayer was answered."
+      ]
+     ]
+    },
+    {
+     "img": "abba",
+     "zoom": "in",
+     "lines": [
+      [
+       "abba",
+       "کل سے میں سائیکل پر تمہارے ساتھ چلوں گا۔",
+       "Kal se main cycle par tumhare saath chaloon ga.",
+       "From tomorrow, I'll ride my bicycle beside you."
+      ]
+     ]
+    },
+    {
+     "img": "road",
+     "card": "اگلی صبح",
+     "card_en": "The next morning",
+     "voiceover": true,
+     "lines": [
+      [
+       "narrator",
+       "اب ہر صبح باپ اور بیٹی کچی سڑک پر نکلتے۔",
+       "Ab har subah baap aur beti kachi sarak par nikalte.",
+       "Now every morning, father and daughter set out on the dirt road."
+      ],
+      [
+       "narrator",
+       "ابا سائیکل پر، اور زینب ہوا کی طرح آگے۔",
+       "Abba cycle par, aur Zainab hawa ki tarah aage.",
+       "Abba on his bicycle, and Zainab ahead like the wind."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "ending": [
+  "ابا کا ساتھ، زینب کی ہمت",
+  "اگلی قسط: ایک اجنبی کی نظر"
+ ],
+ "ending_en": [
+  "Abba's support, Zainab's courage",
+  "Next episode: A Stranger Is Watching"
+ ],
+ "summary": "After Fajr Abba tells Zainab he thought all night and decided: his daughter will run; people will talk, she should work hard, but school comes first and she keeps her dupatta on; Zainab promises to make him proud, Amma says Alhamdulillah, and from the next morning Abba rides his bicycle beside Zainab as she trains on the dirt road. Next: a stranger is watching (Coach Akhtar).",
+ "caption": "زینب — قسط ۵: ابا کا فیصلہ 🏃‍♀️🚲 میری بیٹی دوڑے گی!\nZainab — Qist 5: Abba ka faisla. Meri beti daure gi!\nZainab: From Village to Champion, episode 5: Abba makes his decision, and every morning he rides beside her."
+}
