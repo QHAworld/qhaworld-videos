@@ -1,0 +1,118 @@
+{
+ "slug": "ali-ep006",
+ "lang": "ur",
+ "series": "ali",
+ "episode": 6,
+ "title": "علی کا سفر",
+ "tagline": "قسط ۶ — عثمان کی ٹوٹی عینک",
+ "tagline_en": "Episode 6 — Usman's Broken Glasses",
+ "subs": "en",
+ "cast": "series:ali",
+ "prompts": {
+  "path": "a narrow dusty village path between green wheat fields in Punjab in the early morning, three small schoolboys in shalwar kameez with cloth school bags walking away, seen from behind, wide shot, soft golden sunlight, no text",
+  "glasses": "close-up of a pair of small round children's eyeglasses with one cracked lens lying on a dusty village path, small stones, soft morning sunlight, shallow depth of field",
+  "usman": "medium close-up portrait of a thin shy 8 year old Pakistani boy with round glasses, grey shalwar kameez, sad worried face, holding his cracked round glasses in his hand, village path in the morning, looking at the camera",
+  "ali": "medium close-up portrait of an 8 year old Pakistani boy with short black hair, white shalwar kameez, kind determined face, sitting outdoors under a big tree with a school book, morning light, looking at the camera",
+  "school": "a simple open-air village school under a huge old banyan tree in Punjab, small boys in shalwar kameez sitting on mats with slates and books, a blackboard leaning on the tree trunk, wide shot, seen from behind, warm morning light, no text",
+  "teacher": "medium close-up portrait of a kind Pakistani school teacher in her thirties, white dupatta covering her hair, glasses, clean plain forehead with no marks, no jewellery, standing under a big tree outdoors, warm smile, looking at the camera",
+  "bilal": "medium close-up portrait of a chubby cheerful 8 year old Pakistani boy with curly hair, blue shalwar kameez, holding out a small old tin box of coins with both hands, village courtyard in the evening, big kind smile, looking at the camera",
+  "mother": "medium close-up portrait of a Pakistani Muslim village mother in her thirties, plain cream cotton dupatta wrapped like a hijab covering her hair and forehead, clean plain forehead with no marks, no jewellery, no makeup, in a village courtyard in the evening, holding a small spool of thread, gentle smile, looking at the camera",
+  "usman2": "medium close-up portrait of a thin 8 year old Pakistani boy wearing round glasses, grey shalwar kameez, very happy wide smile, village courtyard in the warm evening light, looking at the camera"
+ },
+ "scenes": [
+  {
+   "shots": [
+    {
+     "img": "path",
+     "card": "اسکول کا راستہ",
+     "card_en": "The road to school",
+     "voiceover": true,
+     "lines": [
+      ["narrator", "صبح اسکول جاتے ہوئے عثمان ایک پتھر سے ٹھوکر کھا کر گر گیا۔", "Subah school jaate hue Usman ek patthar se thokar kha kar gir gaya.", "On the way to school, Usman tripped on a stone and fell."]
+     ]
+    },
+    {
+     "img": "glasses",
+     "voiceover": true,
+     "lines": [
+      ["narrator", "اس کی عینک ٹوٹ گئی۔", "Uski ainak toot gayi.", "His glasses broke."]
+     ]
+    },
+    {
+     "img": "usman",
+     "lines": [
+      ["usman_child", "اب میں بورڈ کیسے پڑھوں گا؟ ابّو کے پاس پیسے نہیں۔", "Ab main board kaise parhoon ga? Abbu ke paas paise nahin.", "How will I read the board now? Abbu has no money."]
+     ]
+    },
+    {
+     "img": "ali",
+     "lines": [
+      ["ali_child", "فکر نہ کرو عثمان، میں تمہیں بورڈ پڑھ کر سناؤں گا۔", "Fikar na karo Usman, main tumhein board parh kar sunaoon ga.", "Don't worry, Usman. I'll read the board out to you."]
+     ]
+    },
+    {
+     "img": "school",
+     "voiceover": true,
+     "lines": [
+      ["narrator", "اس دن علی ہر سبق آہستہ آہستہ عثمان کو پڑھ کر سناتا رہا۔", "Us din Ali har sabaq aahista aahista Usman ko parh kar sunata raha.", "All day, Ali slowly read every lesson out to Usman."]
+     ]
+    },
+    {
+     "img": "teacher",
+     "lines": [
+      ["teacher", "شاباش علی! دوست وہی جو مشکل میں کام آئے۔", "Shabash Ali! Dost wohi jo mushkil mein kaam aaye.", "Well done, Ali! A true friend helps in hard times."]
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "img": "bilal",
+     "card": "شام کو",
+     "card_en": "That evening",
+     "lines": [
+      ["bilal_child", "یہ لو! میری کرکٹ بال والی بچت، نئی عینک کے لیے!", "Yeh lo! Meri cricket ball wali bachat, nayi ainak ke liye!", "Here! My cricket ball savings, for new glasses!"]
+     ]
+    },
+    {
+     "img": "usman",
+     "zoom": "out",
+     "lines": [
+      ["usman_child", "بلال، پھر تمہاری نئی بال؟", "Bilal, phir tumhari nayi ball?", "But Bilal, what about your new ball?"]
+     ]
+    },
+    {
+     "img": "bilal",
+     "zoom": "out",
+     "lines": [
+      ["bilal_child", "بال پھر آ جائے گی، دوست کی پڑھائی نہیں رکے گی!", "Ball phir aa jaye gi, dost ki parhai nahin ruke gi!", "A ball can come later. My friend's studies won't stop!"]
+     ]
+    },
+    {
+     "img": "mother",
+     "lines": [
+      ["mother", "تب تک میں دھاگے سے عینک باندھ دیتی ہوں۔", "Tab tak main dhaage se ainak baandh deti hoon.", "Until then, I'll tie the glasses with thread."],
+      ["mother", "اتوار کو بازار سے نئی بنوا لیں گے، ان شاء اللہ۔", "Itwaar ko bazaar se nayi banwa lein ge, Insha'Allah.", "On Sunday we'll get new ones at the market, Insha'Allah."]
+     ]
+    },
+    {
+     "img": "usman2",
+     "lines": [
+      ["usman_child", "دیکھو! میں سب کچھ دیکھ سکتا ہوں! شکریہ!", "Dekho! Main sab kuch dekh sakta hoon! Shukriya!", "Look! I can see everything! Thank you!"]
+     ]
+    }
+   ]
+  }
+ ],
+ "ending": [
+  "سچا دوست مشکل میں ساتھ دیتا ہے",
+  "اگلی قسط: شہر کا بازار"
+ ],
+ "ending_en": [
+  "A true friend stands by you in hard times",
+  "Next episode: Market Day in Town"
+ ],
+ "summary": "On the way to school Usman trips and breaks his glasses and fears he can't read the board (no money at home); Ali reads every lesson out to him and the teacher praises him; in the evening Bilal gives his cricket-ball savings for new glasses ('a ball can come later'); Ali's Ammi ties the glasses with thread until Sunday's market trip; Usman can see again.",
+ "caption": "علی کا سفر — قسط ۶: عثمان کی ٹوٹی عینک 👓🤝\nAli ka Safar — Qist 6: Usman ki Tooti Ainak\nAli's Journey, episode 6: broken glasses, and two friends who won't let Usman fall behind."
+}
