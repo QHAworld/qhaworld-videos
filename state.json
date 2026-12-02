@@ -444,6 +444,15 @@
     "tiktok": "6b0fa4685cc14d2c86c74111"
    },
    "instagram": "metricool 450465980 (07:59); Buffer post 6b0fa467f77e1a4f4ab05667 failed: Buffer lost authorization for Instagram channel"
+  },
+  {
+   "episode": "ali-7",
+   "lang": "ur",
+   "date": "2026-12-02",
+   "file": "videos/2026-12-02/ep038-ali-ep007-market-day.mp4",
+   "title": "علی کا سفر — قسط ۷: شہر کا بازار",
+   "note": "series ali episode 7 (realistic AI pictures, English subtitles; father from ep005, mother and happy Usman reused from ep006), Buffer run",
+   "youtube": "compilation"
   }
  ],
  "friends_next": 6,
@@ -488,9 +497,9 @@
  "friends_ur_next": 2,
  "ur_plan_next": 1,
  "series": {
-  "turn": "ali",
+  "turn": "kisan",
   "ali": {
-   "next": 7
+   "next": 8
   },
   "kisan": {
    "next": 7

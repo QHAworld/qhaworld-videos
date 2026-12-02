@@ -1,0 +1,124 @@
+{
+ "slug": "ali-ep007",
+ "lang": "ur",
+ "series": "ali",
+ "episode": 7,
+ "title": "علی کا سفر",
+ "tagline": "قسط ۷ — شہر کا بازار",
+ "tagline_en": "Episode 7 — Market Day in Town",
+ "subs": "en",
+ "cast": "series:ali",
+ "prompts": {
+  "tonga": "a horse-drawn tonga cart on a country road in Punjab in the early morning, a farmer in a white turban and two small boys in shalwar kameez sitting on the back, seen from behind, green fields and trees, wide shot, soft golden sunlight, no text",
+  "bazaar": "a busy old town bazaar street in Punjab Pakistan, small shops with fruit, cloth and pots, men in shalwar kameez, women in modest dress with dupatta, wide shot, seen from behind, warm morning light, no signs, no text",
+  "frames": "close-up of a wooden tray of small round eyeglasses frames on a shop counter, soft warm light, shallow depth of field, no text",
+  "clinic": "a long line of village people in shalwar kameez, women with dupatta and old men, waiting outside a small plain clinic door in a Pakistani town, seen from behind, wide shot, afternoon light, no signs, no text",
+  "ali": "medium close-up portrait of an 8 year old Pakistani boy with short black hair, white shalwar kameez, thoughtful serious face, standing in a busy town street in the afternoon, looking at the camera"
+ },
+ "scenes": [
+  {
+   "shots": [
+    {
+     "img": "tonga",
+     "card": "اتوار کا دن",
+     "card_en": "Sunday",
+     "voiceover": true,
+     "lines": [
+      ["narrator", "اتوار کی صبح ابّو، علی اور عثمان کو تانگے پر شہر لے گئے۔", "Itwaar ki subah Abbu, Ali aur Usman ko tange par shehar le gaye.", "On Sunday morning, Abbu took Ali and Usman to town on a tonga."]
+     ]
+    },
+    {
+     "img": "bazaar",
+     "voiceover": true,
+     "lines": [
+      ["narrator", "شہر کا بازار بہت بڑا اور شور سے بھرا تھا۔", "Shehar ka bazaar bohat bara aur shor se bhara tha.", "The town market was huge and full of noise."]
+     ]
+    },
+    {
+     "img": "father",
+     "lines": [
+      ["father", "ہاتھ پکڑے رکھنا بچو، یہاں بھیڑ بہت ہے۔", "Haath pakre rakhna bachcho, yahan bheer bohat hai.", "Hold hands, boys. It's very crowded here."]
+     ]
+    },
+    {
+     "img": "frames",
+     "voiceover": true,
+     "lines": [
+      ["narrator", "عینک والی دکان پر عثمان نے ایک چھوٹی گول عینک پسند کی۔", "Ainak wali dukaan par Usman ne ek chhoti gol ainak pasand ki.", "At the glasses shop, Usman chose a small round pair."],
+      ["narrator", "مگر بلال کی بچت تھوڑی کم پڑ گئی۔", "Magar Bilal ki bachat thori kam par gayi.", "But Bilal's savings were a little short."]
+     ]
+    },
+    {
+     "img": "father",
+     "zoom": "out",
+     "lines": [
+      ["father", "باقی پیسے میں دیتا ہوں، آج سبزی اچھی بکی ہے۔", "Baaqi paise main deta hoon, aaj sabzi achhi biki hai.", "I'll pay the rest. The vegetables sold well today."]
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "img": "clinic",
+     "card": "واپسی پر",
+     "card_en": "On the way home",
+     "voiceover": true,
+     "lines": [
+      ["narrator", "واپسی پر علی نے ایک چھوٹے کلینک کے باہر لمبی قطار دیکھی۔", "Wapsi par Ali ne ek chhote clinic ke bahar lambi qatar dekhi.", "On the way home, Ali saw a long line outside a small clinic."]
+     ]
+    },
+    {
+     "img": "ali",
+     "lines": [
+      ["ali_child", "ابّو، یہ سب لوگ دور دور کے گاؤں سے آئے ہیں؟", "Abbu, yeh sab log door door ke gaon se aaye hain?", "Abbu, did all these people come from faraway villages?"]
+     ]
+    },
+    {
+     "img": "father",
+     "lines": [
+      ["father", "ہاں بیٹا، ہمارے گاؤں میں کوئی ڈاکٹر نہیں۔", "Haan beta, hamare gaon mein koi doctor nahin.", "Yes, son. There is no doctor in our village."]
+     ]
+    },
+    {
+     "img": "ali",
+     "zoom": "out",
+     "lines": [
+      ["ali_child", "ایک دن ہمارے گاؤں کا اپنا ڈاکٹر ہوگا، ابّو!", "Ek din hamare gaon ka apna doctor hoga, Abbu!", "One day our village will have its own doctor, Abbu!"]
+     ]
+    },
+    {
+     "img": "father",
+     "zoom": "out",
+     "lines": [
+      ["father", "ان شاء اللہ، اور وہ ڈاکٹر تم ہو گے۔", "Insha'Allah, aur woh doctor tum ho ge.", "Insha'Allah, and that doctor will be you."]
+     ]
+    },
+    {
+     "img": "usman2",
+     "card": "شام کو",
+     "card_en": "That evening",
+     "lines": [
+      ["usman_child", "اب میں بورڈ کا ہر لفظ پڑھ سکتا ہوں!", "Ab main board ka har lafz parh sakta hoon!", "Now I can read every word on the board!"]
+     ]
+    },
+    {
+     "img": "mother",
+     "lines": [
+      ["mother", "شاباش بیٹا، اب خوب دل لگا کر پڑھنا۔", "Shabash beta, ab khoob dil laga kar parhna.", "Well done, son. Now study with all your heart."]
+     ]
+    }
+   ]
+  }
+ ],
+ "ending": [
+  "خواب وہیں جنم لیتے ہیں جہاں ضرورت ہو",
+  "اگلی قسط: بلال کا میچ"
+ ],
+ "ending_en": [
+  "Dreams are born where they are needed",
+  "Next episode: Bilal's Big Match"
+ ],
+ "summary": "On Sunday Abbu takes Ali and Usman by tonga to the busy town bazaar; Usman chooses small round glasses, Bilal's savings fall a little short and Abbu pays the rest from his vegetable money; on the way home Ali sees a long line of village people outside a small clinic ('there is no doctor in our village') and promises the village will have its own doctor – Abbu: 'Insha'Allah, it will be you'; that evening Usman can read every word and Ammi tells him to study hard.",
+ "caption": "علی کا سفر — قسط ۷: شہر کا بازار 🛺👓\nAli ka Safar — Qist 7: Shehar ka Bazaar\nAli's Journey, episode 7: a trip to town for new glasses, and a long line outside a clinic that makes Ali's dream even stronger."
+}
