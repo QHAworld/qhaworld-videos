@@ -360,6 +360,15 @@
     "instagram": "6b0f50fb4d8d8b8a7341f285"
    },
    "tiktok": "NOT POSTED: TikTok daily API posting limit (\"wait 24 hours\"); Buffer post 6b0f51054d8d8b8a7341f52d in error"
+  },
+  {
+   "episode": "hamza-5",
+   "lang": "ur",
+   "date": "2026-12-02",
+   "file": "videos/2026-12-02/ep032-hamza-ep005-paper-keyboard.mp4",
+   "title": "حمزہ کی کمپنی — قسط ۵: کاغذ کا کی بورڈ",
+   "note": "series hamza episode 5 (realistic AI pictures, English subtitles; family and Bashir portraits reused from ep004), Buffer run",
+   "youtube": "compilation"
   }
  ],
  "friends_next": 6,
@@ -404,7 +413,7 @@
  "friends_ur_next": 2,
  "ur_plan_next": 1,
  "series": {
-  "turn": "hamza",
+  "turn": "zainab",
   "ali": {
    "next": 6
   },
@@ -412,7 +421,7 @@
    "next": 6
   },
   "hamza": {
-   "next": 5
+   "next": 6
   },
   "zainab": {
    "next": 5
