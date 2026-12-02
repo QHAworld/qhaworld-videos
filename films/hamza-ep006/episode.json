@@ -1,0 +1,116 @@
+{
+ "slug": "hamza-ep006",
+ "lang": "ur",
+ "series": "hamza",
+ "episode": 6,
+ "title": "حمزہ کی کمپنی",
+ "tagline": "قسط ۶ — پہلا خط",
+ "tagline_en": "Episode 6 — The First Letter",
+ "subs": "en",
+ "cast": "series:hamza",
+ "prompts": {
+  "cafe_khala": "an elderly Pakistani Muslim woman in her sixties with a white dupatta over her hair, round glasses, simple grey clothes, walking into a small old internet cafe in Karachi with rows of old beige desktop computers, sunny morning, wide shot, seen from the side, no text",
+  "khala": "close-up portrait of an elderly Pakistani Muslim woman in her sixties with a white dupatta over her hair, round glasses, simple grey clothes, no jewellery, gentle smile, looking at the camera, inside a small internet cafe, soft blurred background, no text",
+  "home_night": "inside a small simple flat in Karachi at night, warm lamp light, a wooden charpai, two steel cups of tea on a small table, a red clay piggy bank on a shelf, cosy, wide shot, no people, no text"
+ },
+ "scenes": [
+  {
+   "shots": [
+    {
+     "img": "cafe_khala",
+     "card": "پہلا خط",
+     "card_en": "The First Letter",
+     "voiceover": true,
+     "lines": [
+      ["narrator", "اگلے اتوار، ایک بزرگ خاتون کیفے میں آئیں۔", "Agle itwaar, ek buzurg khatoon cafe mein aayin.", "The next Sunday, an elderly lady came into the cafe."]
+     ]
+    },
+    {
+     "img": "khala",
+     "lines": [
+      ["khala", "بیٹا، مجھے اپنے بیٹے کو دبئی خط بھیجنا ہے۔", "Beta, mujhe apne bete ko Dubai khat bhejna hai.", "Son, I need to send a letter to my son in Dubai."]
+     ]
+    },
+    {
+     "img": "bashir",
+     "lines": [
+      ["bashir", "حمزہ، آج تمہارا امتحان ہے۔ تم ٹائپ کرو!", "Hamza, aaj tumhara imtihaan hai. Tum type karo!", "Hamza, today is your test. You type it!"]
+     ]
+    },
+    {
+     "img": "hamza",
+     "lines": [
+      ["hamza_child", "جی چاچا! خالہ، آپ بولیں، میں لکھتا ہوں۔", "Ji Chacha! Khala, aap bolein, main likhta hoon.", "Yes, Chacha! Khala, you speak, I'll type."]
+     ]
+    },
+    {
+     "img": "fingers",
+     "voiceover": true,
+     "lines": [
+      ["narrator", "خالہ بولتی گئیں، اور حمزہ دھیان سے ٹائپ کرتا گیا۔", "Khala bolti gayin, aur Hamza dhyaan se type karta gaya.", "Khala spoke, and Hamza typed carefully."]
+     ]
+    },
+    {
+     "img": "khala",
+     "zoom": "out",
+     "lines": [
+      ["khala", "لکھو... پیارے بیٹے، ہم سب خیریت سے ہیں۔", "Likho... pyare bete, hum sab khairiyat se hain.", "Write... Dear son, we are all well here."]
+     ]
+    }
+   ]
+  },
+  {
+   "shots": [
+    {
+     "img": "hamza",
+     "zoom": "out",
+     "lines": [
+      ["hamza_child", "اوہ! غلطی ہو گئی، چاچا!", "Oh! Ghalti ho gayi, Chacha!", "Oh no! I made a mistake, Chacha!"]
+     ]
+    },
+    {
+     "img": "bashir",
+     "zoom": "out",
+     "lines": [
+      ["bashir", "گھبراؤ نہیں! یہ بٹن دباؤ، غلطی مٹ جائے گی۔", "Ghabrao nahin! Yeh button dabao, ghalti mit jaaye gi.", "Don't worry! Press this key and the mistake is gone."]
+     ]
+    },
+    {
+     "img": "khala",
+     "lines": [
+      ["khala", "شاباش بیٹا! اللہ تمہیں ترقی دے۔ یہ لو بیس روپے۔", "Shabash beta! Allah tumhein taraqqi de. Yeh lo bees rupay.", "Well done, son! May Allah help you succeed. Here, take twenty rupees."]
+     ]
+    },
+    {
+     "img": "home_night",
+     "voiceover": true,
+     "lines": [
+      ["narrator", "رات کو حمزہ نے گھر والوں کو اپنی پہلی کمائی دکھائی۔", "Raat ko Hamza ne ghar walon ko apni pehli kamaai dikhaai.", "That night, Hamza showed his family his first earnings."]
+     ]
+    },
+    {
+     "img": "abbu",
+     "lines": [
+      ["abbu", "کمپیوٹر سے پہلی حلال کمائی! مجھے تم پر فخر ہے۔", "Computer se pehli halal kamaai! Mujhe tum par fakhr hai.", "Your first honest earnings from a computer! I'm proud of you."]
+     ]
+    },
+    {
+     "img": "sana",
+     "lines": [
+      ["sana", "بھائی، اگلی بار مجھے بھی ساتھ لے جانا!", "Bhai, agli baar mujhe bhi saath le jaana!", "Brother, take me with you next time!"]
+     ]
+    }
+   ]
+  }
+ ],
+ "ending": [
+  "چھوٹی سی کمائی، بڑا سا خواب",
+  "اگلی قسط: دبئی سے جواب"
+ ],
+ "ending_en": [
+  "A small earning, a big dream",
+  "Next episode: The Reply from Dubai"
+ ],
+ "summary": "The first letter: on Sunday elderly Rehmat Khala comes to the cafe to send a letter to her son in Dubai; Bashir Chacha lets Hamza type it as his test; Hamza types carefully, makes a mistake and Bashir shows him how to erase it; Khala blesses him and gives him twenty rupees; at night he shows the family his first earnings, Abbu is proud of his first honest computer money and Sana wants to come along next time. Next: the reply from Dubai.",
+ "caption": "حمزہ کی کمپنی — قسط ۶: پہلا خط ✉️ چھوٹی سی کمائی، بڑا سا خواب۔\nHamza ki Company — Qist 6: Pehla khat. Chhoti si kamaai, bara sa khwaab.\nHamza's Company, episode 6: Hamza types his first real letter for a customer and earns his first honest money from a computer."
+}

@@ -77,6 +77,7 @@ SERIES = {
             'raza': dict(voice=(V_M, -0.5, 0.97), look='Raza, Hamza\'s loyal friend, tall young Pakistani man with a beard, checked shirt'),
             'bashir': dict(voice=(V_M, -1.5, 1.0), look='Bashir Chacha, the internet cafe owner, a plump friendly Pakistani man in his forties with a short black beard, grey shalwar kameez'),
             'boss': dict(voice=(V_M, -2.0, 1.05), look='Mr. Siddiqui, an old Pakistani businessman with white hair, grey suit, kind eyes'),
+            'khala': dict(voice=(V_F, -2.0, 0.95), look='Rehmat Khala, an elderly Pakistani Muslim woman in her sixties with a white dupatta over her hair, round glasses, simple grey clothes, no jewellery'),
         },
         'stages': [
             'school by day, father\'s tea stall by evening', 'first look at a computer in the internet cafe',
