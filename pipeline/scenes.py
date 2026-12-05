@@ -1,0 +1,194 @@
+"""Reusable backgrounds + characters for Ahmed ki Kahani."""
+import sys, os, math, random
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import art
+from art import Canvas, LW, LH, hills, tree, mud_house, person, face, cloud, birds, SKIN, HAIR
+
+WEAR = {
+    "ahmed_kameez": dict(shirt=(250, 250, 250), trousers=(250, 250, 250)),
+    "ahmed_uniform": dict(shirt=(250, 250, 250), trousers=(40, 70, 130)),
+    "ahmed_casual": dict(shirt=(90, 150, 210), trousers=(70, 110, 170)),
+    "father": dict(shirt=(236, 232, 220), trousers=(220, 214, 200), beard=True),
+    "mother": dict(shirt=(176, 56, 74), trousers=(150, 40, 60), female=True, dupatta=(232, 160, 60)),
+    "teacher": dict(shirt=(120, 110, 100), trousers=(90, 84, 76), beard=True),
+    "friend": dict(shirt=(110, 160, 90), trousers=(80, 110, 70)),
+    "kid": dict(shirt=(250, 250, 250), trousers=(40, 70, 130)),
+}
+
+
+def put(c, who, x, y, h, wear=None, pose="down", mood="smile", look=0, name=None, bag=None, barefoot=False):
+    w = dict(WEAR[wear or who])
+    u = h / 10.0
+    hy = y - h + u * .95
+    sh = hy + u * 1.6
+    if pose == "down":
+        arms = [(-1, (x - 1.8 * u, y - 4.6 * u)), (1, (x + 1.8 * u, y - 4.6 * u))]
+    elif pose == "hold":  # hands together in front (book/paper)
+        arms = [(-1, (x - .8 * u, y - 5.0 * u)), (1, (x + .8 * u, y - 5.0 * u))]
+    elif pose == "wave":
+        arms = [(-1, (x - 1.8 * u, y - 4.6 * u)), (1, (x + 2.0 * u, sh - 2.2 * u))]
+    elif pose == "cheer":
+        arms = [(-1, (x - 2.0 * u, sh - 2.3 * u)), (1, (x + 2.0 * u, sh - 2.3 * u))]
+    elif pose == "point":
+        arms = [(-1, (x - 1.8 * u, y - 4.6 * u)), (1, (x + 3.0 * u, sh - .4 * u))]
+    elif pose == "open":  # explaining, hands out
+        arms = [(-1, (x - 2.4 * u, y - 5.4 * u)), (1, (x + 2.4 * u, y - 5.4 * u))]
+    else:
+        arms = pose
+    person(c, x, y, h, arms=arms, mood=mood, look=look, name=name or who, bag=bag, barefoot=barefoot, **w)
+    return u
+
+
+def book(c, x, y, u, col=(230, 220, 190)):
+    c.rect(x - 1.3 * u, y - .7 * u, x + 1.3 * u, y + .5 * u, col, r=.15 * u)
+    c.line([(x, y - .68 * u), (x, y + .48 * u)], (150, 140, 120), max(2, .06 * u))
+
+
+def paper(c, x, y, u):
+    c.rect(x - .9 * u, y - 1.2 * u, x + .9 * u, y + .3 * u, (252, 252, 245), r=.08 * u)
+    for i in range(4):
+        c.line([(x - .6 * u, y - .9 * u + i * .3 * u), (x + .6 * u, y - .9 * u + i * .3 * u)], (120, 130, 160), max(2, .05 * u))
+
+
+def lantern(c, x, y, glow=True):
+    if glow:
+        c.glow(x, y, 380, (255, 190, 100), 160)
+    c.rect(x - 30, y - 55, x + 30, y + 55, (255, 220, 140), r=10)
+    c.rect(x - 38, y - 75, x + 38, y - 51, (70, 60, 50)); c.rect(x - 38, y + 51, x + 38, y + 75, (70, 60, 50))
+
+
+# ---------- backgrounds ----------
+
+def village_path(tod="day", seed=1):
+    c = Canvas()
+    sky = {"dawn": ((90, 90, 150), (250, 180, 120)), "day": ((120, 185, 235), (235, 240, 240)),
+           "noon": ((250, 200, 120), (255, 236, 190)), "evening": ((120, 80, 120), (250, 150, 90))}[tod]
+    c.gradient(0, 1200, *sky)
+    sun = {"dawn": (300, 1000, (255, 210, 140)), "day": (950, 330, (255, 236, 150)),
+           "noon": (600, 300, (255, 230, 120)), "evening": (850, 980, (255, 180, 110))}[tod]
+    c.glow(sun[0], sun[1], 300, sun[2], 140)
+    c.ell(sun[0], sun[1], 95 if tod == "noon" else 80, 95 if tod == "noon" else 80, sun[2])
+    if tod in ("day", "dawn"):
+        birds(c, [(700, 520, 1.1), (760, 480, .9)])
+    hills(c, 1130, (130, 160, 110) if tod != "evening" else (110, 90, 110), 30, seed)
+    ground = (104, 156, 80) if tod != "noon" else (180, 150, 96)
+    c.rect(0, 1180, LW, LH, ground)
+    c.poly([(240, LH), (950, LH), (650, 1190), (560, 1190)], (204, 170, 120))
+    tree(c, 110, 1360, 1.1); tree(c, 1080, 1300, .9)
+    return c
+
+
+def interior(tod="day"):
+    c = Canvas()
+    top, bot = {"day": ((150, 104, 70), (116, 78, 52)), "evening": ((130, 86, 58), (96, 62, 42)),
+                "night": ((44, 36, 50), (62, 46, 40))}[tod]
+    c.gradient(0, LH, top, bot)
+    c.rect(0, 1500, LW, LH, tuple(int(v * .9) for v in bot))
+    win = {"day": (255, 222, 160), "evening": (240, 150, 90), "night": (30, 40, 80)}[tod]
+    c.rect(800, 520, 1060, 840, win)
+    c.rect(923, 520, 937, 840, (90, 60, 40)); c.rect(800, 674, 1060, 688, (90, 60, 40))
+    if tod == "night":
+        c.ell(880, 590, 26, 26, (240, 240, 210))
+    else:
+        c.glow(930, 680, 300, win, 90)
+    c.rect(90, 760, 400, 780, (84, 56, 38))
+    c.ell(170, 700, 62, 66, (166, 90, 56)); c.ell(310, 716, 44, 48, (178, 100, 62))
+    return c
+
+
+def courtyard_night():
+    c = Canvas()
+    c.gradient(0, 1250, (16, 20, 48), (50, 50, 90))
+    random.seed(3)
+    for _ in range(70):
+        c.ell(random.uniform(0, LW), random.uniform(0, 1000), 2.5, 2.5, (255, 255, 230))
+    c.ell(900, 330, 70, 70, (245, 245, 220))
+    mud_house(c, 60, 1350, 380, 260, wall=(110, 80, 60), roof=(80, 56, 40), door=(50, 36, 28))
+    c.rect(0, 1300, LW, LH, (60, 52, 46))
+    return c
+
+
+def brick_school(gov=False):
+    c = Canvas()
+    c.gradient(0, 1260, (120, 185, 235), (225, 240, 250))
+    cloud(c, 260, 450, 1.2, (255, 255, 255, 235))
+    c.rect(0, 1240, LW, LH, (110, 160, 84))
+    wall = (236, 232, 220) if gov else (186, 92, 70)
+    c.rect(120, 720, 1070, 1300, wall)
+    if not gov:
+        for row in range(16):
+            y = 735 + row * 35; off = 0 if row % 2 else 45
+            for col in range(11):
+                c.line([(120 + off + col * 90, y), (120 + off + col * 90, y + 30)], (160, 74, 56), 3)
+            c.line([(120, y + 32), (1070, y + 32)], (160, 74, 56), 3)
+    else:
+        c.rect(120, 1180, 1070, 1300, (60, 130, 80))
+    c.rect(100, 690, 1090, 730, (230, 225, 215) if not gov else (60, 130, 80))
+    c.rect(340, 600, 850, 690, (30, 110, 60), r=10); c.rect(360, 618, 830, 672, (245, 245, 235), r=6)
+    for wx in (180, 330, 760, 910):
+        c.rect(wx, 820, wx + 100, 960, (150, 200, 230)); c.rect(wx, 1060, wx + 100, 1170, (150, 200, 230))
+    c.rect(500, 1020, 690, 1300, (80, 60, 45))
+    if gov:
+        c.rect(1100, 450, 1108, 720, (90, 90, 90)); c.rect(1108, 450, 1180, 500, (30, 110, 60))
+    return c
+
+
+def classroom(exam=False):
+    c = Canvas()
+    c.gradient(0, LH, (230, 214, 178), (200, 180, 140))
+    c.rect(0, 1450, LW, LH, (170, 130, 90))
+    c.rect(150, 380, 1040, 900, (60, 48, 36), r=12); c.rect(175, 405, 1015, 875, (40, 80, 62))
+    c.rect(1070, 450, LW, 950, (255, 236, 190)); c.glow(1120, 700, 300, (255, 230, 170), 100)
+    if exam:
+        for x, y in [(160, 1700), (440, 1720), (980, 1700), (300, 1980), (1000, 1990)]:
+            c.rect(x - 110, y - 120, x + 110, y - 90, (140, 100, 60))
+            c.ell(x, y - 190, 70, 80, (250, 250, 250)); c.ell(x, y - 290, 50, 52, HAIR)
+    return c
+
+
+def kids_backs(c, pts):
+    for x, y in pts:
+        c.ell(x, y + 30, 140, 30, (150, 60, 60)); c.ell(x, y - 40, 85, 95, (240, 240, 240)); c.ell(x, y - 160, 58, 60, HAIR)
+
+
+def bus_stop():
+    c = Canvas()
+    c.gradient(0, 1150, (150, 200, 235), (250, 232, 200))
+    c.glow(240, 560, 260, (255, 230, 160), 120); c.ell(240, 560, 80, 80, (255, 232, 160))
+    hills(c, 1120, (140, 168, 120), 30, 14)
+    c.rect(0, 1180, LW, LH, (110, 160, 84))
+    c.rect(0, 1300, LW, 1480, (90, 90, 96))
+    for x in range(0, LW, 160):
+        c.rect(x + 20, 1385, x + 100, 1395, (240, 240, 230))
+    # colourful bus
+    c.rect(560, 980, 1180, 1340, (230, 120, 40), r=30)
+    c.rect(560, 1100, 1180, 1140, (30, 120, 170))
+    for wx in range(600, 1150, 120):
+        c.rect(wx, 1010, wx + 90, 1090, (170, 210, 235), r=8)
+    c.ell(680, 1345, 55, 55, (40, 40, 44)); c.ell(1060, 1345, 55, 55, (40, 40, 44))
+    c.ell(680, 1345, 22, 22, (160, 160, 160)); c.ell(1060, 1345, 22, 22, (160, 160, 160))
+    return c
+
+
+def lahore():
+    c = Canvas()
+    c.gradient(0, 1300, (250, 160, 100), (255, 220, 170))
+    c.glow(594, 1000, 350, (255, 200, 120), 140); c.ell(594, 1050, 100, 100, (255, 214, 140))
+    birds(c, [(300, 500, 1.2), (360, 460, 1), (800, 560, 1.1)])
+    # city skyline
+    random.seed(8)
+    x = 0
+    while x < LW:
+        w = random.randint(70, 140); h = random.randint(150, 420)
+        c.rect(x, 1300 - h, x + w, 1300, (120, 80, 90))
+        for wy in range(1300 - h + 30, 1280, 50):
+            for wx in range(x + 15, x + w - 20, 35):
+                c.rect(wx, wy, wx + 14, wy + 20, (255, 210, 150, 160))
+        x += w + random.randint(5, 20)
+    # tall minaret silhouette
+    c.poly([(560, 1300), (628, 1300), (606, 640), (582, 640)], (90, 60, 70))
+    c.rect(570, 620, 618, 650, (90, 60, 70)); c.poly([(576, 620), (612, 620), (594, 560)], (90, 60, 70))
+    c.poly([(470, 1300), (718, 1300), (650, 1180), (538, 1180)], (100, 66, 76))
+    c.rect(0, 1300, LW, LH, (80, 70, 80))
+    c.rect(0, 1420, LW, 1600, (60, 60, 66))
+    return c
