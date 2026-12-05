@@ -37,7 +37,8 @@ EP = dict(series_ur="احمد کی کہانی", series_en="AHMED'S STORY", slug=
                            ("ahmed", "...", "spoken version without '...' (optional)", "...")]), ...])
 ```
 Rules:
-- 5 scenes, 1–3 short lines each, total 30–50 s. First line must hook. Natural, simple Urdu.
+- 6 scenes, 2–3 lines each, total **62–75 s** (TikTok Creator Rewards only pays for videos of 1 minute or more —
+  check the duration build.py prints; add a line or scene if it is under 62 s). First line must hook. Natural, simple Urdu.
 - Speakers available: narrator, father, mother, teacher (female), master (male teacher), ahmed, friend.
   To add a new character: add a WEAR preset in scenes.py and a voice/label/colour in renderd.py
   (VOICES/LABEL/COLOR; voices: fasih = male, aegis = female, urdu_female = female; pitch via rubberband).
