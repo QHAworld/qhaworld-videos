@@ -192,3 +192,38 @@ def lahore():
     c.rect(0, 1300, LW, LH, (80, 70, 80))
     c.rect(0, 1420, LW, 1600, (60, 60, 66))
     return c
+
+
+def hostel(tod="day"):
+    """Small student hostel room in the city: bed, fan, window with city lights, shelf of books."""
+    c = Canvas()
+    top, bot = {"day": ((176, 204, 196), (150, 180, 172)), "evening": ((190, 160, 140), (160, 128, 112)),
+                "night": ((40, 48, 74), (56, 60, 84))}[tod]
+    c.gradient(0, LH, top, bot)
+    c.rect(0, 1520, LW, LH, tuple(int(v * .8) for v in bot))
+    win = {"day": (200, 230, 245), "evening": (250, 180, 120), "night": (20, 26, 60)}[tod]
+    c.rect(110, 560, 430, 960, (230, 226, 214)); c.rect(130, 580, 410, 940, win)
+    random.seed(5); x = 130
+    while x < 400:
+        w = min(random.randint(36, 60), 410 - x); h = random.randint(90, 230)
+        c.rect(x, 940 - h, x + w, 940, (110, 120, 140) if tod != "night" else (36, 40, 70))
+        for wy in range(940 - h + 14, 925, 28):
+            c.rect(x + 8, wy, x + 18, wy + 12, (255, 220, 140) if tod != "day" else (190, 210, 225))
+        x += w + 4
+    c.rect(263, 580, 277, 940, (230, 226, 214))
+    c.rect(740, 820, 1090, 840, (110, 76, 52))
+    for i, col in enumerate([(190, 70, 60), (60, 110, 160), (220, 170, 70), (80, 140, 90), (130, 90, 150), (200, 120, 70)]):
+        c.rect(770 + i * 44, 700 + (i % 3) * 14, 806 + i * 44, 820, col)
+    c.rect(588, 380, 600, 500, (90, 90, 96)); c.ell(594, 505, 34, 22, (90, 90, 96))
+    c.poly([(594, 500), (330, 480), (330, 506)], (120, 120, 126)); c.poly([(594, 500), (858, 480), (858, 506)], (120, 120, 126))
+    c.rect(640, 1560, 1188, 1600, (120, 80, 54)); c.rect(650, 1490, 1188, 1562, (90, 120, 170), r=20); c.rect(1020, 1450, 1180, 1510, (245, 245, 240), r=20)
+    c.rect(660, 1600, 690, 1720, (120, 80, 54)); c.rect(1130, 1600, 1160, 1720, (120, 80, 54))
+    if tod == "night":
+        c.glow(594, 560, 420, (255, 220, 150), 90)
+    return c
+
+
+def phone_at_ear(c, x, y, h, side=1):
+    """small mobile phone next to the head of a person drawn with put(c, who, x, y, h)"""
+    u = h / 10.0; hy = y - h + u * .95
+    c.rect(x + side * 1.0 * u - .22 * u, hy - .45 * u, x + side * 1.0 * u + .22 * u, hy + .55 * u, (30, 32, 40), r=.08 * u)

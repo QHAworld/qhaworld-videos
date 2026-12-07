@@ -3,6 +3,10 @@
 Goal: every day two new episodes go out on TikTok @qhaworld1 via Buffer at **13:00 and 21:00 Asia/Riyadh (+03:00)**,
 with the TikTok **AI-generated content** label on. Nothing else is posted.
 
+**The run is only finished when both Buffer posts show `scheduled`.** Run every command in the foreground (setup ~1 min, each render ~2-4 min) and never end the turn before step 7: the 2026-12-07 run stopped after 2 minutes and made nothing.
+
+The 09:00 and 17:00 slots belong to the Lion Boss task. Only 13:00 and 21:00 are yours.
+
 ## 1. Get the code
 ```
 git clone --depth 1 -b pipeline https://github.com/QHAworld/qhaworld-videos pipe
@@ -47,6 +51,7 @@ Rules:
   classroom(exam), bus_stop(), lahore(). Write new ones in scenes.py when needed (office, hostel, wedding,
   hospital, construction site, factory, airport, Riyadh skyline...). Keep the flat, friendly style. Never draw
   real people, logos, or faces at holy sites.
+- From episode 8 Ahmed is a young man: copy the two `renderd.VOICES[...]` lines from `episodes/ep08_ahmed.py`. Backgrounds also include hostel(tod), and phone_at_ear() for phone calls. About 17 lines give 62-66 s.
 - Ahmed's height by age: child 540, 13y 680, 15y 740, adult 800+.
 
 ## 4. Render and check
