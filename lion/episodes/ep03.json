@@ -1,0 +1,398 @@
+{
+ "slug": "lion-boss-ep03",
+ "number": 3,
+ "title_ur": "کھانا چور",
+ "title_en": "The Lunch Thief",
+ "shots": [
+  {
+   "id": "01",
+   "who": "b",
+   "hi": "मेरा खाना किसने खाया है?",
+   "ur": "میرا کھانا کس نے کھایا ہے؟",
+   "en": "Who ate my lunch?",
+   "ex": 0.85,
+   "mood": "angry",
+   "sfx": [
+    "thud"
+   ],
+   "img": "holding an empty steel lunch box, serious stern face, sitting behind wooden desk, looking at camera, close up portrait, modern office, warm light",
+   "move": "He looks at the camera sternly and shakes his head slowly, holding an empty lunch box.",
+   "pick": "a",
+   "use": [
+    0,
+    20
+   ],
+   "mouth": {
+    "k": {
+     "0": [
+      257,
+      271,
+      33
+     ],
+     "13": [
+      257,
+      271,
+      33
+     ],
+     "20": [
+      250,
+      267,
+      33
+     ]
+    },
+    "c": 0.15
+   }
+  },
+  {
+   "id": "02",
+   "who": "n",
+   "cast": "b",
+   "hi": "हर रोज़ बॉस का खाना ग़ायब हो जाता था।",
+   "ur": "ہر روز باس کا کھانا غائب ہو جاتا تھا۔",
+   "en": "Every day, the Boss's lunch disappeared.",
+   "ex": 0.6,
+   "mood": "sly",
+   "img": "looking down sadly at an empty plate on his wooden desk, confused sad face, modern office, warm light",
+   "move": "He looks down sadly at the empty plate and sighs, his head moves slowly.",
+   "pick": "b"
+  },
+  {
+   "id": "03",
+   "who": "f",
+   "hi": "बॉस, मैं तो डाइट पर हूँ! यह गधे का काम है!",
+   "ur": "باس، میں تو ڈائٹ پر ہوں! یہ گدھے کا کام ہے!",
+   "en": "Boss, I'm on a diet! Donkey did this!",
+   "ex": 0.7,
+   "mood": "sly",
+   "img": "hand on his chest, calm innocent face, standing in a modern office, looking at camera, close up portrait, warm light",
+   "move": "He speaks calmly to the camera with an innocent face, his head moves gently.",
+   "pick": "a",
+   "mouth": {
+    "k": {
+     "0": [
+      266,
+      277,
+      28
+     ],
+     "13": [
+      270,
+      286,
+      28
+     ],
+     "26": [
+      268,
+      291,
+      29
+     ],
+     "39": [
+      257,
+      294,
+      33
+     ],
+     "52": [
+      243,
+      283,
+      46
+     ],
+     "64": [
+      246,
+      311,
+      56
+     ]
+    }
+   }
+  },
+  {
+   "id": "04",
+   "who": "d",
+   "hi": "नहीं बॉस! मैं तो सिर्फ़ गाजर खाता हूँ!",
+   "ur": "نہیں باس! میں تو صرف گاجر کھاتا ہوں!",
+   "en": "No Boss! I only eat carrots!",
+   "ex": 0.75,
+   "mood": "calm",
+   "img": "holding a big orange carrot in his raised hand, sad worried face, looking at camera, portrait, modern office, warm light",
+   "move": "He looks worried at the camera, holds a carrot, his head moves gently and his ears drop.",
+   "seed": 9,
+   "pick": "a",
+   "mouth": {
+    "k": {
+     "0": [
+      265,
+      574,
+      42
+     ],
+     "13": [
+      275,
+      612,
+      40
+     ],
+     "26": [
+      249,
+      652,
+      40
+     ],
+     "39": [
+      232,
+      692,
+      42
+     ],
+     "52": [
+      262,
+      704,
+      44
+     ],
+     "64": [
+      290,
+      709,
+      46
+     ]
+    },
+    "c": -0.1,
+    "h": 0.4
+   }
+  },
+  {
+   "id": "05",
+   "who": "n",
+   "cast": "d",
+   "hi": "अगले दिन गधे ने खाने में मिर्चें भर दीं!",
+   "ur": "اگلے دن گدھے نے کھانے میں مرچیں بھر دیں!",
+   "en": "Next day, Donkey filled the lunch with chillies!",
+   "ex": 0.65,
+   "mood": "sly",
+   "img": "in an office kitchen, holding a big bowl full of red chilli peppers, clever happy face, warm light",
+   "move": "He holds the bowl of red chillies, smiles cleverly at the camera and nods, his ears wiggle.",
+   "pick": "a"
+  },
+  {
+   "id": "06",
+   "who": "f",
+   "hi": "वाह! आज तो बिरयानी है!",
+   "ur": "واہ! آج تو بریانی ہے!",
+   "en": "Wow! It's biryani today!",
+   "ex": 0.8,
+   "mood": "happy",
+   "img": "sitting in a dark office kitchen with a big plate of biryani rice in front of him, happy calm face, portrait",
+   "move": "He looks at the plate of rice happily and moves his head with joy.",
+   "pick": "a",
+   "mouth": {
+    "k": {
+     "0": [
+      260,
+      280,
+      30
+     ],
+     "9": [
+      259,
+      281,
+      30
+     ],
+     "12": [
+      258,
+      285,
+      30
+     ]
+    }
+   }
+  },
+  {
+   "id": "07",
+   "who": "f",
+   "hi": "पानी! पानी दो! मेरा मुँह जल गया!",
+   "ur": "پانی! پانی دو! میرا منہ جل گیا!",
+   "en": "Water! Give me water! My mouth is on fire!",
+   "ex": 0.9,
+   "mood": "shock",
+   "sfx": [
+    "cups"
+   ],
+   "img": "shocked, eyes wide open, mouth slightly open, tongue out, sweating, close up face, office kitchen",
+   "move": "He pants in shock with his tongue out, his mouth opens and closes and his head shakes quickly.",
+   "pick": "b",
+   "use": [
+    0,
+    30
+   ]
+  },
+  {
+   "id": "08",
+   "who": "b",
+   "hi": "क्यों लोमड़? तुम तो डाइट पर थे!",
+   "ur": "کیوں لومڑ؟ تم تو ڈائٹ پر تھے!",
+   "en": "Why, Fox? You were on a diet!",
+   "ex": 0.65,
+   "mood": "tense",
+   "img": "arms crossed, calm serious stern face, standing in an office kitchen doorway, looking at camera, close up portrait, warm light",
+   "move": "He stares at the camera with a raised eyebrow and moves his head slowly.",
+   "pick": "b",
+   "mouth": {
+    "k": {
+     "0": [
+      280,
+      264,
+      38
+     ],
+     "13": [
+      279,
+      292,
+      38
+     ],
+     "26": [
+      284,
+      313,
+      40
+     ],
+     "39": [
+      258,
+      302,
+      42
+     ],
+     "52": [
+      263,
+      303,
+      46
+     ],
+     "64": [
+      292,
+      324,
+      50
+     ]
+    },
+    "c": 0.28
+   }
+  },
+  {
+   "id": "09",
+   "who": "f",
+   "hi": "बॉस... यह डाइट वाली बिरयानी थी!",
+   "ur": "باس... یہ ڈائٹ والی بریانی تھی!",
+   "en": "Boss... it was diet biryani!",
+   "ex": 0.75,
+   "mood": "fun",
+   "img": "sad guilty face, looking at camera, close up portrait, one glass of water on the table, office kitchen",
+   "move": "He looks guilty at the camera, his ears drop and his head moves gently.",
+   "pick": "a",
+   "mouth": {
+    "k": {
+     "0": [
+      258,
+      305,
+      28
+     ],
+     "13": [
+      262,
+      318,
+      28
+     ],
+     "26": [
+      250,
+      332,
+      28
+     ],
+     "39": [
+      240,
+      326,
+      28
+     ],
+     "52": [
+      252,
+      364,
+      28
+     ],
+     "64": [
+      266,
+      375,
+      28
+     ]
+    }
+   }
+  },
+  {
+   "id": "10",
+   "who": "b",
+   "hi": "अब एक महीना, सब का खाना तुम बनाओगे!",
+   "ur": "اب ایک مہینہ، سب کا کھانا تم بناؤ گے!",
+   "en": "Now for one month, you cook for everyone!",
+   "ex": 0.8,
+   "mood": "angry",
+   "sfx": [
+    "thud"
+   ],
+   "img": "sitting behind wooden desk, serious face, looking at camera, close up portrait, modern office, warm light",
+   "move": "He leans forward and speaks seriously, moving his head firmly.",
+   "pick": "a",
+   "use": [
+    0,
+    20
+   ],
+   "mouth": {
+    "k": {
+     "0": [
+      260,
+      380,
+      40
+     ],
+     "6": [
+      262,
+      380,
+      42
+     ],
+     "13": [
+      274,
+      391,
+      40
+     ],
+     "16": [
+      278,
+      395,
+      40
+     ],
+     "18": [
+      280,
+      389,
+      40
+     ],
+     "20": [
+      276,
+      389,
+      40
+     ]
+    },
+    "c": 0.2,
+    "h": 0.45
+   }
+  },
+  {
+   "id": "11",
+   "who": "n",
+   "cast": "d",
+   "hi": "चोरी का खाना, कभी हज़म नहीं होता!",
+   "ur": "چوری کا کھانا، کبھی ہضم نہیں ہوتا!",
+   "en": "Stolen food never sits well!",
+   "ex": 0.55,
+   "mood": "win",
+   "sfx": [
+    "clap"
+   ],
+   "img": "sitting at a restaurant table with a big plate of carrots and rice, napkin on his chest, big happy smile, warm light",
+   "move": "He smiles happily at his plate of food, nods and wiggles his ears.",
+   "pick": "a"
+  },
+  {
+   "id": "12",
+   "who": "n",
+   "cast": "f",
+   "hi": "मज़ेदार कहानियों के लिए, हमें फ़ॉलो करें!",
+   "ur": "مزے دار کہانیوں کے لیے، ہمیں فالو کریں!",
+   "en": "Follow us for more funny stories!",
+   "ex": 0.6,
+   "mood": "fun",
+   "sfx": [
+    "cups"
+   ],
+   "img": "wearing a white chef hat and apron, tired sad face, standing behind a huge pile of onions in a kitchen",
+   "move": "He stands tired behind a pile of onions, sighs, and his head slowly drops.",
+   "pick": "b"
+  }
+ ]
+}

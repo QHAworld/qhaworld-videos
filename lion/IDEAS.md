@@ -5,10 +5,10 @@ Every story: a hook in the first 2 seconds, a lie or problem, a twist, a funny p
 ## Used (do not repeat)
 1. محنت کس کی؟ Who did the work? (report, page 5 does not exist) lesson: one question is enough to catch a lie
 2. جھوٹی چھٹی The Fake Sick Leave (cricket match, boss is "sick" too) lesson: a fake day off costs more
+3. کھانا چور The Lunch Thief (Boss's lunch vanishes, Fox "on a diet", Donkey's chillies, "diet biryani") lesson: stolen food never sits well
 
 ## Ideas
 - تنخواہ کا دن Salary day: Fox asks for a raise, Boss asks him to list what he did this month
-- دفتر کا جاسوس The office spy: someone eats the Boss's lunch every day; Donkey sets a trap with chillies
 - نیا ملازم The new employee: Fox orders the "new boy" around; he is the Boss's son in simple clothes
 - دیر سے آنا Late again: Fox has a new excuse every day until Boss offers him a free ride at 6am
 - اے سی کا ریموٹ The AC remote: office war over the remote, Boss's answer is a hand fan
