@@ -1,0 +1,159 @@
+{
+ "slug": "lion-boss-ep02",
+ "number": 2,
+ "title_ur": "جھوٹی چھٹی",
+ "title_en": "The Fake Sick Leave",
+ "shots": [
+  {
+   "id": "01",
+   "who": "f",
+   "hi": "बॉस... मैं बहुत बीमार हूँ। आज छुट्टी चाहिए।",
+   "ur": "باس... میں بہت بیمار ہوں۔ آج چھٹی چاہیے۔",
+   "en": "Boss... I am very sick. I need a day off.",
+   "ex": 0.75,
+   "mood": "sly",
+   "sfx": [
+    "phone"
+   ],
+   "img": "talking on a mobile phone held at his ear, fake sad sick face, sitting on a sofa at home, waist up",
+   "move": "He talks on the phone with a fake sad sick face, his head moves gently."
+  },
+  {
+   "id": "02",
+   "who": "b",
+   "hi": "अच्छा? ठीक है। आराम करो।",
+   "ur": "اچھا؟ ٹھیک ہے۔ آرام کرو۔",
+   "en": "Really? Okay. Get some rest.",
+   "ex": 0.6,
+   "mood": "sly",
+   "img": "sitting behind wooden desk talking on a telephone held at his ear, calm face, mouth closed, modern office, warm light",
+   "move": "He talks calmly on the telephone in his office and nods his head slowly."
+  },
+  {
+   "id": "03",
+   "who": "n",
+   "cast": "f",
+   "hi": "और लोमड़... सीधा क्रिकेट मैच देखने पहुँच गया!",
+   "ur": "اور لومڑ... سیدھا کرکٹ میچ دیکھنے پہنچ گیا!",
+   "en": "And Fox... went straight to the cricket match!",
+   "ex": 0.6,
+   "mood": "happy",
+   "sfx": [
+    "crowd"
+   ],
+   "img": "wearing sunglasses, sitting in a crowded cricket stadium stand, happy, holding popcorn, sunny day",
+   "move": "He sits in a sunny stadium, happily eats popcorn and looks around, the crowd moves behind him."
+  },
+  {
+   "id": "04",
+   "who": "f",
+   "hi": "वाह! क्या छक्का मारा है!",
+   "ur": "واہ! کیا چھکا مارا ہے!",
+   "en": "Wow! What a six!",
+   "ex": 0.9,
+   "mood": "happy",
+   "sfx": [
+    "crowd",
+    "clap"
+   ],
+   "img": "cheering in a crowded cricket stadium stand, both arms raised, mouth open, very happy, sunny day",
+   "move": "He cheers and shouts with joy, waving his raised arms, his mouth opening and closing, the crowd cheers behind him."
+  },
+  {
+   "id": "05",
+   "who": "b",
+   "hi": "अब बुख़ार कैसा है?",
+   "ur": "اب بخار کیسا ہے؟",
+   "en": "How is the fever now?",
+   "ex": 0.6,
+   "mood": "tense",
+   "sfx": [
+    "crowd"
+   ],
+   "img": "sitting in a crowded cricket stadium stand, holding popcorn, looking at camera with raised eyebrow, mouth closed, sunny day",
+   "move": "He slowly turns his head to the camera and stares with a raised eyebrow."
+  },
+  {
+   "id": "06",
+   "who": "f",
+   "hi": "बॉस! आप? यहाँ?",
+   "ur": "باس! آپ؟ یہاں؟",
+   "en": "Boss! You? Here?",
+   "ex": 0.9,
+   "mood": "shock",
+   "min": 36,
+   "img": "shocked, eyes wide open, mouth slightly open, close up face, cricket stadium crowd in background, sunny day",
+   "move": "He is shocked, his eyes are wide open, his head jerks back and his mouth trembles."
+  },
+  {
+   "id": "07",
+   "who": "b",
+   "hi": "हाँ। मैं भी बीमार हूँ!",
+   "ur": "ہاں۔ میں بھی بیمار ہوں!",
+   "en": "Yes. I am sick too!",
+   "ex": 0.75,
+   "mood": "fun",
+   "sfx": [
+    "crowd"
+   ],
+   "img": "smirking, wearing a cricket fan cap, sitting in a crowded cricket stadium stand, close up portrait, mouth closed, sunny day",
+   "move": "He smirks at the camera and shrugs his shoulders."
+  },
+  {
+   "id": "08",
+   "who": "d",
+   "hi": "और मैं यहाँ अकेला सारा काम कर रहा हूँ!",
+   "ur": "اور میں یہاں اکیلا سارا کام کر رہا ہوں!",
+   "en": "And I'm here doing all the work alone!",
+   "ex": 0.75,
+   "mood": "calm",
+   "sfx": [
+    "phone",
+    "type"
+   ],
+   "img": "sitting at an office desk buried under huge stacks of paper, tired sad face, looking at camera, mouth closed, modern office, warm light",
+   "move": "He sits behind big stacks of paper, looks tired, shakes his head and his ears drop."
+  },
+  {
+   "id": "09",
+   "who": "b",
+   "hi": "कल से गधे की एक हफ़्ते की छुट्टी! और लोमड़, उसका काम तुम करोगे!",
+   "ur": "کل سے گدھے کی ایک ہفتے کی چھٹی! اور لومڑ، اُس کا کام تم کرو گے!",
+   "en": "From tomorrow, Donkey gets a week off! And Fox, you will do his work!",
+   "ex": 0.75,
+   "mood": "angry",
+   "sfx": [
+    "thud"
+   ],
+   "img": "sitting behind wooden desk, serious face, looking at camera, close up portrait, mouth closed, modern office, warm light",
+   "move": "He leans forward and speaks seriously, moving his head firmly."
+  },
+  {
+   "id": "10",
+   "who": "n",
+   "cast": "d",
+   "hi": "झूठी छुट्टी, हमेशा महँगी पड़ती है!",
+   "ur": "جھوٹی چھٹی، ہمیشہ مہنگی پڑتی ہے!",
+   "en": "A fake day off always costs you more!",
+   "ex": 0.55,
+   "mood": "win",
+   "img": "relaxing on a beach chair by the sea, sunglasses, holding a coconut drink, big happy smile, sunny beach",
+   "move": "He relaxes on a beach chair, smiles, sips his drink and wiggles his ears, the sea waves move behind him."
+  },
+  {
+   "id": "11",
+   "who": "n",
+   "cast": "f",
+   "hi": "मज़ेदार कहानियों के लिए, हमें फ़ॉलो करें!",
+   "ur": "مزے دار کہانیوں کے لیے، ہمیں فالو کریں!",
+   "en": "Follow us for more funny stories!",
+   "ex": 0.6,
+   "mood": "fun",
+   "sfx": [
+    "type"
+   ],
+   "img": "sitting at an office desk buried under huge stacks of paper at night, exhausted, head resting on hand, desk lamp",
+   "move": "He sits exhausted behind stacks of paper, sighs, and his head slowly drops onto his hand."
+  }
+ ]
+}
