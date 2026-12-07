@@ -10,7 +10,7 @@ Buffer allows at most 10 scheduled posts per channel.
 
 ## 1. Set up (about 10 min)
 Branch `lion-pipeline` of QHAworld/qhaworld-videos, folder `lion/`. `cd lion; nohup ./setup.sh > /tmp/setup.log 2>&1 &` and wait for `SETUP OK`.
-The machine has 2 cores and 8 GB of memory: run ONE stage at a time, in the background with nohup, and check the log every few minutes with short waiting commands (a foreground command may last at most 10 minutes). Do not end the session while a stage is running. Every stage continues where it stopped if you run it again.
+The machine has 2 cores and 8 GB of memory: run ONE stage at a time, in the background with nohup, and check the log every few minutes with short waiting commands (a foreground command may last at most 10 minutes). Do not end the session while a stage is running. Every stage continues where it stopped if you run it again. The cloud machine can restart in the middle: if a stage's process is gone and its log has no `STAGE ... OK`, start the same stage again at once. The episode is only finished when both Buffer posts show `scheduled`.
 
 ## 2. Write the story
 Pick an unused idea from IDEAS.md (or a better new one). Copy `episodes/ep02.json` to `episodes/epNN.json`. `slug`: `lion-boss-epNN`, `number`: NN. 10-12 shots:
