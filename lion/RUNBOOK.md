@@ -5,7 +5,7 @@ Photorealistic lion, fox and donkey in suits; Urdu voices; Urdu + English subtit
 
 ## 0. Is there something to do?
 Buffer organization `6b0b061041bf8785cd4a4f9a`, TikTok channel `6b0b06dc8541f09ecbd59235`, YouTube channel `6b0b070f8541f09ecbd593ca`.
-`list_posts` (scheduled + sent): find the next FREE 09:00/17:00 slot that is at least 4 hours away. If 3 or more future 09:00/17:00 TikTok posts already exist, stop, nothing to make.
+`list_posts` (scheduled + sent): find the next FREE 09:00/17:00 slot that is at least 3.5 hours away. If 3 or more future 09:00/17:00 TikTok posts already exist, stop, nothing to make.
 Buffer allows at most 10 scheduled posts per channel.
 
 ## 1. Set up (about 10 min)
@@ -17,7 +17,7 @@ Pick an unused idea from IDEAS.md (or a better new one). Copy `episodes/ep02.jso
 - `who`: speaker b lion, f fox, d donkey, n narrator. `cast`: who is in the picture when the narrator speaks.
 - `hi`: the line in Devanagari with Urdu words (this is what is spoken), `ur`: the same words in Urdu script, `en`: English subtitle. Short natural lines, 3-12 words. Avoid one-word lines: the voice is clearer with 3 words or more.
 - `ex` emotion .5 calm to .9 strong. `mood` music: fun, angry, sly, happy, calm, tense, shock, win. `sfx`: thud clap crowd phone type snore cups.
-- `img`: what the character does (the look is added automatically; whole prompt must stay under 77 tokens). One character per picture. For talking shots write "mouth closed": the mouth is animated later. `move`: the movement for the video model.
+- `img`: what the character does (the look is added automatically; whole prompt must stay under 77 tokens). One character per picture. For talking shots describe a calm, serious or sad face and do NOT use the words mouth, smirk or shout (they give a roaring open mouth): the mouth is animated later. `move`: the movement for the video model.
 - Last shot: narrator says مزے دار کہانیوں کے لیے، ہمیں فالو کریں!
 
 ## 3. Stages: `python3 film.py episodes/epNN.json <stage>` (files appear in /home/claude/lionwork/<slug>/)

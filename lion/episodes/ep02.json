@@ -16,7 +16,33 @@
     "phone"
    ],
    "img": "talking on a mobile phone held at his ear, fake sad sick face, sitting on a sofa at home, waist up",
-   "move": "He talks on the phone with a fake sad sick face, his head moves gently."
+   "move": "He talks on the phone with a fake sad sick face, his head moves gently.",
+   "pick": "a",
+   "mouth": {
+    "k": {
+     "39": [
+      228,
+      338,
+      30
+     ],
+     "52": [
+      229,
+      337,
+      30
+     ],
+     "64": [
+      246,
+      360,
+      30
+     ]
+    },
+    "c": -0.1,
+    "h": 0.5
+   },
+   "use": [
+    26,
+    64
+   ]
   },
   {
    "id": "02",
@@ -27,7 +53,8 @@
    "ex": 0.6,
    "mood": "sly",
    "img": "sitting behind wooden desk talking on a telephone held at his ear, calm face, mouth closed, modern office, warm light",
-   "move": "He talks calmly on the telephone in his office and nods his head slowly."
+   "move": "He talks calmly on the telephone in his office and nods his head slowly.",
+   "pick": "a"
   },
   {
    "id": "03",
@@ -42,7 +69,8 @@
     "crowd"
    ],
    "img": "wearing sunglasses, sitting in a crowded cricket stadium stand, happy, holding popcorn, sunny day",
-   "move": "He sits in a sunny stadium, happily eats popcorn and looks around, the crowd moves behind him."
+   "move": "He sits in a sunny stadium, happily eats popcorn and looks around, the crowd moves behind him.",
+   "pick": "a"
   },
   {
    "id": "04",
@@ -57,7 +85,8 @@
     "clap"
    ],
    "img": "cheering in a crowded cricket stadium stand, both arms raised, mouth open, very happy, sunny day",
-   "move": "He cheers and shouts with joy, waving his raised arms, his mouth opening and closing, the crowd cheers behind him."
+   "move": "He cheers and shouts with joy, waving his raised arms, his mouth opening and closing, the crowd cheers behind him.",
+   "pick": "a"
   },
   {
    "id": "05",
@@ -70,8 +99,44 @@
    "sfx": [
     "crowd"
    ],
-   "img": "sitting in a crowded cricket stadium stand, holding popcorn, looking at camera with raised eyebrow, mouth closed, sunny day",
-   "move": "He slowly turns his head to the camera and stares with a raised eyebrow."
+   "img": "calm serious stern face, sitting quietly in a cricket stadium stand with a popcorn box, looking at camera, portrait, blurred crowd, sunny day",
+   "move": "He slowly turns his head to the camera and stares with a raised eyebrow.",
+   "pick": "a",
+   "mouth": {
+    "k": {
+     "0": [
+      244,
+      256,
+      24
+     ],
+     "13": [
+      236,
+      276,
+      25
+     ],
+     "26": [
+      229,
+      307,
+      27
+     ],
+     "39": [
+      233,
+      334,
+      30
+     ],
+     "52": [
+      244,
+      342,
+      32
+     ],
+     "64": [
+      255,
+      356,
+      34
+     ]
+    },
+    "c": 0.22
+   }
   },
   {
    "id": "06",
@@ -83,7 +148,8 @@
    "mood": "shock",
    "min": 36,
    "img": "shocked, eyes wide open, mouth slightly open, close up face, cricket stadium crowd in background, sunny day",
-   "move": "He is shocked, his eyes are wide open, his head jerks back and his mouth trembles."
+   "move": "He is shocked, his eyes are wide open, his head jerks back and his mouth trembles.",
+   "pick": "a"
   },
   {
    "id": "07",
@@ -96,8 +162,44 @@
    "sfx": [
     "crowd"
    ],
-   "img": "smirking, wearing a cricket fan cap, sitting in a crowded cricket stadium stand, close up portrait, mouth closed, sunny day",
-   "move": "He smirks at the camera and shrugs his shoulders."
+   "img": "calm face with a subtle smile, sitting relaxed in a cricket stadium stand, close up portrait, looking at camera, blurred crowd, sunny day",
+   "move": "He smirks at the camera and shrugs his shoulders.",
+   "pick": "a",
+   "mouth": {
+    "k": {
+     "0": [
+      237,
+      324,
+      28
+     ],
+     "13": [
+      248,
+      342,
+      30
+     ],
+     "26": [
+      260,
+      378,
+      32
+     ],
+     "39": [
+      271,
+      374,
+      34
+     ],
+     "52": [
+      292,
+      360,
+      36
+     ],
+     "64": [
+      303,
+      358,
+      38
+     ]
+    },
+    "c": 0.15
+   }
   },
   {
    "id": "08",
@@ -112,7 +214,29 @@
     "type"
    ],
    "img": "sitting at an office desk buried under huge stacks of paper, tired sad face, looking at camera, mouth closed, modern office, warm light",
-   "move": "He sits behind big stacks of paper, looks tired, shakes his head and his ears drop."
+   "move": "He sits behind big stacks of paper, looks tired, shakes his head and his ears drop.",
+   "pick": "a",
+   "mouth": {
+    "k": {
+     "0": [
+      248,
+      586,
+      36
+     ],
+     "13": [
+      241,
+      586,
+      36
+     ]
+    },
+    "c": -0.2,
+    "h": 0.4,
+    "J": 2.0
+   },
+   "use": [
+    0,
+    14
+   ]
   },
   {
    "id": "09",
@@ -126,7 +250,44 @@
     "thud"
    ],
    "img": "sitting behind wooden desk, serious face, looking at camera, close up portrait, mouth closed, modern office, warm light",
-   "move": "He leans forward and speaks seriously, moving his head firmly."
+   "move": "He leans forward and speaks seriously, moving his head firmly.",
+   "pick": "b",
+   "mouth": {
+    "k": {
+     "0": [
+      252,
+      412,
+      44
+     ],
+     "13": [
+      266,
+      426,
+      46
+     ],
+     "26": [
+      247,
+      430,
+      46
+     ],
+     "39": [
+      220,
+      417,
+      46
+     ],
+     "52": [
+      220,
+      410,
+      46
+     ],
+     "64": [
+      255,
+      416,
+      46
+     ]
+    },
+    "c": 0.2,
+    "h": 0.45
+   }
   },
   {
    "id": "10",
@@ -138,7 +299,8 @@
    "ex": 0.55,
    "mood": "win",
    "img": "relaxing on a beach chair by the sea, sunglasses, holding a coconut drink, big happy smile, sunny beach",
-   "move": "He relaxes on a beach chair, smiles, sips his drink and wiggles his ears, the sea waves move behind him."
+   "move": "He relaxes on a beach chair, smiles, sips his drink and wiggles his ears, the sea waves move behind him.",
+   "pick": "a"
   },
   {
    "id": "11",
@@ -153,7 +315,12 @@
     "type"
    ],
    "img": "sitting at an office desk buried under huge stacks of paper at night, exhausted, head resting on hand, desk lamp",
-   "move": "He sits exhausted behind stacks of paper, sighs, and his head slowly drops onto his hand."
+   "move": "He sits exhausted behind stacks of paper, sighs, and his head slowly drops onto his hand.",
+   "pick": "b",
+   "use": [
+    0,
+    50
+   ]
   }
  ]
 }
