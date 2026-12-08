@@ -51,7 +51,7 @@ Rules:
   classroom(exam), bus_stop(), lahore(). Write new ones in scenes.py when needed (office, hostel, wedding,
   hospital, construction site, factory, airport, Riyadh skyline...). Keep the flat, friendly style. Never draw
   real people, logos, or faces at holy sites.
-- From episode 8 Ahmed is a young man: copy the two `renderd.VOICES[...]` lines from `episodes/ep08_ahmed.py`. Backgrounds also include hostel(tod), and phone_at_ear() for phone calls. About 17 lines give 62-66 s.
+- From episode 8 Ahmed is a young man: copy the two `renderd.VOICES[...]` lines from `episodes/ep08_ahmed.py`. Backgrounds also include hostel(tod), office() with desk(c) (speaker `clerk`), and phone_at_ear() for phone calls. About 17 lines give 62-66 s.
 - Ahmed's height by age: child 540, 13y 680, 15y 740, adult 800+.
 
 ## 4. Render and check

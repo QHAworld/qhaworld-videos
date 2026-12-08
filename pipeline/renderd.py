@@ -15,12 +15,15 @@ VOICES = {  # model, length scale, pitch factor
     "ahmed": ("aegis", 1.0, 1.28),
     "master": ("fasih", 1.02, 0.82),
     "friend": ("fasih", 0.98, 1.2),
+    "clerk": ("fasih", 1.0, 0.95),
 }
 LABEL = {"father": ("ابو", "Father"), "mother": ("امی", "Mother"), "teacher": ("استانی", "Teacher"),
          "ahmed": ("احمد", "Ahmed"), "narrator": None,
-         "master": ("ماسٹر صاحب", "Teacher"), "friend": ("دوست", "Friend")}
+         "master": ("ماسٹر صاحب", "Teacher"), "friend": ("دوست", "Friend"),
+         "clerk": ("کلرک", "Clerk")}
 COLOR = {"narrator": (255, 236, 140), "father": (150, 210, 255), "mother": (255, 170, 190),
-         "teacher": (200, 180, 255), "ahmed": (170, 240, 170), "master": (200, 180, 255), "friend": (255, 200, 120)}
+         "teacher": (200, 180, 255), "ahmed": (170, 240, 170), "master": (200, 180, 255), "friend": (255, 200, 120),
+         "clerk": (180, 225, 225)}
 
 # scene: (bg, zoomdir, [(speaker, display urdu, spoken urdu or None, english)])
 SCRIPT = [

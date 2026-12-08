@@ -12,6 +12,7 @@ WEAR = {
     "mother": dict(shirt=(176, 56, 74), trousers=(150, 40, 60), female=True, dupatta=(232, 160, 60)),
     "teacher": dict(shirt=(120, 110, 100), trousers=(90, 84, 76), beard=True),
     "friend": dict(shirt=(110, 160, 90), trousers=(80, 110, 70)),
+    "clerk": dict(shirt=(84, 104, 140), trousers=(60, 66, 84)),
     "kid": dict(shirt=(250, 250, 250), trousers=(40, 70, 130)),
 }
 
@@ -227,3 +228,29 @@ def phone_at_ear(c, x, y, h, side=1):
     """small mobile phone next to the head of a person drawn with put(c, who, x, y, h)"""
     u = h / 10.0; hy = y - h + u * .95
     c.rect(x + side * 1.0 * u - .22 * u, hy - .45 * u, x + side * 1.0 * u + .22 * u, hy + .55 * u, (30, 32, 40), r=.08 * u)
+
+
+def office():
+    """College admission office: notice board, file cabinet, window. Draw desk(c) after the person who sits behind it."""
+    c = Canvas()
+    c.gradient(0, LH, (214, 222, 214), (186, 198, 190))
+    c.rect(0, 1520, LW, LH, (150, 128, 108))
+    c.rect(0, 1500, LW, 1524, (120, 98, 80))
+    c.rect(90, 620, 500, 940, (120, 80, 50), r=10); c.rect(110, 640, 480, 920, (206, 168, 116))
+    for x, y, col in [(135, 665, (250, 250, 245)), (255, 680, (255, 236, 160)), (370, 662, (200, 226, 250)),
+                      (150, 800, (250, 210, 200)), (270, 808, (250, 250, 245)), (378, 796, (210, 240, 200))]:
+        c.rect(x, y, x + 88, y + 100, col); c.ell(x + 44, y + 8, 7, 7, (200, 60, 50))
+        for i in range(3):
+            c.line([(x + 14, y + 34 + i * 20), (x + 74, y + 34 + i * 20)], (140, 140, 150), 3)
+    c.rect(720, 620, 1080, 940, (240, 238, 230)); c.rect(740, 640, 1060, 920, (190, 224, 242))
+    c.rect(893, 640, 907, 920, (240, 238, 230)); c.glow(900, 780, 260, (255, 250, 220), 80)
+    c.rect(560, 1120, 690, 1510, (130, 140, 150), r=8)
+    for i in range(3):
+        c.rect(572, 1135 + i * 125, 678, 1245 + i * 125, (156, 166, 176), r=6); c.rect(605, 1182 + i * 125, 645, 1194 + i * 125, (90, 96, 104))
+    return c
+
+
+def desk(c, x0=560, x1=1188, y=1600):
+    c.rect(x0, y, x1, y + 36, (132, 86, 54), r=8); c.rect(x0 + 24, y + 36, x1 - 24, y + 330, (108, 70, 44))
+    c.rect(x1 - 210, y - 44, x1 - 70, y - 22, (190, 70, 60)); c.rect(x1 - 200, y - 22, x1 - 60, y, (60, 110, 160))
+    c.rect(x0 + 60, y - 8, x0 + 180, y + 2, (252, 252, 245))
