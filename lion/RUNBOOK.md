@@ -26,6 +26,7 @@ Pick an unused idea from IDEAS.md (or a better new one). Copy `episodes/ep02.jso
 3. `clips` (~60-70 min) moving clips. 
 4. `grid`: LOOK at each grid_ID.jpg of shots where a character speaks. Check the clip did not change shape; if only part is good, set `"use": [first,last]` frames; if bad, delete cl/ID.mp4, set `"vseed": 1`, run clips again.
    Where the mouth is closed or nearly closed, add `"mouth": {"k": {"0": [x,y,hw], "13": [...], ...}}`: for the frames in the grid, the CENTRE of the closed lip line in pixels of the 512-wide frame and half the mouth width (lion face close up ~45, medium ~34, fox ~32, donkey ~29). The image you see may be shown smaller than 1536 px wide: read positions from the red numbers, not from the display. Optional `c` lip curve (+ corners down, - smile), `h` opening (.5). If the character already talks clearly in the clip, leave `mouth` out. If the face turns sideways, only give keys for the frontal frames.
+   The name tag and subtitles start at about y 550 of the 896-high frame: if a speaker's mouth sinks lower than about 540, they cover it. Use earlier frames (`use`) or another clip.
 5. `preview`: LOOK at preview.jpg: the opening must sit exactly on the lips. Fix the keys until it does.
 6. `render` (~18 min) full HD, then `finish`: LOOK at final.jpg. Check subtitles and pictures. To redo one shot delete hd/ID.mp4.
 Fail-safe: if something cannot be fixed in reasonable time, leave the shot without `mouth`, or use the other picture. Do not publish a film with a broken or frightening picture.

@@ -1,0 +1,377 @@
+{
+ "slug": "lion-boss-ep04",
+ "number": 4,
+ "title_ur": "پروموشن کا امتحان",
+ "title_en": "The Promotion Test",
+ "shots": [
+  {
+   "id": "01",
+   "who": "b",
+   "hi": "जो सबसे बड़ा पौधा उगाएगा, वही मैनेजर बनेगा!",
+   "ur": "جو سب سے بڑا پودا اُگائے گا، وہی مینیجر بنے گا!",
+   "en": "Whoever grows the biggest plant becomes manager!",
+   "ex": 0.75,
+   "mood": "fun",
+   "img": "holding a small clay flower pot, calm serious face, sitting behind wooden desk, looking at camera, close up portrait, modern office, warm light",
+   "move": "He looks straight at the camera with open eyes, speaks calmly and moves his head gently.",
+   "sfx": [
+    "thud"
+   ],
+   "take": 2,
+   "pick": "a",
+   "vseed": 1,
+   "mouth": {
+    "k": {
+     "0": [
+      253,
+      374,
+      42
+     ],
+     "13": [
+      270,
+      378,
+      42
+     ],
+     "26": [
+      287,
+      372,
+      38
+     ]
+    },
+    "c": 0.12
+   },
+   "use": [
+    0,
+    28
+   ]
+  },
+  {
+   "id": "02",
+   "who": "n",
+   "hi": "गधे ने रोज़ पानी दिया, मगर मिट्टी ख़ाली ही रही।",
+   "ur": "گدھے نے روز پانی دیا، مگر مٹی خالی ہی رہی۔",
+   "en": "Donkey watered it every day, but the soil stayed empty.",
+   "ex": 0.6,
+   "mood": "calm",
+   "img": "sitting at a table, both hands around a clay pot of brown soil, hopeful face, sunny balcony with green plants, portrait",
+   "move": "He looks at the camera with hope, his head moves gently and his ears wiggle.",
+   "cast": "d",
+   "seed": 12,
+   "pick": "a"
+  },
+  {
+   "id": "03",
+   "who": "d",
+   "hi": "एक महीना हो गया! कुछ भी नहीं निकला!",
+   "ur": "ایک مہینہ ہو گیا! کچھ بھی نہیں نکلا!",
+   "en": "It has been a month! Nothing came out!",
+   "ex": 0.75,
+   "mood": "calm",
+   "img": "sad worried face, looking at camera, portrait, a clay pot of bare soil on the table in front of him, living room, warm light",
+   "move": "He looks sadly at the camera, his head moves gently and his ears drop.",
+   "pick": "b",
+   "mouth": {
+    "k": {
+     "0": [
+      272,
+      430,
+      29
+     ],
+     "13": [
+      278,
+      467,
+      29
+     ],
+     "26": [
+      286,
+      506,
+      30
+     ],
+     "39": [
+      290,
+      528,
+      32
+     ],
+     "52": [
+      296,
+      533,
+      33
+     ],
+     "64": [
+      309,
+      540,
+      34
+     ]
+    }
+   }
+  },
+  {
+   "id": "04",
+   "who": "n",
+   "hi": "और लोमड़? वह बाज़ार से पौधा ख़रीद लाया!",
+   "ur": "اور لومڑ؟ وہ بازار سے پودا خرید لایا!",
+   "en": "And Fox? He just bought a plant from the market!",
+   "ex": 0.65,
+   "mood": "sly",
+   "img": "wearing green jacket, hugging one big leafy potted plant, happy face, outdoor plant shop, sunny day, medium shot",
+   "move": "He laughs happily in the plant shop and nods, the green leaves move in the wind.",
+   "cast": "f",
+   "take": 0,
+   "seed": 5,
+   "pick": "b"
+  },
+  {
+   "id": "05",
+   "who": "f",
+   "hi": "देखिए बॉस! यह मेरी दिन रात की मेहनत है!",
+   "ur": "دیکھیے باس! یہ میری دن رات کی محنت ہے!",
+   "en": "Look, Boss! This is my hard work, day and night!",
+   "ex": 0.75,
+   "mood": "sly",
+   "img": "standing next to a tall green potted plant, proud calm face, looking at camera, close up portrait, modern office, warm light",
+   "move": "He speaks proudly to the camera, his head moves gently.",
+   "pick": "b"
+  },
+  {
+   "id": "06",
+   "who": "d",
+   "hi": "माफ़ करना बॉस, मेरा गमला तो ख़ाली है।",
+   "ur": "معاف کرنا باس، میرا گملا تو خالی ہے۔",
+   "en": "Sorry Boss, my pot is empty.",
+   "ex": 0.7,
+   "mood": "calm",
+   "img": "holding a small clay pot of bare soil, sad guilty face, looking at camera, portrait, modern office, warm light",
+   "move": "He looks sadly at the camera, holds the clay pot, his head moves gently and his ears drop.",
+   "pick": "b",
+   "mouth": {
+    "k": {
+     "0": [
+      284,
+      505,
+      30
+     ],
+     "13": [
+      288,
+      535,
+      32
+     ]
+    }
+   },
+   "use": [
+    0,
+    14
+   ]
+  },
+  {
+   "id": "07",
+   "who": "b",
+   "hi": "मगर बीज तो नक़ली थे! वह उग ही नहीं सकते!",
+   "ur": "مگر بیج تو نقلی تھے! وہ اُگ ہی نہیں سکتے!",
+   "en": "But the seeds were fake! They can never grow!",
+   "ex": 0.7,
+   "mood": "tense",
+   "img": "arms crossed, calm serious stern face, standing in a modern office, looking at camera, close up portrait, warm light",
+   "move": "He stares at the camera with a raised eyebrow and moves his head slowly.",
+   "sfx": [
+    "thud"
+   ],
+   "pick": "b",
+   "mouth": {
+    "k": {
+     "0": [
+      280,
+      340,
+      46
+     ],
+     "13": [
+      301,
+      370,
+      48
+     ],
+     "26": [
+      298,
+      384,
+      50
+     ],
+     "39": [
+      290,
+      385,
+      52
+     ],
+     "52": [
+      294,
+      383,
+      54
+     ],
+     "64": [
+      304,
+      386,
+      56
+     ]
+    },
+    "c": 0.2
+   }
+  },
+  {
+   "id": "08",
+   "who": "f",
+   "hi": "बॉस... शायद मेरे हाथों में जादू है!",
+   "ur": "باس... شاید میرے ہاتھوں میں جادو ہے!",
+   "en": "Boss... maybe my hands are magic!",
+   "ex": 0.85,
+   "mood": "shock",
+   "img": "nervous guilty face, eyes wide open, sweating, looking at camera, close up portrait, green plant leaves behind him, modern office",
+   "move": "He is nervous, looks at the camera with wide eyes, his head moves gently and his ears drop.",
+   "pick": "a",
+   "mouth": {
+    "k": {
+     "0": [
+      251,
+      392,
+      36
+     ],
+     "13": [
+      250,
+      392,
+      36
+     ]
+    },
+    "c": -0.08
+   },
+   "use": [
+    0,
+    15
+   ]
+  },
+  {
+   "id": "09",
+   "who": "b",
+   "hi": "अच्छा? तो गमले पर क़ीमत क्यों लिखी है?",
+   "ur": "اچھا؟ تو گملے پر قیمت کیوں لکھی ہے؟",
+   "en": "Really? Then why is there a price on the pot?",
+   "ex": 0.65,
+   "mood": "fun",
+   "img": "sitting behind wooden desk, one clay flower pot with a small white price label on the desk, calm serious face, looking at camera, portrait, modern office",
+   "move": "He looks at the camera with a raised eyebrow and moves his head slowly, a clay pot stands on the desk.",
+   "seed": 5,
+   "pick": "b",
+   "mouth": {
+    "k": {
+     "0": [
+      288,
+      321,
+      27
+     ],
+     "13": [
+      299,
+      331,
+      29
+     ],
+     "26": [
+      300,
+      342,
+      29
+     ],
+     "39": [
+      297,
+      343,
+      30
+     ],
+     "52": [
+      299,
+      343,
+      31
+     ],
+     "64": [
+      306,
+      348,
+      32
+     ]
+    },
+    "c": 0.2
+   }
+  },
+  {
+   "id": "10",
+   "who": "b",
+   "hi": "आज से गधा मैनेजर है! और लोमड़, तुम माली हो!",
+   "ur": "آج سے گدھا مینیجر ہے! اور لومڑ، تم مالی ہو!",
+   "en": "From today, Donkey is the manager! And Fox, you are the gardener!",
+   "ex": 0.8,
+   "mood": "angry",
+   "img": "sitting behind wooden desk, serious face, looking at camera, close up portrait, modern office, warm light",
+   "move": "He leans forward and speaks seriously, moving his head firmly.",
+   "sfx": [
+    "thud",
+    "clap"
+   ],
+   "pick": "a",
+   "mouth": {
+    "k": {
+     "0": [
+      253,
+      369,
+      44
+     ],
+     "13": [
+      250,
+      370,
+      44
+     ],
+     "26": [
+      238,
+      398,
+      42
+     ],
+     "39": [
+      235,
+      394,
+      40
+     ],
+     "52": [
+      238,
+      394,
+      40
+     ],
+     "64": [
+      246,
+      396,
+      40
+     ]
+    },
+    "c": 0.2,
+    "h": 0.45
+   }
+  },
+  {
+   "id": "11",
+   "who": "n",
+   "hi": "सच्चे का गमला, कभी ख़ाली नहीं रहता!",
+   "ur": "سچے کا گملا، کبھی خالی نہیں رہتا!",
+   "en": "An honest one's pot never stays empty!",
+   "ex": 0.55,
+   "mood": "win",
+   "img": "sitting in a big leather chair behind a manager desk with flowers, big happy smile, modern office, warm light",
+   "move": "He sits in the big chair, smiles happily, nods and wiggles his ears.",
+   "cast": "d",
+   "sfx": [
+    "clap"
+   ],
+   "pick": "b"
+  },
+  {
+   "id": "12",
+   "who": "n",
+   "hi": "मज़ेदार कहानियों के लिए, हमें फ़ॉलो करें!",
+   "ur": "مزے دار کہانیوں کے لیے، ہمیں فالو کریں!",
+   "en": "Follow us for more funny stories!",
+   "ex": 0.6,
+   "mood": "fun",
+   "img": "wearing green jacket and straw hat, tired sad face, holding one metal watering can, standing among potted plants in a garden, medium shot",
+   "move": "He stands tired in the garden, sighs, and his head slowly drops.",
+   "cast": "f",
+   "seed": 5,
+   "pick": "b"
+  }
+ ]
+}
