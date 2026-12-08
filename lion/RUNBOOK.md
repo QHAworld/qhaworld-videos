@@ -38,3 +38,8 @@ Fail-safe: if something cannot be fixed in reasonable time, leave the shot witho
 4. Check both posts have status `scheduled` at the right time. Never use shareNow. Never post one episode twice.
 5. Commit the episode file, IDEAS.md (move the story to Used) and progress.json to `lion-pipeline`.
 If TikTok reports too many posts through the API: do not retry in a loop, tell the owner.
+
+## Notes from earlier runs
+- Buffer `upload_asset` fails with "requires additional permissions" (9 Dec 2026). `create_post` still accepts the link directly: assets [{"video":{"url":"https://raw.githubusercontent.com/..."}}].
+- Golden balloons in a donkey picture turn into golden horns: leave balloons out of donkey shots.
+- If the camera tilts down and the mouth sinks, change `vseed` AND write "sits still" / "stands still" in `move`.

@@ -1,0 +1,434 @@
+{
+ "slug": "lion-boss-ep05",
+ "number": 5,
+ "title_ur": "اُدھار کا کل",
+ "title_en": "The Loan",
+ "shots": [
+  {
+   "id": "01",
+   "who": "f",
+   "hi": "यार, पाँच हज़ार उधार दे दो! कल पक्का लौटा दूँगा!",
+   "ur": "یار، پانچ ہزار اُدھار دے دو! کل پکا لوٹا دوں گا!",
+   "en": "Buddy, lend me five thousand! I'll return it tomorrow!",
+   "ex": 0.75,
+   "mood": "sly",
+   "img": "one hand on his heart, sad pleading face, looking at camera, close up portrait, modern office, warm light",
+   "move": "He looks straight at the camera with open eyes, speaks calmly and nods gently.",
+   "pick": "a",
+   "vseed": 1,
+   "mouth": {
+    "k": {
+     "0": [
+      212,
+      374,
+      32
+     ],
+     "13": [
+      207,
+      374,
+      32
+     ],
+     "26": [
+      211,
+      375,
+      32
+     ],
+     "39": [
+      250,
+      372,
+      32
+     ],
+     "52": [
+      285,
+      388,
+      30
+     ],
+     "64": [
+      286,
+      391,
+      30
+     ]
+    }
+   }
+  },
+  {
+   "id": "02",
+   "who": "n",
+   "hi": "मगर वह कल... तीन महीने तक नहीं आया!",
+   "ur": "مگر وہ کل... تین مہینے تک نہیں آیا!",
+   "en": "But that tomorrow... did not come for three months!",
+   "ex": 0.6,
+   "mood": "fun",
+   "img": "hiding behind a big green potted plant, peeking out, worried eyes, modern office corridor, medium shot",
+   "move": "He hides behind the green plant, looks left and right nervously, the leaves move.",
+   "cast": "f",
+   "pick": "a"
+  },
+  {
+   "id": "03",
+   "who": "f",
+   "hi": "गधे भाई, मैं तो शहर से बाहर हूँ!",
+   "ur": "گدھے بھائی، میں تو شہر سے باہر ہوں!",
+   "en": "Brother Donkey, I am out of the city!",
+   "ex": 0.75,
+   "mood": "sly",
+   "img": "hiding under a wooden table, table top above his head, holding a black mobile phone at his ear, worried face, portrait, dark office",
+   "move": "He holds the phone at his ear, sits still at his desk and speaks with open eyes.",
+   "sfx": [
+    "phone"
+   ],
+   "seed": 5,
+   "pick": "a",
+   "vseed": 3,
+   "use": [
+    26,
+    64
+   ],
+   "mouth": {
+    "k": {
+     "26": [
+      273,
+      377,
+      24
+     ],
+     "39": [
+      287,
+      384,
+      24
+     ],
+     "52": [
+      277,
+      384,
+      24
+     ],
+     "64": [
+      251,
+      386,
+      24
+     ]
+    }
+   }
+  },
+  {
+   "id": "04",
+   "who": "d",
+   "hi": "मगर तुम तो मेरे सामने बैठे हो!",
+   "ur": "مگر تم تو میرے سامنے بیٹھے ہو!",
+   "en": "But you are sitting right in front of me!",
+   "ex": 0.75,
+   "mood": "shock",
+   "img": "confused calm face, standing in a modern office, looking at camera, waist up, medium shot, warm light",
+   "move": "He stands still, speaks to the camera with open eyes, his ears wiggle.",
+   "sfx": [
+    "thud"
+   ],
+   "pick": "a",
+   "vseed": 3,
+   "seed": 5,
+   "use": [
+    0,
+    14
+   ],
+   "mouth": {
+    "k": {
+     "0": [
+      282,
+      497,
+      29
+     ],
+     "13": [
+      278,
+      532,
+      29
+     ]
+    }
+   }
+  },
+  {
+   "id": "05",
+   "who": "b",
+   "hi": "फ़िक्र मत करो। मेरे पास एक तरकीब है।",
+   "ur": "فکر مت کرو۔ میرے پاس ایک ترکیب ہے۔",
+   "en": "Don't worry. I have a plan.",
+   "ex": 0.6,
+   "mood": "tense",
+   "img": "sitting behind wooden desk, hands folded, calm serious face, looking at camera, close up portrait, modern office, warm light",
+   "move": "He looks at the camera calmly and nods his head slowly.",
+   "pick": "a",
+   "mouth": {
+    "k": {
+     "0": [
+      262,
+      354,
+      40
+     ],
+     "13": [
+      281,
+      389,
+      40
+     ],
+     "26": [
+      298,
+      411,
+      40
+     ],
+     "39": [
+      285,
+      396,
+      42
+     ],
+     "52": [
+      290,
+      396,
+      42
+     ],
+     "64": [
+      304,
+      402,
+      42
+     ]
+    },
+    "c": 0.15
+   }
+  },
+  {
+   "id": "06",
+   "who": "b",
+   "hi": "मुबारक हो! लोमड़ का पाँच हज़ार का इनाम निकला है!",
+   "ur": "مبارک ہو! لومڑ کا پانچ ہزار کا انعام نکلا ہے!",
+   "en": "Congratulations! Fox has won a prize of five thousand!",
+   "ex": 0.85,
+   "mood": "happy",
+   "img": "calm proud face, many golden balloons behind him, looking at camera, close up portrait, modern office party, warm light",
+   "move": "He looks straight at the camera with open eyes, speaks proudly and nods gently.",
+   "sfx": [
+    "clap"
+   ],
+   "seed": 5,
+   "pick": "a",
+   "vseed": 1,
+   "mouth": {
+    "k": {
+     "0": [
+      263,
+      342,
+      46
+     ],
+     "13": [
+      274,
+      429,
+      46
+     ],
+     "26": [
+      272,
+      468,
+      46
+     ],
+     "39": [
+      258,
+      502,
+      46
+     ],
+     "52": [
+      248,
+      491,
+      46
+     ],
+     "64": [
+      251,
+      481,
+      46
+     ]
+    },
+    "c": 0.25
+   }
+  },
+  {
+   "id": "07",
+   "who": "f",
+   "hi": "मैं आ गया बॉस! मेरा इनाम कहाँ है?",
+   "ur": "میں آ گیا باس! میرا انعام کہاں ہے؟",
+   "en": "I am here, Boss! Where is my prize?",
+   "ex": 0.9,
+   "mood": "happy",
+   "img": "standing in front of golden balloons, excited bright eyes, looking at camera, close up portrait, modern office, warm light",
+   "move": "He speaks excitedly to the camera, his head moves gently, golden balloons move behind him.",
+   "sfx": [
+    "crowd"
+   ],
+   "pick": "a"
+  },
+  {
+   "id": "08",
+   "who": "b",
+   "hi": "यह इनाम तुम्हारी तनख़्वाह से निकला है! और गधे को मिलेगा!",
+   "ur": "یہ انعام تمہاری تنخواہ سے نکلا ہے! اور گدھے کو ملے گا!",
+   "en": "This prize came out of your salary! And Donkey gets it!",
+   "ex": 0.75,
+   "mood": "angry",
+   "img": "arms crossed, calm serious stern face, golden balloons behind him, looking at camera, close up portrait, modern office",
+   "move": "He stares at the camera with a raised eyebrow and moves his head slowly.",
+   "sfx": [
+    "thud"
+   ],
+   "pick": "a",
+   "mouth": {
+    "k": {
+     "0": [
+      262,
+      356,
+      40
+     ],
+     "13": [
+      275,
+      378,
+      42
+     ],
+     "26": [
+      273,
+      381,
+      44
+     ],
+     "39": [
+      278,
+      386,
+      46
+     ],
+     "52": [
+      287,
+      394,
+      48
+     ],
+     "64": [
+      301,
+      401,
+      50
+     ]
+    },
+    "c": 0.2
+   }
+  },
+  {
+   "id": "09",
+   "who": "f",
+   "hi": "लेकिन बॉस, मैंने कहा था, कल दे दूँगा!",
+   "ur": "لیکن باس، میں نے کہا تھا، کل دے دوں گا!",
+   "en": "But Boss, I said I would pay tomorrow!",
+   "ex": 0.85,
+   "mood": "shock",
+   "img": "nervous guilty face, eyes wide open, looking at camera, close up portrait, golden balloons behind him, modern office",
+   "move": "He is nervous, looks at the camera with wide eyes, his head moves gently and his ears drop.",
+   "pick": "a",
+   "use": [
+    0,
+    42
+   ],
+   "mouth": {
+    "k": {
+     "0": [
+      250,
+      405,
+      38
+     ],
+     "13": [
+      242,
+      411,
+      38
+     ],
+     "26": [
+      228,
+      432,
+      38
+     ],
+     "39": [
+      224,
+      489,
+      36
+     ],
+     "52": [
+      238,
+      545,
+      34
+     ]
+    }
+   }
+  },
+  {
+   "id": "10",
+   "who": "b",
+   "hi": "मुबारक हो लोमड़! तुम्हारा वह कल, आज आ गया है!",
+   "ur": "مبارک ہو لومڑ! تمہارا وہ کل، آج آ گیا ہے!",
+   "en": "Congratulations, Fox! Your tomorrow has come today!",
+   "ex": 0.75,
+   "mood": "fun",
+   "img": "sitting behind wooden desk, calm face with a subtle smile, looking at camera, close up portrait, modern office, warm light",
+   "move": "He looks at the camera, speaks calmly and moves his head gently.",
+   "sfx": [
+    "clap"
+   ],
+   "pick": "a",
+   "use": [
+    0,
+    27
+   ],
+   "mouth": {
+    "k": {
+     "0": [
+      262,
+      370,
+      50
+     ],
+     "13": [
+      268,
+      392,
+      50
+     ],
+     "26": [
+      245,
+      405,
+      48
+     ]
+    },
+    "c": 0.15
+   }
+  },
+  {
+   "id": "11",
+   "who": "n",
+   "hi": "उधार लेकर छुपने वाला, आख़िर पकड़ा ही जाता है!",
+   "ur": "اُدھار لے کر چھپنے والا، آخر پکڑا ہی جاتا ہے!",
+   "en": "Whoever borrows and hides always gets caught in the end!",
+   "ex": 0.55,
+   "mood": "win",
+   "img": "big happy smile, sitting in a big leather chair behind a desk, flowers on the desk, modern office, warm light, medium shot",
+   "move": "He sits in the chair, smiles happily, nods and wiggles his ears.",
+   "cast": "d",
+   "sfx": [
+    "clap"
+   ],
+   "seed": 9,
+   "pick": "b",
+   "use": [
+    0,
+    48
+   ]
+  },
+  {
+   "id": "12",
+   "who": "n",
+   "hi": "मज़ेदार कहानियों के लिए, हमें फ़ॉलो करें!",
+   "ur": "مزے دار کہانیوں کے لیے، ہمیں فالو کریں!",
+   "en": "Follow us for more funny stories!",
+   "ex": 0.6,
+   "mood": "fun",
+   "img": "tired sad face, sitting alone at an office desk, holding an open empty brown wallet, modern office, warm light, medium shot",
+   "move": "He looks sadly at the empty wallet, sighs, and his head slowly drops.",
+   "cast": "f",
+   "pick": "b",
+   "use": [
+    0,
+    50
+   ]
+  }
+ ]
+}

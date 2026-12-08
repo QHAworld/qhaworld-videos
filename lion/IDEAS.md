@@ -7,6 +7,7 @@ Every story: a hook in the first 2 seconds, a lie or problem, a twist, a funny p
 2. جھوٹی چھٹی The Fake Sick Leave (cricket match, boss is "sick" too) lesson: a fake day off costs more
 3. کھانا چور The Lunch Thief (Boss's lunch vanishes, Fox "on a diet", Donkey's chillies, "diet biryani") lesson: stolen food never sits well
 4. پروموشن کا امتحان The Promotion Test (fake seeds, Fox buys a plant, price tag on the pot, Fox becomes the gardener) lesson: an honest one's pot never stays empty
+5. اُدھار کا کل The Loan (Fox borrows 5000 "till tomorrow", hides, "out of the city" on the phone in front of Donkey; Boss announces a prize that comes out of his salary; "your tomorrow has come today") lesson: whoever borrows and hides gets caught in the end
 
 ## Ideas
 - تنخواہ کا دن Salary day: Fox asks for a raise, Boss asks him to list what he did this month
@@ -17,5 +18,4 @@ Every story: a hook in the first 2 seconds, a lie or problem, a twist, a funny p
 - میٹنگ The useless meeting: two hours to decide what time to have the meeting
 - موبائل کی لت Phone addiction: Fox watches videos all day and sees himself live on the Boss's screen
 - خوشامد Flattery: Fox praises a terrible painting; Boss says the cleaner made it with his mop
-- ادھار The loan: Fox borrows money from Donkey and starts hiding; Donkey arranges a "prize"
 - بونس The bonus: whoever helps others first gets it
