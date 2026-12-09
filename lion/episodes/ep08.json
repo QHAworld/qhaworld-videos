@@ -1,0 +1,570 @@
+{
+ "slug": "lion-boss-ep08",
+ "number": 8,
+ "style": 2,
+ "title_ur": "اے سی کا ریموٹ",
+ "title_en": "The AC Remote",
+ "stills": [
+  {
+   "name": "fox_remote",
+   "prompt": "photo of an anthropomorphic red fox, green suit, white shirt, red tie, sitting relaxed in a big office chair, smug face, holding a TV remote control pointed up at a white air conditioner on the wall, modern office, one fox only",
+   "seeds": [
+    811,
+    812,
+    813
+   ]
+  },
+  {
+   "name": "fox_fan",
+   "prompt": "photo of an anthropomorphic red fox, green suit, white shirt, red tie, standing in a modern office, sweating, holding one round woven straw hand fan in front of his chest, funny tired face, looking at camera, waist up, one fox only",
+   "seeds": [
+    821,
+    822,
+    823
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "00",
+   "who": "n",
+   "ex": 0.5,
+   "cast": "f",
+   "frames": 40,
+   "mood": "sneaky",
+   "still": "stills/fox_remote.png",
+   "zk": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.45
+    ],
+    [
+     "L",
+     1.12,
+     0.5,
+     0.42
+    ]
+   ],
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "❄️",
+     "t": 0.1,
+     "d": "L-0.15",
+     "x": 200,
+     "y": 300,
+     "size": 200
+    },
+    {
+     "type": "sticker",
+     "txt": "16°C",
+     "t": 0.15,
+     "d": "L-0.2",
+     "x": 700,
+     "y": 300,
+     "size": 380
+    }
+   ],
+   "sfx": [
+    {
+     "n": "whoosh",
+     "at": 0.05,
+     "g": 0.2
+    }
+   ]
+  },
+  {
+   "id": "01",
+   "who": "b",
+   "hi": "लोमड़! ये दफ़्तर है या बर्फ़ ख़ाना?",
+   "ur": "لومڑ! یہ دفتر ہے یا برف خانہ؟",
+   "en": "Fox! Is this an office or an ice house?!",
+   "ex": 0.85,
+   "more": 3,
+   "mood": "angry",
+   "cam": [
+    396,
+    480,
+    0.72,
+    0.62
+   ],
+   "fx": [
+    {
+     "type": "punch",
+     "t": 0,
+     "amt": 0.12,
+     "d": 0.5
+    },
+    {
+     "type": "shake",
+     "t": 0.15,
+     "d": 0.4,
+     "amt": 10
+    },
+    {
+     "type": "sticker",
+     "ch": "🥶",
+     "t": 0.3,
+     "d": "L-0.4",
+     "x": 900,
+     "y": 330
+    }
+   ],
+   "sfx": [
+    {
+     "n": "whoosh",
+     "at": -0.3,
+     "g": 0.25
+    },
+    {
+     "n": "vineboomsoft",
+     "at": 0,
+     "g": 0.14
+    }
+   ]
+  },
+  {
+   "id": "02",
+   "who": "f",
+   "hi": "बॉस, ठंडक में दिमाग़ तेज़ चलता है!",
+   "ur": "باس، ٹھنڈک میں دماغ تیز چلتا ہے!",
+   "en": "Boss, a cool brain works faster!",
+   "ex": 0.8,
+   "mood": "sneaky",
+   "cam": [
+    372,
+    500,
+    0.8,
+    0.72
+   ],
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "🧠❄️",
+     "t": "VE-0.4",
+     "d": 1.0,
+     "x": 240,
+     "y": 300,
+     "size": 360
+    }
+   ],
+   "sfx": [
+    {
+     "n": "ding",
+     "at": "VE+0.05",
+     "g": 0.07
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "who": "d",
+   "hi": "बॉस, मैं तो सुबह से काँप रहा हूँ!",
+   "ur": "باس، میں تو صبح سے کانپ رہا ہوں!",
+   "en": "Boss, I've been shivering since morning!",
+   "ex": 0.65,
+   "mood": "innocent",
+   "cam": [
+    450,
+    640,
+    0.85,
+    0.78
+   ],
+   "fx": [
+    {
+     "type": "shake",
+     "t": 0.3,
+     "d": "L-0.5",
+     "amt": 5
+    },
+    {
+     "type": "sticker",
+     "ch": "🥶",
+     "t": 0.5,
+     "d": "L-0.6",
+     "x": 880,
+     "y": 280
+    }
+   ],
+   "sfx": [
+    {
+     "n": "slideup",
+     "at": 0.02,
+     "g": 0.06
+    }
+   ]
+  },
+  {
+   "id": "04",
+   "who": "b",
+   "hi": "अच्छा? तो ठंडे दिमाग़ से आज कितना काम किया?",
+   "ur": "اچھا؟ تو ٹھنڈے دماغ سے آج کتنا کام کیا؟",
+   "en": "Oh really? So how much work did your cool brain do today?",
+   "ex": 0.75,
+   "mood": "calm",
+   "cam": [
+    396,
+    500,
+    0.95,
+    0.85
+   ],
+   "fx": [
+    {
+     "type": "push",
+     "amt": 0.1
+    },
+    {
+     "type": "sticker",
+     "ch": "🤨",
+     "t": 1.0,
+     "d": "L-1.1",
+     "x": 900,
+     "y": 330
+    }
+   ],
+   "sfx": [
+    {
+     "n": "whooshdown",
+     "at": -0.2,
+     "g": 0.12
+    }
+   ]
+  },
+  {
+   "id": "05",
+   "who": "f",
+   "hi": "बॉस... ठंड में मेरी उंगलियाँ जम गई थीं!",
+   "ur": "باس... ٹھنڈ میں میری انگلیاں جم گئی تھیں!",
+   "en": "Boss... my fingers froze in the cold!",
+   "ex": 0.8,
+   "mood": "punch",
+   "dart": 1,
+   "cam": [
+    372,
+    490,
+    0.66,
+    0.58
+   ],
+   "fx": [
+    {
+     "type": "punch",
+     "t": "L-0.7",
+     "amt": 0.1,
+     "d": 0.6
+    },
+    {
+     "type": "sticker",
+     "ch": "😂",
+     "t": "L-0.75",
+     "d": 0.75,
+     "x": 880,
+     "y": 330,
+     "size": 230
+    }
+   ],
+   "sfx": [
+    {
+     "n": "laugh",
+     "at": "L-0.45",
+     "g": 0.22
+    }
+   ]
+  },
+  {
+   "id": "06",
+   "who": "b",
+   "ex": 0.75,
+   "frames": 52,
+   "mood": "stare",
+   "cam": [
+    396,
+    470,
+    0.62,
+    0.5
+   ],
+   "fx": [
+    {
+     "type": "push",
+     "amt": 0.16
+    },
+    {
+     "type": "sticker",
+     "ch": "😐",
+     "t": 0.6,
+     "d": "L-0.7",
+     "x": 900,
+     "y": 330
+    }
+   ],
+   "sfx": [
+    {
+     "n": "crickets",
+     "at": 0,
+     "g": 0.1,
+     "p": 0.3
+    }
+   ]
+  },
+  {
+   "id": "07",
+   "who": "b",
+   "hi": "ठीक है! आज से रिमोट मेरे पास... और तुम्हारे लिए ये तोहफ़ा!",
+   "ur": "ٹھیک ہے! آج سے ریموٹ میرے پاس... اور تمہارے لیے یہ تحفہ!",
+   "en": "Fine! From today the remote stays with me... and this gift is for you!",
+   "ex": 0.8,
+   "mood": "build",
+   "cam": [
+    396,
+    500,
+    0.8,
+    0.66
+   ],
+   "fx": [
+    {
+     "type": "punch",
+     "t": "VE-0.55",
+     "amt": 0.2,
+     "d": 0.9
+    },
+    {
+     "type": "shake",
+     "t": "VE-0.55",
+     "d": 0.6,
+     "amt": 18
+    },
+    {
+     "type": "flash",
+     "t": "VE-0.55"
+    },
+    {
+     "type": "sticker",
+     "ch": "🎁",
+     "t": "VE-0.55",
+     "d": 1.2,
+     "x": 540,
+     "y": 330,
+     "size": 260
+    }
+   ],
+   "sfx": [
+    {
+     "n": "vineboom",
+     "at": "VE-0.55",
+     "g": 0.55
+    },
+    {
+     "n": "riser",
+     "at": "VE-1.55",
+     "g": 0.07
+    }
+   ]
+  },
+  {
+   "id": "08",
+   "who": "n",
+   "hi": "और लोमड़ को मिला... हाथ का पंखा!",
+   "ur": "اور لومڑ کو ملا... ہاتھ کا پنکھا!",
+   "en": "And Fox got... a hand fan!",
+   "ex": 0.7,
+   "cast": "f",
+   "mood": "party",
+   "still": "stills/fox_fan.png",
+   "zk": [
+    [
+     0,
+     2.0,
+     0.5,
+     0.3
+    ],
+    [
+     "VE-1.0",
+     1.8,
+     0.5,
+     0.3
+    ],
+    [
+     "VE-0.7",
+     1.02,
+     0.5,
+     0.47
+    ],
+    [
+     "L",
+     1.08,
+     0.5,
+     0.46
+    ]
+   ],
+   "fx": [
+    {
+     "type": "flash",
+     "t": "VE-0.7"
+    },
+    {
+     "type": "sticker",
+     "ch": "🤣🤣",
+     "t": "VE-0.4",
+     "d": "L-VE+0.35",
+     "x": 540,
+     "y": 300,
+     "size": 420
+    }
+   ],
+   "sfx": [
+    {
+     "n": "whooshdown",
+     "at": "VE-0.7",
+     "g": 0.25
+    },
+    {
+     "n": "bonk",
+     "at": "VE-0.3",
+     "g": 0.3
+    },
+    {
+     "n": "laughsmall",
+     "at": "VE-0.2",
+     "g": 0.15
+    }
+   ]
+  },
+  {
+   "id": "09",
+   "who": "f",
+   "hi": "बॉस, इस पंखे का रिमोट कहाँ है?",
+   "ur": "باس، اس پنکھے کا ریموٹ کہاں ہے؟",
+   "en": "Boss, where's the remote for this fan?",
+   "ex": 0.9,
+   "mood": "shock",
+   "shock": 1,
+   "cam": [
+    372,
+    490,
+    0.7,
+    0.6
+   ],
+   "fx": [
+    {
+     "type": "shake",
+     "t": 0.05,
+     "d": 0.7,
+     "amt": 12
+    },
+    {
+     "type": "sticker",
+     "ch": "😱",
+     "t": 0.15,
+     "d": "L-0.25",
+     "x": 900,
+     "y": 330,
+     "size": 220
+    }
+   ],
+   "sfx": [
+    {
+     "n": "boing",
+     "at": 0.05,
+     "g": 0.22
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "who": "b",
+   "hi": "इसका रिमोट तुम्हारा हाथ है... चलाते रहो!",
+   "ur": "اس کا ریموٹ تمہارا ہاتھ ہے... چلاتے رہو!",
+   "en": "Its remote is your own hand... keep it going!",
+   "ex": 0.75,
+   "tail": 1.2,
+   "more": 1,
+   "mood": "punch",
+   "cam": [
+    396,
+    490,
+    0.7,
+    0.6
+   ],
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "😏",
+     "t": 0.5,
+     "d": "VE-0.6",
+     "x": 900,
+     "y": 330
+    },
+    {
+     "type": "punch",
+     "t": "VE-0.1",
+     "amt": 0.08,
+     "d": 0.9
+    },
+    {
+     "type": "sticker",
+     "ch": "😂",
+     "t": "VE-0.05",
+     "d": "L-VE",
+     "x": 540,
+     "y": 330,
+     "size": 300
+    }
+   ],
+   "sfx": [
+    {
+     "n": "laugh",
+     "at": "VE+0.35",
+     "g": 0.32
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "who": "n",
+   "hi": "जो चीज़ सबकी है, उसमें सबका ख़याल रखो! मज़ेदार कहानियों के लिए, हमें फ़ॉलो करें!",
+   "ur": "جو چیز سب کی ہے، اس میں سب کا خیال رکھو! مزے دار کہانیوں کے لیے، ہمیں فالو کریں!",
+   "en": "What belongs to everyone, share with care! Follow us for more funny stories!",
+   "ex": 0.65,
+   "cast": "d",
+   "mood": "outro",
+   "cam": [
+    450,
+    620,
+    0.95,
+    0.85
+   ],
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "👏",
+     "t": 0.6,
+     "d": "L-0.8",
+     "x": 880,
+     "y": 330
+    },
+    {
+     "type": "sticker",
+     "ch": "❄️",
+     "t": 1.2,
+     "d": "L-1.4",
+     "x": 200,
+     "y": 330,
+     "size": 160
+    }
+   ],
+   "sfx": [
+    {
+     "n": "ding",
+     "at": 0,
+     "g": 0.14
+    },
+    {
+     "n": "applause",
+     "at": 0.3,
+     "g": 0.07
+    }
+   ]
+  }
+ ]
+}

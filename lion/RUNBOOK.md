@@ -60,6 +60,8 @@ If TikTok reports too many posts through the API: do not retry in a loop, tell t
 
 ## Notes from earlier runs
 - Buffer `upload_asset` fails with "requires additional permissions" (9 Dec 2026). `create_post` still accepts the link directly: assets [{"video":{"url":"https://raw.githubusercontent.com/..."}}].
+- Ready stills also: `stills/fox_remote.png` (Fox in a chair with a remote), `stills/fox_fan.png` (Fox holding a woven hand fan) (ep08).
+- A meme sound right on top of a short line can make the speech check fail (ep08 line 02 heard .15 with a ding on it): put the sound after the voice (`"at": "VE+0.05"`).
 - Golden balloons in a donkey picture turn into golden horns: leave balloons out of donkey shots.
 - If the camera tilts down and the mouth sinks, change `vseed` AND write "sits still" / "stands still" in `move`.
 - A painting with the character's own name in the prompt turns into a portrait of that animal: for a painting alone use cast "n" and the word "nobody" (ep06).

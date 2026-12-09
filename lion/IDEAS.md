@@ -10,11 +10,11 @@ Every story: a hook in the first 2 seconds, a lie or problem, a twist, a funny p
 5. اُدھار کا کل The Loan (Fox borrows 5000 "till tomorrow", hides, "out of the city" on the phone in front of Donkey; Boss announces a prize that comes out of his salary; "your tomorrow has come today") lesson: whoever borrows and hides gets caught in the end
 6. جھوٹی تعریف The Flattery (Boss shows a messy "painting", Fox praises it, Donkey says it looks like a dirty cloth; it is the cleaner's mop cloth, Fox now does the mopping) lesson: an honest word is always better than false praise
 7. دیر سے آنا Late Again (made by hand with the owner, desi music + meme sounds: Fox 2 hours late, "traffic" though he lives next door, "two cats fighting", Donkey: "yesterday his rooster was sick", Boss: "I'll pick you up at 6 am", Fox arrives first... in pajamas, Boss: "now come wearing clothes too") lesson: no excuses, be on time
+8. اے سی کا ریموٹ The AC Remote (Fox sets the AC to 16°C, "a cool brain works faster", Donkey shivering, "my fingers froze" so no work; Boss keeps the remote and gives Fox a hand fan; "where's the remote for this fan?" "your own hand, keep it going!") lesson: what belongs to everyone, share with care
 
 ## Ideas
 - تنخواہ کا دن Salary day: Fox asks for a raise, Boss asks him to list what he did this month
 - نیا ملازم The new employee: Fox orders the "new boy" around; he is the Boss's son in simple clothes
-- اے سی کا ریموٹ The AC remote: office war over the remote, Boss's answer is a hand fan
 - بھولا ہوا بٹوہ The lost wallet: Donkey returns it, Fox says he should have kept it; it was a test
 - میٹنگ The useless meeting: two hours to decide what time to have the meeting
 - موبائل کی لت Phone addiction: Fox watches videos all day and sees himself live on the Boss's screen
