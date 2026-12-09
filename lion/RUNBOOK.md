@@ -43,3 +43,5 @@ If TikTok reports too many posts through the API: do not retry in a loop, tell t
 - Buffer `upload_asset` fails with "requires additional permissions" (9 Dec 2026). `create_post` still accepts the link directly: assets [{"video":{"url":"https://raw.githubusercontent.com/..."}}].
 - Golden balloons in a donkey picture turn into golden horns: leave balloons out of donkey shots.
 - If the camera tilts down and the mouth sinks, change `vseed` AND write "sits still" / "stands still" in `move`.
+- A painting with the character's own name in the prompt turns into a portrait of that animal: for a painting alone use cast "n" and the word "nobody" (ep06).
+- If a picture is good except for hands at the bottom, crop it (zoom in about 1.4x, keeping the top) with PIL and save it under the same im/ name before clips (ep06 shot 08).

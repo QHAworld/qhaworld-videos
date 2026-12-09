@@ -1,0 +1,325 @@
+{
+ "slug": "lion-boss-ep06",
+ "number": 6,
+ "title_ur": "جھوٹی تعریف",
+ "title_en": "The Flattery",
+ "shots": [
+  {
+   "id": "01",
+   "who": "b",
+   "hi": "बताओ, यह तस्वीर कैसी है? सच सच बताना!",
+   "ur": "بتاؤ، یہ تصویر کیسی ہے؟ سچ سچ بتانا!",
+   "en": "Tell me, how is this painting? Be honest!",
+   "ex": 0.7,
+   "mood": "tense",
+   "img": "calm serious face, framed abstract painting with red and blue paint smudges on the wall behind him, looking at camera, head and shoulders close up, modern office",
+   "move": "He looks straight at the camera with open eyes, stands still, speaks calmly and nods gently.",
+   "seed": 7,
+   "pick": "b",
+   "use": [
+    0,
+    16
+   ],
+   "mouth": {
+    "k": {
+     "0": [
+      250,
+      410,
+      40
+     ],
+     "13": [
+      250,
+      410,
+      40
+     ]
+    },
+    "c": 0.15
+   }
+  },
+  {
+   "id": "02",
+   "who": "f",
+   "hi": "वाह बॉस! ऐसी तस्वीर तो पूरी दुनिया में नहीं है!",
+   "ur": "واہ باس! ایسی تصویر تو پوری دنیا میں نہیں ہے!",
+   "en": "Wow Boss! There is no painting like this in the whole world!",
+   "ex": 0.85,
+   "mood": "happy",
+   "img": "one hand on his heart, amazed bright eyes, calm face, looking at camera, close up portrait, modern office, warm light",
+   "move": "He stands still, speaks excitedly to the camera with open eyes, his head moves gently.",
+   "sfx": [
+    "clap"
+   ],
+   "pick": "b"
+  },
+  {
+   "id": "03",
+   "who": "n",
+   "hi": "लोमड़ समझा, यह तस्वीर बॉस ने ख़ुद बनाई है!",
+   "ur": "لومڑ سمجھا، یہ تصویر باس نے خود بنائی ہے!",
+   "en": "Fox thought the Boss had painted it himself!",
+   "ex": 0.6,
+   "mood": "sly",
+   "img": "photo of one large abstract painting in a golden frame, red and blue paint smudges and dirty grey stains, hanging on an office wall, spotlight, nobody",
+   "move": "A large abstract painting in a golden frame hangs on an office wall, soft light slowly moves across the painting.",
+   "cast": "n",
+   "seed": 5,
+   "pick": "b"
+  },
+  {
+   "id": "04",
+   "who": "d",
+   "hi": "बॉस, मुझे तो यह गंदा कपड़ा लगता है!",
+   "ur": "باس، مجھے تو یہ گندا کپڑا لگتا ہے!",
+   "en": "Boss, to me it looks like a dirty cloth!",
+   "ex": 0.7,
+   "mood": "fun",
+   "img": "bright red knitted vest, confused calm face, standing in a modern office, looking at camera, waist up, medium shot, warm light",
+   "move": "He stands still, speaks to the camera with open eyes, his ears wiggle.",
+   "sfx": [
+    "thud"
+   ],
+   "seed": 12,
+   "pick": "b",
+   "use": [
+    0,
+    16
+   ],
+   "mouth": {
+    "k": {
+     "0": [
+      255,
+      478,
+      29
+     ],
+     "13": [
+      272,
+      515,
+      29
+     ]
+    }
+   }
+  },
+  {
+   "id": "05",
+   "who": "f",
+   "hi": "चुप करो गधे! तुम्हें आर्ट की समझ नहीं है!",
+   "ur": "چپ کرو گدھے! تمہیں آرٹ کی سمجھ نہیں ہے!",
+   "en": "Be quiet, Donkey! You don't understand art!",
+   "ex": 0.8,
+   "mood": "sly",
+   "img": "proud calm face, chin up, arms crossed, looking at camera, close up portrait, modern office, warm light",
+   "move": "He stands still, looks proudly at the camera with open eyes, speaks and nods gently.",
+   "pick": "a",
+   "use": [
+    0,
+    18
+   ],
+   "mouth": {
+    "k": {
+     "0": [
+      232,
+      338,
+      30
+     ],
+     "13": [
+      230,
+      352,
+      30
+     ]
+    }
+   }
+  },
+  {
+   "id": "06",
+   "who": "b",
+   "hi": "अच्छा लोमड़! तुम्हें इस में क्या नज़र आता है?",
+   "ur": "اچھا لومڑ! تمہیں اِس میں کیا نظر آتا ہے؟",
+   "en": "Okay Fox! What do you see in it?",
+   "ex": 0.65,
+   "mood": "tense",
+   "img": "sitting behind wooden desk, hands folded, calm serious face, looking at camera, close up portrait, modern office, warm light",
+   "move": "He sits still, looks at the camera calmly and nods his head slowly.",
+   "pick": "a",
+   "mouth": {
+    "k": {
+     "0": [
+      250,
+      306,
+      38
+     ],
+     "13": [
+      262,
+      318,
+      38
+     ],
+     "26": [
+      280,
+      325,
+      38
+     ],
+     "39": [
+      258,
+      340,
+      38
+     ],
+     "52": [
+      258,
+      342,
+      38
+     ],
+     "64": [
+      256,
+      345,
+      38
+     ]
+    },
+    "c": 0.15
+   }
+  },
+  {
+   "id": "07",
+   "who": "f",
+   "hi": "बॉस, इस में आप की मेहनत और अक़्ल नज़र आती है!",
+   "ur": "باس، اِس میں آپ کی محنت اور عقل نظر آتی ہے!",
+   "en": "Boss, I see your hard work and your wisdom in it!",
+   "ex": 0.85,
+   "mood": "happy",
+   "img": "hands together, sweet calm face, shining eyes, looking at camera, close up portrait, modern office, warm light",
+   "move": "He stands still, speaks sweetly to the camera with open eyes, his head moves gently.",
+   "sfx": [
+    "crowd"
+   ],
+   "pick": "a"
+  },
+  {
+   "id": "08",
+   "who": "b",
+   "hi": "यह तस्वीर नहीं, सफ़ाई वाले का पोंछा है!",
+   "ur": "یہ تصویر نہیں، صفائی والے کا پونچھا ہے!",
+   "en": "This is not a painting. It is the cleaner's mop cloth!",
+   "ex": 0.8,
+   "mood": "shock",
+   "img": "arms crossed, calm serious stern face, framed messy brown abstract painting on the wall behind him, looking at camera, close up portrait, modern office, warm light",
+   "move": "He stands still, stares at the camera with a raised eyebrow and moves his head slowly.",
+   "sfx": [
+    "thud"
+   ],
+   "pick": "a",
+   "use": [
+    0,
+    18
+   ],
+   "mouth": {
+    "k": {
+     "0": [
+      255,
+      497,
+      40
+     ],
+     "13": [
+      258,
+      497,
+      40
+     ]
+    },
+    "c": 0.2
+   }
+  },
+  {
+   "id": "09",
+   "who": "f",
+   "hi": "मगर बॉस, यह पोंछा भी बहुत ख़ूबसूरत है!",
+   "ur": "مگر باس، یہ پونچھا بھی بہت خوبصورت ہے!",
+   "en": "But Boss, even the mop cloth is very beautiful!",
+   "ex": 0.8,
+   "mood": "fun",
+   "img": "nervous guilty face, eyes wide open, looking at camera, close up portrait, modern office, warm light",
+   "move": "He is nervous, stands still, looks at the camera with wide eyes, his head moves gently.",
+   "pick": "a"
+  },
+  {
+   "id": "10",
+   "who": "b",
+   "hi": "बहुत ख़ूब! तो आज से यह पोंछा तुम लगाओगे!",
+   "ur": "بہت خوب! تو آج سے یہ پونچھا تم لگاؤ گے!",
+   "en": "Very good! Then from today, you will do the mopping!",
+   "ex": 0.75,
+   "mood": "win",
+   "img": "sitting behind wooden desk, calm face with a subtle smile, looking at camera, close up portrait, modern office, warm light",
+   "move": "He sits still, looks at the camera, speaks calmly and moves his head gently.",
+   "sfx": [
+    "clap"
+   ],
+   "pick": "a",
+   "mouth": {
+    "k": {
+     "0": [
+      257,
+      300,
+      36
+     ],
+     "13": [
+      251,
+      326,
+      36
+     ],
+     "26": [
+      249,
+      351,
+      36
+     ],
+     "39": [
+      242,
+      355,
+      36
+     ],
+     "52": [
+      231,
+      356,
+      36
+     ],
+     "64": [
+      233,
+      356,
+      36
+     ]
+    },
+    "c": 0.15
+   }
+  },
+  {
+   "id": "11",
+   "who": "n",
+   "hi": "झूठी तारीफ़ से, सच्ची बात हमेशा बेहतर है!",
+   "ur": "جھوٹی تعریف سے، سچی بات ہمیشہ بہتر ہے!",
+   "en": "An honest word is always better than false praise!",
+   "ex": 0.55,
+   "mood": "win",
+   "img": "big happy smile, sitting in a big leather chair behind a desk, flowers on the desk, modern office, warm light, medium shot",
+   "move": "He sits in the chair, smiles happily, nods and wiggles his ears.",
+   "sfx": [
+    "clap"
+   ],
+   "cast": "d",
+   "pick": "b",
+   "use": [
+    26,
+    64
+   ]
+  },
+  {
+   "id": "12",
+   "who": "n",
+   "hi": "मज़ेदार कहानियों के लिए, हमें फ़ॉलो करें!",
+   "ur": "مزے دار کہانیوں کے لیے، ہمیں فالو کریں!",
+   "en": "Follow us for more funny stories!",
+   "ex": 0.6,
+   "mood": "fun",
+   "img": "tired sad face, waist up, holding a wooden mop handle with both hands, cleaning bucket, modern office corridor, warm light",
+   "move": "He slowly mops the floor, looks tired and sighs.",
+   "cast": "f",
+   "seed": 5,
+   "pick": "b"
+  }
+ ]
+}
