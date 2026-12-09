@@ -13,6 +13,8 @@ WEAR = {
     "teacher": dict(shirt=(120, 110, 100), trousers=(90, 84, 76), beard=True),
     "friend": dict(shirt=(110, 160, 90), trousers=(80, 110, 70)),
     "clerk": dict(shirt=(84, 104, 140), trousers=(60, 66, 84)),
+    "groom": dict(shirt=(236, 214, 150), trousers=(250, 250, 250)),
+    "bride": dict(shirt=(190, 30, 50), trousers=(160, 24, 44), female=True, dupatta=(214, 40, 60)),
     "kid": dict(shirt=(250, 250, 250), trousers=(40, 70, 130)),
 }
 
@@ -254,3 +256,24 @@ def desk(c, x0=560, x1=1188, y=1600):
     c.rect(x0, y, x1, y + 36, (132, 86, 54), r=8); c.rect(x0 + 24, y + 36, x1 - 24, y + 330, (108, 70, 44))
     c.rect(x1 - 210, y - 44, x1 - 70, y - 22, (190, 70, 60)); c.rect(x1 - 200, y - 22, x1 - 60, y, (60, 110, 160))
     c.rect(x0 + 60, y - 8, x0 + 180, y + 2, (252, 252, 245))
+
+
+def wedding_courtyard(tod="night"):
+    """Simple village wedding: courtyard at night with string lights, marigold garlands, a decorated charpai stage."""
+    c = courtyard_night()
+    random.seed(11)
+    cols = [(255, 214, 90), (255, 140, 90), (250, 250, 210), (140, 220, 255)]
+    for row, (y0, sag) in enumerate([(560, 90), (700, 70)]):
+        pts = [(x, y0 + sag * (1 - ((x - 594) / 594.0) ** 2)) for x in range(0, LW + 1, 40)]
+        c.line(pts, (70, 60, 50), 3)
+        for i, (x, y) in enumerate(pts[::2]):
+            col = cols[(i + row) % 4]; c.glow(x, y + 10, 40, col, 70); c.ell(x, y + 10, 8, 8, col)
+    for gx in range(80, LW, 150):
+        for k in range(6):
+            c.ell(gx, 1000 + k * 26, 14, 14, (255, 160, 30) if k % 2 == 0 else (255, 200, 40))
+    c.rect(300, 1420, 900, 1470, (180, 40, 60), r=10)
+    c.rect(300, 1470, 900, 1500, (120, 80, 54))
+    for x in range(320, 900, 46):
+        c.ell(x, 1430, 10, 10, (255, 190, 40))
+    c.glow(594, 1200, 520, (255, 200, 120), 60)
+    return c
