@@ -9,11 +9,11 @@ Every story: a hook in the first 2 seconds, a lie or problem, a twist, a funny p
 4. پروموشن کا امتحان The Promotion Test (fake seeds, Fox buys a plant, price tag on the pot, Fox becomes the gardener) lesson: an honest one's pot never stays empty
 5. اُدھار کا کل The Loan (Fox borrows 5000 "till tomorrow", hides, "out of the city" on the phone in front of Donkey; Boss announces a prize that comes out of his salary; "your tomorrow has come today") lesson: whoever borrows and hides gets caught in the end
 6. جھوٹی تعریف The Flattery (Boss shows a messy "painting", Fox praises it, Donkey says it looks like a dirty cloth; it is the cleaner's mop cloth, Fox now does the mopping) lesson: an honest word is always better than false praise
+7. دیر سے آنا Late Again (made by hand with the owner, desi music + meme sounds: Fox 2 hours late, "traffic" though he lives next door, "two cats fighting", Donkey: "yesterday his rooster was sick", Boss: "I'll pick you up at 6 am", Fox arrives first... in pajamas, Boss: "now come wearing clothes too") lesson: no excuses, be on time
 
 ## Ideas
 - تنخواہ کا دن Salary day: Fox asks for a raise, Boss asks him to list what he did this month
 - نیا ملازم The new employee: Fox orders the "new boy" around; he is the Boss's son in simple clothes
-- دیر سے آنا Late again: Fox has a new excuse every day until Boss offers him a free ride at 6am
 - اے سی کا ریموٹ The AC remote: office war over the remote, Boss's answer is a hand fan
 - بھولا ہوا بٹوہ The lost wallet: Donkey returns it, Fox says he should have kept it; it was a test
 - میٹنگ The useless meeting: two hours to decide what time to have the meeting

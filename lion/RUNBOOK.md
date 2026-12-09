@@ -3,6 +3,8 @@ Owner: Zakir (QHA World). Slots: every day **09:00 and 17:00 Asia/Riyadh (+03:00
 Photorealistic lion, fox and donkey in suits; Urdu voices; Urdu + English subtitles; 40-55 seconds; AI label always ON.
 13:00 and 21:00 belong to another scheduled task (Ahmed ki Kahani). Never touch those posts.
 
+Episode 7 (Late Again) was made by hand on 2026-12-09 and is scheduled for 2026-12-10 09:00. Never overwrite a video file that already exists on branch `lion-boss`: use the episode number from progress.json.
+
 ## 0. Is there something to do?
 Buffer organization `6b0b061041bf8785cd4a4f9a`, TikTok channel `6b0b06dc8541f09ecbd59235`, YouTube channel `6b0b070f8541f09ecbd593ca`.
 `list_posts` (scheduled + sent): find the next FREE 09:00/17:00 slot that is at least 3.5 hours away. If 3 or more future 09:00/17:00 TikTok posts already exist, stop, nothing to make.
