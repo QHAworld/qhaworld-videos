@@ -1,6 +1,6 @@
 # Lion Boss: how to make and schedule one episode
 Owner: Zakir (QHA World). Slots: every day **09:00 and 17:00 Asia/Riyadh (+03:00)** on TikTok @qhaworld1 and YouTube "QHA World", through Buffer.
-Photorealistic lion, fox and donkey in suits; Urdu voices; Urdu + English subtitles; desi music, meme sounds and TikTok edits (style 2); 45-55 seconds; AI label always ON.
+Photorealistic lion, fox and donkey in suits; Urdu voices; Urdu + English subtitles; desi music, meme sounds and TikTok edits (style 2); 62-75 seconds (owner 2026-12-10: always MORE than 1 minute); AI label always ON.
 13:00 and 21:00 belong to another scheduled task (Ahmed ki Kahani). Never touch those posts.
 
 Episode 7 (Late Again) was made by hand on 2026-12-09 and is scheduled for 2026-12-10 09:00. Never overwrite a video file that already exists on branch `lion-boss`: use the episode number from progress.json.
@@ -20,7 +20,7 @@ TikTok edits (zoom punches, shakes, flashes, emoji stickers) and more jokes. `fi
 The three characters always use the same faces in `heroes/` (b lion, f fox, d donkey): they blink, move the head and talk with the voice.
 Do NOT use the old stages images/clips/grid/preview/render (style 1) any more.
 
-Story (about 45-55 s, 11-13 shots): a hook in the first 2 s (a short silent "cold open" still is good), 3-4 escalating funny excuses or
+Story (62-75 s, 15-18 shots; owner 2026-12-10: every film must be LONGER than 1 minute, because TikTok only pays for videos over 1 minute): a hook in the first 2 s (a short silent "cold open" still is good), 5-6 escalating funny excuses or
 jokes, a silent reaction shot, a twist, a picture gag, a final punchline, the narrator's lesson + "مزے دار کہانیوں کے لیے، ہمیں فالو کریں!".
 Shot fields:
 - `id`, `who` (b f d n), `hi` (Devanagari, spoken), `ur`, `en` as before; silent shots have no `hi` and `frames` (24 per second).
@@ -45,6 +45,7 @@ Stages, one at a time in the background with nohup (python3 film2.py episodes/ep
 2. `stills` only if the episode needs new pictures (~6 min), then LOOK and pick.
 3. `talk` (~25 min) all shots. 4. `fx` (~5 min). 5. `finish` (~2 min, subtitles). 6. `music` (~1 min): desi score + voices + meme sounds,
    the film is `<slug>-final.mp4`. LOOK at final.jpg (stickers, faces, subtitles).
+Length: `music` prints the length (FILM ... s). If it is under 62 s, add a joke shot (voices, talk, fx for the new shot, then finish, music again). Never publish a style 2 film under 62 s.
 7. `check` (~2 min): speech recognition on the finished film. Every line should read "heard" .75 or better; if a line is buried, lower the
    sound effect that sits on it (`g`) and run `music` and `check` again.
 To redo one shot: delete hdraw/ID.mp4 (and hd/ID.mp4), run `talk ID`, `fx ID`, then finish, music.
