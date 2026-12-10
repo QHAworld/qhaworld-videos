@@ -16,6 +16,7 @@ WEAR = {
     "groom": dict(shirt=(236, 214, 150), trousers=(250, 250, 250)),
     "bride": dict(shirt=(190, 30, 50), trousers=(160, 24, 44), female=True, dupatta=(214, 40, 60)),
     "kid": dict(shirt=(250, 250, 250), trousers=(40, 70, 130)),
+    "wife": dict(shirt=(70, 120, 110), trousers=(50, 96, 88), female=True, dupatta=(236, 226, 200)),  # silent: narrator speaks for her
 }
 
 
@@ -276,4 +277,29 @@ def wedding_courtyard(tod="night"):
     for x in range(320, 900, 46):
         c.ell(x, 1430, 10, 10, (255, 190, 40))
     c.glow(594, 1200, 520, (255, 200, 120), 60)
+    return c
+
+
+def baby(c, x, y, u, col=(250, 246, 236)):
+    """small swaddled baby held at (x, y) - use with put(..., pose="hold") and y = feet_y - 5.0*u"""
+    c.ell(x, y - .1 * u, 1.25 * u, .62 * u, col)
+    c.ell(x - .75 * u, y - .25 * u, .48 * u, .46 * u, SKIN)
+    c.ell(x - .82 * u, y - .52 * u, .4 * u, .2 * u, HAIR)
+    c.ell(x - .62 * u, y - .26 * u, .05 * u, .05 * u, (60, 40, 30)); c.ell(x - .9 * u, y - .26 * u, .05 * u, .05 * u, (60, 40, 30))
+    c.line([(x - .3 * u, y - .55 * u), (x - .1 * u, y + .45 * u)], (220, 214, 200), max(2, .05 * u))
+
+
+def hospital(tod="day"):
+    """Small clinic room: pale walls, window, bed with white sheet, a cradle-side table."""
+    c = Canvas()
+    top, bot = ((214, 232, 236), (190, 212, 218)) if tod == "day" else ((150, 170, 190), (126, 146, 166))
+    c.gradient(0, LH, top, bot)
+    c.rect(0, 1520, LW, LH, (200, 204, 200)); c.rect(0, 1500, LW, 1524, (170, 176, 172))
+    c.rect(110, 600, 470, 960, (240, 240, 236)); c.rect(130, 620, 450, 940, (196, 226, 244) if tod == "day" else (30, 40, 80))
+    c.rect(283, 620, 297, 940, (240, 240, 236))
+    c.rect(1000, 1060, 1060, 1100, (220, 70, 70), r=6); c.rect(1015, 1045, 1045, 1115, (220, 70, 70), r=6)
+    c.rect(700, 1380, 1188, 1440, (250, 250, 250), r=16); c.rect(700, 1440, 1188, 1480, (150, 160, 170))
+    c.rect(1050, 1300, 1180, 1390, (250, 250, 250), r=24)
+    c.rect(720, 1480, 744, 1620, (150, 160, 170)); c.rect(1150, 1480, 1174, 1620, (150, 160, 170))
+    c.glow(594, 700, 420, (255, 250, 230), 60)
     return c

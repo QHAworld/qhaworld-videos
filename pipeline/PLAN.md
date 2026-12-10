@@ -5,7 +5,7 @@ Two videos every day: **1:00 pm and 9:00 pm Asia/Riyadh**. Always TikTok only, a
 
 ## Series 1 — احمد کی کہانی (Ahmed's Story) — slug `ahmed`, episodes 1–25
 Based on the channel owner's real life, told through the character "Ahmed". Keep it warm, respectful, motivating.
-Parts 1–13 are done (village childhood → schools → matric 2012 → Lahore, FSc → ACCA admission → Ammi's call about the wedding → simple village wedding; part 13 ends with Ahmed back to his books as husband and student). scenes.py now has wedding_courtyard() and WEAR presets groom / bride (bride is silent, narrator speaks for her).
+Parts 1–15 are done (village childhood → schools → matric 2012 → Lahore, FSc → ACCA admission → Ammi's call about the wedding → simple village wedding → husband + student → son born; part 15 ends with Ahmed back in the Lahore hostel, motivated by his son). scenes.py now has wedding_courtyard(), hospital(), baby(c, x, y, u) (use with pose="hold", y = feet_y - 5.0*u) and WEAR presets groom / bride / wife (bride and wife are silent, narrator speaks for them).
 Real facts to respect: FSc at a private college in Lahore (2012–2014); ACCA at a private college in Lahore;
 about 3 months into ACCA his mother phoned and said she had fixed his wedding date; married a religious girl;
 a son, then a daughter about 3 years later; finished ACCA; 3-month internship at a construction company, they
