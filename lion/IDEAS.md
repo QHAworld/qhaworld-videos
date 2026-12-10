@@ -12,9 +12,9 @@ Every story: a hook in the first 2 seconds, a lie or problem, a twist, a funny p
 7. دیر سے آنا Late Again (made by hand with the owner, desi music + meme sounds: Fox 2 hours late, "traffic" though he lives next door, "two cats fighting", Donkey: "yesterday his rooster was sick", Boss: "I'll pick you up at 6 am", Fox arrives first... in pajamas, Boss: "now come wearing clothes too") lesson: no excuses, be on time
 8. اے سی کا ریموٹ The AC Remote (Fox sets the AC to 16°C, "a cool brain works faster", Donkey shivering, "my fingers froze" so no work; Boss keeps the remote and gives Fox a hand fan; "where's the remote for this fan?" "your own hand, keep it going!") lesson: what belongs to everyone, share with care
 9. موبائل کی لت Phone Addiction (Fox watches a "how to finish work in 5 minutes" video all morning, calls it "research"; Donkey: he has watched that 5-minute video since morning; "I have to watch it again and again"; Boss: "from today a video will watch YOU", camera above Fox's desk; "when do I look at my phone?" "after work! right now YOU are live... smile!") lesson: work time is for work, the phone can wait
+10. تنخواہ کا دن Salary Day (Fox wants a raise on salary day; Boss: "what work did you do this month?"; "came every day" / Donkey: "at lunch time"; "answered every call" / "his mum's calls"; "best idea in every meeting" / "end the meeting, let's have tea"; Boss: "your WORK is doubled", Donkey gets the raise and brings sweets; Fox behind a mountain of files: "when do I nap in meetings?" "meeting cancelled... and your nap too") lesson: a raise comes from work, not words
 
 ## Ideas
-- تنخواہ کا دن Salary day: Fox asks for a raise, Boss asks him to list what he did this month
 - نیا ملازم The new employee: Fox orders the "new boy" around; he is the Boss's son in simple clothes
 - بھولا ہوا بٹوہ The lost wallet: Donkey returns it, Fox says he should have kept it; it was a test
 - میٹنگ The useless meeting: two hours to decide what time to have the meeting

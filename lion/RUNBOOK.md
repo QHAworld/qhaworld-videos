@@ -69,3 +69,4 @@ If TikTok reports too many posts through the API: do not retry in a loop, tell t
 - If a picture is good except for hands at the bottom, crop it (zoom in about 1.4x, keeping the top) with PIL and save it under the same im/ name before clips (ep06 shot 08).
 - Ready stills also: `stills/fox_phone.png` (Fox laughing at a phone in an office chair), `stills/fox_cam.png` (Fox typing at a desk, wide eyes) (ep09). The model did not draw a wall camera for "security camera on the wall": a 📹 emoji sticker did the job.
 - Emoji inside a text sticker ("txt": "LIVE 🔴") shows an empty box: put the emoji in its own sticker with "ch" (ep09).
+- Ready stills also: `stills/fox_files.png` (Fox at a desk behind piles of paper files) (ep10). A ding + applause at the start of the outro line buried it (heard .65): put them at "VE+0.05".
