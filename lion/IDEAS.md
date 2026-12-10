@@ -1,5 +1,5 @@
 # Lion Boss: story ideas and used stories
-Characters: Lion Boss (شیر باس, deep voice, strict but fair and funny), Fox (لومڑ, lazy, clever, always caught), Donkey (گدھا, hard-working, honest, innocent), female narrator.
+Characters: Lion Boss (شیر باس, "Sheru Bhai" look since 2026-12-10: white lion, black sunglasses, gold chains, white embroidered sherwani; deep voice, strict but fair and funny, a bit of desi swag), Fox (لومڑ, lazy, clever, always caught), Donkey (گدھا, hard-working, honest, innocent), female narrator.
 Every story: a hook in the first 2 seconds, a lie or problem, a twist, a funny punishment or reward, one clear lesson. Clean, family-friendly, no politics, no religion jokes, no real people or brands.
 
 ## Used (do not repeat)

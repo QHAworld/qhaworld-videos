@@ -17,7 +17,7 @@ The machine has 2 cores and 8 GB of memory: run ONE stage at a time, in the back
 ## 2-3. Make the film: STYLE 2 (owner's choice 2026-12-09, use this for every new episode)
 The owner asked for funnier videos "like episode 7": desi music (dhol, dholak, shehnai, sitar, bansuri), meme sound effects,
 TikTok edits (zoom punches, shakes, flashes, emoji stickers) and more jokes. `film2.py` makes them. Copy `episodes/ep07.json` (the finished example).
-The three characters always use the same faces in `heroes/` (b lion, f fox, d donkey): they blink, move the head and talk with the voice.
+The three characters always use the same faces in `heroes/` (b lion, f fox, d donkey). From 2026-12-10 the lion is the owner's "Sheru Bhai" look: a WHITE lion with a huge fluffy white mane, black aviator sunglasses with gold frames, thick gold chains, white sherwani/kurta with golden embroidery, in a luxury office with golden pillars (heroes/b.png; the old brown lion in a navy suit is heroes/b_old.png, do not use it). In `stills` prompts for the lion write exactly that look. For lion shots leave `cam` out (the default fits) or keep cx 430 and cy about 560-620: they blink, move the head and talk with the voice.
 Do NOT use the old stages images/clips/grid/preview/render (style 1) any more.
 
 Story (62-75 s, 15-18 shots; owner 2026-12-10: every film must be LONGER than 1 minute, because TikTok only pays for videos over 1 minute): a hook in the first 2 s (a short silent "cold open" still is good), 5-6 escalating funny excuses or

@@ -13,7 +13,7 @@ ONLY = sys.argv[3].split(',') if len(sys.argv) > 3 else None
 W = os.path.join(os.environ.get('LION_WORK', '/home/claude/lionwork'), E['slug']); os.makedirs(W, exist_ok=True); os.chdir(W)
 for d in ('raw', 'vo', 'hdraw', 'hd', 'stills'): os.makedirs(d, exist_ok=True)
 S = E['shots']; HERO = {k: f'{H}/heroes/{k}.png' for k in 'bfd'}
-CAM = dict(b=[396, 490, .75, .64], f=[372, 495, .75, .66], d=[450, 640, .88, .80])
+CAM = dict(b=[430, 610, .75, .64], f=[372, 495, .75, .66], d=[450, 640, .88, .80])
 SR = 44100
 
 def run(cmd): print('+', ' '.join(cmd)[:160], flush=True); subprocess.run(cmd, check=True)

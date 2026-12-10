@@ -3,7 +3,8 @@ python3 talk2.py job.json   job: list of {img, who, wav|null, n, off, seed, cam:
 import sys,json,os,subprocess,numpy as np,cv2
 MD=os.environ.get('LION_MODELS','/home/claude/models')
 K=2 # working scale over the 768x1344 still
-LM=dict(b=dict(eyes=[(327,328,23,14),(460,328,22,14)],m=(397,483,56),c=.43,pw=.62,hw=.99,jw=1.12,chin=560,fade=640,head=(396,400,230,330),nose=(396,425),neck=(396,640),h=.62,ears=[]),
+LM=dict(b=dict(eyes=[],m=(430,610,68),c=.30,pw=.8,hw=.95,jw=1.15,chin=667,fade=705,head=(430,520,260,340),nose=(430,545),neck=(430,830),h=.58,ears=[]),
+        b_old=dict(eyes=[(327,328,23,14),(460,328,22,14)],m=(397,483,56),c=.43,pw=.62,hw=.99,jw=1.12,chin=560,fade=640,head=(396,400,230,330),nose=(396,425),neck=(396,640),h=.62,ears=[]),
         _unused_p=dict(eyes=[],m=(386,420,30),c=0,pw=2,hw=.84,jw=1.2,chin=450,fade=480,head=(386,300,170,240),nose=(386,372),neck=(386,560),h=.5,ears=[(238,125),(531,125)]),
         d=dict(eyes=[(320,487,19,15),(485,468,19,15)],m=(463,818,80),c=-.16,pw=2,hw=.80,jw=1.2,chin=858,fade=905,head=(450,590,250,370),nose=(455,650),neck=(440,960),h=.42,ears=[]),
         f=dict(eyes=[(301,342,21,18),(442,342,21,18)],m=(374,475,44),c=.10,pw=2,hw=.84,jw=1.25,chin=508,fade=590,head=(372,400,190,290),nose=(374,430),neck=(372,620),h=.62,ears=[(215,180),(520,180)]))
