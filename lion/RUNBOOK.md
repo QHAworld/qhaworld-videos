@@ -66,3 +66,5 @@ If TikTok reports too many posts through the API: do not retry in a loop, tell t
 - If the camera tilts down and the mouth sinks, change `vseed` AND write "sits still" / "stands still" in `move`.
 - A painting with the character's own name in the prompt turns into a portrait of that animal: for a painting alone use cast "n" and the word "nobody" (ep06).
 - If a picture is good except for hands at the bottom, crop it (zoom in about 1.4x, keeping the top) with PIL and save it under the same im/ name before clips (ep06 shot 08).
+- Ready stills also: `stills/fox_phone.png` (Fox laughing at a phone in an office chair), `stills/fox_cam.png` (Fox typing at a desk, wide eyes) (ep09). The model did not draw a wall camera for "security camera on the wall": a 📹 emoji sticker did the job.
+- Emoji inside a text sticker ("txt": "LIVE 🔴") shows an empty box: put the emoji in its own sticker with "ch" (ep09).

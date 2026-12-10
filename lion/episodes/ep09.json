@@ -1,0 +1,661 @@
+{
+ "slug": "lion-boss-ep09",
+ "number": 9,
+ "style": 2,
+ "title_ur": "موبائل کی لت",
+ "title_en": "Phone Addiction",
+ "stills": [
+  {
+   "name": "fox_phone",
+   "prompt": "photo of an anthropomorphic red fox, green suit, white shirt, red tie, leaning back lazily in a big office chair, laughing while looking at a smartphone held in his hand, modern office, waist up, one fox only",
+   "seeds": [
+    901,
+    902,
+    903
+   ]
+  },
+  {
+   "name": "fox_cam",
+   "prompt": "photo of an anthropomorphic red fox, green suit, white shirt, red tie, sitting at an office desk typing on a computer keyboard, nervous wide eyes, a small white security camera mounted on the wall above him, modern office, one fox only",
+   "seeds": [
+    911,
+    912,
+    913
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "00",
+   "who": "n",
+   "ex": 0.5,
+   "cast": "f",
+   "frames": 40,
+   "mood": "sneaky",
+   "still": "stills/fox_phone.png",
+   "zk": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.45
+    ],
+    [
+     "L",
+     1.12,
+     0.5,
+     0.42
+    ]
+   ],
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "📱",
+     "t": 0.1,
+     "d": "L-0.15",
+     "x": 200,
+     "y": 300,
+     "size": 200
+    },
+    {
+     "type": "sticker",
+     "txt": "5 HOURS",
+     "t": 0.15,
+     "d": "L-0.2",
+     "x": 680,
+     "y": 300,
+     "size": 400
+    },
+    {
+     "type": "sticker",
+     "ch": "🤭",
+     "t": 0.6,
+     "d": "L-0.7",
+     "x": 880,
+     "y": 560,
+     "size": 170
+    }
+   ],
+   "sfx": [
+    {
+     "n": "laughsmall",
+     "at": 0.2,
+     "g": 0.12
+    }
+   ]
+  },
+  {
+   "id": "01",
+   "who": "b",
+   "hi": "लोमड़! सुबह से फ़ोन में क्या देख रहे हो?",
+   "ur": "لومڑ! صبح سے فون میں کیا دیکھ رہے ہو؟",
+   "en": "Fox! What have you been watching on your phone since morning?",
+   "ex": 0.85,
+   "more": 3,
+   "mood": "angry",
+   "cam": [
+    396,
+    480,
+    0.72,
+    0.62
+   ],
+   "fx": [
+    {
+     "type": "punch",
+     "t": 0,
+     "amt": 0.12,
+     "d": 0.5
+    },
+    {
+     "type": "shake",
+     "t": 0.15,
+     "d": 0.4,
+     "amt": 10
+    },
+    {
+     "type": "sticker",
+     "ch": "😡",
+     "t": 0.3,
+     "d": "L-0.4",
+     "x": 900,
+     "y": 330
+    }
+   ],
+   "sfx": [
+    {
+     "n": "whoosh",
+     "at": -0.3,
+     "g": 0.25
+    },
+    {
+     "n": "vineboomsoft",
+     "at": 0,
+     "g": 0.14
+    }
+   ]
+  },
+  {
+   "id": "02",
+   "who": "f",
+   "hi": "बॉस, मैं तो काम की रिसर्च कर रहा था!",
+   "ur": "باس، میں تو کام کی ریسرچ کر رہا تھا!",
+   "en": "Boss, I was doing research for work!",
+   "ex": 0.8,
+   "mood": "sneaky",
+   "cam": [
+    372,
+    500,
+    0.8,
+    0.72
+   ],
+   "dart": 1,
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "🧐📚",
+     "t": "VE-0.3",
+     "d": 1.0,
+     "x": 220,
+     "y": 300,
+     "size": 380
+    }
+   ],
+   "sfx": [
+    {
+     "n": "ding",
+     "at": "VE+0.05",
+     "g": 0.1,
+     "p": -0.3
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "who": "b",
+   "hi": "अच्छा? किस चीज़ की रिसर्च?",
+   "ur": "اچھا؟ کس چیز کی ریسرچ؟",
+   "en": "Oh really? Research on what?",
+   "ex": 0.75,
+   "mood": "calm",
+   "cam": [
+    396,
+    500,
+    0.95,
+    0.85
+   ],
+   "fx": [
+    {
+     "type": "push",
+     "amt": 0.1
+    },
+    {
+     "type": "sticker",
+     "ch": "🤨",
+     "t": 0.6,
+     "d": "L-0.7",
+     "x": 900,
+     "y": 330
+    }
+   ],
+   "sfx": [
+    {
+     "n": "whooshdown",
+     "at": -0.2,
+     "g": 0.12
+    }
+   ]
+  },
+  {
+   "id": "04",
+   "who": "f",
+   "hi": "कि... काम पाँच मिनट में कैसे ख़त्म करें!",
+   "ur": "کہ... کام پانچ منٹ میں کیسے ختم کریں!",
+   "en": "On... how to finish all your work in five minutes!",
+   "ex": 0.8,
+   "mood": "sneaky",
+   "cam": [
+    372,
+    490,
+    0.66,
+    0.58
+   ],
+   "dart": 1,
+   "fx": [
+    {
+     "type": "push",
+     "amt": 0.06
+    },
+    {
+     "type": "sticker",
+     "txt": "5 MIN",
+     "t": "VE-0.3",
+     "d": 0.9,
+     "x": 540,
+     "y": 200,
+     "size": 380
+    }
+   ],
+   "sfx": [
+    {
+     "n": "tick",
+     "at": "VE+0.05",
+     "g": 0.2,
+     "p": 0.3,
+     "max": 0.9
+    }
+   ]
+  },
+  {
+   "id": "05",
+   "who": "d",
+   "hi": "बॉस, वो पाँच मिनट वाली वीडियो... ये सुबह से देख रहे हैं!",
+   "ur": "باس، وہ پانچ منٹ والی ویڈیو... یہ صبح سے دیکھ رہے ہیں!",
+   "en": "Boss, he's been watching that five-minute video since morning!",
+   "ex": 0.65,
+   "mood": "innocent",
+   "cam": [
+    450,
+    640,
+    0.85,
+    0.78
+   ],
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "😇",
+     "t": 0.5,
+     "d": "L-0.6",
+     "x": 880,
+     "y": 280
+    }
+   ],
+   "sfx": [
+    {
+     "n": "slideup",
+     "at": 0.02,
+     "g": 0.06
+    }
+   ]
+  },
+  {
+   "id": "06",
+   "who": "f",
+   "hi": "बार बार देखनी पड़ती है, समझ ही नहीं आती!",
+   "ur": "بار بار دیکھنی پڑتی ہے، سمجھ ہی نہیں آتی!",
+   "en": "I have to watch it again and again, I just don't get it!",
+   "ex": 0.8,
+   "mood": "punch",
+   "cam": [
+    372,
+    500,
+    0.72,
+    0.64
+   ],
+   "fx": [
+    {
+     "type": "punch",
+     "t": "L-0.7",
+     "amt": 0.1,
+     "d": 0.6
+    },
+    {
+     "type": "sticker",
+     "ch": "😂",
+     "t": "L-0.75",
+     "d": 0.75,
+     "x": 880,
+     "y": 330,
+     "size": 230
+    }
+   ],
+   "sfx": [
+    {
+     "n": "laugh",
+     "at": "L-0.45",
+     "g": 0.22
+    }
+   ]
+  },
+  {
+   "id": "07",
+   "who": "b",
+   "ex": 0.75,
+   "frames": 52,
+   "mood": "stare",
+   "cam": [
+    396,
+    470,
+    0.62,
+    0.5
+   ],
+   "fx": [
+    {
+     "type": "push",
+     "amt": 0.16
+    },
+    {
+     "type": "sticker",
+     "ch": "😐",
+     "t": 0.6,
+     "d": "L-0.7",
+     "x": 900,
+     "y": 330
+    }
+   ],
+   "sfx": [
+    {
+     "n": "crickets",
+     "at": 0,
+     "g": 0.1,
+     "p": 0.3
+    }
+   ]
+  },
+  {
+   "id": "08",
+   "who": "b",
+   "hi": "ठीक है! आज से तुम वीडियो नहीं देखोगे... वीडियो तुम्हें देखेगी!",
+   "ur": "ٹھیک ہے! آج سے تم ویڈیو نہیں دیکھو گے... ویڈیو تمہیں دیکھے گی!",
+   "en": "Fine! From today you won't watch videos... a video will watch YOU!",
+   "ex": 0.8,
+   "mood": "build",
+   "cam": [
+    396,
+    500,
+    0.8,
+    0.66
+   ],
+   "fx": [
+    {
+     "type": "punch",
+     "t": "VE-0.55",
+     "amt": 0.2,
+     "d": 0.9
+    },
+    {
+     "type": "shake",
+     "t": "VE-0.55",
+     "d": 0.6,
+     "amt": 18
+    },
+    {
+     "type": "flash",
+     "t": "VE-0.55"
+    },
+    {
+     "type": "sticker",
+     "ch": "🎥",
+     "t": "VE-0.55",
+     "d": 1.2,
+     "x": 230,
+     "y": 330,
+     "size": 210
+    },
+    {
+     "type": "sticker",
+     "ch": "👀",
+     "t": "VE-0.5",
+     "d": 1.1,
+     "x": 800,
+     "y": 330,
+     "size": 230
+    }
+   ],
+   "sfx": [
+    {
+     "n": "vineboom",
+     "at": "VE-0.55",
+     "g": 0.55
+    },
+    {
+     "n": "riser",
+     "at": "VE-1.55",
+     "g": 0.07
+    }
+   ]
+  },
+  {
+   "id": "09",
+   "who": "n",
+   "hi": "अगले दिन, लोमड़ की मेज़ के ऊपर... कैमरा लग गया!",
+   "ur": "اگلے دن، لومڑ کی میز کے اوپر... کیمرا لگ گیا!",
+   "en": "Next day, a camera went up right above Fox's desk!",
+   "ex": 0.7,
+   "cast": "f",
+   "mood": "party",
+   "still": "stills/fox_cam.png",
+   "zk": [
+    [
+     0,
+     1.6,
+     0.5,
+     0.35
+    ],
+    [
+     "VE-1.0",
+     1.5,
+     0.5,
+     0.35
+    ],
+    [
+     "VE-0.7",
+     1.02,
+     0.5,
+     0.47
+    ],
+    [
+     "L",
+     1.08,
+     0.5,
+     0.46
+    ]
+   ],
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "📹",
+     "t": 0.1,
+     "d": "VE-0.75",
+     "x": 200,
+     "y": 230,
+     "size": 220
+    },
+    {
+     "type": "sticker",
+     "txt": "LIVE",
+     "t": 0.3,
+     "d": "VE-1.0",
+     "x": 720,
+     "y": 230,
+     "size": 260
+    },
+    {
+     "type": "sticker",
+     "ch": "🔴",
+     "t": 0.3,
+     "d": "VE-1.0",
+     "x": 900,
+     "y": 230,
+     "size": 120
+    },
+    {
+     "type": "flash",
+     "t": "VE-0.7"
+    },
+    {
+     "type": "sticker",
+     "ch": "🤣🤣",
+     "t": "VE-0.4",
+     "d": "L-VE+0.35",
+     "x": 540,
+     "y": 330,
+     "size": 440
+    }
+   ],
+   "sfx": [
+    {
+     "n": "whooshdown",
+     "at": "VE-0.75",
+     "g": 0.25
+    },
+    {
+     "n": "bonk",
+     "at": "VE-0.3",
+     "g": 0.3
+    },
+    {
+     "n": "laughsmall",
+     "at": "VE-0.2",
+     "g": 0.15
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "who": "f",
+   "hi": "बॉस, तो मैं फ़ोन कब देखूँ?",
+   "ur": "باس، تو میں فون کب دیکھوں؟",
+   "en": "Boss, so when do I look at my phone?",
+   "ex": 0.9,
+   "mood": "shock",
+   "cam": [
+    372,
+    490,
+    0.7,
+    0.6
+   ],
+   "shock": 1,
+   "fx": [
+    {
+     "type": "shake",
+     "t": 0.05,
+     "d": 0.9,
+     "amt": 14
+    },
+    {
+     "type": "punch",
+     "t": 0.05,
+     "amt": 0.08,
+     "d": 1.2
+    },
+    {
+     "type": "sticker",
+     "ch": "😱",
+     "t": 0.15,
+     "d": "L-0.25",
+     "x": 900,
+     "y": 330,
+     "size": 220
+    }
+   ],
+   "sfx": [
+    {
+     "n": "boing",
+     "at": 0.05,
+     "g": 0.25
+    },
+    {
+     "n": "scratch",
+     "at": -0.08,
+     "g": 0.25
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "who": "b",
+   "hi": "छुट्टी के बाद! अभी तो तुम ख़ुद लाइव हो... मुस्कुराओ!",
+   "ur": "چھٹی کے بعد! ابھی تو تم خود لائیو ہو... مسکراؤ!",
+   "en": "After work! Right now YOU are the one live... smile!",
+   "ex": 0.75,
+   "tail": 1.2,
+   "more": 1,
+   "mood": "punch",
+   "cam": [
+    396,
+    490,
+    0.7,
+    0.6
+   ],
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "😏",
+     "t": 0.5,
+     "d": "VE-0.6",
+     "x": 900,
+     "y": 330
+    },
+    {
+     "type": "punch",
+     "t": "VE-0.1",
+     "amt": 0.08,
+     "d": 0.9
+    },
+    {
+     "type": "sticker",
+     "ch": "📸",
+     "t": "VE-0.05",
+     "d": "L-VE",
+     "x": 540,
+     "y": 330,
+     "size": 300
+    }
+   ],
+   "sfx": [
+    {
+     "n": "laugh",
+     "at": "VE+0.35",
+     "g": 0.32
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "who": "n",
+   "hi": "काम के वक़्त काम, फ़ोन बाद में! मज़ेदार कहानियों के लिए, हमें फ़ॉलो करें!",
+   "ur": "کام کے وقت کام، فون بعد میں! مزے دار کہانیوں کے لیے، ہمیں فالو کریں!",
+   "en": "Work time is for work, the phone can wait! Follow us for more funny stories!",
+   "ex": 0.65,
+   "cast": "d",
+   "mood": "outro",
+   "cam": [
+    450,
+    620,
+    0.95,
+    0.85
+   ],
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "👏",
+     "t": 0.6,
+     "d": "L-0.8",
+     "x": 880,
+     "y": 330
+    },
+    {
+     "type": "sticker",
+     "ch": "📵",
+     "t": 1.2,
+     "d": "L-1.4",
+     "x": 200,
+     "y": 330,
+     "size": 160
+    }
+   ],
+   "sfx": [
+    {
+     "n": "ding",
+     "at": 0,
+     "g": 0.14
+    },
+    {
+     "n": "applause",
+     "at": 0.3,
+     "g": 0.07
+    }
+   ]
+  }
+ ]
+}
