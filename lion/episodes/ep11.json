@@ -1,0 +1,834 @@
+{
+ "slug": "lion-boss-ep11",
+ "number": 11,
+ "style": 2,
+ "title_ur": "کھویا ہوا بٹوہ",
+ "title_en": "The Lost Wallet",
+ "stills": [
+  {
+   "name": "wallet_floor",
+   "prompt": "photo of a brown leather wallet lying alone on a polished office corridor floor, nobody, empty modern office corridor in the background, soft daylight, close up, shallow depth of field",
+   "seeds": [
+    1101,
+    1102,
+    1103
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "00",
+   "who": "n",
+   "ex": 0.5,
+   "cast": "n",
+   "frames": 36,
+   "mood": "sneaky",
+   "still": "stills/wallet_floor.png",
+   "zk": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     "L",
+     1.45,
+     0.4,
+     0.48
+    ]
+   ],
+   "fx": [
+    {
+     "type": "sticker",
+     "txt": "LOST WALLET?",
+     "t": 0.15,
+     "d": "L-.2",
+     "x": 540,
+     "y": 260,
+     "size": 480
+    },
+    {
+     "type": "sticker",
+     "ch": "👀",
+     "t": 0.6,
+     "d": "L-.7",
+     "x": 880,
+     "y": 520,
+     "size": 180
+    },
+    {
+     "type": "punch",
+     "t": 1.0,
+     "amt": 0.08,
+     "d": 0.5
+    }
+   ],
+   "sfx": [
+    {
+     "n": "tiptoe",
+     "at": 0.1,
+     "g": 0.1
+    },
+    {
+     "n": "vineboomsoft",
+     "at": 1.0,
+     "g": 0.14
+    }
+   ]
+  },
+  {
+   "id": "01",
+   "who": "d",
+   "ex": 0.65,
+   "mood": "innocent",
+   "cam": [
+    450,
+    640,
+    0.85,
+    0.78
+   ],
+   "fx": [
+    {
+     "type": "punch",
+     "t": 0,
+     "amt": 0.1,
+     "d": 0.5
+    },
+    {
+     "type": "sticker",
+     "ch": "👛",
+     "t": "VE-0.6",
+     "d": "L-VE+0.55",
+     "x": 880,
+     "y": 290,
+     "size": 210
+    }
+   ],
+   "sfx": [
+    {
+     "n": "whoosh",
+     "at": -0.3,
+     "g": 0.25
+    },
+    {
+     "n": "ding",
+     "at": "VE+0.05",
+     "g": 0.12
+    }
+   ],
+   "hi": "बॉस! ये बटुआ बरामदे में गिरा हुआ मिला!",
+   "ur": "باس! یہ بٹوہ برآمدے میں گرا ہوا ملا!",
+   "en": "Boss! I found this wallet lying in the corridor!"
+  },
+  {
+   "id": "02",
+   "who": "f",
+   "ex": 0.8,
+   "mood": "sneaky",
+   "cam": [
+    372,
+    490,
+    0.72,
+    0.62
+   ],
+   "fx": [
+    {
+     "type": "shake",
+     "t": 0.1,
+     "d": 0.4,
+     "amt": 8
+    },
+    {
+     "type": "sticker",
+     "ch": "🤦",
+     "t": "VE-0.6",
+     "d": "L-VE+0.55",
+     "x": 880,
+     "y": 330,
+     "size": 210
+    }
+   ],
+   "sfx": [
+    {
+     "n": "scratch",
+     "at": -0.08,
+     "g": 0.2
+    }
+   ],
+   "hi": "अरे गधे! वापस क्यों किया? अपने पास रख लेते!",
+   "ur": "ارے گدھے! واپس کیوں کیا؟ اپنے پاس رکھ لیتے!",
+   "en": "Oye Donkey! Why give it back? You should have kept it!"
+  },
+  {
+   "id": "03",
+   "who": "d",
+   "ex": 0.65,
+   "mood": "innocent",
+   "cam": [
+    450,
+    640,
+    0.85,
+    0.78
+   ],
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "😇",
+     "t": "VE-0.5",
+     "d": "L-VE+0.45",
+     "x": 880,
+     "y": 290
+    }
+   ],
+   "sfx": [
+    {
+     "n": "slideup",
+     "at": "VE+0.05",
+     "g": 0.06
+    }
+   ],
+   "hi": "पर ये मेरा तो नहीं है ना!",
+   "ur": "پر یہ میرا تو نہیں ہے نا!",
+   "en": "But it isn't mine!"
+  },
+  {
+   "id": "04",
+   "who": "f",
+   "ex": 0.8,
+   "mood": "punch",
+   "cam": [
+    372,
+    500,
+    0.8,
+    0.72
+   ],
+   "tail": 0.8,
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "🤑",
+     "t": "VE-0.5",
+     "d": "L-VE+0.45",
+     "x": 880,
+     "y": 330,
+     "size": 220
+    },
+    {
+     "type": "punch",
+     "t": "VE-0.1",
+     "amt": 0.1,
+     "d": 0.6
+    }
+   ],
+   "sfx": [
+    {
+     "n": "laughsmall",
+     "at": "VE+0.1",
+     "g": 0.18
+    }
+   ],
+   "hi": "इसीलिए तो! मुफ़्त का माल, डबल मज़ा!",
+   "ur": "اسی لیے تو! مفت کا مال، ڈبل مزہ!",
+   "en": "That's exactly why! Free stuff, double the fun!"
+  },
+  {
+   "id": "05",
+   "who": "b",
+   "ex": 0.75,
+   "mood": "calm",
+   "cam": [
+    396,
+    500,
+    0.95,
+    0.85
+   ],
+   "fx": [
+    {
+     "type": "push",
+     "amt": 0.1
+    },
+    {
+     "type": "sticker",
+     "ch": "🤨",
+     "t": "VE-0.8",
+     "d": "L-VE+0.75",
+     "x": 900,
+     "y": 330
+    }
+   ],
+   "sfx": [
+    {
+     "n": "whooshdown",
+     "at": -0.2,
+     "g": 0.12
+    }
+   ],
+   "hi": "अच्छा लोमड़? तुम्हें मिलता, तो तुम क्या करते?",
+   "ur": "اچھا لومڑ؟ تمہیں ملتا، تو تم کیا کرتے؟",
+   "en": "Oh really, Fox? If YOU found it, what would you do?"
+  },
+  {
+   "id": "06",
+   "who": "f",
+   "ex": 0.8,
+   "mood": "sneaky",
+   "cam": [
+    372,
+    490,
+    0.66,
+    0.58
+   ],
+   "dart": 1,
+   "fx": [
+    {
+     "type": "push",
+     "amt": 0.06
+    },
+    {
+     "type": "sticker",
+     "ch": "😇",
+     "t": "VE-0.5",
+     "d": "L-VE+0.45",
+     "x": 880,
+     "y": 330
+    }
+   ],
+   "sfx": [
+    {
+     "n": "ding",
+     "at": "VE+0.05",
+     "g": 0.1
+    }
+   ],
+   "hi": "मैं? मैं तो... सीधा आपको दे देता, बॉस!",
+   "ur": "میں؟ میں تو... سیدھا آپ کو دے دیتا، باس!",
+   "en": "Me? I would... hand it straight to you, Boss!"
+  },
+  {
+   "id": "07",
+   "who": "d",
+   "ex": 0.65,
+   "mood": "punch",
+   "cam": [
+    450,
+    640,
+    0.85,
+    0.78
+   ],
+   "tail": 0.9,
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "💵",
+     "t": "VE-1.2",
+     "d": 0.9,
+     "x": 220,
+     "y": 300,
+     "size": 200
+    },
+    {
+     "type": "punch",
+     "t": "VE-0.05",
+     "amt": 0.1,
+     "d": 0.6
+    },
+    {
+     "type": "sticker",
+     "ch": "🤣",
+     "t": "VE",
+     "d": "L-VE",
+     "x": 880,
+     "y": 300,
+     "size": 230
+    }
+   ],
+   "sfx": [
+    {
+     "n": "laugh",
+     "at": "VE+0.15",
+     "g": 0.24
+    }
+   ],
+   "hi": "बॉस, पिछले हफ़्ते इन्हें सौ रुपये मिले थे... और समोसे आ गए!",
+   "ur": "باس، پچھلے ہفتے انہیں سو روپے ملے تھے... اور سموسے آ گئے!",
+   "en": "Boss, last week he found a hundred rupees... and samosas appeared!"
+  },
+  {
+   "id": "08",
+   "who": "b",
+   "ex": 0.75,
+   "frames": 42,
+   "mood": "stare",
+   "cam": [
+    396,
+    470,
+    0.62,
+    0.5
+   ],
+   "fx": [
+    {
+     "type": "push",
+     "amt": 0.16
+    },
+    {
+     "type": "sticker",
+     "ch": "😐",
+     "t": 0.6,
+     "d": "L-0.7",
+     "x": 900,
+     "y": 330
+    }
+   ],
+   "sfx": [
+    {
+     "n": "crickets",
+     "at": 0,
+     "g": 0.1,
+     "p": 0.3
+    }
+   ]
+  },
+  {
+   "id": "09",
+   "who": "b",
+   "ex": 0.8,
+   "mood": "build",
+   "tail": 0.6,
+   "cam": [
+    396,
+    500,
+    0.8,
+    0.66
+   ],
+   "fx": [
+    {
+     "type": "punch",
+     "t": "VE-0.5",
+     "amt": 0.2,
+     "d": 0.9
+    },
+    {
+     "type": "shake",
+     "t": "VE-0.5",
+     "d": 0.6,
+     "amt": 18
+    },
+    {
+     "type": "flash",
+     "t": "VE-0.5"
+    },
+    {
+     "type": "sticker",
+     "txt": "HONESTY TEST",
+     "t": "VE-0.45",
+     "d": "L-VE+0.4",
+     "x": 560,
+     "y": 330,
+     "size": 480
+    }
+   ],
+   "sfx": [
+    {
+     "n": "vineboom",
+     "at": "VE+0.02",
+     "g": 0.5
+    },
+    {
+     "n": "riser",
+     "at": "VE-1.5",
+     "g": 0.07
+    }
+   ],
+   "hi": "ये बटुआ मेरा है... मैंने ख़ुद गिराया था! ये ईमानदारी का इम्तिहान था!",
+   "ur": "یہ بٹوہ میرا ہے... میں نے خود گرایا تھا! یہ ایمانداری کا امتحان تھا!",
+   "en": "This wallet is mine... I dropped it myself! It was an honesty test!"
+  },
+  {
+   "id": "10",
+   "who": "f",
+   "ex": 0.9,
+   "mood": "shock",
+   "cam": [
+    372,
+    490,
+    0.7,
+    0.6
+   ],
+   "shock": 1,
+   "fx": [
+    {
+     "type": "shake",
+     "t": 0.05,
+     "d": 0.9,
+     "amt": 14
+    },
+    {
+     "type": "punch",
+     "t": 0.05,
+     "amt": 0.08,
+     "d": 1.2
+    },
+    {
+     "type": "sticker",
+     "ch": "😱",
+     "t": 0.15,
+     "d": "L-0.25",
+     "x": 900,
+     "y": 330,
+     "size": 220
+    }
+   ],
+   "sfx": [
+    {
+     "n": "scratch",
+     "at": -0.08,
+     "g": 0.25
+    },
+    {
+     "n": "boing",
+     "at": "VE+0.05",
+     "g": 0.22
+    }
+   ],
+   "hi": "इम्तिहान?! बॉस, पहले बता देते तो मैं भी पास हो जाता!",
+   "ur": "امتحان؟! باس، پہلے بتا دیتے تو میں بھی پاس ہو جاتا!",
+   "en": "A TEST?! Boss, if you'd told me first, I'd have passed too!"
+  },
+  {
+   "id": "11",
+   "who": "b",
+   "ex": 0.75,
+   "mood": "calm",
+   "cam": [
+    396,
+    490,
+    0.75,
+    0.65
+   ],
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "☝️",
+     "t": 0.4,
+     "d": 1.4,
+     "x": 900,
+     "y": 330
+    },
+    {
+     "type": "sticker",
+     "ch": "🎁",
+     "t": "VE-0.5",
+     "d": "L-VE+0.45",
+     "x": 220,
+     "y": 300,
+     "size": 220
+    }
+   ],
+   "sfx": [
+    {
+     "n": "applause",
+     "at": "VE+0.05",
+     "g": 0.08
+    }
+   ],
+   "hi": "बता कर इम्तिहान नहीं होता! शाबाश गधे, ये रहा तुम्हारा इनाम!",
+   "ur": "بتا کر امتحان نہیں ہوتا! شاباش گدھے، یہ رہا تمہارا انعام!",
+   "en": "Tests don't come with a warning! Well done, Donkey, here's your reward!"
+  },
+  {
+   "id": "12",
+   "who": "d",
+   "ex": 0.65,
+   "mood": "party",
+   "cam": [
+    450,
+    640,
+    0.85,
+    0.78
+   ],
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "☕",
+     "t": "VE-0.6",
+     "d": "L-VE+0.55",
+     "x": 880,
+     "y": 290,
+     "size": 200
+    },
+    {
+     "type": "sticker",
+     "ch": "🥳",
+     "t": 0.3,
+     "d": 1.2,
+     "x": 220,
+     "y": 300
+    }
+   ],
+   "sfx": [
+    {
+     "n": "slideup",
+     "at": "VE+0.05",
+     "g": 0.06
+    }
+   ],
+   "hi": "शुक्रिया बॉस! आज सबकी चाय मेरी तरफ़ से!",
+   "ur": "شکریہ باس! آج سب کی چائے میری طرف سے!",
+   "en": "Thank you Boss! Tea for everyone is on me today!"
+  },
+  {
+   "id": "13",
+   "who": "n",
+   "ex": 0.7,
+   "cast": "f",
+   "mood": "sneaky",
+   "still": "stills/fox_tiptoe.png",
+   "bob": 22,
+   "tail": 0.6,
+   "zk": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.45
+    ],
+    [
+     "L",
+     1.15,
+     0.5,
+     0.5
+    ]
+   ],
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "🔍",
+     "t": 0.3,
+     "d": "L-0.4",
+     "x": 220,
+     "y": 300,
+     "size": 210
+    },
+    {
+     "type": "sticker",
+     "ch": "👛❓",
+     "t": "VE-0.6",
+     "d": "L-VE+0.5",
+     "x": 760,
+     "y": 300,
+     "size": 360
+    }
+   ],
+   "sfx": [
+    {
+     "n": "tiptoe",
+     "at": 0.1,
+     "g": 0.12
+    },
+    {
+     "n": "bonk",
+     "at": "VE+0.02",
+     "g": 0.25
+    }
+   ],
+   "hi": "अगले दिन, लोमड़ सारा दिन फ़र्श पर बटुए ढूँढता रहा!",
+   "ur": "اگلے دن، لومڑ سارا دن فرش پر بٹوے ڈھونڈتا رہا!",
+   "en": "Next day, Fox searched the floor all day... for wallets!"
+  },
+  {
+   "id": "14",
+   "who": "f",
+   "ex": 0.85,
+   "mood": "innocent",
+   "cam": [
+    372,
+    500,
+    0.72,
+    0.64
+   ],
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "👛",
+     "t": 0.3,
+     "d": 1.3,
+     "x": 220,
+     "y": 300,
+     "size": 200
+    },
+    {
+     "type": "sticker",
+     "ch": "🏆",
+     "t": "VE-0.5",
+     "d": "L-VE+0.45",
+     "x": 880,
+     "y": 330,
+     "size": 210
+    }
+   ],
+   "sfx": [
+    {
+     "n": "ding",
+     "at": "VE+0.05",
+     "g": 0.1
+    }
+   ],
+   "hi": "बॉस! मुझे भी बटुआ मिला! मैं ईमानदारी से लौटा रहा हूँ... इनाम?",
+   "ur": "باس! مجھے بھی بٹوہ ملا! میں ایمانداری سے لوٹا رہا ہوں... انعام؟",
+   "en": "Boss! I found a wallet too! I'm returning it honestly... my reward?"
+  },
+  {
+   "id": "15",
+   "who": "b",
+   "ex": 0.75,
+   "mood": "punch",
+   "cam": [
+    396,
+    490,
+    0.7,
+    0.6
+   ],
+   "tail": 0.8,
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "😏",
+     "t": 0.4,
+     "d": "VE-0.5",
+     "x": 900,
+     "y": 330
+    },
+    {
+     "type": "punch",
+     "t": "VE-0.1",
+     "amt": 0.1,
+     "d": 0.7
+    },
+    {
+     "type": "sticker",
+     "ch": "😂",
+     "t": "VE-0.05",
+     "d": "L-VE",
+     "x": 540,
+     "y": 330,
+     "size": 280
+    }
+   ],
+   "sfx": [
+    {
+     "n": "laughsmall",
+     "at": "VE+0.1",
+     "g": 0.2
+    }
+   ],
+   "hi": "लोमड़... ये तो तुम्हारा अपना बटुआ है!",
+   "ur": "لومڑ... یہ تو تمہارا اپنا بٹوہ ہے!",
+   "en": "Fox... that's your OWN wallet!"
+  },
+  {
+   "id": "16",
+   "who": "f",
+   "ex": 0.9,
+   "mood": "punch",
+   "cam": [
+    372,
+    490,
+    0.7,
+    0.6
+   ],
+   "shock": 1,
+   "tail": 1.2,
+   "more": 1,
+   "fx": [
+    {
+     "type": "shake",
+     "t": 0.05,
+     "d": 0.6,
+     "amt": 10
+    },
+    {
+     "type": "sticker",
+     "ch": "😭",
+     "t": 0.2,
+     "d": "VE-0.3",
+     "x": 900,
+     "y": 330,
+     "size": 210
+    },
+    {
+     "type": "punch",
+     "t": "VE-0.1",
+     "amt": 0.08,
+     "d": 0.9
+    },
+    {
+     "type": "sticker",
+     "ch": "🤣🤣",
+     "t": "VE-0.05",
+     "d": "L-VE",
+     "x": 540,
+     "y": 330,
+     "size": 400
+    }
+   ],
+   "sfx": [
+    {
+     "n": "boing",
+     "at": -0.05,
+     "g": 0.2
+    },
+    {
+     "n": "laugh",
+     "at": "VE+0.35",
+     "g": 0.32
+    }
+   ],
+   "hi": "मेरा अपना?! तभी तो इतना ख़ाली है!",
+   "ur": "میرا اپنا؟! تبھی تو اتنا خالی ہے!",
+   "en": "My OWN?! No wonder it's so empty!"
+  },
+  {
+   "id": "17",
+   "who": "n",
+   "ex": 0.65,
+   "cast": "d",
+   "mood": "outro",
+   "cam": [
+    450,
+    620,
+    0.95,
+    0.85
+   ],
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "👏",
+     "t": 0.6,
+     "d": "L-0.8",
+     "x": 880,
+     "y": 330
+    },
+    {
+     "type": "sticker",
+     "ch": "👛",
+     "t": 1.2,
+     "d": "L-1.4",
+     "x": 200,
+     "y": 330,
+     "size": 160
+    }
+   ],
+   "sfx": [
+    {
+     "n": "applause",
+     "at": "VE+0.05",
+     "g": 0.07
+    }
+   ],
+   "hi": "ईमानदारी इनाम के लिए नहीं, आदत से होती है! मज़ेदार कहानियों के लिए, हमें फ़ॉलो करें!",
+   "ur": "ایمانداری انعام کے لیے نہیں، عادت سے ہوتی ہے! مزے دار کہانیوں کے لیے، ہمیں فالو کریں!",
+   "en": "Honesty is a habit, not a prize hunt! Follow us for more funny stories!"
+  }
+ ]
+}

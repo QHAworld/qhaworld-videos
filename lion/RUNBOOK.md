@@ -70,3 +70,4 @@ If TikTok reports too many posts through the API: do not retry in a loop, tell t
 - Ready stills also: `stills/fox_phone.png` (Fox laughing at a phone in an office chair), `stills/fox_cam.png` (Fox typing at a desk, wide eyes) (ep09). The model did not draw a wall camera for "security camera on the wall": a 📹 emoji sticker did the job.
 - Emoji inside a text sticker ("txt": "LIVE 🔴") shows an empty box: put the emoji in its own sticker with "ch" (ep09).
 - Ready stills also: `stills/fox_files.png` (Fox at a desk behind piles of paper files) (ep10). A ding + applause at the start of the outro line buried it (heard .65): put them at "VE+0.05".
+- Ready stills also: `stills/wallet_floor.png` (a brown wallet alone on an office corridor floor, cast "n") (ep11). 18 shots with long lines came to 75.4 s: shortening the silent shots (frames) is the quickest trim.
