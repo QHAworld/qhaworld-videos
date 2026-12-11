@@ -1,0 +1,844 @@
+{
+ "slug": "lion-boss-ep12",
+ "number": 12,
+ "style": 2,
+ "title_ur": "میٹنگ پر میٹنگ",
+ "title_en": "The Useless Meeting",
+ "stills": [
+  {
+   "name": "fox_meeting",
+   "prompt": "photo of an anthropomorphic red fox, green suit, white shirt, red tie, standing in a modern office meeting room next to a whiteboard, pointing at the whiteboard with one paw, smug grin, empty chairs around a long table, soft daylight",
+   "seeds": [
+    1201,
+    1202,
+    1203
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "00",
+   "who": "n",
+   "ex": 0.5,
+   "cast": "f",
+   "frames": 40,
+   "mood": "sneaky",
+   "still": "stills/fox_meeting.png",
+   "zk": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.45
+    ],
+    [
+     "L",
+     1.15,
+     0.5,
+     0.45
+    ]
+   ],
+   "fx": [
+    {
+     "type": "sticker",
+     "txt": "MEETING #5",
+     "t": 0.15,
+     "d": "L-.2",
+     "x": 600,
+     "y": 260,
+     "size": 460
+    },
+    {
+     "type": "sticker",
+     "ch": "📅",
+     "t": 0.1,
+     "d": "L-.15",
+     "x": 180,
+     "y": 260,
+     "size": 180
+    },
+    {
+     "type": "punch",
+     "t": 1.0,
+     "amt": 0.08,
+     "d": 0.5
+    }
+   ],
+   "sfx": [
+    {
+     "n": "tick",
+     "at": 0.1,
+     "g": 0.1
+    },
+    {
+     "n": "vineboomsoft",
+     "at": 1.0,
+     "g": 0.14
+    }
+   ]
+  },
+  {
+   "id": "01",
+   "who": "b",
+   "hi": "लोमड़! आज सुबह से ये पाँचवीं मीटिंग है!",
+   "ur": "لومڑ! آج صبح سے یہ پانچویں میٹنگ ہے!",
+   "en": "Fox! This is the FIFTH meeting since morning!",
+   "ex": 0.85,
+   "mood": "angry",
+   "cam": [
+    396,
+    480,
+    0.72,
+    0.62
+   ],
+   "fx": [
+    {
+     "type": "punch",
+     "t": 0,
+     "amt": 0.12,
+     "d": 0.5
+    },
+    {
+     "type": "shake",
+     "t": 0.15,
+     "d": 0.4,
+     "amt": 10
+    },
+    {
+     "type": "sticker",
+     "ch": "😡",
+     "t": 0.3,
+     "d": "L-0.4",
+     "x": 900,
+     "y": 330
+    }
+   ],
+   "sfx": [
+    {
+     "n": "whoosh",
+     "at": -0.3,
+     "g": 0.25
+    },
+    {
+     "n": "vineboomsoft",
+     "at": 0,
+     "g": 0.14
+    }
+   ]
+  },
+  {
+   "id": "02",
+   "who": "f",
+   "hi": "बॉस, मीटिंग बहुत ज़रूरी है! बड़ा फ़ैसला करना है!",
+   "ur": "باس، میٹنگ بہت ضروری ہے! بڑا فیصلہ کرنا ہے!",
+   "en": "Boss, this meeting is very important! A BIG decision!",
+   "ex": 0.8,
+   "mood": "sneaky",
+   "cam": [
+    372,
+    500,
+    0.8,
+    0.72
+   ],
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "📋",
+     "t": "VE-0.6",
+     "d": "L-VE+0.55",
+     "x": 880,
+     "y": 330,
+     "size": 200
+    }
+   ],
+   "sfx": [
+    {
+     "n": "ding",
+     "at": "VE+0.05",
+     "g": 0.1
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "who": "b",
+   "hi": "अच्छा? कौन सा बड़ा फ़ैसला?",
+   "ur": "اچھا؟ کون سا بڑا فیصلہ؟",
+   "en": "Oh really? What big decision?",
+   "ex": 0.75,
+   "mood": "calm",
+   "cam": [
+    396,
+    500,
+    0.95,
+    0.85
+   ],
+   "fx": [
+    {
+     "type": "push",
+     "amt": 0.1
+    },
+    {
+     "type": "sticker",
+     "ch": "🤨",
+     "t": "VE-0.6",
+     "d": "L-VE+0.55",
+     "x": 900,
+     "y": 330
+    }
+   ],
+   "sfx": [
+    {
+     "n": "whooshdown",
+     "at": -0.2,
+     "g": 0.12
+    }
+   ]
+  },
+  {
+   "id": "04",
+   "who": "f",
+   "hi": "कि अगली मीटिंग... कितने बजे होगी!",
+   "ur": "کہ اگلی میٹنگ... کتنے بجے ہوگی!",
+   "en": "What time... the NEXT meeting will be!",
+   "ex": 0.8,
+   "mood": "punch",
+   "cam": [
+    372,
+    490,
+    0.66,
+    0.58
+   ],
+   "dart": 1,
+   "tail": 0.8,
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "🕐",
+     "t": "VE-0.8",
+     "d": 0.8,
+     "x": 220,
+     "y": 300,
+     "size": 200
+    },
+    {
+     "type": "punch",
+     "t": "VE-0.05",
+     "amt": 0.1,
+     "d": 0.6
+    },
+    {
+     "type": "sticker",
+     "ch": "😂",
+     "t": "VE",
+     "d": "L-VE",
+     "x": 880,
+     "y": 330,
+     "size": 230
+    }
+   ],
+   "sfx": [
+    {
+     "n": "laugh",
+     "at": "VE+0.15",
+     "g": 0.22
+    }
+   ]
+  },
+  {
+   "id": "05",
+   "who": "d",
+   "hi": "बॉस, पिछली मीटिंग में फ़ैसला हुआ था... कि चाय कौन लाएगा।",
+   "ur": "باس، پچھلی میٹنگ میں فیصلہ ہوا تھا... کہ چائے کون لائے گا۔",
+   "en": "Boss, the last meeting decided... who brings the tea.",
+   "ex": 0.65,
+   "mood": "innocent",
+   "cam": [
+    450,
+    640,
+    0.85,
+    0.78
+   ],
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "☕",
+     "t": "VE-0.6",
+     "d": "L-VE+0.55",
+     "x": 880,
+     "y": 290,
+     "size": 200
+    }
+   ],
+   "sfx": [
+    {
+     "n": "slideup",
+     "at": "VE+0.05",
+     "g": 0.06
+    }
+   ]
+  },
+  {
+   "id": "06",
+   "who": "f",
+   "hi": "और वो बहुत मुश्किल फ़ैसला था! दो घंटे लगे!",
+   "ur": "اور وہ بہت مشکل فیصلہ تھا! دو گھنٹے لگے!",
+   "en": "And that was a very tough decision! It took two hours!",
+   "ex": 0.8,
+   "mood": "sneaky",
+   "cam": [
+    372,
+    500,
+    0.72,
+    0.64
+   ],
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "😤",
+     "t": 0.3,
+     "d": "VE-0.4",
+     "x": 900,
+     "y": 330
+    },
+    {
+     "type": "sticker",
+     "txt": "2 HOURS",
+     "t": "VE-0.5",
+     "d": "L-VE+0.45",
+     "x": 560,
+     "y": 300,
+     "size": 400
+    }
+   ],
+   "sfx": [
+    {
+     "n": "tick",
+     "at": "VE+0.05",
+     "g": 0.1
+    }
+   ]
+  },
+  {
+   "id": "07",
+   "who": "d",
+   "hi": "और आख़िर में चाय मैं ही लाया!",
+   "ur": "اور آخر میں چائے میں ہی لایا!",
+   "en": "And in the end, I brought the tea anyway!",
+   "ex": 0.65,
+   "mood": "punch",
+   "cam": [
+    450,
+    640,
+    0.85,
+    0.78
+   ],
+   "tail": 0.9,
+   "fx": [
+    {
+     "type": "punch",
+     "t": "VE-0.05",
+     "amt": 0.1,
+     "d": 0.6
+    },
+    {
+     "type": "sticker",
+     "ch": "🤣",
+     "t": "VE",
+     "d": "L-VE",
+     "x": 880,
+     "y": 300,
+     "size": 230
+    }
+   ],
+   "sfx": [
+    {
+     "n": "laugh",
+     "at": "VE+0.15",
+     "g": 0.24
+    }
+   ]
+  },
+  {
+   "id": "08",
+   "who": "b",
+   "hi": "लोमड़, इन मीटिंगों में आज तक काम कितना हुआ?",
+   "ur": "لومڑ، ان میٹنگوں میں آج تک کام کتنا ہوا؟",
+   "en": "Fox, how much WORK have these meetings ever done?",
+   "ex": 0.75,
+   "mood": "calm",
+   "cam": [
+    396,
+    490,
+    0.75,
+    0.65
+   ],
+   "fx": [
+    {
+     "type": "push",
+     "amt": 0.08
+    },
+    {
+     "type": "sticker",
+     "ch": "🤔",
+     "t": "VE-0.7",
+     "d": "L-VE+0.65",
+     "x": 900,
+     "y": 330
+    }
+   ],
+   "sfx": [
+    {
+     "n": "whooshdown",
+     "at": -0.2,
+     "g": 0.12
+    }
+   ]
+  },
+  {
+   "id": "09",
+   "who": "f",
+   "hi": "काम तो नहीं, बॉस... पर बिस्कुट बहुत खाए!",
+   "ur": "کام تو نہیں، باس... پر بسکٹ بہت کھائے!",
+   "en": "No work, Boss... but we ate LOTS of biscuits!",
+   "ex": 0.8,
+   "mood": "punch",
+   "cam": [
+    372,
+    490,
+    0.66,
+    0.58
+   ],
+   "dart": 1,
+   "tail": 0.8,
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "🍪",
+     "t": "VE-0.9",
+     "d": 0.9,
+     "x": 220,
+     "y": 300,
+     "size": 200
+    },
+    {
+     "type": "punch",
+     "t": "VE-0.05",
+     "amt": 0.1,
+     "d": 0.6
+    },
+    {
+     "type": "sticker",
+     "ch": "😂",
+     "t": "VE",
+     "d": "L-VE",
+     "x": 880,
+     "y": 330,
+     "size": 230
+    }
+   ],
+   "sfx": [
+    {
+     "n": "laugh",
+     "at": "VE+0.15",
+     "g": 0.24
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "who": "b",
+   "ex": 0.75,
+   "frames": 42,
+   "mood": "stare",
+   "cam": [
+    396,
+    470,
+    0.62,
+    0.5
+   ],
+   "fx": [
+    {
+     "type": "push",
+     "amt": 0.16
+    },
+    {
+     "type": "sticker",
+     "ch": "😐",
+     "t": 0.6,
+     "d": "L-0.7",
+     "x": 900,
+     "y": 330
+    }
+   ],
+   "sfx": [
+    {
+     "n": "crickets",
+     "at": 0,
+     "g": 0.1,
+     "p": 0.3
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "who": "b",
+   "hi": "ठीक है! आज से नया नियम... हर मीटिंग खड़े होकर, सिर्फ़ पाँच मिनट!",
+   "ur": "ٹھیک ہے! آج سے نیا اصول... ہر میٹنگ کھڑے ہو کر، صرف پانچ منٹ!",
+   "en": "Fine! New rule from today... every meeting standing up, five minutes only!",
+   "ex": 0.8,
+   "mood": "build",
+   "tail": 0.6,
+   "cam": [
+    396,
+    500,
+    0.8,
+    0.66
+   ],
+   "fx": [
+    {
+     "type": "punch",
+     "t": "VE-0.5",
+     "amt": 0.2,
+     "d": 0.9
+    },
+    {
+     "type": "shake",
+     "t": "VE-0.5",
+     "d": 0.6,
+     "amt": 18
+    },
+    {
+     "type": "flash",
+     "t": "VE-0.5"
+    },
+    {
+     "type": "sticker",
+     "txt": "5 MINUTES",
+     "t": "VE-0.45",
+     "d": "L-VE+0.4",
+     "x": 560,
+     "y": 330,
+     "size": 460
+    }
+   ],
+   "sfx": [
+    {
+     "n": "vineboom",
+     "at": "VE+0.02",
+     "g": 0.5
+    },
+    {
+     "n": "riser",
+     "at": "VE-1.5",
+     "g": 0.07
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "who": "f",
+   "hi": "खड़े होकर?! बॉस, फिर मैं सोऊँगा कहाँ?",
+   "ur": "کھڑے ہو کر؟! باس، پھر میں سوؤں گا کہاں؟",
+   "en": "Standing up?! Boss, then where will I sleep?",
+   "ex": 0.9,
+   "mood": "shock",
+   "cam": [
+    372,
+    490,
+    0.7,
+    0.6
+   ],
+   "shock": 1,
+   "tail": 0.7,
+   "fx": [
+    {
+     "type": "shake",
+     "t": 0.05,
+     "d": 0.9,
+     "amt": 14
+    },
+    {
+     "type": "punch",
+     "t": 0.05,
+     "amt": 0.08,
+     "d": 1.2
+    },
+    {
+     "type": "sticker",
+     "ch": "😱",
+     "t": 0.15,
+     "d": "VE-0.3",
+     "x": 900,
+     "y": 330,
+     "size": 220
+    },
+    {
+     "type": "sticker",
+     "ch": "😴",
+     "t": "VE-0.2",
+     "d": "L-VE+0.15",
+     "x": 220,
+     "y": 300,
+     "size": 200
+    }
+   ],
+   "sfx": [
+    {
+     "n": "scratch",
+     "at": -0.35,
+     "g": 0.1
+    },
+    {
+     "n": "laughsmall",
+     "at": "VE+0.1",
+     "g": 0.2
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "who": "b",
+   "hi": "सोना घर पर! और पाँचों मीटिंगों का सारा काम... आज तुम करोगे!",
+   "ur": "سونا گھر پر! اور پانچوں میٹنگوں کا سارا کام... آج تم کرو گے!",
+   "en": "Sleep at home! And all the work from those five meetings... YOU do it today!",
+   "ex": 0.75,
+   "mood": "calm",
+   "cam": [
+    396,
+    490,
+    0.75,
+    0.65
+   ],
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "☝️",
+     "t": 0.4,
+     "d": 1.4,
+     "x": 900,
+     "y": 330
+    },
+    {
+     "type": "sticker",
+     "ch": "📂",
+     "t": "VE-0.5",
+     "d": "L-VE+0.45",
+     "x": 220,
+     "y": 300,
+     "size": 220
+    },
+    {
+     "type": "punch",
+     "t": "VE-0.4",
+     "amt": 0.08,
+     "d": 0.5
+    }
+   ],
+   "sfx": [
+    {
+     "n": "bonk",
+     "at": "VE+0.05",
+     "g": 0.2
+    }
+   ]
+  },
+  {
+   "id": "14",
+   "who": "n",
+   "ex": 0.7,
+   "cast": "f",
+   "mood": "party",
+   "still": "stills/fox_cam.png",
+   "tail": 0.6,
+   "zk": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.45
+    ],
+    [
+     "L",
+     1.2,
+     0.5,
+     0.45
+    ]
+   ],
+   "hi": "उस दिन लोमड़ ने पाँच मीटिंगों का काम... एक घंटे में ख़त्म कर दिया!",
+   "ur": "اس دن لومڑ نے پانچ میٹنگوں کا کام... ایک گھنٹے میں ختم کر دیا!",
+   "en": "That day, Fox finished five meetings' worth of work... in ONE hour!",
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "⚡",
+     "t": 0.3,
+     "d": "L-0.4",
+     "x": 200,
+     "y": 300,
+     "size": 200
+    },
+    {
+     "type": "sticker",
+     "txt": "1 HOUR!",
+     "t": "VE-0.6",
+     "d": "L-VE+0.5",
+     "x": 680,
+     "y": 300,
+     "size": 400
+    },
+    {
+     "type": "shake",
+     "t": 0.2,
+     "d": 0.8,
+     "amt": 6
+    }
+   ],
+   "sfx": [
+    {
+     "n": "whoosh",
+     "at": 0.1,
+     "g": 0.2
+    },
+    {
+     "n": "ding",
+     "at": "VE+0.05",
+     "g": 0.12
+    }
+   ]
+  },
+  {
+   "id": "15",
+   "who": "f",
+   "hi": "बॉस! काम ख़त्म! अब एक छोटी सी मीटिंग... ख़ुशी मनाने के लिए?",
+   "ur": "باس! کام ختم! اب ایک چھوٹی سی میٹنگ... خوشی منانے کے لیے؟",
+   "en": "Boss! Work done! Now a tiny meeting... to celebrate?",
+   "ex": 0.85,
+   "mood": "innocent",
+   "cam": [
+    372,
+    500,
+    0.72,
+    0.64
+   ],
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "🥳",
+     "t": 0.3,
+     "d": 1.3,
+     "x": 220,
+     "y": 300,
+     "size": 200
+    },
+    {
+     "type": "sticker",
+     "ch": "🥺",
+     "t": "VE-0.5",
+     "d": "L-VE+0.45",
+     "x": 880,
+     "y": 330,
+     "size": 210
+    }
+   ],
+   "sfx": [
+    {
+     "n": "slideup",
+     "at": "VE+0.05",
+     "g": 0.06
+    }
+   ]
+  },
+  {
+   "id": "16",
+   "who": "b",
+   "hi": "मंज़ूर! खड़े होकर... पाँच सेकंड! मीटिंग ख़त्म!",
+   "ur": "منظور! کھڑے ہو کر... پانچ سیکنڈ! میٹنگ ختم!",
+   "en": "Approved! Standing up... five seconds! Meeting OVER!",
+   "ex": 0.75,
+   "mood": "punch",
+   "cam": [
+    396,
+    490,
+    0.7,
+    0.6
+   ],
+   "tail": 1.2,
+   "more": 1,
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "⏱️",
+     "t": 0.4,
+     "d": "VE-0.5",
+     "x": 900,
+     "y": 330
+    },
+    {
+     "type": "punch",
+     "t": "VE-0.1",
+     "amt": 0.1,
+     "d": 0.7
+    },
+    {
+     "type": "sticker",
+     "ch": "🤣🤣",
+     "t": "VE-0.05",
+     "d": "L-VE",
+     "x": 540,
+     "y": 330,
+     "size": 400
+    }
+   ],
+   "sfx": [
+    {
+     "n": "laugh",
+     "at": "VE+0.3",
+     "g": 0.32
+    }
+   ]
+  },
+  {
+   "id": "17",
+   "who": "n",
+   "ex": 0.65,
+   "cast": "d",
+   "mood": "outro",
+   "cam": [
+    450,
+    620,
+    0.95,
+    0.85
+   ],
+   "hi": "मीटिंग कम, काम ज़्यादा! मज़ेदार कहानियों के लिए, हमें फ़ॉलो करें!",
+   "ur": "میٹنگ کم، کام زیادہ! مزے دار کہانیوں کے لیے، ہمیں فالو کریں!",
+   "en": "Fewer meetings, more work! Follow us for more funny stories!",
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "👏",
+     "t": 0.6,
+     "d": "L-0.8",
+     "x": 880,
+     "y": 330
+    },
+    {
+     "type": "sticker",
+     "ch": "📅",
+     "t": 1.2,
+     "d": "L-1.4",
+     "x": 200,
+     "y": 330,
+     "size": 160
+    }
+   ],
+   "sfx": [
+    {
+     "n": "applause",
+     "at": "VE+0.05",
+     "g": 0.07
+    }
+   ]
+  }
+ ]
+}

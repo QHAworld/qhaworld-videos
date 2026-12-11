@@ -71,3 +71,4 @@ If TikTok reports too many posts through the API: do not retry in a loop, tell t
 - Emoji inside a text sticker ("txt": "LIVE 🔴") shows an empty box: put the emoji in its own sticker with "ch" (ep09).
 - Ready stills also: `stills/fox_files.png` (Fox at a desk behind piles of paper files) (ep10). A ding + applause at the start of the outro line buried it (heard .65): put them at "VE+0.05".
 - Ready stills also: `stills/wallet_floor.png` (a brown wallet alone on an office corridor floor, cast "n") (ep11). 18 shots with long lines came to 75.4 s: shortening the silent shots (frames) is the quickest trim.
+- Ready stills also: `stills/fox_meeting.png` (Fox in a green suit standing by a whiteboard in a meeting room, both paws out) (ep12). A record-scratch at -0.08 on a short shock line buried its first words (heard .71): put it at -0.35 with g .1.
