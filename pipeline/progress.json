@@ -1,9 +1,9 @@
 {
  "next": {
   "series": "ahmed",
-  "episode": 18
+  "episode": 20
  },
- "last_scheduled_slot": "2026-12-12T21:00:00+03:00",
+ "last_scheduled_slot": "2026-12-13T21:00:00+03:00",
  "done": {
   "ahmed": [
    1,
@@ -22,7 +22,9 @@
    14,
    15,
    16,
-   17
+   17,
+   18,
+   19
   ]
  }
 }

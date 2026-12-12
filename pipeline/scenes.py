@@ -16,6 +16,9 @@ WEAR = {
     "groom": dict(shirt=(236, 214, 150), trousers=(250, 250, 250)),
     "bride": dict(shirt=(190, 30, 50), trousers=(160, 24, 44), female=True, dupatta=(214, 40, 60)),
     "kid": dict(shirt=(250, 250, 250), trousers=(40, 70, 130)),
+    "ahmed_site": dict(shirt=(90, 150, 210), trousers=(70, 110, 170), cap=(250, 196, 40)),
+    "engineer": dict(shirt=(230, 120, 50), trousers=(70, 80, 96), cap=(250, 250, 250), beard=True),
+    "boss": dict(shirt=(60, 70, 90), trousers=(50, 56, 70)),
     "wife": dict(shirt=(70, 120, 110), trousers=(50, 96, 88), female=True, dupatta=(236, 226, 200)),  # silent: narrator speaks for her
 }
 
@@ -302,4 +305,52 @@ def hospital(tod="day"):
     c.rect(1050, 1300, 1180, 1390, (250, 250, 250), r=24)
     c.rect(720, 1480, 744, 1620, (150, 160, 170)); c.rect(1150, 1480, 1174, 1620, (150, 160, 170))
     c.glow(594, 700, 420, (255, 250, 230), 60)
+    return c
+
+
+def construction_site(tod="day"):
+    """Building site on the edge of the city: half-built concrete frame, scaffolding, crane, sand and brick piles."""
+    c = Canvas()
+    sky = {"day": ((150, 200, 240), (220, 236, 245)), "evening": ((240, 150, 100), (255, 214, 160))}[tod]
+    c.gradient(0, 1400, sky[0], sky[1])
+    if tod == "day":
+        cloud(c, 260, 360, 1.0, (255, 255, 255)); cloud(c, 700, 260, .8, (255, 255, 255))
+    else:
+        c.glow(900, 1000, 300, (255, 200, 120), 140); c.ell(900, 1040, 80, 80, (255, 214, 140))
+    # crane
+    gr = (230, 170, 40)
+    c.rect(930, 420, 966, 1400, gr)
+    for yy in range(440, 1400, 60):
+        c.line([(930, yy), (966, yy + 60)], (190, 130, 30), 4)
+    c.rect(520, 400, 1188, 430, gr); c.rect(1080, 430, 1140, 480, (120, 120, 130))
+    c.line([(640, 430), (640, 760)], (60, 60, 66), 3); c.rect(615, 760, 665, 790, (120, 90, 60))
+    # concrete frame of a building
+    con = (176, 172, 166)
+    for i in range(4):
+        y = 1400 - i * 190
+        c.rect(120, y - 22, 760, y, con)
+    for x in (120, 330, 540, 740):
+        c.rect(x, 830, x + 20, 1400, con)
+    # unfinished brick walls on the lowest floor
+    for x0 in (140, 350):
+        for row in range(6):
+            for k in range(5):
+                bx = x0 + k * 38 + (19 if row % 2 else 0)
+                if bx + 34 < x0 + 190:
+                    c.rect(bx, 1370 - row * 26, bx + 34, 1392 - row * 26, (176, 92, 64))
+    # scaffolding
+    sc = (120, 126, 136)
+    for x in (100, 780):
+        c.rect(x, 760, x + 10, 1400, sc)
+    for y in range(800, 1400, 120):
+        c.line([(100, y), (790, y)], sc, 5)
+    # ground, sand pile, bricks, barrier
+    c.rect(0, 1400, LW, LH, (196, 170, 130))
+    c.rect(0, 1400, LW, 1420, (170, 146, 110))
+    c.poly([(820, 1560), (1188, 1560), (1188, 1440), (1060, 1380)], (222, 196, 140))
+    for row in range(3):
+        for k in range(4):
+            c.rect(40 + k * 50, 1500 - row * 28, 86 + k * 50, 1524 - row * 28, (180, 90, 60))
+    for k in range(8):
+        c.rect(k * 150, 1580, k * 150 + 75, 1610, (250, 180, 40) if k % 2 == 0 else (40, 40, 40))
     return c
