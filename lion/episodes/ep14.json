@@ -1,0 +1,746 @@
+{
+ "slug": "lion-boss-ep14",
+ "number": 14,
+ "style": 2,
+ "title_ur": "نیا ملازم",
+ "title_en": "The New Employee",
+ "stills": [
+  {
+   "name": "new_boy",
+   "prompt": "photo of a young anthropomorphic lion with a short small mane, wearing a simple plain beige cotton kurta shirt, standing in a modern office holding a tray with two cups of tea, shy polite smile, office desks behind, soft daylight",
+   "seeds": [
+    1401,
+    1402,
+    1403
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "00",
+   "who": "n",
+   "ex": 0.5,
+   "cast": "n",
+   "frames": 40,
+   "mood": "sneaky",
+   "still": "stills/new_boy.png",
+   "zk": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.45
+    ],
+    [
+     "L",
+     1.15,
+     0.5,
+     0.42
+    ]
+   ],
+   "fx": [
+    {
+     "type": "sticker",
+     "txt": "NEW BOY?",
+     "t": 0.15,
+     "d": "L-.2",
+     "x": 580,
+     "y": 240,
+     "size": 400
+    },
+    {
+     "type": "sticker",
+     "ch": "🤔",
+     "t": 0.1,
+     "d": "L-.15",
+     "x": 170,
+     "y": 420,
+     "size": 170
+    },
+    {
+     "type": "punch",
+     "t": 1.0,
+     "amt": 0.08,
+     "d": 0.5
+    }
+   ],
+   "sfx": [
+    {
+     "n": "ding",
+     "at": 0.1,
+     "g": 0.1
+    },
+    {
+     "n": "vineboomsoft",
+     "at": 1.0,
+     "g": 0.14
+    }
+   ]
+  },
+  {
+   "id": "01",
+   "who": "b",
+   "hi": "सुनो, आज से एक नया लड़का काम पर आ रहा है... उसका ख़्याल रखना!",
+   "ur": "سنو، آج سے ایک نیا لڑکا کام پر آ رہا ہے... اس کا خیال رکھنا!",
+   "en": "Listen, a new boy starts work today... take good care of him!",
+   "ex": 0.8,
+   "mood": "build",
+   "cam": [
+    396,
+    480,
+    0.72,
+    0.62
+   ],
+   "fx": [
+    {
+     "type": "punch",
+     "t": 0,
+     "amt": 0.12,
+     "d": 0.5
+    },
+    {
+     "type": "sticker",
+     "ch": "👦",
+     "t": "VE-0.6",
+     "d": "L-VE+0.55",
+     "x": 900,
+     "y": 330,
+     "size": 210
+    }
+   ],
+   "sfx": [
+    {
+     "n": "whoosh",
+     "at": -0.3,
+     "g": 0.25
+    },
+    {
+     "n": "ding",
+     "at": "VE+0.05",
+     "g": 0.1
+    }
+   ]
+  },
+  {
+   "id": "02",
+   "who": "f",
+   "hi": "बेफ़िक्र रहिए बॉस, मैं उसका पूरा ख़्याल रखूँगा!",
+   "ur": "بےفکر رہیے باس، میں اس کا پورا خیال رکھوں گا!",
+   "en": "Don't worry, Boss, I'll take FULL care of him!",
+   "ex": 0.8,
+   "mood": "sneaky",
+   "cam": [
+    372,
+    500,
+    0.8,
+    0.72
+   ],
+   "dart": 1,
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "😏",
+     "t": "VE-0.6",
+     "d": "L-VE+0.55",
+     "x": 880,
+     "y": 330,
+     "size": 210
+    }
+   ],
+   "sfx": [
+    {
+     "n": "slideup",
+     "at": "VE+0.05",
+     "g": 0.06
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "who": "n",
+   "ex": 0.7,
+   "cast": "n",
+   "mood": "sneaky",
+   "still": "stills/new_boy.png",
+   "tail": 0.4,
+   "zk": [
+    [
+     0,
+     1.15,
+     0.5,
+     0.42
+    ],
+    [
+     "L",
+     1.0,
+     0.5,
+     0.45
+    ]
+   ],
+   "hi": "और लोमड़ ने नए लड़के का ख़्याल... कुछ ऐसे रखा।",
+   "ur": "اور لومڑ نے نئے لڑکے کا خیال... کچھ ایسے رکھا۔",
+   "en": "And Fox 'took care' of the new boy... like this.",
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "☕",
+     "t": 0.3,
+     "d": "L-0.4",
+     "x": 180,
+     "y": 300,
+     "size": 190
+    },
+    {
+     "type": "sticker",
+     "ch": "👀",
+     "t": "VE-0.8",
+     "d": "L-VE+0.7",
+     "x": 890,
+     "y": 300,
+     "size": 190
+    }
+   ],
+   "sfx": [
+    {
+     "n": "whoosh",
+     "at": 0.1,
+     "g": 0.2
+    },
+    {
+     "n": "tiptoe",
+     "at": "VE+0.05",
+     "g": 0.1
+    }
+   ]
+  },
+  {
+   "id": "04",
+   "who": "f",
+   "hi": "ए नए! मेरी चाय लाओ, मेरी फ़ाइलें उठाओ, और मेरी कुर्सी साफ़ करो!",
+   "ur": "اے نئے! میری چائے لاؤ، میری فائلیں اٹھاؤ، اور میری کرسی صاف کرو!",
+   "en": "Hey, new boy! Bring my tea, carry my files, and clean my chair!",
+   "ex": 0.85,
+   "mood": "angry",
+   "cam": [
+    372,
+    500,
+    0.7,
+    0.6
+   ],
+   "fx": [
+    {
+     "type": "punch",
+     "t": 0,
+     "amt": 0.1,
+     "d": 0.4
+    },
+    {
+     "type": "sticker",
+     "ch": "☕",
+     "t": 0.4,
+     "d": 1.2,
+     "x": 200,
+     "y": 300,
+     "size": 180
+    },
+    {
+     "type": "sticker",
+     "ch": "📁",
+     "t": 1.6,
+     "d": 1.2,
+     "x": 540,
+     "y": 260,
+     "size": 180
+    },
+    {
+     "type": "sticker",
+     "ch": "🪑",
+     "t": "VE-0.8",
+     "d": "L-VE+0.75",
+     "x": 880,
+     "y": 300,
+     "size": 180
+    }
+   ],
+   "sfx": [
+    {
+     "n": "whoosh",
+     "at": -0.3,
+     "g": 0.2
+    },
+    {
+     "n": "bonk",
+     "at": "VE+0.05",
+     "g": 0.12
+    }
+   ]
+  },
+  {
+   "id": "05",
+   "who": "d",
+   "hi": "लोमड़ भाई, वो तीन घंटे से आपका काम कर रहा है... अपना काम कब करेगा?",
+   "ur": "لومڑ بھائی، وہ تین گھنٹے سے آپ کا کام کر رہا ہے... اپنا کام کب کرے گا؟",
+   "en": "Fox bhai, he's done YOUR work for three hours... when does he do his own?",
+   "ex": 0.65,
+   "mood": "innocent",
+   "cam": [
+    450,
+    640,
+    0.85,
+    0.78
+   ],
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "⏰",
+     "t": "VE-0.6",
+     "d": "L-VE+0.55",
+     "x": 880,
+     "y": 290,
+     "size": 210
+    }
+   ],
+   "sfx": [
+    {
+     "n": "tick",
+     "at": "VE+0.05",
+     "g": 0.1
+    }
+   ]
+  },
+  {
+   "id": "06",
+   "who": "f",
+   "hi": "यही तो उसका काम है! नए को सिखाना पड़ता है... कि असली बॉस कौन है!",
+   "ur": "یہی تو اس کا کام ہے! نئے کو سکھانا پڑتا ہے... کہ اصلی باس کون ہے!",
+   "en": "That IS his work! You have to teach the new one... who the real boss is!",
+   "ex": 0.85,
+   "mood": "punch",
+   "cam": [
+    372,
+    500,
+    0.66,
+    0.58
+   ],
+   "tail": 0.8,
+   "fx": [
+    {
+     "type": "punch",
+     "t": "VE-0.05",
+     "amt": 0.1,
+     "d": 0.6
+    },
+    {
+     "type": "sticker",
+     "ch": "😎",
+     "t": "VE",
+     "d": "L-VE",
+     "x": 880,
+     "y": 330,
+     "size": 230
+    }
+   ],
+   "sfx": [
+    {
+     "n": "laugh",
+     "at": "VE+0.15",
+     "g": 0.24
+    }
+   ]
+  },
+  {
+   "id": "08",
+   "who": "b",
+   "hi": "लोमड़! नया लड़का कहाँ है? उसका पहला दिन कैसा रहा?",
+   "ur": "لومڑ! نیا لڑکا کہاں ہے؟ اس کا پہلا دن کیسا رہا؟",
+   "en": "Fox! Where's the new boy? How was his first day?",
+   "ex": 0.75,
+   "mood": "calm",
+   "cam": [
+    396,
+    490,
+    0.95,
+    0.85
+   ],
+   "fx": [
+    {
+     "type": "push",
+     "amt": 0.1
+    },
+    {
+     "type": "sticker",
+     "ch": "🤨",
+     "t": "VE-0.6",
+     "d": "L-VE+0.55",
+     "x": 900,
+     "y": 330,
+     "size": 210
+    }
+   ],
+   "sfx": [
+    {
+     "n": "whooshdown",
+     "at": -0.2,
+     "g": 0.12
+    }
+   ]
+  },
+  {
+   "id": "09",
+   "who": "f",
+   "hi": "बहुत बढ़िया बॉस! मैंने उसे सब कुछ सिखा दिया... चाय कैसे बनती है!",
+   "ur": "بہت بڑھیا باس! میں نے اسے سب کچھ سکھا دیا... چائے کیسے بنتی ہے!",
+   "en": "Excellent, Boss! I taught him everything... how to make tea!",
+   "ex": 0.85,
+   "mood": "punch",
+   "cam": [
+    372,
+    500,
+    0.66,
+    0.58
+   ],
+   "dart": 1,
+   "tail": 0.8,
+   "fx": [
+    {
+     "type": "punch",
+     "t": "VE-0.05",
+     "amt": 0.1,
+     "d": 0.6
+    },
+    {
+     "type": "sticker",
+     "ch": "😂",
+     "t": "VE",
+     "d": "L-VE",
+     "x": 880,
+     "y": 330,
+     "size": 230
+    }
+   ],
+   "sfx": [
+    {
+     "n": "laugh",
+     "at": "VE+0.15",
+     "g": 0.24
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "who": "b",
+   "ex": 0.75,
+   "frames": 40,
+   "mood": "stare",
+   "cam": [
+    396,
+    470,
+    0.62,
+    0.5
+   ],
+   "fx": [
+    {
+     "type": "push",
+     "amt": 0.16
+    },
+    {
+     "type": "sticker",
+     "ch": "😐",
+     "t": 0.6,
+     "d": "L-0.7",
+     "x": 900,
+     "y": 330
+    }
+   ],
+   "sfx": [
+    {
+     "n": "crickets",
+     "at": 0,
+     "g": 0.1,
+     "p": 0.3
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "who": "b",
+   "hi": "अच्छा? तो सुनो... वो नया लड़का मेरा बेटा है!",
+   "ur": "اچھا؟ تو سنو... وہ نیا لڑکا میرا بیٹا ہے!",
+   "en": "Really? Then listen... that new boy is MY SON!",
+   "ex": 0.8,
+   "mood": "build",
+   "tail": 0.5,
+   "cam": [
+    396,
+    490,
+    0.8,
+    0.66
+   ],
+   "fx": [
+    {
+     "type": "punch",
+     "t": "VE-0.5",
+     "amt": 0.2,
+     "d": 0.9
+    },
+    {
+     "type": "shake",
+     "t": "VE-0.5",
+     "d": 0.6,
+     "amt": 18
+    },
+    {
+     "type": "flash",
+     "t": "VE-0.5"
+    },
+    {
+     "type": "sticker",
+     "txt": "MY SON!",
+     "t": "VE-0.45",
+     "d": "L-VE+0.4",
+     "x": 560,
+     "y": 330,
+     "size": 420
+    }
+   ],
+   "sfx": [
+    {
+     "n": "vineboom",
+     "at": "VE+0.02",
+     "g": 0.5
+    },
+    {
+     "n": "riser",
+     "at": "VE-1.5",
+     "g": 0.07
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "who": "f",
+   "hi": "आ... आपका बेटा?! वो तो चप्पल पहन कर आया था!",
+   "ur": "آ... آپ کا بیٹا؟! وہ تو چپل پہن کر آیا تھا!",
+   "en": "Y-your SON?! But he came in slippers!",
+   "ex": 0.9,
+   "mood": "shock",
+   "cam": [
+    372,
+    500,
+    0.7,
+    0.6
+   ],
+   "shock": 1,
+   "tail": 0.6,
+   "fx": [
+    {
+     "type": "shake",
+     "t": 0.05,
+     "d": 0.9,
+     "amt": 14
+    },
+    {
+     "type": "punch",
+     "t": 0.05,
+     "amt": 0.08,
+     "d": 1.2
+    },
+    {
+     "type": "sticker",
+     "ch": "😱",
+     "t": 0.15,
+     "d": "L-0.3",
+     "x": 900,
+     "y": 330,
+     "size": 220
+    }
+   ],
+   "sfx": [
+    {
+     "n": "scratch",
+     "at": -0.35,
+     "g": 0.1
+    },
+    {
+     "n": "laughsmall",
+     "at": "VE+0.1",
+     "g": 0.2
+    }
+   ]
+  },
+  {
+   "id": "15",
+   "who": "b",
+   "hi": "आज से लोमड़ मेरे बेटे के लिए चाय बनाएगा! तुम्हें तो सब आता है ना!",
+   "ur": "آج سے لومڑ میرے بیٹے کے لیے چائے بنائے گا! تمہیں تو سب آتا ہے نا!",
+   "en": "From today, Fox makes tea for my son! You know it all, right?",
+   "ex": 0.75,
+   "mood": "punch",
+   "cam": [
+    396,
+    490,
+    0.7,
+    0.6
+   ],
+   "tail": 0.9,
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "☕",
+     "t": 0.4,
+     "d": "VE-0.5",
+     "x": 220,
+     "y": 300,
+     "size": 200
+    },
+    {
+     "type": "punch",
+     "t": "VE-0.05",
+     "amt": 0.1,
+     "d": 0.6
+    },
+    {
+     "type": "sticker",
+     "ch": "🤣",
+     "t": "VE",
+     "d": "L-VE",
+     "x": 880,
+     "y": 330,
+     "size": 230
+    }
+   ],
+   "sfx": [
+    {
+     "n": "laugh",
+     "at": "VE+0.15",
+     "g": 0.26
+    }
+   ]
+  },
+  {
+   "id": "16",
+   "who": "f",
+   "hi": "बॉस... कल से मैं भी चप्पल पहन कर आऊँ? शायद मैं भी किसी का बेटा निकलूँ!",
+   "ur": "باس... کل سے میں بھی چپل پہن کر آؤں؟ شاید میں بھی کسی کا بیٹا نکلوں!",
+   "en": "Boss... should I come in slippers too? Maybe I'm someone's son!",
+   "ex": 0.85,
+   "mood": "innocent",
+   "cam": [
+    372,
+    500,
+    0.72,
+    0.64
+   ],
+   "dart": 1,
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "🩴",
+     "t": "VE-0.6",
+     "d": "L-VE+0.55",
+     "x": 880,
+     "y": 330,
+     "size": 210
+    }
+   ],
+   "sfx": [
+    {
+     "n": "boing",
+     "at": "VE+0.05",
+     "g": 0.08
+    }
+   ]
+  },
+  {
+   "id": "17",
+   "who": "b",
+   "hi": "चप्पल पहन लो... चाय फिर भी तुम ही बनाओगे!",
+   "ur": "چپل پہن لو... چائے پھر بھی تم ہی بناؤ گے!",
+   "en": "Wear slippers... you'll STILL be making the tea!",
+   "ex": 0.75,
+   "mood": "punch",
+   "cam": [
+    396,
+    490,
+    0.7,
+    0.6
+   ],
+   "tail": 1.2,
+   "more": 1,
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "🩴",
+     "t": 0.4,
+     "d": "VE-0.5",
+     "x": 900,
+     "y": 330
+    },
+    {
+     "type": "punch",
+     "t": "VE-0.1",
+     "amt": 0.1,
+     "d": 0.7
+    },
+    {
+     "type": "sticker",
+     "ch": "🤣🤣",
+     "t": "VE-0.05",
+     "d": "L-VE",
+     "x": 540,
+     "y": 330,
+     "size": 400
+    }
+   ],
+   "sfx": [
+    {
+     "n": "laugh",
+     "at": "VE+0.3",
+     "g": 0.32
+    }
+   ]
+  },
+  {
+   "id": "18",
+   "who": "n",
+   "ex": 0.65,
+   "cast": "d",
+   "mood": "outro",
+   "cam": [
+    450,
+    620,
+    0.95,
+    0.85
+   ],
+   "hi": "हर किसी की इज़्ज़त करो, कपड़े देख कर नहीं! मज़ेदार कहानियों के लिए, हमें फ़ॉलो करें!",
+   "ur": "ہر کسی کی عزت کرو، کپڑے دیکھ کر نہیں! مزے دار کہانیوں کے لیے، ہمیں فالو کریں!",
+   "en": "Respect everyone, not their clothes! Follow us for more funny stories!",
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "👏",
+     "t": 0.6,
+     "d": "L-0.8",
+     "x": 880,
+     "y": 330
+    },
+    {
+     "type": "sticker",
+     "ch": "❤️",
+     "t": 1.2,
+     "d": "L-1.4",
+     "x": 200,
+     "y": 330,
+     "size": 160
+    }
+   ],
+   "sfx": [
+    {
+     "n": "applause",
+     "at": "VE+0.05",
+     "g": 0.07
+    }
+   ]
+  }
+ ]
+}
