@@ -19,6 +19,7 @@ WEAR = {
     "ahmed_site": dict(shirt=(90, 150, 210), trousers=(70, 110, 170), cap=(250, 196, 40)),
     "engineer": dict(shirt=(230, 120, 50), trousers=(70, 80, 96), cap=(250, 250, 250), beard=True),
     "boss": dict(shirt=(60, 70, 90), trousers=(50, 56, 70)),
+    "partner": dict(shirt=(40, 46, 60), trousers=(36, 40, 52), beard=True),
     "wife": dict(shirt=(70, 120, 110), trousers=(50, 96, 88), female=True, dupatta=(236, 226, 200)),  # silent: narrator speaks for her
 }
 
@@ -353,4 +354,45 @@ def construction_site(tod="day"):
             c.rect(40 + k * 50, 1500 - row * 28, 86 + k * 50, 1524 - row * 28, (180, 90, 60))
     for k in range(8):
         c.rect(k * 150, 1580, k * 150 + 75, 1610, (250, 180, 40) if k % 2 == 0 else (40, 40, 40))
+    return c
+
+
+def files_stack(c, x, y, n=6):
+    """pile of audit files / ledgers standing on a desk at (x, y) = bottom centre"""
+    cols = [(200, 60, 60), (60, 110, 170), (230, 190, 70), (90, 150, 90), (150, 110, 180), (220, 140, 60)]
+    for i in range(n):
+        dx = (-1) ** i * 6
+        c.rect(x - 70 + dx, y - 22 * (i + 1), x + 70 + dx, y - 22 * i - 3, cols[i % 6], r=3)
+        c.rect(x - 60 + dx, y - 22 * (i + 1) + 6, x - 40 + dx, y - 22 * i - 9, (250, 250, 245))
+
+
+def textile_mill(tod="day"):
+    """Inside a textile mill: tall hall with high windows, rows of looms, colourful fabric rolls, cotton bales."""
+    c = Canvas()
+    c.gradient(0, LH, (206, 210, 214), (170, 176, 182))
+    win = (196, 226, 244) if tod == "day" else (40, 50, 90)
+    for x in range(60, LW, 230):
+        c.rect(x, 360, x + 160, 640, (236, 236, 232)); c.rect(x + 12, 372, x + 148, 628, win)
+        c.rect(x + 74, 372, x + 86, 628, (236, 236, 232))
+    for x in range(0, LW, 300):
+        c.rect(x, 720, x + 12, 1500, (140, 146, 152))
+    c.rect(0, 700, LW, 724, (140, 146, 152))
+    for x in (150, 450, 750, 1050):
+        c.line([(x, 724), (x, 800)], (60, 60, 66), 3); c.poly([(x - 50, 840), (x + 50, 840), (x + 26, 800), (x - 26, 800)], (70, 76, 84))
+        c.glow(x, 860, 90, (255, 250, 210), 70)
+    # back row of looms
+    for k in range(4):
+        x0 = 40 + k * 290
+        c.rect(x0, 1180, x0 + 240, 1440, (96, 130, 150), r=8); c.rect(x0 + 20, 1200, x0 + 220, 1290, (236, 232, 222))
+        for j in range(9):
+            c.line([(x0 + 30 + j * 21, 1210), (x0 + 30 + j * 21, 1280)], (180, 176, 168), 2)
+        c.rect(x0 + 30, 1310, x0 + 210, 1340, (60, 70, 80), r=6)
+    c.rect(0, 1500, LW, LH, (150, 150, 146)); c.rect(0, 1480, LW, 1504, (120, 120, 118))
+    c.line([(0, 1700), (LW, 1700)], (240, 210, 60), 8)
+    # fabric rolls and cotton bales
+    for i, col in enumerate([(200, 60, 80), (60, 120, 190), (240, 200, 80), (90, 160, 110)]):
+        c.ell(1010 + (i % 2) * 70, 1440 - (i // 2) * 70, 36, 36, col); c.ell(1010 + (i % 2) * 70, 1440 - (i // 2) * 70, 10, 10, (90, 70, 50))
+    for i in range(2):
+        c.rect(30 + i * 130, 1370, 150 + i * 130, 1480, (240, 238, 228), r=10)
+        c.line([(30 + i * 130, 1410), (150 + i * 130, 1410)], (150, 120, 90), 4); c.line([(30 + i * 130, 1445), (150 + i * 130, 1445)], (150, 120, 90), 4)
     return c
