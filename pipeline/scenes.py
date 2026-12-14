@@ -20,6 +20,7 @@ WEAR = {
     "engineer": dict(shirt=(230, 120, 50), trousers=(70, 80, 96), cap=(250, 250, 250), beard=True),
     "boss": dict(shirt=(60, 70, 90), trousers=(50, 56, 70)),
     "partner": dict(shirt=(40, 46, 60), trousers=(36, 40, 52), beard=True),
+    "ahmed_ihram": dict(shirt=(252, 252, 250), trousers=(252, 252, 250)),
     "wife": dict(shirt=(70, 120, 110), trousers=(50, 96, 88), female=True, dupatta=(236, 226, 200)),  # silent: narrator speaks for her
 }
 
@@ -395,4 +396,115 @@ def textile_mill(tod="day"):
     for i in range(2):
         c.rect(30 + i * 130, 1370, 150 + i * 130, 1480, (240, 238, 228), r=10)
         c.line([(30 + i * 130, 1410), (150 + i * 130, 1410)], (150, 120, 90), 4); c.line([(30 + i * 130, 1445), (150 + i * 130, 1445)], (150, 120, 90), 4)
+    return c
+
+
+def airport(tod="day"):
+    """Airport departure hall: big glass wall with a plane outside, departure board, rows of seats."""
+    c = Canvas()
+    c.gradient(0, LH, (214, 220, 228), (188, 196, 206))
+    sky0, sky1 = {"day": ((140, 196, 240), (220, 236, 248)), "night": ((16, 22, 54), (50, 56, 100))}[tod]
+    c.rect(40, 420, LW - 40, 1180, (120, 130, 144))
+    for y in range(440, 1160, 4):
+        t = (y - 440) / 720.
+        col = tuple(int(sky0[i] + (sky1[i] - sky0[i]) * t) for i in range(3))
+        c.rect(60, y, LW - 60, y + 4, col)
+    if tod == "night":
+        random.seed(3)
+        for _ in range(40):
+            c.ell(random.randint(70, LW - 70), random.randint(450, 800), 2, 2, (255, 255, 230))
+    c.rect(60, 1020, LW - 60, 1160, (90, 96, 104) if tod == "day" else (40, 44, 60))
+    # plane on the tarmac
+    pc = (246, 246, 250) if tod == "day" else (200, 204, 220)
+    c.rect(240, 900, 960, 990, pc, r=45)
+    c.poly([(960, 900), (1060, 930), (1060, 960), (960, 990)], pc)
+    c.poly([(300, 900), (240, 780), (300, 780), (380, 900)], (40, 120, 90))
+    c.poly([(520, 960), (700, 960), (560, 1060), (470, 1060)], (210, 214, 224))
+    for wx in range(420, 920, 50):
+        c.ell(wx, 930, 11, 12, (60, 90, 130))
+    c.line([(240, 970), (1040, 970)], (40, 120, 90), 8)
+    for x in range(60, LW, 270):
+        c.rect(x - 8, 420, x + 8, 1180, (150, 158, 170))
+    c.rect(40, 1160, LW - 40, 1190, (150, 158, 170))
+    # departure board
+    c.rect(720, 1230, 1130, 1390, (30, 36, 48), r=14)
+    for i in range(4):
+        c.rect(745, 1252 + i * 34, 900, 1272 + i * 34, (250, 200, 70)); c.rect(930, 1252 + i * 34, 1105, 1272 + i * 34, (120, 220, 140) if i == 0 else (200, 206, 214))
+    c.rect(0, 1500, LW, LH, (176, 172, 164)); c.rect(0, 1480, LW, 1504, (150, 146, 140))
+    for x in range(0, LW, 120):
+        c.line([(x, 1504), (x - 200, LH)], (166, 162, 154), 3)
+    # seats
+    for k in range(5):
+        x0 = 40 + k * 120
+        c.rect(x0, 1340, x0 + 100, 1440, (40, 110, 170), r=14); c.rect(x0, 1430, x0 + 100, 1470, (30, 90, 150), r=8)
+    c.rect(40, 1468, 640, 1480, (120, 126, 136))
+    return c
+
+
+def riyadh(tod="day"):
+    """Modern desert city skyline: tall towers, palm trees, warm sky."""
+    c = Canvas()
+    top, bot = {"day": ((120, 180, 230), (250, 226, 180)), "evening": ((230, 130, 90), (255, 210, 150)),
+                "night": ((14, 20, 52), (60, 52, 90))}[tod]
+    c.gradient(0, 1320, top, bot)
+    if tod == "day":
+        c.glow(950, 420, 240, (255, 240, 180), 140); c.ell(950, 420, 80, 80, (255, 246, 200))
+    elif tod == "night":
+        c.ell(260, 380, 60, 60, (250, 246, 220)); c.ell(285, 365, 55, 55, top)
+    bc = {"day": (150, 140, 150), "evening": (130, 90, 100), "night": (36, 40, 70)}[tod]
+    wc = (255, 220, 140) if tod != "day" else (190, 214, 232)
+    random.seed(21); x = 0
+    while x < LW:
+        w = random.randint(80, 140); h = random.randint(200, 460)
+        c.rect(x, 1320 - h, x + w, 1320, bc)
+        for wy in range(1320 - h + 30, 1300, 46):
+            for wx in range(x + 14, x + w - 18, 32):
+                c.rect(wx, wy, wx + 12, wy + 18, wc)
+        x += w + random.randint(6, 24)
+    # one tall tower with an opening near the top, and one slim spire tower (generic, no real logos)
+    tc = tuple(max(0, v - 20) for v in bc)
+    c.poly([(380, 1320), (560, 1320), (520, 520), (420, 520)], tc)
+    c.ell(470, 560, 34, 60, top)
+    c.poly([(760, 1320), (880, 1320), (836, 640), (804, 640)], tc); c.poly([(804, 640), (836, 640), (820, 470)], tc)
+    c.rect(0, 1320, LW, LH, (226, 200, 160) if tod != "night" else (90, 80, 90))
+    c.rect(0, 1420, LW, 1580, (80, 80, 86)); 
+    for x in range(0, LW, 160):
+        c.rect(x + 20, 1495, x + 100, 1505, (240, 240, 230))
+    for px in (120, 1060):
+        c.poly([(px - 10, 1420), (px + 10, 1420), (px + 6, 1080), (px - 6, 1080)], (120, 90, 60))
+        for a in range(0, 360, 45):
+            ex = px + 120 * math.cos(math.radians(a)); ey = 1080 + 60 * math.sin(math.radians(a)) - 20
+            c.line([(px, 1080), ((px + ex) / 2, min(1080, ey) - 30), (ex, ey + 30)], (60, 130, 70), 16)
+    return c
+
+
+def mosque_night(green_dome=False):
+    """Respectful distant view of a great mosque at night: minarets, arches and lights only, no people, no faces."""
+    c = Canvas()
+    c.gradient(0, 1400, (10, 16, 46), (60, 56, 100))
+    random.seed(9)
+    for _ in range(70):
+        c.ell(random.randint(0, LW), random.randint(80, 900), 2, 2, (255, 255, 235))
+    c.ell(920, 330, 55, 55, (250, 246, 220)); c.ell(945, 315, 50, 50, (14, 20, 50))
+    c.glow(594, 1150, 600, (255, 230, 170), 110)
+    wall = (236, 228, 210)
+    for mx in (110, 330, 858, 1078):
+        c.rect(mx - 22, 620, mx + 22, 1300, wall)
+        for k in (760, 960): c.rect(mx - 34, k, mx + 34, k + 20, (220, 210, 190))
+        c.poly([(mx - 22, 620), (mx + 22, 620), (mx, 520)], (210, 190, 120))
+        c.glow(mx, 640, 40, (255, 240, 190), 120)
+    if green_dome:
+        c.rect(474, 980, 714, 1120, wall)
+        c.ell(594, 980, 120, 120, (40, 140, 80)); c.rect(474, 980, 714, 1000, (40, 140, 80))
+        c.rect(590, 830, 598, 870, (210, 190, 120)); c.ell(594, 832, 10, 10, (210, 190, 120))
+    c.rect(0, 1100, LW, 1320, wall)
+    for ax in range(30, LW, 96):
+        c.rect(ax, 1160, ax + 66, 1320, (255, 222, 150))
+        c.ell(ax + 33, 1160, 33, 33, (255, 222, 150))
+    c.rect(0, 1300, LW, 1330, (210, 200, 180))
+    c.rect(0, 1330, LW, LH, (240, 236, 228))
+    for x in range(0, LW, 140):
+        c.line([(x, 1330), (x - 260, LH)], (226, 222, 212), 3)
+    for lx in (200, 594, 990):
+        c.rect(lx - 6, 1200, lx + 6, 1480, (120, 110, 100)); c.glow(lx, 1200, 60, (255, 240, 200), 160); c.ell(lx, 1200, 16, 16, (255, 246, 214))
     return c
