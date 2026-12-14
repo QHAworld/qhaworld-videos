@@ -1,13 +1,13 @@
 # Lion Boss: how to make and schedule one episode
-Owner: Zakir (QHA World). Slots: every day **09:00 and 17:00 Asia/Riyadh (+03:00)** on TikTok @qhaworld1 and YouTube "QHA World", through Buffer.
+Owner: Zakir (QHA World). Slots: every day **13:00 and 21:00 Asia/Riyadh (+03:00)** (owner change 2026-12-14; before that 09:00/17:00) on TikTok @qhaworld1 and YouTube "QHA World", through Buffer.
 Photorealistic lion, fox and donkey in suits; Urdu voices; Urdu + English subtitles; desi music, meme sounds and TikTok edits (style 2); 62-75 seconds (owner 2026-12-10: always MORE than 1 minute); AI label always ON.
-13:00 and 21:00 belong to another scheduled task (Ahmed ki Kahani). Never touch those posts.
+09:00 belongs to another scheduled task (Ahmed ki Kahani). Never touch, move or fill it (owner change 2026-12-14).
 
 Episode 7 (Late Again) was made by hand on 2026-12-09 and is scheduled for 2026-12-10 09:00. Never overwrite a video file that already exists on branch `lion-boss`: use the episode number from progress.json.
 
 ## 0. Is there something to do?
 Buffer organization `6b0b061041bf8785cd4a4f9a`, TikTok channel `6b0b06dc8541f09ecbd59235`, YouTube channel `6b0b070f8541f09ecbd593ca`.
-`list_posts` (scheduled + sent): find the next FREE 09:00/17:00 slot that is at least 3.5 hours away. If 3 or more future 09:00/17:00 TikTok posts already exist, stop, nothing to make.
+`list_posts` (scheduled + sent): find the next FREE 13:00/21:00 slot that is at least 3.5 hours away. If 3 or more future 13:00/21:00 TikTok posts already exist, stop, nothing to make.
 Buffer allows at most 10 scheduled posts per channel.
 
 ## 1. Set up (about 15 min)
@@ -77,3 +77,4 @@ If TikTok reports too many posts through the API: do not retry in a loop, tell t
 - ep15 reused `stills/fox_cam.png` (no stills stage). A stutter line ("पू... पूरे") made the voice repeat "پووووو" (score .08): never start a line with a stuttered syllable; delete raw/ID_* and vo/ID.wav, reword, run `voices` again (only that line is redone). 16 shots with 14 lines came to 67.4 s. Avoid ZWJ emoji like 😮‍💨 in stickers.
 - ep16 reused `stills/fox_meeting.png` for the cold open (no stills stage). 16 shots with 14 lines came to 75.4 s by the estimate: trimming tails (punch lines .7, last Boss line 1.0) and the silent shots to 36 frames gave 74.6 s. All lines heard .86 or better with sounds at "VE+0.05".
 - ep17 reused `stills/fox_cam.png` for the cold open (no stills stage). 17 shots with 15 short lines came to 67.2 s (estimate matched the film exactly); all lines heard .84 or better with sounds at "VE+0.05".
+- ep18 (2026-12-14) first run on the 13:00/21:00 slots: reused `stills/fox_pajama.png` for the cold open (no stills stage). 16 shots with 14 lines came to 68.8 s (estimate matched exactly); all lines heard .88 or better. Note: `list_posts` with a `status` filter returned nothing this run although posts were scheduled: list without the filter (or with dueAt) and read each post's status.
