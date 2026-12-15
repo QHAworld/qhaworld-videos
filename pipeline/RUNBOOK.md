@@ -1,4 +1,7 @@
-# Daily run — make 2 videos and schedule them (QHA World TikTok)
+# Daily run — make 1 Ahmed video and schedule it (QHA World TikTok)
+
+**Schedule change 2026-12-14 (owner): ONE Ahmed episode per day at 09:00 Asia/Riyadh (+03:00) only.**
+13:00 and 21:00 now belong to the separate Lion Boss task — never touch those slots. If 3 or more future 09:00 Ahmed posts are already scheduled, make nothing. Wherever this file says 13:00/21:00 or "2 videos", read: one video at 09:00.
 
 Goal: every day two new episodes go out on TikTok @qhaworld1 via Buffer at **13:00 and 21:00 Asia/Riyadh (+03:00)**,
 with the TikTok **AI-generated content** label on. Nothing else is posted.
