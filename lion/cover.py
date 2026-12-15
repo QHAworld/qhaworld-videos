@@ -31,23 +31,27 @@ def emoji(ch, size):
     im = im.crop(im.getbbox()); s = size / max(im.size); return im.resize((int(im.width * s), int(im.height * s)), Image.LANCZOS)
 cv = Image.new('RGB', (1080, 1920), (20, 20, 24))
 cv.paste(face(C.get('top', 'b')), (0, 0)); cv.paste(face(C.get('bottom', 'f')), (0, 940))
-d = ImageDraw.Draw(cv, 'RGBA')
+d = ImageDraw.Draw(cv, 'RGBA'); PLAIN = C.get('plain')   # owner 2026-12-15: simple picture cover, no title text
+if PLAIN: d.rectangle([0, 934, 1080, 946], fill=(12, 10, 16))
 # middle band with the title, in the safe zone (TikTok buttons sit right and bottom)
-d.rectangle([0, 860, 1080, 1180], fill=(255, 208, 0, 255)); d.rectangle([0, 850, 1080, 866], fill=(12, 10, 16)); d.rectangle([0, 1176, 1080, 1192], fill=(12, 10, 16))
-t = C['text']; fs = 150 if max(len(x) for x in t) <= 12 else 120
+if not PLAIN: d.rectangle([0, 860, 1080, 1180], fill=(255, 208, 0, 255)); d.rectangle([0, 850, 1080, 866], fill=(12, 10, 16)); d.rectangle([0, 1176, 1080, 1192], fill=(12, 10, 16))
+t = C.get('text', ['']); fs = 150 if max(len(x) for x in t) <= 12 else 120
 f = ImageFont.truetype(ANT, fs)
 while max(f.getlength(x) for x in t) > 1000: fs -= 6; f = ImageFont.truetype(ANT, fs)
 ys = [1020] if len(t) == 1 else [945, 1095]
-for y, line in zip(ys, t): outlined(d, (540, y), line, f, (255, 255, 255), sw=10)
-if C.get('badge', 'LION BOSS'):
+for y, line in zip(ys, [] if PLAIN else t): outlined(d, (540, y), line, f, (255, 255, 255), sw=10)
+if C.get('badge', 'LION BOSS') and not PLAIN:
     b = C.get('badge', 'LION BOSS'); fb = ImageFont.truetype(POP, 54); w = fb.getlength(b) + 70
     d.rounded_rectangle([540 - w / 2, 70, 540 + w / 2, 160], 45, fill=(230, 30, 40, 255)); d.text((540, 117), b, font=fb, fill='white', anchor='mm')
-for k, ch in enumerate(C.get('emoji', [])[:2]):
+for k, ch in enumerate([] if PLAIN else C.get('emoji', [])[:2]):
     e = emoji(ch, 210); x = [40, 1080 - 40 - e.width][k]; y = [690, 1230][k]; cv.paste(e, (x, y), e)
 cv.save('cover.png')
 yt = Image.new('RGB', (1280, 720)); a = face(C.get('top', 'b'), 640, 720); bb = face(C.get('bottom', 'f'), 640, 720); yt.paste(a, (0, 0)); yt.paste(bb, (640, 0))
-dy = ImageDraw.Draw(yt, 'RGBA'); dy.rectangle([0, 520, 1280, 700], fill=(255, 208, 0, 255)); fy = ImageFont.truetype(ANT, 84)
-outlined(dy, (640, 610), ' '.join(t), fy if fy.getlength(' '.join(t)) < 1220 else ImageFont.truetype(ANT, 64), (255, 255, 255), sw=7); yt.save('cover.jpg', quality=92)
+dy = ImageDraw.Draw(yt, 'RGBA')
+if not PLAIN:
+    dy.rectangle([0, 520, 1280, 700], fill=(255, 208, 0, 255)); fy = ImageFont.truetype(ANT, 84)
+    outlined(dy, (640, 610), ' '.join(t), fy if fy.getlength(' '.join(t)) < 1220 else ImageFont.truetype(ANT, 64), (255, 255, 255), sw=7)
+yt.save('cover.jpg', quality=92)
 # add it as the last 0.6 s of the final film
 fin = f'{E["slug"]}-final.mp4'; base = f'{E["slug"]}-nocover.mp4'
 if not os.path.exists(base): os.replace(fin, base)

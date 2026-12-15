@@ -51,6 +51,16 @@ Start each new episode from a copy of `episodes/en17.json` (the finished English
 - To make NEW looks later: `repaint.py` keeps each head (cut out with rembg `isnet-general-use`, `pip install rembg`) and repaints clothes + background with RealVisXL
   (see the jobs in the 2026-12-15 commit message); LOOK at the results, reject human hands, doubled heads or halos.
 
+- NEW CLOTHES EVERY EPISODE (owner 2026-12-15, late): "in every video clothes and getup should change". For each new episode make a NEW
+  `heroes_epNN/` folder with repaint.py (from `heroes/` b/f/d, matte from rembg isnet-general-use with only_mask, 3 seeds each, ~5 min for 9) in
+  outfits and a background not used before, LOOK at them (reject doubled heads, human hands, extra animals), set `"heroes": "heroes_epNN"`
+  and use `heroes_epNN/f.png` for the cold open. Prompts that worked (ep20): "photo of an anthropomorphic lion with one big golden mane flowing onto his
+  shoulders, wearing <clothes>, sitting at a wooden desk, both big furry golden lion paws with claws resting on the desk beside a laptop, animal paws
+  not hands, <office>, photorealistic cinematic film still, sharp detailed fur" (without "paws not hands" the lion got human hands 2 of 3 times).
+  Used looks: en17-19 beige blazer / orange hoodie / denim shirt (glass office); ep20 olive bomber jacket / mustard cardigan / green polo (red brick office).
+- SIMPLE COVER (owner 2026-12-15, late): "no need to write on the cover, simple cover pic". Use `"cover": {"plain": true, "top": "b", "bottom": "f"}`:
+  cover.py then makes just the two faces, no title band, no badge, no emoji. Still use COVER_OFFSET_MS as thumbnailOffset.
+
 ## 0. Is there something to do?
 Buffer organization `6b0b061041bf8785cd4a4f9a`, TikTok channel `6b0b06dc8541f09ecbd59235`, YouTube channel `6b0b070f8541f09ecbd593ca`.
 `list_posts` (scheduled + sent): find the next FREE 13:00/21:00 slot that is at least 3.5 hours away. If 3 or more future 13:00/21:00 TikTok posts already exist, stop, nothing to make.
@@ -125,3 +135,4 @@ If TikTok reports too many posts through the API: do not retry in a loop, tell t
 - ep17 reused `stills/fox_cam.png` for the cold open (no stills stage). 17 shots with 15 short lines came to 67.2 s (estimate matched the film exactly); all lines heard .84 or better with sounds at "VE+0.05".
 - ep18 (2026-12-14) first run on the 13:00/21:00 slots: reused `stills/fox_pajama.png` for the cold open (no stills stage). 16 shots with 14 lines came to 68.8 s (estimate matched exactly); all lines heard .88 or better. Note: `list_posts` with a `status` filter returned nothing this run although posts were scheduled: list without the filter (or with dueAt) and read each post's status.
 - ep19 (2026-12-15 run, slot 2026-12-16 13:00): reused `stills/fox_tiptoe.png` (cold open) and `stills/fox_files.png` (closing picture gag), no stills stage. Number words get written as digits by the speech check ("سات دس ستر" heard as "7 10 70", score .48): avoid sums and number words other than small ones the model writes as words. First draft of 16 shots with 13 lines came to 59.8 s by the estimate: one extra Donkey joke shot plus silent shots at 48 frames gave 65.3 s (estimate matched exactly). A centred emoji sticker (x 540, y 330) sits on the Boss's forehead: keep emoji stickers at x 880-900. All lines heard .82 or better. NOTE: this run started before the STYLE 3 (English) change was committed, so ep19 went out in Urdu style 2 (2026-12-16 13:00); the next episode should follow STYLE 3.
+- ep20 Boss for a Day (2026-12-15 run, slot 2026-12-16 21:00, TikTok only: YouTube 1-a-day limit as expected): first episode with its own outfits (heroes_ep20) and a plain cover. 18 shots with 16 short lines came to 65.1 s (estimate exact; 65.7 s with cover). talk took only ~7 min. All lines heard .89 or better.
