@@ -12,7 +12,7 @@ EP = os.path.abspath(sys.argv[1]); E = json.load(open(EP)); STAGE = sys.argv[2]
 ONLY = sys.argv[3].split(',') if len(sys.argv) > 3 else None
 W = os.path.join(os.environ.get('LION_WORK', '/home/claude/lionwork'), E['slug']); os.makedirs(W, exist_ok=True); os.chdir(W)
 for d in ('raw', 'vo', 'hdraw', 'hd', 'stills'): os.makedirs(d, exist_ok=True)
-S = E['shots']; HERO = {k: f'{H}/heroes/{k}.png' for k in 'bfd'}
+S = E['shots']; HD = E.get('heroes', 'heroes'); HERO = {k: (HD if HD.startswith('/') else f'{H}/{HD}') + f'/{k}.png' for k in 'bfd'}
 CAM = dict(b=[396, 490, .75, .64], f=[372, 495, .75, .66], d=[450, 640, .88, .80])
 SR = 44100
 
@@ -76,6 +76,7 @@ def talk():
             j = dict(img=HERO[who], who=who, wav=None if (s['who'] == 'n' or not s.get('hi')) else c['wav'], n=c['n'], off=c['off'], seed=60 + k + E.get('number', 0),
                      cam=s.get('cam', CAM[who]), out=f'{W}/{out}', **{x: s[x] for x in ('dart', 'shock') if s.get(x)})
             if s.get('zk'): j['zk'] = [[at(q[0], c)] + q[1:] for q in s['zk']]
+            if s.get('act'): j['act'] = [dict(e, t=at(e.get('t', 0), c), d=at(e.get('d', 1), c)) for e in s['act']]
             talk2.run(j)
         print(s['id'], 'talk ok', flush=True)
 
@@ -98,7 +99,7 @@ def music():
     import soundfile as sf, snd2 as X
     from scipy.signal import resample_poly
     C = cues(); json.dump(C, open('cues.json', 'w')); json.dump({s['id']: s.get('mood', 'calm') for s in S}, open('plan.json', 'w'))
-    run([sys.executable, H + '/desi.py', 'cues.json', 'plan.json', 'desi.mid'])
+    run([sys.executable, H + ('/sitcom.py' if E.get('music') == 'sitcom' else '/desi.py'), 'cues.json', 'plan.json', 'desi.mid'])
     run(['fluidsynth', '-ni', '-q', '-g', '0.7', '-r', str(SR), '-F', 'desi.wav', '/usr/share/sounds/sf2/FluidR3_GM.sf2', 'desi.mid'])
     end = C[-1]['t'] + C[-1]['n'] / 24; N = int((end + 1) * SR); V, F, A, M = X.Bus(N), X.Bus(N), X.Bus(N), X.Bus(N); act = np.zeros(N)
     m, r = sf.read('desi.wav'); m = m if m.ndim == 2 else np.stack([m, m], 1); M.x[:min(N, len(m))] = m[:N] / np.abs(m).max() * .8
@@ -145,16 +146,18 @@ def music():
 def check():  # can every line still be understood under the music?
     import soundfile as sf, sherpa_onnx as so, difflib
     import re
+    en = E.get('lang') == 'en'
     def norm(q):
+        if en: return re.sub('[^a-z0-9]', '', q.lower())
         q = re.sub('[^؀-ۿ0-9 ]', '', q); q = re.sub('[،؟۔!.]', '', q)
         for a, b in (('ئ', 'ی'), ('ے', 'ی'), ('ہ', 'ه'), ('ھ', 'ه'), ('ۃ', 'ه'), ('ں', 'ن'), ('آ', 'ا'), ('ؤ', 'و')): q = q.replace(a, b)
         return q.replace(' ', '')
     o = f'{E["slug"]}-final.mp4'; run(['ffmpeg', '-y', '-loglevel', 'error', '-i', o, '-ac', '1', '-ar', '16000', 'chk.wav']); x, r = sf.read('chk.wav')
     D = os.environ.get('LION_MODELS', '/home/claude/models') + '/asr/medium-'
-    R = so.OfflineRecognizer.from_whisper(encoder=D + 'encoder.int8.onnx', decoder=D + 'decoder.int8.onnx', tokens=D + 'tokens.txt', language='ur', num_threads=2)
+    R = so.OfflineRecognizer.from_whisper(encoder=D + 'encoder.int8.onnx', decoder=D + 'decoder.int8.onnx', tokens=D + 'tokens.txt', language='en' if en else 'ur', num_threads=2)
     for s, c in zip(S, cues()):
         if not s.get('hi'): continue
         a, b = int(c['t'] * r), int((c['t'] + c['n'] / 24) * r); st = R.create_stream(); st.accept_waveform(r, np.pad(x[a:b], (4000, r * 3)).astype(np.float32)); R.decode_stream(st)
-        print(s['id'], 'heard %.2f' % difflib.SequenceMatcher(None, norm(s['ur']), norm(st.result.text)).ratio(), '|', st.result.text, flush=True)
+        print(s['id'], 'heard %.2f' % difflib.SequenceMatcher(None, norm(s['en' if en else 'ur']), norm(st.result.text)).ratio(), '|', st.result.text, flush=True)
 
 dict(voices=voices, stills=stills, talk=talk, fx=fx, finish=finish, music=music, check=check)[STAGE](); print('STAGE', STAGE, 'OK', flush=True)

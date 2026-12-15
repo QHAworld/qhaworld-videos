@@ -1,5 +1,6 @@
 # Lion Boss: story ideas and used stories
 Characters: Lion Boss (شیر باس, deep voice, strict but fair and funny), Fox (لومڑ, lazy, clever, always caught), Donkey (گدھا, hard-working, honest, innocent), female narrator.
+From 2026-12-15 all new episodes are in ENGLISH (see RUNBOOK "STYLE 3"). 17E. The Broken Mug was remade in English as the sample (lion-boss-en-ep17.mp4).
 Every story: a hook in the first 2 seconds, a lie or problem, a twist, a funny punishment or reward, one clear lesson. Clean, family-friendly, no politics, no religion jokes, no real people or brands.
 
 ## Used (do not repeat)

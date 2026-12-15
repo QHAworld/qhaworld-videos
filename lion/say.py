@@ -11,6 +11,6 @@ if J:
         m.prepare_conditionals(f'{H}/refs/ref_{who}.wav',exaggeration=.5)
         for j in J:
             if j['who']!=who:continue
-            s=j['take'];torch.manual_seed(j['seed']);t0=time.time();x=m.generate(j['text'],'hi',exaggeration=j.get('ex',.65),cfg_weight=[.5,.35,.5,.3][s%4],temperature=[.8,.8,.7,.75][s%4])
+            s=j['take'];torch.manual_seed(j['seed']);t0=time.time();x=m.generate(j['text'],j.get('lang','hi'),exaggeration=j.get('ex',.65),cfg_weight=[.5,.35,.5,.3][s%4],temperature=[.8,.8,.7,.75][s%4])
             sf.write(j['out'],x[0].numpy(),m.sr);print(j['out'],round(x.shape[1]/m.sr,2),'s audio in',round(time.time()-t0),flush=True)
 print('VOICES OK',flush=True)

@@ -13,7 +13,9 @@ LOOK=dict(b="photo of an anthropomorphic lion boss with huge golden mane, navy b
 MOVE=dict(b="A photorealistic lion boss with a golden mane in a navy suit and red tie. ",f="A photorealistic red fox in a green suit and red tie. ",d="A photorealistic grey donkey with round glasses and a red vest. ",n="")
 PITCH=dict(b=.92,f=1.10,d=1.0,n=1.0)
 TAKES=3
+LANG=E.get('lang','hi')
 def norm(s):
+    if LANG=='en':return re.sub('[^a-z0-9]','',s.lower())
     s=re.sub('[^؀-ۿ0-9 ]','',s);s=re.sub('[،؟۔!.]','',s)
     for a,b in(('ئ','ی'),('ے','ی'),('ہ','ه'),('ھ','ه'),('ۃ','ه'),('ں','ن'),('آ','ا'),('ؤ','و'),('5','پانچ'),('4','چار')):s=s.replace(a,b)
     return s.replace(' ','')
@@ -21,10 +23,10 @@ def cast(s):return s.get('cast') or (s['who'] if s.get('who') in 'bfd' else 'n')
 def voices():
     import soundfile as sf
     from scipy.signal import resample_poly,butter,sosfilt
-    J=[dict(who=s['who'],text=s['hi'],ex=s.get('ex',.65),take=t,seed=1000*i+t+E.get('number',0)*77,out=f"{W}/raw/{s['id']}_{t}.wav") for i,s in enumerate(S) if s.get('hi') for t in range(TAKES+s.get('more',0))]
+    J=[dict(who=s['who'],text=s['hi'],ex=s.get('ex',.65),take=t,seed=1000*i+t+E.get('number',0)*77,out=f"{W}/raw/{s['id']}_{t}.wav",lang=LANG) for i,s in enumerate(S) if s.get('hi') for t in range(TAKES+s.get('more',0))]
     json.dump(J,open('say.json','w'));subprocess.run([VENV+'/bin/python',H+'/say.py',W+'/say.json'],check=True)
     import sherpa_onnx as so
-    D=MD+'/asr/medium-';R=so.OfflineRecognizer.from_whisper(encoder=D+'encoder.int8.onnx',decoder=D+'decoder.int8.onnx',tokens=D+'tokens.txt',language='ur',num_threads=2)
+    D=MD+'/asr/medium-';R=so.OfflineRecognizer.from_whisper(encoder=D+'encoder.int8.onnx',decoder=D+'decoder.int8.onnx',tokens=D+'tokens.txt',language='en' if LANG=='en' else 'ur',num_threads=2)
     res={}
     for s in S:
         if not s.get('hi'):continue
@@ -35,7 +37,7 @@ def voices():
             for k in range(len(e)):
                 run=run+1 if q[k] else 0
                 if run<=28:o.append(x[k*h:(k+1)*h])
-            x=np.concatenate(o);t=R.create_stream();t.accept_waveform(r,np.pad(x,(2000,r*4)).astype(np.float32));R.decode_stream(t);C.append([difflib.SequenceMatcher(None,norm(s['ur']),norm(t.result.text)).ratio(),len(x)/r,f,t.result.text,x])
+            x=np.concatenate(o);t=R.create_stream();t.accept_waveform(r,np.pad(x,(2000,r*4)).astype(np.float32));R.decode_stream(t);C.append([difflib.SequenceMatcher(None,norm(s['en' if LANG=='en' else 'ur']),norm(t.result.text)).ratio(),len(x)/r,f,t.result.text,x])
         md=np.median([c[1] for c in C])
         best=max(C,key=lambda c:c[0]-.25*max(0,c[1]/md-1.25))
         if 'take' in s:best=[c for c in C if c[2].endswith(f"_{s['take']}.wav")][0]
@@ -140,7 +142,7 @@ def finish():
     import snd,base64,threading,http.server,functools
     T=timeline();snd.make(T,'mix.wav');L=[]
     for s,x in zip(S,T['shots']):
-        if s.get('hi'):L.append(dict(s=x['t']+.04,e=x['t']+x['n']/24-.04,who=s['who'],ur=s['ur'],en=s['en']))
+        if s.get('hi'):L.append(dict(s=x['t']+.04,e=x['t']+x['n']/24-.04,who=s['who'],ur='' if LANG=='en' else s['ur'],en=s['en']))
     from playwright.sync_api import sync_playwright
     class Q(http.server.SimpleHTTPRequestHandler):
         def log_message(s,*a):pass

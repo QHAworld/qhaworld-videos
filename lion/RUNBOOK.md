@@ -5,6 +5,38 @@ Photorealistic lion, fox and donkey in suits; Urdu voices; Urdu + English subtit
 
 Episode 7 (Late Again) was made by hand on 2026-12-09 and is scheduled for 2026-12-10 09:00. Never overwrite a video file that already exists on branch `lion-boss`: use the episode number from progress.json.
 
+## STYLE 3: ENGLISH (owner 2026-12-15, use this for EVERY new episode from now on)
+The owner watched the English sample (`episodes/en17.json`, video `lion-boss-en-ep17.mp4`) and asked: "from now upload these Lion Boss videos".
+So every new Lion Boss film is now: **English voices, English subtitles only, new casual-startup looks, sitcom/ukulele music, and funny face/body acting on every line.**
+Everything else (film2.py stages, 62-75 s, stickers, meme sounds, check, publishing, AI label) stays as below.
+Start each new episode from a copy of `episodes/en17.json` (the finished English example) and keep these episode fields:
+- `"lang": "en"`: the voices stage speaks English (Chatterbox language en) and checks with English speech recognition; the subtitles are English only, larger.
+- `"heroes": "heroes_en"`: the new looks. Boss: beige casual blazer over a black T-shirt, at a wooden desk with a laptop. Fox: orange zip hoodie over a white T-shirt.
+  Donkey: light-blue denim shirt with a yellow ID lanyard, red glasses. All in a bright modern open-plan startup office (glass walls, plants).
+  The faces are the SAME pictures as `heroes/` (only clothes and background were repainted with `repaint.py`), so talk2.py's face points still fit.
+- `"music": "sitcom"`: `sitcom.py` writes an original comedy score (ukulele strums, pizzicato tiptoe, whistling, glockenspiel, tuba, sad trombone, ba-dum-tss) for the same moods as before.
+  Never use existing songs.
+- Shot text: `hi` = what is SPOKEN, in plain English (normal case, no CAPS words, no "?!", no stuttering); `en` = the subtitle (CAPS emphasis is fine); `ur` can be "".
+  Jokes must work for an international audience (avoid rupees, biryani etc. unless explained). Narrator outro: "<lesson>! Follow us for more funny stories!".
+- `act`: 1-3 small comic gestures per shot (times like fx: seconds, or VE / L expressions):
+  `[{"g": "brow1", "t": 0.2, "d": "L-0.2"}, {"g": "tilt", "t": 0.3, "d": "L-0.3", "amt": -0.7}]`. Gestures:
+  tilt (amt +-1), nod, no (head shake), brow (both eyebrows up: innocent/surprised), brow1 (one skeptical eyebrow), squint (suspicious),
+  side (side-eye, amt +-1), shrug (shoulders up: "who knows?"), laugh (shoulders and head bounce, eyes squeezed), lean (head pushes toward camera: accusing),
+  smug (chin up, half-closed eyes), sink (shoulders drop, head sinks: caught/defeated). Don't combine `shock` with `smug`. See en17.json for a full set.
+- Pictures for cold opens / picture gags must show the NEW looks. Reuse `heroes_en/f.png` (or b/d) as a `still` with `zk`, or make new stills with these words:
+  lion "beige casual blazer over a black t-shirt", fox "bright orange zip hoodie over a white t-shirt", donkey "light blue denim shirt, yellow lanyard with id badge, thin round red glasses",
+  "bright modern open-plan startup office, glass walls, green plants". The old stills in `stills/` show the OLD suits: do not use them in English episodes.
+- Captions (English): TikTok text = hook line with emojis + one line + "Lesson: ..." + a question + hashtags
+  `#lionboss #funny #office #officehumor #comedy #animals #QHAWorld #fyp #foryou`, metadata {"tiktok":{"isAiGenerated":true,"title":"Lion Boss: ..."}}.
+  YouTube text: the same plus "A short film made with AI pictures and AI voices." and `#lionboss #funny #office #officehumor #comedy #animals #QHAWorld #shorts`,
+  title "Lion Boss: ... #shorts" (max 100 characters). Upload the video with Buffer `upload_asset` (url = raw link) and attach it by id.
+- File names stay `videos/lion-boss/lion-boss-epNN.mp4` with the next number from progress.json. Stories from IDEAS.md "Ideas" are fine; never repeat a Used one
+  (ep17 was remade in English once as the sample: `lion-boss-en-ep17.mp4`, scheduled 2026-12-16 21:00).
+- If the English voice check scores a line below .75, reword it in simpler words and redo that line only (delete raw/ID_* and vo/ID.wav).
+- Slots (owner change 2026-12-14): Lion Boss is now 13:00 and 21:00 Asia/Riyadh; 09:00 belongs to Ahmed ki Kahani.
+- To make NEW looks later: `repaint.py` keeps each head (cut out with rembg `isnet-general-use`, `pip install rembg`) and repaints clothes + background with RealVisXL
+  (see the jobs in the 2026-12-15 commit message); LOOK at the results, reject human hands, doubled heads or halos.
+
 ## 0. Is there something to do?
 Buffer organization `6b0b061041bf8785cd4a4f9a`, TikTok channel `6b0b06dc8541f09ecbd59235`, YouTube channel `6b0b070f8541f09ecbd593ca`.
 `list_posts` (scheduled + sent): find the next FREE 13:00/21:00 slot that is at least 3.5 hours away. If 3 or more future 13:00/21:00 TikTok posts already exist, stop, nothing to make.

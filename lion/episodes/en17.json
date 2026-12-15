@@ -1,0 +1,1037 @@
+{
+ "slug": "lion-boss-en-ep17",
+ "number": 17,
+ "style": 2,
+ "title_ur": "ٹوٹا ہوا کپ",
+ "title_en": "The Broken Mug (English)",
+ "shots": [
+  {
+   "id": "00",
+   "who": "n",
+   "ex": 0.5,
+   "cast": "n",
+   "frames": 40,
+   "mood": "sneaky",
+   "still": "heroes_en/f.png",
+   "zk": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.4
+    ],
+    [
+     "L",
+     1.15,
+     0.5,
+     0.33
+    ]
+   ],
+   "fx": [
+    {
+     "type": "sticker",
+     "txt": "WHO BROKE IT?",
+     "t": 0.15,
+     "d": "L-.2",
+     "x": 560,
+     "y": 240,
+     "size": 440
+    },
+    {
+     "type": "sticker",
+     "ch": "☕",
+     "t": 0.1,
+     "d": "L-.15",
+     "x": 170,
+     "y": 420,
+     "size": 170
+    },
+    {
+     "type": "punch",
+     "t": 1.0,
+     "amt": 0.08,
+     "d": 0.5
+    }
+   ],
+   "sfx": [
+    {
+     "n": "tick",
+     "at": 0.1,
+     "g": 0.1
+    },
+    {
+     "n": "vineboomsoft",
+     "at": 1.0,
+     "g": 0.14
+    }
+   ]
+  },
+  {
+   "id": "01",
+   "who": "b",
+   "hi": "Who broke my favourite mug? It was a gift from my mum!",
+   "ur": "کس نے توڑا میرا پسندیدہ کپ؟ وہ میری امی کا تحفہ تھا!",
+   "en": "Who broke my favourite mug?! It was a gift from my mum!",
+   "ex": 0.8,
+   "mood": "angry",
+   "cam": [
+    396,
+    480,
+    0.72,
+    0.62
+   ],
+   "more": 2,
+   "fx": [
+    {
+     "type": "punch",
+     "t": 0,
+     "amt": 0.12,
+     "d": 0.5
+    },
+    {
+     "type": "shake",
+     "t": 0.15,
+     "d": 0.4,
+     "amt": 10
+    },
+    {
+     "type": "sticker",
+     "ch": "😡",
+     "t": "VE-0.6",
+     "d": "L-VE+0.55",
+     "x": 900,
+     "y": 330,
+     "size": 210
+    }
+   ],
+   "sfx": [
+    {
+     "n": "whoosh",
+     "at": -0.3,
+     "g": 0.25
+    },
+    {
+     "n": "vineboomsoft",
+     "at": "VE+0.05",
+     "g": 0.12
+    }
+   ],
+   "act": [
+    {
+     "g": "lean",
+     "t": 0.05,
+     "d": "VE"
+    },
+    {
+     "g": "brow",
+     "t": 0.2,
+     "d": "VE-0.2"
+    }
+   ]
+  },
+  {
+   "id": "02",
+   "who": "f",
+   "hi": "Boss, I saw Donkey hanging around it!",
+   "ur": "باس، میں نے گدھے کو اس کے پاس گھومتے دیکھا تھا!",
+   "en": "Boss, I saw Donkey hanging around it!",
+   "ex": 0.85,
+   "mood": "sneaky",
+   "cam": [
+    372,
+    500,
+    0.72,
+    0.64
+   ],
+   "dart": 1,
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "👉",
+     "t": "VE-0.6",
+     "d": "L-VE+0.55",
+     "x": 880,
+     "y": 330,
+     "size": 210
+    }
+   ],
+   "sfx": [
+    {
+     "n": "slideup",
+     "at": "VE+0.05",
+     "g": 0.06
+    }
+   ],
+   "tail": 0.5,
+   "act": [
+    {
+     "g": "tilt",
+     "t": 0,
+     "d": "L",
+     "amt": 1
+    },
+    {
+     "g": "brow1",
+     "t": 0.3,
+     "d": "VE"
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "who": "d",
+   "hi": "Boss, I've been counting files in the storeroom since morning.",
+   "ur": "باس، میں تو صبح سے گودام میں فائلیں گن رہا ہوں۔",
+   "en": "Boss, I've been counting files in the storeroom since morning.",
+   "ex": 0.65,
+   "mood": "innocent",
+   "cam": [
+    450,
+    640,
+    0.85,
+    0.78
+   ],
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "😇",
+     "t": "VE-0.6",
+     "d": "L-VE+0.55",
+     "x": 880,
+     "y": 290,
+     "size": 210
+    }
+   ],
+   "sfx": [
+    {
+     "n": "bonk",
+     "at": "VE+0.05",
+     "g": 0.1
+    }
+   ],
+   "tail": 0.5,
+   "act": [
+    {
+     "g": "brow",
+     "t": 0.1,
+     "d": "L-0.2"
+    },
+    {
+     "g": "tilt",
+     "t": 0.2,
+     "d": "L-0.2",
+     "amt": -1
+    }
+   ]
+  },
+  {
+   "id": "04",
+   "who": "f",
+   "hi": "Then... the wind must have knocked it over! It's so windy today!",
+   "ur": "تو پھر... ہوا سے گر گیا ہوگا! آج بہت تیز ہوا ہے!",
+   "en": "Then... the wind must have knocked it over! It's sooo windy today!",
+   "ex": 0.85,
+   "mood": "punch",
+   "cam": [
+    372,
+    500,
+    0.66,
+    0.58
+   ],
+   "dart": 1,
+   "tail": 0.7,
+   "fx": [
+    {
+     "type": "punch",
+     "t": "VE-0.05",
+     "amt": 0.1,
+     "d": 0.6
+    },
+    {
+     "type": "sticker",
+     "ch": "💨",
+     "t": "VE",
+     "d": "L-VE",
+     "x": 880,
+     "y": 330,
+     "size": 230
+    }
+   ],
+   "sfx": [
+    {
+     "n": "whoosh",
+     "at": "VE+0.02",
+     "g": 0.15
+    },
+    {
+     "n": "laugh",
+     "at": "VE+0.15",
+     "g": 0.24
+    }
+   ],
+   "act": [
+    {
+     "g": "shrug",
+     "t": 0.5,
+     "d": 1.4
+    },
+    {
+     "g": "brow",
+     "t": "VE-0.2",
+     "d": "L-VE+0.2"
+    }
+   ]
+  },
+  {
+   "id": "05",
+   "who": "b",
+   "hi": "Fox, every window in this office is shut!",
+   "ur": "لومڑ، دفتر کی ساری کھڑکیاں بند ہیں!",
+   "en": "Fox, every window in this office is SHUT!",
+   "ex": 0.8,
+   "mood": "calm",
+   "cam": [
+    396,
+    490,
+    0.95,
+    0.85
+   ],
+   "fx": [
+    {
+     "type": "push",
+     "amt": 0.1
+    },
+    {
+     "type": "sticker",
+     "ch": "🤨",
+     "t": "VE-0.6",
+     "d": "L-VE+0.55",
+     "x": 900,
+     "y": 330,
+     "size": 210
+    }
+   ],
+   "sfx": [
+    {
+     "n": "whooshdown",
+     "at": -0.2,
+     "g": 0.12
+    }
+   ],
+   "tail": 0.5,
+   "act": [
+    {
+     "g": "brow1",
+     "t": 0.2,
+     "d": "L-0.2"
+    },
+    {
+     "g": "tilt",
+     "t": 0.3,
+     "d": "L-0.3",
+     "amt": -0.7
+    }
+   ]
+  },
+  {
+   "id": "06",
+   "who": "f",
+   "hi": "Then a cat! A black cat sneaked in!",
+   "ur": "تو پھر بلی! ایک کالی بلی اندر آئی تھی!",
+   "en": "Then a cat! A black cat sneaked in!",
+   "ex": 0.85,
+   "mood": "punch",
+   "cam": [
+    372,
+    500,
+    0.66,
+    0.58
+   ],
+   "dart": 1,
+   "tail": 0.8,
+   "fx": [
+    {
+     "type": "punch",
+     "t": "VE-0.05",
+     "amt": 0.1,
+     "d": 0.6
+    },
+    {
+     "type": "sticker",
+     "ch": "🐈",
+     "t": "VE",
+     "d": "L-VE",
+     "x": 880,
+     "y": 330,
+     "size": 230
+    }
+   ],
+   "sfx": [
+    {
+     "n": "meow",
+     "at": "VE+0.05",
+     "g": 0.3,
+     "p": 0.4,
+     "max": 0.9
+    },
+    {
+     "n": "laughsmall",
+     "at": "VE+0.5",
+     "g": 0.18
+    }
+   ],
+   "act": [
+    {
+     "g": "brow",
+     "t": 0.1,
+     "d": 1.2
+    },
+    {
+     "g": "nod",
+     "t": 0.3,
+     "d": 1.0
+    }
+   ]
+  },
+  {
+   "id": "07",
+   "who": "d",
+   "hi": "Boss, last month a cat took his watch too.",
+   "ur": "باس، پچھلے مہینے ان کی گھڑی بھی بلی لے گئی تھی۔",
+   "en": "Boss, last month a cat took his WATCH too.",
+   "ex": 0.65,
+   "mood": "innocent",
+   "cam": [
+    450,
+    640,
+    0.85,
+    0.78
+   ],
+   "tail": 0.6,
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "⌚",
+     "t": "VE-0.6",
+     "d": "L-VE+0.55",
+     "x": 880,
+     "y": 290,
+     "size": 210
+    }
+   ],
+   "sfx": [
+    {
+     "n": "laugh",
+     "at": "VE+0.1",
+     "g": 0.22
+    }
+   ],
+   "act": [
+    {
+     "g": "side",
+     "t": 0.1,
+     "d": "VE",
+     "amt": -1
+    },
+    {
+     "g": "tilt",
+     "t": 0.2,
+     "d": "L-0.2",
+     "amt": 0.8
+    }
+   ]
+  },
+  {
+   "id": "07b",
+   "who": "f",
+   "hi": "Yes! And that cat is still out there, Boss! Very dangerous!",
+   "ur": "",
+   "en": "Yes! And that cat is still OUT there, Boss! Very dangerous!",
+   "ex": 0.85,
+   "mood": "punch",
+   "cam": [
+    372,
+    500,
+    0.66,
+    0.58
+   ],
+   "dart": 1,
+   "tail": 0.7,
+   "fx": [
+    {
+     "type": "punch",
+     "t": "VE-0.05",
+     "amt": 0.1,
+     "d": 0.6
+    },
+    {
+     "type": "sticker",
+     "ch": "🚨",
+     "t": "VE",
+     "d": "L-VE",
+     "x": 880,
+     "y": 330,
+     "size": 230
+    }
+   ],
+   "sfx": [
+    {
+     "n": "laughsmall",
+     "at": "VE+0.1",
+     "g": 0.2
+    }
+   ],
+   "act": [
+    {
+     "g": "lean",
+     "t": 0.6,
+     "d": "VE-0.5"
+    },
+    {
+     "g": "brow",
+     "t": 0.6,
+     "d": "VE-0.5"
+    },
+    {
+     "g": "nod",
+     "t": "VE-1.0",
+     "d": 0.9
+    }
+   ]
+  },
+  {
+   "id": "08",
+   "who": "b",
+   "ex": 0.75,
+   "frames": 44,
+   "mood": "stare",
+   "cam": [
+    396,
+    470,
+    0.62,
+    0.5
+   ],
+   "fx": [
+    {
+     "type": "push",
+     "amt": 0.16
+    },
+    {
+     "type": "sticker",
+     "ch": "😐",
+     "t": 0.6,
+     "d": "L-0.7",
+     "x": 900,
+     "y": 330,
+     "size": 200
+    }
+   ],
+   "sfx": [
+    {
+     "n": "crickets",
+     "at": 0,
+     "g": 0.1,
+     "p": 0.3
+    }
+   ],
+   "act": [
+    {
+     "g": "squint",
+     "t": 0.3,
+     "d": "L-0.2"
+    },
+    {
+     "g": "brow1",
+     "t": 0.8,
+     "d": "L-0.8"
+    },
+    {
+     "g": "tilt",
+     "t": 0.5,
+     "d": "L-0.5",
+     "amt": -0.6
+    }
+   ]
+  },
+  {
+   "id": "09",
+   "who": "b",
+   "hi": "Really? Then why is there tea all over your tail?",
+   "ur": "اچھا؟ تو پھر تمہاری دم پر یہ چائے کیوں لگی ہے؟",
+   "en": "Really? Then why is there TEA all over your tail?",
+   "ex": 0.8,
+   "mood": "build",
+   "cam": [
+    396,
+    490,
+    0.8,
+    0.66
+   ],
+   "tail": 0.4,
+   "fx": [
+    {
+     "type": "punch",
+     "t": "VE-0.5",
+     "amt": 0.2,
+     "d": 0.9
+    },
+    {
+     "type": "shake",
+     "t": "VE-0.5",
+     "d": 0.6,
+     "amt": 18
+    },
+    {
+     "type": "flash",
+     "t": "VE-0.5"
+    },
+    {
+     "type": "sticker",
+     "ch": "☕",
+     "t": "VE-0.45",
+     "d": "L-VE+0.4",
+     "x": 540,
+     "y": 330,
+     "size": 300
+    }
+   ],
+   "sfx": [
+    {
+     "n": "riser",
+     "at": "VE-1.5",
+     "g": 0.07
+    },
+    {
+     "n": "vineboom",
+     "at": "VE+0.02",
+     "g": 0.5
+    }
+   ],
+   "act": [
+    {
+     "g": "squint",
+     "t": 0,
+     "d": "VE-1.3"
+    },
+    {
+     "g": "lean",
+     "t": "VE-1.2",
+     "d": "L-VE+1.2"
+    },
+    {
+     "g": "brow",
+     "t": "VE-0.6",
+     "d": "L-VE+0.6"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "who": "f",
+   "hi": "Boss, that's not tea... it's my new perfume!",
+   "ur": "باس، یہ چائے نہیں... میرا نیا پرفیوم ہے!",
+   "en": "Boss, that's not tea... it's my new PERFUME!",
+   "ex": 0.85,
+   "mood": "punch",
+   "cam": [
+    372,
+    500,
+    0.7,
+    0.6
+   ],
+   "tail": 0.7,
+   "fx": [
+    {
+     "type": "shake",
+     "t": 0.05,
+     "d": 0.6,
+     "amt": 10
+    },
+    {
+     "type": "punch",
+     "t": "VE-0.05",
+     "amt": 0.1,
+     "d": 0.6
+    },
+    {
+     "type": "sticker",
+     "ch": "😂",
+     "t": "VE",
+     "d": "L-VE",
+     "x": 880,
+     "y": 330,
+     "size": 230
+    }
+   ],
+   "sfx": [
+    {
+     "n": "laugh",
+     "at": "VE+0.15",
+     "g": 0.26
+    }
+   ],
+   "act": [
+    {
+     "g": "smug",
+     "t": 0.1,
+     "d": "VE"
+    },
+    {
+     "g": "shrug",
+     "t": "VE-0.9",
+     "d": 1.2
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "who": "b",
+   "hi": "Tell the truth, Fox... the truth always gets forgiven.",
+   "ur": "سچ بولو لومڑ... سچ بولنے والے کو معافی ملتی ہے۔",
+   "en": "Tell the truth, Fox... the truth always gets forgiven.",
+   "ex": 0.8,
+   "mood": "calm",
+   "cam": [
+    396,
+    490,
+    0.95,
+    0.85
+   ],
+   "fx": [
+    {
+     "type": "push",
+     "amt": 0.1
+    },
+    {
+     "type": "sticker",
+     "ch": "🤝",
+     "t": "VE-0.6",
+     "d": "L-VE+0.55",
+     "x": 900,
+     "y": 330,
+     "size": 210
+    }
+   ],
+   "sfx": [],
+   "tail": 0.5,
+   "act": [
+    {
+     "g": "tilt",
+     "t": 0.1,
+     "d": "L-0.2",
+     "amt": 0.7
+    },
+    {
+     "g": "nod",
+     "t": "VE-1.2",
+     "d": 1.0,
+     "amt": 0.6
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "who": "f",
+   "hi": "Okay Boss... I broke it. I was dunking biscuits in it!",
+   "ur": "ٹھیک ہے باس... مجھ سے ٹوٹا۔ میں اس میں بسکٹ ڈبو رہا تھا!",
+   "en": "OK Boss... I broke it. I was dunking biscuits in it!",
+   "ex": 0.85,
+   "mood": "innocent",
+   "cam": [
+    372,
+    500,
+    0.72,
+    0.64
+   ],
+   "tail": 0.6,
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "🍪",
+     "t": "VE-0.6",
+     "d": "L-VE+0.55",
+     "x": 880,
+     "y": 330,
+     "size": 210
+    }
+   ],
+   "sfx": [
+    {
+     "n": "laughsmall",
+     "at": "VE+0.1",
+     "g": 0.18
+    }
+   ],
+   "act": [
+    {
+     "g": "sink",
+     "t": 0,
+     "d": 1.4
+    },
+    {
+     "g": "shrug",
+     "t": 1.5,
+     "d": 1.3
+    },
+    {
+     "g": "brow",
+     "t": 1.5,
+     "d": 1.3
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "who": "b",
+   "hi": "Forgiven! But for one month, your tea... Donkey drinks it!",
+   "ur": "معاف کیا! پر ایک مہینہ تمہاری چائے... گدھا پیے گا!",
+   "en": "Forgiven! But for one month, YOUR tea... Donkey drinks it!",
+   "ex": 0.8,
+   "mood": "build",
+   "cam": [
+    396,
+    490,
+    0.8,
+    0.66
+   ],
+   "tail": 0.4,
+   "fx": [
+    {
+     "type": "punch",
+     "t": "VE-0.5",
+     "amt": 0.2,
+     "d": 0.9
+    },
+    {
+     "type": "shake",
+     "t": "VE-0.5",
+     "d": 0.6,
+     "amt": 18
+    },
+    {
+     "type": "flash",
+     "t": "VE-0.5"
+    },
+    {
+     "type": "sticker",
+     "txt": "NO TEA!",
+     "t": "VE-0.45",
+     "d": "L-VE+0.4",
+     "x": 540,
+     "y": 330,
+     "size": 400
+    }
+   ],
+   "sfx": [
+    {
+     "n": "vineboom",
+     "at": "VE+0.02",
+     "g": 0.5
+    }
+   ],
+   "act": [
+    {
+     "g": "smug",
+     "t": 0.2,
+     "d": "VE-0.4"
+    },
+    {
+     "g": "laugh",
+     "t": "VE-0.1",
+     "d": "L-VE+0.1"
+    }
+   ]
+  },
+  {
+   "id": "14",
+   "who": "f",
+   "hi": "No tea? Boss, how will I stay awake?",
+   "ur": "چائے کے بغیر؟! باس، میں جاگوں گا کیسے؟!",
+   "en": "No tea?! Boss, how will I stay AWAKE?!",
+   "ex": 0.85,
+   "mood": "shock",
+   "cam": [
+    372,
+    500,
+    0.7,
+    0.6
+   ],
+   "shock": 1,
+   "tail": 0.5,
+   "fx": [
+    {
+     "type": "shake",
+     "t": 0.05,
+     "d": 0.9,
+     "amt": 14
+    },
+    {
+     "type": "punch",
+     "t": 0.05,
+     "amt": 0.08,
+     "d": 1.2
+    },
+    {
+     "type": "sticker",
+     "ch": "😱",
+     "t": 0.15,
+     "d": "L-0.3",
+     "x": 900,
+     "y": 330,
+     "size": 220
+    }
+   ],
+   "sfx": [
+    {
+     "n": "scratch",
+     "at": -0.35,
+     "g": 0.1
+    },
+    {
+     "n": "laughsmall",
+     "at": "VE+0.1",
+     "g": 0.2
+    }
+   ],
+   "act": [
+    {
+     "g": "brow",
+     "t": 0,
+     "d": "L"
+    },
+    {
+     "g": "no",
+     "t": 0.3,
+     "d": 1.2
+    }
+   ]
+  },
+  {
+   "id": "15",
+   "who": "b",
+   "hi": "The same way you stay awake making excuses... wide awake!",
+   "ur": "ویسے ہی، جیسے بہانے بناتے وقت جاگتے ہو... پورے ہوش میں!",
+   "en": "The same way you stay awake making excuses... WIDE awake!",
+   "ex": 0.8,
+   "mood": "punch",
+   "cam": [
+    396,
+    490,
+    0.7,
+    0.6
+   ],
+   "tail": 1.0,
+   "more": 1,
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "😏",
+     "t": 0.4,
+     "d": "VE-0.5",
+     "x": 900,
+     "y": 330,
+     "size": 210
+    },
+    {
+     "type": "punch",
+     "t": "VE-0.1",
+     "amt": 0.1,
+     "d": 0.7
+    },
+    {
+     "type": "sticker",
+     "ch": "🤣🤣",
+     "t": "VE-0.05",
+     "d": "L-VE",
+     "x": 540,
+     "y": 330,
+     "size": 400
+    }
+   ],
+   "sfx": [
+    {
+     "n": "laugh",
+     "at": "VE+0.3",
+     "g": 0.32
+    }
+   ],
+   "act": [
+    {
+     "g": "brow1",
+     "t": 0.2,
+     "d": "VE-1.0"
+    },
+    {
+     "g": "smug",
+     "t": "VE-1.0",
+     "d": 1.0
+    },
+    {
+     "g": "laugh",
+     "t": "VE",
+     "d": "L-VE"
+    }
+   ]
+  },
+  {
+   "id": "16",
+   "who": "n",
+   "hi": "Admit your mistakes, don't make excuses! Follow us for more funny stories!",
+   "ur": "غلطی مان لو، بہانے مت بناؤ! مزے دار کہانیوں کے لیے، ہمیں فالو کریں!",
+   "en": "Admit your mistakes, don't make excuses! Follow us for more funny stories!",
+   "ex": 0.65,
+   "mood": "outro",
+   "cam": [
+    450,
+    620,
+    0.95,
+    0.85
+   ],
+   "cast": "d",
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "👏",
+     "t": 0.6,
+     "d": "L-0.8",
+     "x": 880,
+     "y": 330,
+     "size": 210
+    },
+    {
+     "type": "sticker",
+     "ch": "❤️",
+     "t": 1.2,
+     "d": "L-1.4",
+     "x": 200,
+     "y": 330,
+     "size": 160
+    }
+   ],
+   "sfx": [
+    {
+     "n": "applause",
+     "at": "VE+0.05",
+     "g": 0.07
+    }
+   ],
+   "act": [
+    {
+     "g": "laugh",
+     "t": 0.2,
+     "d": 1.6
+    },
+    {
+     "g": "nod",
+     "t": "VE-1.4",
+     "d": 1.2,
+     "amt": 0.7
+    }
+   ]
+  }
+ ],
+ "lang": "en",
+ "heroes": "heroes_en",
+ "music": "sitcom",
+ "note": "English remake of ep17 (owner sample 2026-12-14/15): English voices (lang en), heroes_en looks, sitcom music, act gestures."
+}

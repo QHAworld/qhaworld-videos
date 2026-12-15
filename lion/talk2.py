@@ -72,6 +72,28 @@ def face(S,L,a,wd,bl,gz):
         m=((v>0)&(v<gap)).astype(np.float32);m=cv2.GaussianBlur(m,(0,0),max(.8,w*.016))[...,None];o=o*(1-m)+C*m
         sh=np.exp(-((v-gap)/.05)**2)*e*min(1,a*2);o*=1-.35*sh[...,None];f[y0:y1,x0:x1]=np.clip(o,0,255).astype(np.uint8)
     return f
+def acting(j,n):
+    """Comic acting on top of the talking head. j['act'] = [{g, t, d, amt}] with t/d in seconds:
+    tilt (amt +-1), nod, no (head shake), brow (both eyebrows up), brow1 (one skeptical eyebrow), squint (suspicious/smug eyes),
+    side (side-eye glance, amt +-1), shrug, laugh (shoulders and head bounce, eyes squeezed), lean (head pushes toward camera),
+    smug (chin up + half-closed eyes), sink (shoulders drop, head sinks: defeated)"""
+    ts=np.arange(n)/24;Z=lambda:np.zeros(n);G=dict(yaw=Z(),pit=Z(),rol=Z(),sq=Z(),gz=Z(),brow=Z(),brow1=Z(),shrug=Z(),bounce=Z(),lean=Z(),any=bool(j.get('act')))
+    for e in j.get('act',[]):
+        t0=float(e['t']);d=float(e.get('d',1.0));A=float(e.get('amt',1.0));g=e['g']
+        env=ss((ts-t0)/.18)*ss((t0+d-ts)/.25);ph=np.clip(ts-t0,0,None)
+        if g=='tilt':G['rol']+=.085*A*env
+        elif g=='nod':G['pit']+=1.5*A*np.sin(2*np.pi*2.6*ph)*env
+        elif g=='no':G['yaw']+=1.7*A*np.sin(2*np.pi*3.0*ph)*env
+        elif g=='brow':G['brow']+=14*A*env
+        elif g=='brow1':G['brow1']+=19*A*env;G['sq']=np.maximum(G['sq'],.0)
+        elif g=='squint':G['sq']=np.maximum(G['sq'],.42*A*env)
+        elif g=='side':G['gz']+=np.where(env>.3,np.sign(A),0)*1.0;G['sq']=np.maximum(G['sq'],.3*env)
+        elif g=='shrug':G['shrug']+=28*A*np.sin(np.pi*np.clip(ph/max(d,.1),0,1))**.6*env;G['brow']+=7*A*env;G['rol']+=.03*A*env
+        elif g=='laugh':G['bounce']+=7*A*np.abs(np.sin(2*np.pi*3.2*ph))*env;G['sq']=np.maximum(G['sq'],.55*env);G['pit']+=-.6*A*env;G['rol']+=.03*A*np.sin(2*np.pi*1.6*ph)*env
+        elif g=='lean':G['lean']+=.075*A*env
+        elif g=='smug':G['pit']+=-1.3*A*env;G['sq']=np.maximum(G['sq'],.38*env);G['rol']+=.035*A*env
+        elif g=='sink':G['shrug']+=-12*A*env;G['pit']+=1.2*A*env;G['brow']+=-4*A*env
+    return G
 def run(j,only=None):
     S=up(j['img']);L=LM[j['who']];n=j['n'];rg=np.random.default_rng(j['seed']);a,wd=speech(j);f24=np.arange(n)
     slow=np.zeros(n);q=0
@@ -85,6 +107,8 @@ def run(j,only=None):
     if j['who']=='b' and not j.get('wav'):bl=np.interp(f24,[0,10,14,19,24,n],[0,0,1,1,.28,.28]) # slow unimpressed blink
     gz=np.zeros(n)
     if j.get('dart'):gz=np.interp(f24,np.array([0,.18,.21,.42,.45,.7,.73,1])*n,[0,0,1,1,-1,-1,0,0])
+    G=acting(j,n)
+    yaw=yaw+G['yaw'];pit=pit+G['pit'];rol=rol+G['rol'];bl=np.maximum(bl,G['sq']);gz=np.where(np.abs(G['gz'])>0,G['gz'],gz)
     H,W=S.shape[:2];OW,OH=1080,1920;hx,hy,hrx,hry=L['head'];nx,ny=L['nose'];kx,ky=L['neck']
     sc=1;gy,gx=np.mgrid[0:OH:4,0:OW:4].astype(np.float32)
     tmp=j['out']+'.tmp.mp4';p=None if only else subprocess.Popen(f'ffmpeg -y -loglevel error -f rawvideo -pix_fmt bgr24 -s {OW}x{OH} -r 24 -i - -vf noise=alls=4:allf=t,format=yuv420p -c:v libx264 -crf 17 -preset veryfast'.split()+[tmp],stdin=subprocess.PIPE)
@@ -110,6 +134,13 @@ def run(j,only=None):
         for k,(ax,ay) in enumerate(L['ears']):
             g=np.exp(-((x-ax)/60)**2-((y-ay)/80)**2);q=np.exp(-((i-tw[k])/2.2)**2);ux+=g*(1 if k else -1)*(-7*q);uy+=g*5*q
             if sh or j.get('dart'):s2=ss((i-6)/20);ux+=g*(1 if k else -1)*12*s2;uy+=g*16*s2
+        if G['any']:
+            for k,(ex,ey,rw,rh) in enumerate(L['eyes']):
+                b2=G['brow'][i]+(G['brow1'][i] if k==0 else 0)
+                if b2:uy-=b2*np.exp(-((x-ex)/(rw*1.8))**2-((y-ey+rh*2.3)/(rh*1.4))**2)
+            body=(1-hm)*ss((y-ky+90)/140)
+            uy+=-G['shrug'][i]*(body+.35*hm)+G['bounce'][i]*(body*1.0+hm*.6)
+            if G['lean'][i]:ux+=hm*(x-nx)*G['lean'][i];uy+=hm*(y-ny)*G['lean'][i]
         mx=cv2.resize((x0-ux)*K+K/2-.5,(OW,OH),interpolation=cv2.INTER_LINEAR);my=cv2.resize((y0-uy)*K+K/2-.5,(OW,OH),interpolation=cv2.INTER_LINEAR)
         fr=cv2.remap(F,mx.astype(np.float32),my.astype(np.float32),cv2.INTER_CUBIC,borderMode=cv2.BORDER_REFLECT)
         if only:out.append(fr)
