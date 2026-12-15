@@ -1,0 +1,1013 @@
+{
+ "slug": "lion-boss-en-ep18",
+ "number": 18,
+ "style": 2,
+ "title_ur": "گھر سے کام",
+ "title_en": "Work From Home",
+ "shots": [
+  {
+   "id": "00",
+   "who": "n",
+   "ex": 0.5,
+   "cast": "f",
+   "frames": 36,
+   "mood": "sneaky",
+   "still": "heroes_en/f.png",
+   "zk": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.4
+    ],
+    [
+     "L",
+     1.15,
+     0.5,
+     0.33
+    ]
+   ],
+   "fx": [
+    {
+     "type": "sticker",
+     "txt": "WORK FROM HOME?",
+     "t": 0.15,
+     "d": "L-.2",
+     "x": 560,
+     "y": 240,
+     "size": 440
+    },
+    {
+     "type": "sticker",
+     "ch": "🏠",
+     "t": 0.1,
+     "d": "L-.15",
+     "x": 170,
+     "y": 420,
+     "size": 170
+    },
+    {
+     "type": "punch",
+     "t": 1.0,
+     "amt": 0.08,
+     "d": 0.5
+    }
+   ],
+   "sfx": [
+    {
+     "n": "tick",
+     "at": 0.1,
+     "g": 0.1
+    },
+    {
+     "n": "vineboomsoft",
+     "at": 1.0,
+     "g": 0.14
+    }
+   ]
+  },
+  {
+   "id": "01",
+   "who": "b",
+   "hi": "Fox! How much work did you do from home yesterday?",
+   "ur": "",
+   "en": "Fox! How much work did you do from home yesterday?",
+   "ex": 0.8,
+   "mood": "angry",
+   "cam": [
+    396,
+    480,
+    0.72,
+    0.62
+   ],
+   "more": 2,
+   "fx": [
+    {
+     "type": "punch",
+     "t": 0,
+     "amt": 0.12,
+     "d": 0.5
+    },
+    {
+     "type": "shake",
+     "t": 0.15,
+     "d": 0.4,
+     "amt": 10
+    },
+    {
+     "type": "sticker",
+     "ch": "🤨",
+     "t": "VE-0.6",
+     "d": "L-VE+0.55",
+     "x": 900,
+     "y": 330,
+     "size": 210
+    }
+   ],
+   "sfx": [
+    {
+     "n": "whoosh",
+     "at": -0.3,
+     "g": 0.25
+    },
+    {
+     "n": "vineboomsoft",
+     "at": "VE+0.05",
+     "g": 0.12
+    }
+   ],
+   "act": [
+    {
+     "g": "lean",
+     "t": 0.05,
+     "d": "VE"
+    },
+    {
+     "g": "brow1",
+     "t": 0.2,
+     "d": "VE"
+    }
+   ]
+  },
+  {
+   "id": "02",
+   "who": "f",
+   "hi": "Boss, ten full hours! Non-stop!",
+   "ur": "",
+   "en": "Boss, ten FULL hours! Non-stop!",
+   "ex": 0.85,
+   "mood": "sneaky",
+   "cam": [
+    372,
+    500,
+    0.72,
+    0.64
+   ],
+   "dart": 1,
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "💪",
+     "t": "VE-0.6",
+     "d": "L-VE+0.55",
+     "x": 880,
+     "y": 330,
+     "size": 210
+    }
+   ],
+   "sfx": [
+    {
+     "n": "slideup",
+     "at": "VE+0.05",
+     "g": 0.06
+    }
+   ],
+   "act": [
+    {
+     "g": "smug",
+     "t": 0.1,
+     "d": "VE"
+    },
+    {
+     "g": "nod",
+     "t": 0.3,
+     "d": 1.0
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "id": "03",
+   "who": "b",
+   "hi": "Then why was your phone off all day?",
+   "ur": "",
+   "en": "Then why was your phone OFF all day?",
+   "ex": 0.8,
+   "mood": "calm",
+   "cam": [
+    396,
+    490,
+    0.95,
+    0.85
+   ],
+   "fx": [
+    {
+     "type": "push",
+     "amt": 0.1
+    },
+    {
+     "type": "sticker",
+     "ch": "📵",
+     "t": "VE-0.6",
+     "d": "L-VE+0.55",
+     "x": 900,
+     "y": 330,
+     "size": 210
+    }
+   ],
+   "sfx": [
+    {
+     "n": "whooshdown",
+     "at": -0.2,
+     "g": 0.12
+    }
+   ],
+   "act": [
+    {
+     "g": "squint",
+     "t": 0,
+     "d": "L-0.2"
+    },
+    {
+     "g": "tilt",
+     "t": 0.2,
+     "d": "L-0.3",
+     "amt": -0.7
+    }
+   ]
+  },
+  {
+   "id": "04",
+   "who": "f",
+   "hi": "Boss, phones are distracting... I was super focused!",
+   "ur": "",
+   "en": "Boss, phones are distracting... I was SUPER focused!",
+   "ex": 0.85,
+   "mood": "punch",
+   "cam": [
+    372,
+    500,
+    0.66,
+    0.58
+   ],
+   "dart": 1,
+   "tail": 0.7,
+   "fx": [
+    {
+     "type": "punch",
+     "t": "VE-0.05",
+     "amt": 0.1,
+     "d": 0.6
+    },
+    {
+     "type": "sticker",
+     "ch": "🧘",
+     "t": "VE",
+     "d": "L-VE",
+     "x": 880,
+     "y": 330,
+     "size": 230
+    }
+   ],
+   "sfx": [
+    {
+     "n": "ding",
+     "at": "VE+0.05",
+     "g": 0.1
+    },
+    {
+     "n": "laughsmall",
+     "at": "VE+0.2",
+     "g": 0.2
+    }
+   ],
+   "act": [
+    {
+     "g": "shrug",
+     "t": 0.3,
+     "d": 1.3
+    },
+    {
+     "g": "brow",
+     "t": "VE-0.3",
+     "d": "L-VE+0.3"
+    }
+   ]
+  },
+  {
+   "id": "05",
+   "who": "d",
+   "hi": "Boss, at noon I saw him on a swing in the park.",
+   "ur": "",
+   "en": "Boss, at noon I saw him on a swing in the park.",
+   "ex": 0.65,
+   "mood": "innocent",
+   "cam": [
+    450,
+    640,
+    0.85,
+    0.78
+   ],
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "🛝",
+     "t": "VE-0.6",
+     "d": "L-VE+0.55",
+     "x": 880,
+     "y": 290,
+     "size": 210
+    }
+   ],
+   "sfx": [
+    {
+     "n": "boing",
+     "at": "VE+0.05",
+     "g": 0.1
+    }
+   ],
+   "act": [
+    {
+     "g": "brow",
+     "t": 0.1,
+     "d": "L-0.2"
+    },
+    {
+     "g": "tilt",
+     "t": 0.2,
+     "d": "L-0.3",
+     "amt": -1
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "id": "06",
+   "who": "f",
+   "hi": "Yes, that was my meeting! The brain works faster on a swing!",
+   "ur": "",
+   "en": "Yes, that was my MEETING! The brain works faster on a swing!",
+   "ex": 0.85,
+   "mood": "punch",
+   "cam": [
+    372,
+    500,
+    0.66,
+    0.58
+   ],
+   "dart": 1,
+   "tail": 0.8,
+   "fx": [
+    {
+     "type": "punch",
+     "t": "VE-0.05",
+     "amt": 0.1,
+     "d": 0.6
+    },
+    {
+     "type": "sticker",
+     "ch": "🧠",
+     "t": "VE",
+     "d": "L-VE",
+     "x": 880,
+     "y": 330,
+     "size": 230
+    }
+   ],
+   "sfx": [
+    {
+     "n": "slideup",
+     "at": "VE+0.05",
+     "g": 0.08
+    },
+    {
+     "n": "laugh",
+     "at": "VE+0.2",
+     "g": 0.24
+    }
+   ],
+   "act": [
+    {
+     "g": "nod",
+     "t": 0.2,
+     "d": 1.2
+    },
+    {
+     "g": "smug",
+     "t": "VE-1.0",
+     "d": 1.0
+    }
+   ]
+  },
+  {
+   "id": "07",
+   "who": "d",
+   "hi": "A meeting with who? There were only kids there.",
+   "ur": "",
+   "en": "A meeting with WHO? There were only kids there.",
+   "ex": 0.65,
+   "mood": "innocent",
+   "cam": [
+    450,
+    640,
+    0.85,
+    0.78
+   ],
+   "tail": 0.6,
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "👶",
+     "t": "VE-0.6",
+     "d": "L-VE+0.55",
+     "x": 880,
+     "y": 290,
+     "size": 210
+    }
+   ],
+   "sfx": [
+    {
+     "n": "laugh",
+     "at": "VE+0.1",
+     "g": 0.22
+    }
+   ],
+   "act": [
+    {
+     "g": "side",
+     "t": 0.1,
+     "d": "VE",
+     "amt": -1
+    },
+    {
+     "g": "tilt",
+     "t": 0.2,
+     "d": "L-0.2",
+     "amt": 0.8
+    }
+   ]
+  },
+  {
+   "id": "07b",
+   "who": "f",
+   "hi": "They were very serious kids, Boss! Future managers!",
+   "ur": "",
+   "en": "They were VERY serious kids, Boss! Future MANAGERS!",
+   "ex": 0.85,
+   "mood": "punch",
+   "cam": [
+    372,
+    500,
+    0.66,
+    0.58
+   ],
+   "dart": 1,
+   "tail": 0.7,
+   "act": [
+    {
+     "g": "nod",
+     "t": 0.2,
+     "d": 1.2
+    },
+    {
+     "g": "smug",
+     "t": "VE-1.0",
+     "d": 1.0
+    }
+   ],
+   "fx": [
+    {
+     "type": "punch",
+     "t": "VE-0.05",
+     "amt": 0.1,
+     "d": 0.6
+    },
+    {
+     "type": "sticker",
+     "ch": "👶",
+     "t": "VE",
+     "d": "L-VE",
+     "x": 880,
+     "y": 330,
+     "size": 230
+    }
+   ],
+   "sfx": [
+    {
+     "n": "laugh",
+     "at": "VE+0.15",
+     "g": 0.24
+    }
+   ]
+  },
+  {
+   "id": "08",
+   "who": "b",
+   "ex": 0.75,
+   "frames": 44,
+   "mood": "stare",
+   "cam": [
+    396,
+    470,
+    0.62,
+    0.5
+   ],
+   "fx": [
+    {
+     "type": "push",
+     "amt": 0.16
+    },
+    {
+     "type": "sticker",
+     "ch": "😐",
+     "t": 0.6,
+     "d": "L-0.7",
+     "x": 900,
+     "y": 330,
+     "size": 200
+    }
+   ],
+   "sfx": [
+    {
+     "n": "crickets",
+     "at": 0,
+     "g": 0.1,
+     "p": 0.3
+    }
+   ],
+   "act": [
+    {
+     "g": "squint",
+     "t": 0.3,
+     "d": "L-0.2"
+    },
+    {
+     "g": "brow1",
+     "t": 0.8,
+     "d": "L-0.8"
+    }
+   ]
+  },
+  {
+   "id": "09",
+   "who": "b",
+   "hi": "Alright... show me, what did you make in ten hours?",
+   "ur": "",
+   "en": "Alright... show me, what did you make in ten hours?",
+   "ex": 0.8,
+   "mood": "calm",
+   "cam": [
+    396,
+    490,
+    0.95,
+    0.85
+   ],
+   "fx": [
+    {
+     "type": "push",
+     "amt": 0.1
+    },
+    {
+     "type": "sticker",
+     "ch": "📄",
+     "t": "VE-0.6",
+     "d": "L-VE+0.55",
+     "x": 900,
+     "y": 330,
+     "size": 210
+    }
+   ],
+   "sfx": [],
+   "act": [
+    {
+     "g": "brow1",
+     "t": 0.2,
+     "d": "VE"
+    },
+    {
+     "g": "tilt",
+     "t": 0.2,
+     "d": "L-0.3",
+     "amt": 0.6
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "who": "f",
+   "hi": "Boss, a really big plan... of what to do today!",
+   "ur": "",
+   "en": "Boss, a really BIG plan... of what to do today!",
+   "ex": 0.85,
+   "mood": "punch",
+   "cam": [
+    372,
+    500,
+    0.7,
+    0.6
+   ],
+   "tail": 0.7,
+   "fx": [
+    {
+     "type": "shake",
+     "t": 0.05,
+     "d": 0.6,
+     "amt": 10
+    },
+    {
+     "type": "punch",
+     "t": "VE-0.05",
+     "amt": 0.1,
+     "d": 0.6
+    },
+    {
+     "type": "sticker",
+     "ch": "😂",
+     "t": "VE",
+     "d": "L-VE",
+     "x": 880,
+     "y": 330,
+     "size": 230
+    }
+   ],
+   "sfx": [
+    {
+     "n": "laugh",
+     "at": "VE+0.15",
+     "g": 0.26
+    }
+   ],
+   "act": [
+    {
+     "g": "smug",
+     "t": 0.1,
+     "d": "VE-0.3"
+    },
+    {
+     "g": "shrug",
+     "t": "VE-0.8",
+     "d": 1.1
+    }
+   ]
+  },
+  {
+   "id": "10b",
+   "who": "d",
+   "hi": "Boss, the whole plan was one line. Go to the park.",
+   "ur": "",
+   "en": "Boss, the whole plan was ONE line: \"Go to the park.\"",
+   "ex": 0.65,
+   "mood": "innocent",
+   "cam": [
+    450,
+    640,
+    0.85,
+    0.78
+   ],
+   "tail": 0.6,
+   "act": [
+    {
+     "g": "brow",
+     "t": 0.1,
+     "d": "L-0.2"
+    },
+    {
+     "g": "tilt",
+     "t": 0.2,
+     "d": "L-0.3",
+     "amt": -0.8
+    }
+   ],
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "📝",
+     "t": "VE-0.6",
+     "d": "L-VE+0.55",
+     "x": 880,
+     "y": 290,
+     "size": 210
+    }
+   ],
+   "sfx": [
+    {
+     "n": "laughsmall",
+     "at": "VE+0.1",
+     "g": 0.2
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "who": "b",
+   "hi": "Fine! From today your home is right here... in front of my desk!",
+   "ur": "",
+   "en": "Fine! From today your HOME is right here... in front of my desk!",
+   "ex": 0.8,
+   "mood": "build",
+   "cam": [
+    396,
+    490,
+    0.8,
+    0.66
+   ],
+   "tail": 0.4,
+   "fx": [
+    {
+     "type": "punch",
+     "t": "VE-0.5",
+     "amt": 0.2,
+     "d": 0.9
+    },
+    {
+     "type": "shake",
+     "t": "VE-0.5",
+     "d": 0.6,
+     "amt": 18
+    },
+    {
+     "type": "flash",
+     "t": "VE-0.5"
+    },
+    {
+     "type": "sticker",
+     "txt": "NEW HOME!",
+     "t": "VE-0.45",
+     "d": "L-VE+0.4",
+     "x": 540,
+     "y": 330,
+     "size": 400
+    }
+   ],
+   "sfx": [
+    {
+     "n": "riser",
+     "at": "VE-1.5",
+     "g": 0.07
+    },
+    {
+     "n": "vineboom",
+     "at": "VE+0.02",
+     "g": 0.5
+    }
+   ],
+   "act": [
+    {
+     "g": "lean",
+     "t": "VE-1.5",
+     "d": "L-VE+1.5"
+    },
+    {
+     "g": "brow",
+     "t": "VE-0.8",
+     "d": "L-VE+0.8"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "who": "b",
+   "hi": "And Donkey, you work from home on Fridays... you really work!",
+   "ur": "",
+   "en": "And Donkey, you work from home on Fridays... you REALLY work!",
+   "ex": 0.8,
+   "mood": "calm",
+   "cam": [
+    396,
+    490,
+    0.95,
+    0.85
+   ],
+   "fx": [
+    {
+     "type": "push",
+     "amt": 0.1
+    },
+    {
+     "type": "sticker",
+     "ch": "🎉",
+     "t": "VE-0.6",
+     "d": "L-VE+0.55",
+     "x": 900,
+     "y": 330,
+     "size": 210
+    }
+   ],
+   "sfx": [
+    {
+     "n": "applause",
+     "at": "VE+0.05",
+     "g": 0.06
+    }
+   ],
+   "act": [
+    {
+     "g": "tilt",
+     "t": 0.1,
+     "d": "L-0.2",
+     "amt": 0.7
+    },
+    {
+     "g": "nod",
+     "t": "VE-1.2",
+     "d": 1.0,
+     "amt": 0.6
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "who": "f",
+   "hi": "My desk here? Boss, then what about my swing?",
+   "ur": "",
+   "en": "My desk HERE?! Boss, then what about my SWING?!",
+   "ex": 0.85,
+   "mood": "shock",
+   "cam": [
+    372,
+    500,
+    0.7,
+    0.6
+   ],
+   "shock": 1,
+   "tail": 0.5,
+   "fx": [
+    {
+     "type": "shake",
+     "t": 0.05,
+     "d": 0.9,
+     "amt": 14
+    },
+    {
+     "type": "punch",
+     "t": 0.05,
+     "amt": 0.08,
+     "d": 1.2
+    },
+    {
+     "type": "sticker",
+     "ch": "😱",
+     "t": 0.15,
+     "d": "L-0.3",
+     "x": 900,
+     "y": 330,
+     "size": 220
+    }
+   ],
+   "sfx": [
+    {
+     "n": "scratch",
+     "at": -0.35,
+     "g": 0.1
+    },
+    {
+     "n": "laughsmall",
+     "at": "VE+0.1",
+     "g": 0.2
+    }
+   ],
+   "act": [
+    {
+     "g": "brow",
+     "t": 0,
+     "d": "L"
+    },
+    {
+     "g": "no",
+     "t": 0.3,
+     "d": 1.2
+    }
+   ]
+  },
+  {
+   "id": "14",
+   "who": "b",
+   "hi": "Want to swing? Swing in your chair... but while working!",
+   "ur": "",
+   "en": "Want to swing? Swing in your chair... but WHILE working!",
+   "ex": 0.8,
+   "mood": "punch",
+   "cam": [
+    396,
+    490,
+    0.7,
+    0.6
+   ],
+   "tail": 1.0,
+   "more": 1,
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "😏",
+     "t": 0.4,
+     "d": "VE-0.5",
+     "x": 900,
+     "y": 330,
+     "size": 210
+    },
+    {
+     "type": "punch",
+     "t": "VE-0.1",
+     "amt": 0.1,
+     "d": 0.7
+    },
+    {
+     "type": "sticker",
+     "ch": "🤣🤣",
+     "t": "VE-0.05",
+     "d": "L-VE",
+     "x": 540,
+     "y": 330,
+     "size": 400
+    }
+   ],
+   "sfx": [
+    {
+     "n": "laugh",
+     "at": "VE+0.3",
+     "g": 0.32
+    }
+   ],
+   "act": [
+    {
+     "g": "brow1",
+     "t": 0.2,
+     "d": "VE-1.0"
+    },
+    {
+     "g": "smug",
+     "t": "VE-1.0",
+     "d": 1.0
+    },
+    {
+     "g": "laugh",
+     "t": "VE",
+     "d": "L-VE"
+    }
+   ]
+  },
+  {
+   "id": "15",
+   "who": "n",
+   "hi": "Wherever you work, work honestly! Follow us for more funny stories!",
+   "ur": "",
+   "en": "Wherever you work, work honestly! Follow us for more funny stories!",
+   "ex": 0.65,
+   "mood": "outro",
+   "cam": [
+    450,
+    620,
+    0.95,
+    0.85
+   ],
+   "cast": "d",
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "👏",
+     "t": 0.6,
+     "d": "L-0.8",
+     "x": 880,
+     "y": 330,
+     "size": 210
+    },
+    {
+     "type": "sticker",
+     "ch": "❤️",
+     "t": 1.2,
+     "d": "L-1.4",
+     "x": 200,
+     "y": 330,
+     "size": 160
+    }
+   ],
+   "sfx": [
+    {
+     "n": "applause",
+     "at": "VE+0.05",
+     "g": 0.07
+    }
+   ],
+   "act": [
+    {
+     "g": "laugh",
+     "t": 0.2,
+     "d": 1.6
+    },
+    {
+     "g": "nod",
+     "t": "VE-1.4",
+     "d": 1.2,
+     "amt": 0.7
+    }
+   ]
+  }
+ ],
+ "lang": "en",
+ "heroes": "heroes_en",
+ "music": "sitcom",
+ "cover": {
+  "text": [
+   "WORKING",
+   "FROM HOME?"
+  ],
+  "top": "b",
+  "bottom": "f",
+  "emoji": [
+   "🏠",
+   "😂"
+  ],
+  "badge": "LION BOSS"
+ },
+ "note": "English remake of ep18 (owner 2026-12-15: English from today 13:00)"
+}

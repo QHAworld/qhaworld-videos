@@ -1,0 +1,1035 @@
+{
+ "slug": "lion-boss-en-ep19",
+ "number": 19,
+ "style": 2,
+ "title_ur": "چائے کا وقفہ",
+ "title_en": "The Tea Break",
+ "shots": [
+  {
+   "id": "00",
+   "who": "n",
+   "ex": 0.5,
+   "cast": "f",
+   "frames": 40,
+   "mood": "sneaky",
+   "still": "heroes_en/f.png",
+   "bob": 22,
+   "zk": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.4
+    ],
+    [
+     "L",
+     1.15,
+     0.5,
+     0.33
+    ]
+   ],
+   "fx": [
+    {
+     "type": "sticker",
+     "txt": "TEA BREAK: 10 MIN",
+     "t": 0.15,
+     "d": "L-.2",
+     "x": 560,
+     "y": 240,
+     "size": 440
+    },
+    {
+     "type": "sticker",
+     "ch": "☕",
+     "t": 0.1,
+     "d": "L-.15",
+     "x": 170,
+     "y": 430,
+     "size": 170
+    },
+    {
+     "type": "punch",
+     "t": 1.1,
+     "amt": 0.08,
+     "d": 0.5
+    }
+   ],
+   "sfx": [
+    {
+     "n": "tiptoe",
+     "at": 0.1,
+     "g": 0.12
+    },
+    {
+     "n": "vineboomsoft",
+     "at": 1.1,
+     "g": 0.14
+    }
+   ]
+  },
+  {
+   "id": "01",
+   "who": "b",
+   "hi": "Fox! A ten-minute tea break... and two hours?",
+   "ur": "",
+   "en": "Fox! A ten-minute tea break... and TWO hours?",
+   "ex": 0.8,
+   "mood": "angry",
+   "cam": [
+    396,
+    480,
+    0.72,
+    0.62
+   ],
+   "more": 2,
+   "fx": [
+    {
+     "type": "punch",
+     "t": 0,
+     "amt": 0.12,
+     "d": 0.5
+    },
+    {
+     "type": "shake",
+     "t": 0.15,
+     "d": 0.4,
+     "amt": 10
+    },
+    {
+     "type": "sticker",
+     "ch": "😡",
+     "t": "VE-0.6",
+     "d": "L-VE+0.55",
+     "x": 900,
+     "y": 330,
+     "size": 210
+    }
+   ],
+   "sfx": [
+    {
+     "n": "whoosh",
+     "at": -0.3,
+     "g": 0.25
+    },
+    {
+     "n": "vineboomsoft",
+     "at": "VE+0.05",
+     "g": 0.12
+    }
+   ],
+   "act": [
+    {
+     "g": "lean",
+     "t": 0.05,
+     "d": "VE"
+    },
+    {
+     "g": "brow",
+     "t": 0.2,
+     "d": "VE-0.2"
+    }
+   ]
+  },
+  {
+   "id": "02",
+   "who": "f",
+   "hi": "Boss, the tea was too hot, I waited for it to cool down!",
+   "ur": "",
+   "en": "Boss, the tea was too hot, I waited for it to cool down!",
+   "ex": 0.85,
+   "mood": "sneaky",
+   "cam": [
+    372,
+    500,
+    0.72,
+    0.64
+   ],
+   "dart": 1,
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "🥵",
+     "t": "VE-0.6",
+     "d": "L-VE+0.55",
+     "x": 880,
+     "y": 330,
+     "size": 210
+    }
+   ],
+   "sfx": [
+    {
+     "n": "slideup",
+     "at": "VE+0.05",
+     "g": 0.06
+    }
+   ],
+   "act": [
+    {
+     "g": "shrug",
+     "t": 0.4,
+     "d": 1.3
+    },
+    {
+     "g": "brow",
+     "t": 0.4,
+     "d": 1.3
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "who": "d",
+   "hi": "Boss, he drank seven cups.",
+   "ur": "",
+   "en": "Boss, he drank SEVEN cups.",
+   "ex": 0.65,
+   "mood": "innocent",
+   "cam": [
+    450,
+    640,
+    0.85,
+    0.78
+   ],
+   "fx": [
+    {
+     "type": "sticker",
+     "txt": "x7",
+     "t": "VE-0.6",
+     "d": "L-VE+0.55",
+     "x": 880,
+     "y": 290,
+     "size": 260
+    }
+   ],
+   "sfx": [
+    {
+     "n": "boing",
+     "at": "VE+0.05",
+     "g": 0.1
+    }
+   ],
+   "act": [
+    {
+     "g": "brow",
+     "t": 0.1,
+     "d": "L-0.2"
+    },
+    {
+     "g": "tilt",
+     "t": 0.2,
+     "d": "L-0.3",
+     "amt": -1
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "id": "04",
+   "who": "f",
+   "hi": "So ten minutes per cup... the maths is perfect!",
+   "ur": "",
+   "en": "So ten minutes per cup... the maths is PERFECT!",
+   "ex": 0.85,
+   "mood": "punch",
+   "cam": [
+    372,
+    500,
+    0.66,
+    0.58
+   ],
+   "dart": 1,
+   "tail": 0.7,
+   "fx": [
+    {
+     "type": "punch",
+     "t": "VE-0.05",
+     "amt": 0.1,
+     "d": 0.6
+    },
+    {
+     "type": "sticker",
+     "ch": "🧮",
+     "t": "VE",
+     "d": "L-VE",
+     "x": 880,
+     "y": 330,
+     "size": 230
+    }
+   ],
+   "sfx": [
+    {
+     "n": "ding",
+     "at": "VE+0.05",
+     "g": 0.1
+    },
+    {
+     "n": "laughsmall",
+     "at": "VE+0.2",
+     "g": 0.2
+    }
+   ],
+   "act": [
+    {
+     "g": "smug",
+     "t": 0.2,
+     "d": "VE"
+    },
+    {
+     "g": "nod",
+     "t": "VE-1.0",
+     "d": 0.9
+    }
+   ]
+  },
+  {
+   "id": "05",
+   "who": "b",
+   "hi": "Maths? Seven cups still don't add up to two hours!",
+   "ur": "",
+   "en": "Maths? Seven cups still don't add up to TWO hours!",
+   "ex": 0.8,
+   "mood": "calm",
+   "cam": [
+    396,
+    490,
+    0.95,
+    0.85
+   ],
+   "fx": [
+    {
+     "type": "push",
+     "amt": 0.1
+    },
+    {
+     "type": "sticker",
+     "ch": "🤨",
+     "t": "VE-0.6",
+     "d": "L-VE+0.55",
+     "x": 900,
+     "y": 330,
+     "size": 210
+    }
+   ],
+   "sfx": [
+    {
+     "n": "whooshdown",
+     "at": -0.2,
+     "g": 0.12
+    }
+   ],
+   "act": [
+    {
+     "g": "brow1",
+     "t": 0.2,
+     "d": "L-0.2"
+    },
+    {
+     "g": "tilt",
+     "t": 0.3,
+     "d": "L-0.3",
+     "amt": -0.7
+    }
+   ]
+  },
+  {
+   "id": "06",
+   "who": "f",
+   "hi": "The rest of the time... I was thinking about work!",
+   "ur": "",
+   "en": "The rest of the time... I was THINKING about work!",
+   "ex": 0.85,
+   "mood": "punch",
+   "cam": [
+    372,
+    500,
+    0.66,
+    0.58
+   ],
+   "dart": 1,
+   "tail": 0.7,
+   "fx": [
+    {
+     "type": "punch",
+     "t": "VE-0.05",
+     "amt": 0.1,
+     "d": 0.6
+    },
+    {
+     "type": "sticker",
+     "ch": "🤔",
+     "t": "VE",
+     "d": "L-VE",
+     "x": 880,
+     "y": 330,
+     "size": 230
+    }
+   ],
+   "sfx": [
+    {
+     "n": "slideup",
+     "at": "VE+0.05",
+     "g": 0.08
+    },
+    {
+     "n": "laugh",
+     "at": "VE+0.2",
+     "g": 0.24
+    }
+   ],
+   "act": [
+    {
+     "g": "side",
+     "t": 0.1,
+     "d": "VE",
+     "amt": 1
+    },
+    {
+     "g": "nod",
+     "t": "VE-1.0",
+     "d": 0.9
+    }
+   ]
+  },
+  {
+   "id": "07",
+   "who": "d",
+   "hi": "Boss, he was snoring in the canteen.",
+   "ur": "",
+   "en": "Boss, he was SNORING in the canteen.",
+   "ex": 0.65,
+   "mood": "innocent",
+   "cam": [
+    450,
+    640,
+    0.85,
+    0.78
+   ],
+   "tail": 0.6,
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "😴",
+     "t": "VE-0.6",
+     "d": "L-VE+0.55",
+     "x": 880,
+     "y": 290,
+     "size": 210
+    }
+   ],
+   "sfx": [
+    {
+     "n": "laughsmall",
+     "at": "VE+0.1",
+     "g": 0.2
+    }
+   ],
+   "act": [
+    {
+     "g": "side",
+     "t": 0.1,
+     "d": "VE",
+     "amt": -1
+    },
+    {
+     "g": "tilt",
+     "t": 0.2,
+     "d": "L-0.2",
+     "amt": 0.8
+    }
+   ]
+  },
+  {
+   "id": "08",
+   "who": "f",
+   "hi": "That was deep thinking, Boss... very loud!",
+   "ur": "",
+   "en": "That was DEEP thinking, Boss... very loud!",
+   "ex": 0.85,
+   "mood": "punch",
+   "cam": [
+    372,
+    500,
+    0.7,
+    0.6
+   ],
+   "tail": 0.7,
+   "fx": [
+    {
+     "type": "shake",
+     "t": 0.05,
+     "d": 0.6,
+     "amt": 10
+    },
+    {
+     "type": "punch",
+     "t": "VE-0.05",
+     "amt": 0.1,
+     "d": 0.6
+    },
+    {
+     "type": "sticker",
+     "ch": "😂",
+     "t": "VE",
+     "d": "L-VE",
+     "x": 880,
+     "y": 330,
+     "size": 230
+    }
+   ],
+   "sfx": [
+    {
+     "n": "laughsmall",
+     "at": "VE+0.15",
+     "g": 0.2
+    }
+   ],
+   "act": [
+    {
+     "g": "smug",
+     "t": 0.1,
+     "d": "VE"
+    },
+    {
+     "g": "shrug",
+     "t": "VE-0.8",
+     "d": 1.0
+    }
+   ]
+  },
+  {
+   "id": "16",
+   "who": "d",
+   "hi": "Boss, the thinking was so deep, the canteen man fell asleep too!",
+   "ur": "",
+   "en": "Boss, the thinking was so deep, the canteen man fell asleep too!",
+   "ex": 0.65,
+   "mood": "punch",
+   "cam": [
+    450,
+    640,
+    0.85,
+    0.78
+   ],
+   "tail": 0.7,
+   "fx": [
+    {
+     "type": "punch",
+     "t": "VE-0.05",
+     "amt": 0.1,
+     "d": 0.6
+    },
+    {
+     "type": "sticker",
+     "ch": "💤",
+     "t": "VE",
+     "d": "L-VE",
+     "x": 880,
+     "y": 290,
+     "size": 230
+    }
+   ],
+   "sfx": [
+    {
+     "n": "laugh",
+     "at": "VE+0.15",
+     "g": 0.26
+    }
+   ],
+   "act": [
+    {
+     "g": "brow",
+     "t": 0.1,
+     "d": "VE"
+    },
+    {
+     "g": "laugh",
+     "t": "VE",
+     "d": "L-VE"
+    }
+   ]
+  },
+  {
+   "id": "09",
+   "who": "b",
+   "ex": 0.75,
+   "frames": 48,
+   "mood": "stare",
+   "cam": [
+    396,
+    470,
+    0.62,
+    0.5
+   ],
+   "fx": [
+    {
+     "type": "push",
+     "amt": 0.16
+    },
+    {
+     "type": "sticker",
+     "ch": "😐",
+     "t": 0.6,
+     "d": "L-0.7",
+     "x": 900,
+     "y": 330,
+     "size": 200
+    }
+   ],
+   "sfx": [
+    {
+     "n": "crickets",
+     "at": 0,
+     "g": 0.1,
+     "p": 0.3
+    }
+   ],
+   "act": [
+    {
+     "g": "squint",
+     "t": 0.3,
+     "d": "L-0.2"
+    },
+    {
+     "g": "brow1",
+     "t": 0.8,
+     "d": "L-0.8"
+    },
+    {
+     "g": "tilt",
+     "t": 0.5,
+     "d": "L-0.5",
+     "amt": -0.6
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "who": "b",
+   "hi": "Fine! From today tea comes to your desk... and the canteen key stays with Donkey!",
+   "ur": "",
+   "en": "Fine! From today tea comes to YOUR desk... and the canteen key stays with Donkey!",
+   "ex": 0.8,
+   "mood": "build",
+   "cam": [
+    396,
+    490,
+    0.8,
+    0.66
+   ],
+   "tail": 0.4,
+   "fx": [
+    {
+     "type": "punch",
+     "t": "VE-0.5",
+     "amt": 0.2,
+     "d": 0.9
+    },
+    {
+     "type": "shake",
+     "t": "VE-0.5",
+     "d": 0.6,
+     "amt": 18
+    },
+    {
+     "type": "flash",
+     "t": "VE-0.5"
+    },
+    {
+     "type": "sticker",
+     "ch": "🔑",
+     "t": "VE-0.45",
+     "d": "L-VE+0.4",
+     "x": 900,
+     "y": 330,
+     "size": 220
+    }
+   ],
+   "sfx": [
+    {
+     "n": "riser",
+     "at": "VE-1.5",
+     "g": 0.07
+    },
+    {
+     "n": "vineboom",
+     "at": "VE+0.02",
+     "g": 0.5
+    }
+   ],
+   "act": [
+    {
+     "g": "lean",
+     "t": "VE-1.6",
+     "d": "L-VE+1.6"
+    },
+    {
+     "g": "brow",
+     "t": "VE-0.8",
+     "d": "L-VE+0.8"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "who": "d",
+   "hi": "Yes Boss! One cup, ten minutes... I'll watch the clock!",
+   "ur": "",
+   "en": "Yes Boss! One cup, ten minutes... I'll watch the clock!",
+   "ex": 0.65,
+   "mood": "innocent",
+   "cam": [
+    450,
+    640,
+    0.85,
+    0.78
+   ],
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "⏰",
+     "t": "VE-0.6",
+     "d": "L-VE+0.55",
+     "x": 880,
+     "y": 290,
+     "size": 210
+    }
+   ],
+   "sfx": [
+    {
+     "n": "tick",
+     "at": "VE+0.05",
+     "g": 0.1
+    }
+   ],
+   "act": [
+    {
+     "g": "brow",
+     "t": 0.1,
+     "d": "L-0.2"
+    },
+    {
+     "g": "nod",
+     "t": 0.4,
+     "d": 1.2
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "who": "f",
+   "hi": "One cup? Boss, my brain runs on seven cups!",
+   "ur": "",
+   "en": "ONE cup?! Boss, my brain runs on SEVEN cups!",
+   "ex": 0.85,
+   "mood": "shock",
+   "cam": [
+    372,
+    500,
+    0.7,
+    0.6
+   ],
+   "shock": 1,
+   "tail": 0.5,
+   "fx": [
+    {
+     "type": "shake",
+     "t": 0.05,
+     "d": 0.9,
+     "amt": 14
+    },
+    {
+     "type": "punch",
+     "t": 0.05,
+     "amt": 0.08,
+     "d": 1.2
+    },
+    {
+     "type": "sticker",
+     "ch": "😱",
+     "t": 0.15,
+     "d": "L-0.3",
+     "x": 900,
+     "y": 330,
+     "size": 220
+    }
+   ],
+   "sfx": [
+    {
+     "n": "scratch",
+     "at": -0.35,
+     "g": 0.1
+    },
+    {
+     "n": "laughsmall",
+     "at": "VE+0.1",
+     "g": 0.2
+    }
+   ],
+   "act": [
+    {
+     "g": "brow",
+     "t": 0,
+     "d": "L"
+    },
+    {
+     "g": "no",
+     "t": 0.3,
+     "d": 1.2
+    }
+   ]
+  },
+  {
+   "id": "12b",
+   "who": "d",
+   "hi": "Don't worry Boss, I can bring him seven cups... of water!",
+   "ur": "",
+   "en": "Don't worry Boss, I can bring him SEVEN cups... of WATER!",
+   "ex": 0.65,
+   "mood": "punch",
+   "cam": [
+    450,
+    640,
+    0.85,
+    0.78
+   ],
+   "tail": 0.7,
+   "act": [
+    {
+     "g": "brow",
+     "t": 0.1,
+     "d": "VE"
+    },
+    {
+     "g": "laugh",
+     "t": "VE",
+     "d": "L-VE"
+    }
+   ],
+   "fx": [
+    {
+     "type": "punch",
+     "t": "VE-0.05",
+     "amt": 0.1,
+     "d": 0.6
+    },
+    {
+     "type": "sticker",
+     "ch": "💧",
+     "t": "VE",
+     "d": "L-VE",
+     "x": 880,
+     "y": 290,
+     "size": 230
+    }
+   ],
+   "sfx": [
+    {
+     "n": "laugh",
+     "at": "VE+0.15",
+     "g": 0.24
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "who": "b",
+   "hi": "Then run your brain on work... not on tea!",
+   "ur": "",
+   "en": "Then run your brain on WORK... not on tea!",
+   "ex": 0.8,
+   "mood": "punch",
+   "cam": [
+    396,
+    490,
+    0.7,
+    0.6
+   ],
+   "tail": 1.0,
+   "more": 1,
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "😏",
+     "t": 0.4,
+     "d": "VE-0.5",
+     "x": 900,
+     "y": 330,
+     "size": 210
+    },
+    {
+     "type": "punch",
+     "t": "VE-0.1",
+     "amt": 0.1,
+     "d": 0.7
+    },
+    {
+     "type": "sticker",
+     "ch": "🤣🤣",
+     "t": "VE-0.05",
+     "d": "L-VE",
+     "x": 540,
+     "y": 330,
+     "size": 400
+    }
+   ],
+   "sfx": [
+    {
+     "n": "laugh",
+     "at": "VE+0.3",
+     "g": 0.32
+    }
+   ],
+   "act": [
+    {
+     "g": "brow1",
+     "t": 0.2,
+     "d": "VE-1.0"
+    },
+    {
+     "g": "smug",
+     "t": "VE-1.0",
+     "d": 1.0
+    },
+    {
+     "g": "laugh",
+     "t": "VE",
+     "d": "L-VE"
+    }
+   ]
+  },
+  {
+   "id": "14",
+   "who": "n",
+   "ex": 0.5,
+   "cast": "f",
+   "frames": 48,
+   "mood": "party",
+   "still": "heroes_en/f.png",
+   "zk": [
+    [
+     0,
+     1.25,
+     0.5,
+     0.3
+    ],
+    [
+     "L",
+     1.0,
+     0.5,
+     0.45
+    ]
+   ],
+   "fx": [
+    {
+     "type": "sticker",
+     "txt": "BREAK OVER!",
+     "t": 0.1,
+     "d": "L-.2",
+     "x": 560,
+     "y": 240,
+     "size": 420
+    },
+    {
+     "type": "sticker",
+     "ch": "☕",
+     "t": 0.3,
+     "d": "L-.4",
+     "x": 170,
+     "y": 430,
+     "size": 160
+    },
+    {
+     "type": "punch",
+     "t": 0.1,
+     "amt": 0.08,
+     "d": 0.5
+    }
+   ],
+   "sfx": [
+    {
+     "n": "bonk",
+     "at": 0.1,
+     "g": 0.14
+    },
+    {
+     "n": "laughsmall",
+     "at": 0.6,
+     "g": 0.18
+    }
+   ]
+  },
+  {
+   "id": "15",
+   "who": "n",
+   "hi": "Take a break to rest, not to run from work! Follow us for more funny stories!",
+   "ur": "",
+   "en": "Take a break to rest, not to run from work! Follow us for more funny stories!",
+   "ex": 0.65,
+   "mood": "outro",
+   "cam": [
+    450,
+    620,
+    0.95,
+    0.85
+   ],
+   "cast": "d",
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "👏",
+     "t": 0.6,
+     "d": "L-0.8",
+     "x": 880,
+     "y": 330,
+     "size": 210
+    },
+    {
+     "type": "sticker",
+     "ch": "❤️",
+     "t": 1.2,
+     "d": "L-1.4",
+     "x": 200,
+     "y": 330,
+     "size": 160
+    }
+   ],
+   "sfx": [
+    {
+     "n": "applause",
+     "at": "VE+0.05",
+     "g": 0.07
+    }
+   ],
+   "act": [
+    {
+     "g": "laugh",
+     "t": 0.2,
+     "d": 1.6
+    },
+    {
+     "g": "nod",
+     "t": "VE-1.4",
+     "d": 1.2,
+     "amt": 0.7
+    }
+   ]
+  }
+ ],
+ "lang": "en",
+ "heroes": "heroes_en",
+ "music": "sitcom",
+ "cover": {
+  "text": [
+   "2-HOUR",
+   "TEA BREAK?!"
+  ],
+  "top": "b",
+  "bottom": "f",
+  "emoji": [
+   "☕",
+   "😴"
+  ],
+  "badge": "LION BOSS"
+ },
+ "note": "English remake of ep19 (owner 2026-12-15: English from today 13:00)"
+}

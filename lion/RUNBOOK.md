@@ -40,6 +40,10 @@ Start each new episode from a copy of `episodes/en17.json` (the finished English
   isAiGenerated true; description = hook + lesson + call to action + "A short comedy made with AI pictures and AI voices. New Lion Boss episodes every day!"
   + `#shorts #officehumor #funnyanimals #lionboss #comedy #workmemes #relatable #funny` (YouTube shows the FIRST 3 above the title, so keep #shorts
   #officehumor #funnyanimals first). Upload the video with Buffer `upload_asset` (url = raw link) and attach it by id.
+- YOUTUBE LIMIT (found 2026-12-15): Buffer lets this account schedule only ONE YouTube post per day (drafts with that day's date seem to count too).
+  So the 13:00 episode goes to TikTok AND YouTube; the 21:00 episode goes to TikTok only (if YouTube says "maximum number of posts YouTube allows in a day",
+  that is expected: post TikTok only and mention it in the summary, do not retry). English remakes on 2026-12-15: en17 (13:00 15 Dec), en18 (21:00 15 Dec, TikTok only),
+  en19 (13:00 16 Dec), files `lion-boss-en-ep17-v2/18/19.mp4`, episodes `en17/en18/en19.json`. The Urdu posts they replaced were moved to Buffer drafts.
 - File names stay `videos/lion-boss/lion-boss-epNN.mp4` with the next number from progress.json. Stories from IDEAS.md "Ideas" are fine; never repeat a Used one
   (ep17 was remade in English once as the sample: `lion-boss-en-ep17-v2.mp4` with cover, scheduled 2026-12-16 21:00).
 - If the English voice check scores a line below .75, reword it in simpler words and redo that line only (delete raw/ID_* and vo/ID.wav).
