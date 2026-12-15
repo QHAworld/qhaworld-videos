@@ -26,12 +26,22 @@ Start each new episode from a copy of `episodes/en17.json` (the finished English
 - Pictures for cold opens / picture gags must show the NEW looks. Reuse `heroes_en/f.png` (or b/d) as a `still` with `zk`, or make new stills with these words:
   lion "beige casual blazer over a black t-shirt", fox "bright orange zip hoodie over a white t-shirt", donkey "light blue denim shirt, yellow lanyard with id badge, thin round red glasses",
   "bright modern open-plan startup office, glass walls, green plants". The old stills in `stills/` show the OLD suits: do not use them in English episodes.
-- Captions (English): TikTok text = hook line with emojis + one line + "Lesson: ..." + a question + hashtags
-  `#lionboss #funny #office #officehumor #comedy #animals #QHAWorld #fyp #foryou`, metadata {"tiktok":{"isAiGenerated":true,"title":"Lion Boss: ..."}}.
-  YouTube text: the same plus "A short film made with AI pictures and AI voices." and `#lionboss #funny #office #officehumor #comedy #animals #QHAWorld #shorts`,
-  title "Lion Boss: ... #shorts" (max 100 characters). Upload the video with Buffer `upload_asset` (url = raw link) and attach it by id.
+- COVER / THUMBNAIL (owner 2026-12-15: thumbnails must be very good): give the episode a `"cover"` field and, AFTER `music` and `check`, run
+  `python3 cover.py episodes/epNN.json`. It makes a bold cover (title in big Anton letters on a yellow band, the two main characters' faces with comic
+  expressions from talk2, 2 emoji, red "LION BOSS" badge) and adds it as the last 0.6 s of `<slug>-final.mp4`; it prints COVER_OFFSET_MS.
+  `"cover": {"text": ["WHO BROKE", "THE BOSS'S MUG?"], "top": "b", "bottom": "f", "emoji": ["☕", "😂"]}`: 2 short lines, a question or a shock,
+  max ~16 letters per line; top/bottom = the two characters of the conflict; optional "act_b"/"act_f"/"act_d" to change the faces' expressions.
+  LOOK at cover.png before publishing. Use COVER_OFFSET_MS as `thumbnailOffset` of the video asset in BOTH posts (TikTok uses it as the cover).
+- HASHTAGS (owner 2026-12-15: hashtags must be very good on YouTube and TikTok). Few, relevant, mixed big + niche; never more than 8-10.
+  TikTok text: hook line with emojis ("Who broke the Boss's favourite mug? ☕😂 ...") + one teaser line + "Lesson: ..." + a call to action
+  ("Tag a friend who ALWAYS ... 👇") + `#lionboss #officehumor #funnyanimals #workmemes #comedyskit #relatable #fyp #foryoupage`
+  (swap 1-2 topic tags per story, e.g. #excuses #mondaymood #wfh #salary #meetings). metadata {"tiktok":{"isAiGenerated":true,"title":"<cover question> 😂"}}.
+  YouTube Short: title "<cover question> 😂🦁 #lionboss #funny #shorts" (max 100 characters), categoryId "23" (Comedy), privacy public, madeForKids false,
+  isAiGenerated true; description = hook + lesson + call to action + "A short comedy made with AI pictures and AI voices. New Lion Boss episodes every day!"
+  + `#shorts #officehumor #funnyanimals #lionboss #comedy #workmemes #relatable #funny` (YouTube shows the FIRST 3 above the title, so keep #shorts
+  #officehumor #funnyanimals first). Upload the video with Buffer `upload_asset` (url = raw link) and attach it by id.
 - File names stay `videos/lion-boss/lion-boss-epNN.mp4` with the next number from progress.json. Stories from IDEAS.md "Ideas" are fine; never repeat a Used one
-  (ep17 was remade in English once as the sample: `lion-boss-en-ep17.mp4`, scheduled 2026-12-16 21:00).
+  (ep17 was remade in English once as the sample: `lion-boss-en-ep17-v2.mp4` with cover, scheduled 2026-12-16 21:00).
 - If the English voice check scores a line below .75, reword it in simpler words and redo that line only (delete raw/ID_* and vo/ID.wav).
 - Slots (owner change 2026-12-14): Lion Boss is now 13:00 and 21:00 Asia/Riyadh; 09:00 belongs to Ahmed ki Kahani.
 - To make NEW looks later: `repaint.py` keeps each head (cut out with rembg `isnet-general-use`, `pip install rembg`) and repaints clothes + background with RealVisXL

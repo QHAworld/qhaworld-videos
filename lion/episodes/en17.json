@@ -1033,5 +1033,18 @@
  "lang": "en",
  "heroes": "heroes_en",
  "music": "sitcom",
- "note": "English remake of ep17 (owner sample 2026-12-14/15): English voices (lang en), heroes_en looks, sitcom music, act gestures."
+ "note": "English remake of ep17 (owner sample 2026-12-14/15): English voices (lang en), heroes_en looks, sitcom music, act gestures.",
+ "cover": {
+  "text": [
+   "WHO BROKE",
+   "THE BOSS'S MUG?"
+  ],
+  "top": "b",
+  "bottom": "f",
+  "emoji": [
+   "☕",
+   "😂"
+  ],
+  "badge": "LION BOSS"
+ }
 }
