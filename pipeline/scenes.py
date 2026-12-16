@@ -21,6 +21,9 @@ WEAR = {
     "boss": dict(shirt=(60, 70, 90), trousers=(50, 56, 70)),
     "partner": dict(shirt=(40, 46, 60), trousers=(36, 40, 52), beard=True),
     "ahmed_ihram": dict(shirt=(252, 252, 250), trousers=(252, 252, 250)),
+    "father_ihram": dict(shirt=(252, 252, 250), trousers=(252, 252, 250), beard=True),
+    "mother_umrah": dict(shirt=(245, 245, 240), trousers=(230, 230, 225), female=True, dupatta=(250, 250, 248)),
+    "daughter": dict(shirt=(236, 120, 160), trousers=(200, 90, 130), female=True, dupatta=(250, 200, 220)),
     "wife": dict(shirt=(70, 120, 110), trousers=(50, 96, 88), female=True, dupatta=(236, 226, 200)),  # silent: narrator speaks for her
 }
 

@@ -209,7 +209,7 @@ def build(outdir, script, end_line, faces_path, outname):
     end = tts("narrator", END_LINE, f"{D}/vend.wav")
     ed = round(len(end) / SR + 1.8, 2)
     voice.append(np.concatenate([np.zeros(int(0.6 * SR)), end, np.zeros(int(ed * SR))])[:int(ed * SR)])
-    files.append(render_scene(7, None, ed, 0, [], {}, {}))
+    files.append(render_scene(len(SCRIPT) + 1, None, ed, 0, [], {}, {}))  # end card after the last scene
     v = np.concatenate(voice)
     total = len(v) / SR
     with wave.open(f"{D}/dvoice.wav", "wb") as w:
