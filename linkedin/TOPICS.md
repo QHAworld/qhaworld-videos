@@ -1,0 +1,47 @@
+# LinkedIn topics (ACCA technical + practical). Take the first unused one; vary areas (reporting, audit, tax, management accounting, finance).
+## Used
+- IFRS 15 Revenue from Contracts with Customers: the 5-step model (2026-12-16)
+
+## Ideas
+- IAS 16 Property, Plant and Equipment: recognition, depreciation, revaluation, derecognition
+- ISA 320 Materiality: overall materiality, performance materiality, clearly trivial threshold
+- IFRS 16 Leases (lessee): right-of-use asset, lease liability, short-term and low-value exemptions
+- Bank reconciliation: purpose, timing differences, controls, red flags
+- IAS 2 Inventories: cost, NRV, cost formulas, write-downs
+- Internal controls: segregation of duties in purchases and payments
+- IAS 37 Provisions, contingent liabilities and contingent assets: recognition criteria
+- Accruals and prepayments: the matching concept at month-end
+- IAS 36 Impairment of Assets: indicators, recoverable amount, CGUs
+- IFRS 9 Expected credit losses on trade receivables: simplified approach, provision matrix
+- Month-end close checklist: the key steps
+- IAS 12 Income Taxes: current vs deferred tax, temporary differences
+- IAS 7 Statement of Cash Flows: indirect method, classification of cash flows
+- Working capital management: receivable days, payable days, inventory days, cash conversion cycle
+- IFRS 10 Consolidation: control, the three elements
+- Goodwill under IFRS 3: what it represents, measurement, annual impairment test
+- IAS 10 Events after the Reporting Period: adjusting vs non-adjusting
+- IAS 8 Accounting policies, changes in estimates and errors
+- IAS 38 Intangible Assets: research vs development, capitalisation criteria
+- IAS 21 Foreign currency: functional currency, translation, exchange differences
+- ISA 315 Risk assessment: understanding the entity and its environment
+- Audit evidence: sufficient and appropriate, sources of evidence
+- Audit reports: unmodified, qualified, adverse, disclaimer of opinion
+- Fixed asset register and physical verification
+- Payroll controls: common risks and checks
+- Variance analysis: material, labour and overhead variances (concepts, no numbers)
+- Budgeting: incremental, zero-based and rolling budgets
+- Cost classification: fixed, variable, semi-variable, direct and indirect
+- Capital investment appraisal: NPV, IRR, payback (concepts)
+- Cost of capital and WACC: what drives it
+- Going concern assessment: indicators and management's responsibilities
+- Related party disclosures (IAS 24): why they matter
+- Ethics: the five fundamental principles of the ACCA Code of Ethics
+- Professional scepticism in practice
+- VAT basics: output tax, input tax, record keeping
+- Reconciling supplier statements: process and common differences
+- Year-end closing: cut-off testing for sales and purchases
+- IAS 19 Employee Benefits: short-term benefits and end-of-service benefits
+- IAS 20 Government Grants: income approach, presentation
+- IAS 23 Borrowing Costs: qualifying assets and capitalisation
+- IFRS 13 Fair Value Measurement: the fair value hierarchy
+- Key financial ratios for management reporting: profitability, liquidity, gearing

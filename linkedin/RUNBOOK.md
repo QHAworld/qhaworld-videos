@@ -1,0 +1,39 @@
+# Daily LinkedIn post (Zakir Hussain, ACCA, SOCPA, APFA)
+Owner request 2026-12-16: ONE professional post every day on LinkedIn, published between 19:00 and 21:00 Asia/Riyadh (+03:00), "just for information and knowledge, not for money".
+Subject: ACCA knowledge and practical accounting / finance / audit / tax knowledge ONLY. Nothing else.
+
+## Owner's rules (2026-12-16)
+- Everything professional. Only ACCA-related technical knowledge and how it is used in practice.
+- NO worked numerical examples (owner: "no need for example").
+- The picture must be professional: use `card_template.html` via `make_card.py` (photo on top, navy panel, gold numbers, name in the footer). Do not change the design.
+- On the picture write ONLY: the standard or area as the small gold kicker (e.g. "IAS 16", "ISA 320", "Internal Controls"), the title, and 3-6 short points.
+  Do NOT write: "ACCA practical knowledge", paper names (FR, SBR, AA, AAA, TX, FM, PM...), taglines like "From the exam room to the month-end close", examples, numbers tables, emojis.
+- No selling, no prices, no services, no links, no calls to hire or DM, no mention of the YouTube/TikTok channels, no politics or religion.
+
+## Post text (LinkedIn caption), about 900-1400 characters, English
+1. First line: "<Standard>: <Title>" (e.g. "IAS 16: Property, Plant and Equipment").
+2. 1-2 sentences: why the topic matters in real work.
+3. The core points (numbered or bullets), each with a short plain explanation.
+4. "Common issues in practice:" 3-4 bullets (•).
+5. One practical habit or tip ("A good habit: ...").
+6. Optional: one neutral discussion question.
+7. 5-6 hashtags: always #ACCA first, then the standard (e.g. #IAS16) and 3-4 of #FinancialReporting #Accounting #IFRS #Audit #Tax #InternalControls #CorporateFinance #ManagementAccounting.
+Facts must be correct under the CURRENT standards (IFRS/IAS, ISA). If unsure about a detail, leave it out. No examples with numbers.
+
+## Picture
+- Write `posts/<YYYY-MM-DD>-<slug>.json`: {"kicker", "title" (use <br> for a line break, 2 lines max, ~24 letters per line), "points" (3-6, each under ~55 letters), "photo": one of `photos/*.png`}.
+  Use a different photo from the previous 3 posts (see posts/*.json). Optional "size" (title font, default 68; use 60 for long titles).
+- `python3 make_card.py posts/<file>.json` (needs `pip install --break-system-packages -q playwright`; chromium is pre-installed). It prints where the points end: must be < 1180.
+- LOOK at the PNG before posting: nothing cut off, no overlap with the footer, title fits.
+
+## Publish
+- Buffer org 6b0b061041bf8785cd4a4f9a, LinkedIn channel 6b219cddb77058c040d791b6 (profile).
+- `list_posts` with a dueAt filter (the status filter has returned nothing before): if a LinkedIn post is already scheduled or sent for today's 19:00-21:00 window, make nothing.
+  Count all scheduled posts in the org: Buffer allows at most 10; if 10 are scheduled, make nothing and report it.
+- Push the PNG and JSON to this branch (`linkedin-posts`), check the raw.githubusercontent.com link returns 200, Buffer `upload_asset` with that url (the direct PUT upload host is blocked from the cloud), then `create_post` on the LinkedIn channel:
+  schedulingType automatic, mode customScheduled, dueAt today between 19:00 and 20:45 +03:00 (any quarter hour; must be in the future), the caption, the image with altText.
+  Confirm status "scheduled". Never shareNow. Never touch other channels' posts.
+- Add "buffer_post" and "due" to the post JSON, move the topic to Used in TOPICS.md, commit, push.
+
+## Done
+- 2026-12-16 IFRS 15 Revenue (made by hand with the owner, 19:30).
