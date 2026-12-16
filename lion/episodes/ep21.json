@@ -1,0 +1,1017 @@
+{
+ "slug": "lion-boss-ep21",
+ "number": 21,
+ "style": 2,
+ "title_ur": "",
+ "title_en": "Reply All",
+ "shots": [
+  {
+   "id": "00",
+   "who": "n",
+   "ex": 0.5,
+   "cast": "n",
+   "frames": 48,
+   "mood": "sneaky",
+   "still": "heroes_ep21/f.png",
+   "zk": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.4
+    ],
+    [
+     "L",
+     1.15,
+     0.5,
+     0.33
+    ]
+   ],
+   "fx": [
+    {
+     "type": "sticker",
+     "txt": "SENT TO ALL?!",
+     "t": 0.15,
+     "d": "L-.2",
+     "x": 560,
+     "y": 240,
+     "size": 440
+    },
+    {
+     "type": "sticker",
+     "ch": "📧",
+     "t": 0.1,
+     "d": "L-.15",
+     "x": 170,
+     "y": 420,
+     "size": 170
+    },
+    {
+     "type": "punch",
+     "t": 1.0,
+     "amt": 0.08,
+     "d": 0.5
+    }
+   ],
+   "sfx": [
+    {
+     "n": "tick",
+     "at": 0.1,
+     "g": 0.1
+    },
+    {
+     "n": "vineboomsoft",
+     "at": 1.0,
+     "g": 0.14
+    }
+   ],
+   "ur": ""
+  },
+  {
+   "id": "01",
+   "who": "b",
+   "hi": "Fox, did you send a message to the whole office this morning?",
+   "en": "Fox, did you send a message to the WHOLE office this morning?!",
+   "ex": 0.8,
+   "mood": "angry",
+   "cam": [
+    396,
+    480,
+    0.72,
+    0.62
+   ],
+   "more": 2,
+   "fx": [
+    {
+     "type": "punch",
+     "t": 0,
+     "amt": 0.12,
+     "d": 0.5
+    },
+    {
+     "type": "shake",
+     "t": 0.15,
+     "d": 0.4,
+     "amt": 10
+    },
+    {
+     "type": "sticker",
+     "ch": "📱",
+     "t": "VE-0.6",
+     "d": "L-VE+0.55",
+     "x": 900,
+     "y": 330,
+     "size": 210
+    }
+   ],
+   "sfx": [
+    {
+     "n": "whoosh",
+     "at": -0.3,
+     "g": 0.25
+    },
+    {
+     "n": "vineboomsoft",
+     "at": "VE+0.05",
+     "g": 0.12
+    }
+   ],
+   "act": [
+    {
+     "g": "lean",
+     "t": 0.05,
+     "d": "VE"
+    },
+    {
+     "g": "brow",
+     "t": 0.2,
+     "d": "VE-0.2"
+    }
+   ],
+   "ur": ""
+  },
+  {
+   "id": "02",
+   "who": "f",
+   "hi": "Me? No, Boss! My phone was sleeping all morning!",
+   "en": "Me? NO, Boss! My phone was SLEEPING all morning!",
+   "ex": 0.85,
+   "mood": "sneaky",
+   "cam": [
+    372,
+    500,
+    0.72,
+    0.64
+   ],
+   "dart": 1,
+   "tail": 0.5,
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "😴",
+     "t": "VE-0.6",
+     "d": "L-VE+0.55",
+     "x": 880,
+     "y": 330,
+     "size": 210
+    }
+   ],
+   "sfx": [
+    {
+     "n": "slideup",
+     "at": "VE+0.05",
+     "g": 0.06
+    }
+   ],
+   "act": [
+    {
+     "g": "tilt",
+     "t": 0,
+     "d": "L",
+     "amt": 1
+    },
+    {
+     "g": "brow",
+     "t": 0.3,
+     "d": "VE"
+    }
+   ],
+   "ur": ""
+  },
+  {
+   "id": "03",
+   "who": "d",
+   "hi": "Boss, everyone got it. It says the Boss snores in meetings.",
+   "en": "Boss, everyone got it. It says the Boss SNORES in meetings.",
+   "ex": 0.65,
+   "mood": "innocent",
+   "cam": [
+    450,
+    640,
+    0.85,
+    0.78
+   ],
+   "tail": 0.6,
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "💤",
+     "t": "VE-0.6",
+     "d": "L-VE+0.55",
+     "x": 880,
+     "y": 290,
+     "size": 210
+    }
+   ],
+   "sfx": [
+    {
+     "n": "laugh",
+     "at": "VE+0.1",
+     "g": 0.22
+    }
+   ],
+   "act": [
+    {
+     "g": "side",
+     "t": 0.1,
+     "d": "VE",
+     "amt": -1
+    },
+    {
+     "g": "tilt",
+     "t": 0.2,
+     "d": "L-0.2",
+     "amt": 0.8
+    }
+   ],
+   "ur": ""
+  },
+  {
+   "id": "04",
+   "who": "f",
+   "hi": "That was a typo! I wrote the Boss scores in meetings. Big goals!",
+   "en": "That was a TYPO! I wrote the Boss SCORES in meetings. Big goals!",
+   "ex": 0.85,
+   "mood": "punch",
+   "cam": [
+    372,
+    500,
+    0.66,
+    0.58
+   ],
+   "dart": 1,
+   "tail": 0.7,
+   "fx": [
+    {
+     "type": "punch",
+     "t": "VE-0.05",
+     "amt": 0.1,
+     "d": 0.6
+    },
+    {
+     "type": "sticker",
+     "ch": "⚽",
+     "t": "VE",
+     "d": "L-VE",
+     "x": 880,
+     "y": 330,
+     "size": 230
+    }
+   ],
+   "sfx": [
+    {
+     "n": "boing",
+     "at": "VE+0.02",
+     "g": 0.12
+    },
+    {
+     "n": "laugh",
+     "at": "VE+0.15",
+     "g": 0.24
+    }
+   ],
+   "act": [
+    {
+     "g": "smug",
+     "t": 0.4,
+     "d": 1.4
+    },
+    {
+     "g": "nod",
+     "t": "VE-1.0",
+     "d": 0.9
+    }
+   ],
+   "ur": ""
+  },
+  {
+   "id": "05",
+   "who": "b",
+   "hi": "It also says my jokes are older than the printer.",
+   "en": "It also says my jokes are OLDER than the printer.",
+   "ex": 0.8,
+   "mood": "calm",
+   "cam": [
+    396,
+    490,
+    0.95,
+    0.85
+   ],
+   "tail": 0.5,
+   "fx": [
+    {
+     "type": "push",
+     "amt": 0.1
+    },
+    {
+     "type": "sticker",
+     "ch": "🖨️",
+     "t": "VE-0.6",
+     "d": "L-VE+0.55",
+     "x": 900,
+     "y": 330,
+     "size": 210
+    }
+   ],
+   "sfx": [
+    {
+     "n": "whooshdown",
+     "at": -0.2,
+     "g": 0.12
+    }
+   ],
+   "act": [
+    {
+     "g": "brow1",
+     "t": 0.2,
+     "d": "L-0.2"
+    },
+    {
+     "g": "tilt",
+     "t": 0.3,
+     "d": "L-0.3",
+     "amt": -0.7
+    }
+   ],
+   "ur": ""
+  },
+  {
+   "id": "06",
+   "who": "f",
+   "hi": "Older means classic, Boss! Like a good old movie!",
+   "en": "Older means CLASSIC, Boss! Like a good old movie!",
+   "ex": 0.85,
+   "mood": "punch",
+   "cam": [
+    372,
+    500,
+    0.66,
+    0.58
+   ],
+   "dart": 1,
+   "tail": 0.6,
+   "fx": [
+    {
+     "type": "punch",
+     "t": "VE-0.05",
+     "amt": 0.1,
+     "d": 0.6
+    },
+    {
+     "type": "sticker",
+     "ch": "🎬",
+     "t": "VE",
+     "d": "L-VE",
+     "x": 880,
+     "y": 330,
+     "size": 230
+    }
+   ],
+   "sfx": [
+    {
+     "n": "laughsmall",
+     "at": "VE+0.1",
+     "g": 0.18
+    }
+   ],
+   "act": [
+    {
+     "g": "shrug",
+     "t": 0.3,
+     "d": 1.3
+    },
+    {
+     "g": "brow",
+     "t": 0.3,
+     "d": 1.3
+    }
+   ],
+   "ur": ""
+  },
+  {
+   "id": "06b",
+   "who": "b",
+   "hi": "Fox, we bought that printer last week.",
+   "en": "Fox... we bought that printer LAST WEEK.",
+   "ex": 0.8,
+   "mood": "punch",
+   "cam": [
+    396,
+    490,
+    0.95,
+    0.85
+   ],
+   "tail": 0.7,
+   "fx": [
+    {
+     "type": "push",
+     "amt": 0.08
+    },
+    {
+     "type": "punch",
+     "t": "VE-0.1",
+     "amt": 0.1,
+     "d": 0.6
+    },
+    {
+     "type": "sticker",
+     "ch": "🙄",
+     "t": "VE-0.05",
+     "d": "L-VE+0.05",
+     "x": 900,
+     "y": 330,
+     "size": 220
+    }
+   ],
+   "sfx": [
+    {
+     "n": "laugh",
+     "at": "VE+0.12",
+     "g": 0.26
+    }
+   ],
+   "act": [
+    {
+     "g": "brow1",
+     "t": 0.2,
+     "d": "VE-0.2"
+    },
+    {
+     "g": "side",
+     "t": 0.3,
+     "d": "VE",
+     "amt": 0.8
+    },
+    {
+     "g": "no",
+     "t": "VE-0.1",
+     "d": 0.8
+    }
+   ],
+   "ur": ""
+  },
+  {
+   "id": "07",
+   "who": "d",
+   "hi": "And Boss, he sent it to all our clients too.",
+   "en": "And Boss... he sent it to all our CLIENTS too.",
+   "ex": 0.65,
+   "mood": "build",
+   "cam": [
+    450,
+    640,
+    0.85,
+    0.78
+   ],
+   "tail": 0.7,
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "📨",
+     "t": "VE-0.6",
+     "d": "L-VE+0.55",
+     "x": 880,
+     "y": 290,
+     "size": 210
+    }
+   ],
+   "sfx": [
+    {
+     "n": "vineboomsoft",
+     "at": "VE+0.05",
+     "g": 0.14
+    }
+   ],
+   "act": [
+    {
+     "g": "brow",
+     "t": 0.1,
+     "d": "L-0.2"
+    },
+    {
+     "g": "tilt",
+     "t": 0.2,
+     "d": "L-0.2",
+     "amt": -1
+    }
+   ],
+   "ur": ""
+  },
+  {
+   "id": "08",
+   "who": "b",
+   "ex": 0.75,
+   "frames": 48,
+   "mood": "stare",
+   "cam": [
+    396,
+    470,
+    0.62,
+    0.5
+   ],
+   "fx": [
+    {
+     "type": "push",
+     "amt": 0.16
+    },
+    {
+     "type": "sticker",
+     "ch": "😐",
+     "t": 0.6,
+     "d": "L-0.7",
+     "x": 900,
+     "y": 330,
+     "size": 200
+    }
+   ],
+   "sfx": [
+    {
+     "n": "crickets",
+     "at": 0,
+     "g": 0.1,
+     "p": 0.3
+    }
+   ],
+   "act": [
+    {
+     "g": "squint",
+     "t": 0.3,
+     "d": "L-0.2"
+    },
+    {
+     "g": "brow1",
+     "t": 0.8,
+     "d": "L-0.8"
+    },
+    {
+     "g": "tilt",
+     "t": 0.5,
+     "d": "L-0.5",
+     "amt": -0.6
+    }
+   ],
+   "ur": ""
+  },
+  {
+   "id": "09",
+   "who": "b",
+   "hi": "Fox, if you have something to say, say it to my face.",
+   "en": "Fox, if you have something to say... say it to my FACE.",
+   "ex": 0.8,
+   "mood": "calm",
+   "cam": [
+    396,
+    490,
+    0.95,
+    0.85
+   ],
+   "tail": 0.5,
+   "fx": [
+    {
+     "type": "push",
+     "amt": 0.1
+    },
+    {
+     "type": "sticker",
+     "ch": "☝️",
+     "t": "VE-0.6",
+     "d": "L-VE+0.55",
+     "x": 900,
+     "y": 330,
+     "size": 210
+    }
+   ],
+   "sfx": [
+    {
+     "n": "whooshdown",
+     "at": -0.2,
+     "g": 0.12
+    }
+   ],
+   "act": [
+    {
+     "g": "lean",
+     "t": 0.2,
+     "d": "VE"
+    },
+    {
+     "g": "brow1",
+     "t": 0.4,
+     "d": "L-0.5"
+    }
+   ],
+   "ur": ""
+  },
+  {
+   "id": "10",
+   "who": "f",
+   "hi": "Okay, Boss. Sometimes you snore in meetings.",
+   "en": "Okay, Boss... sometimes you snore in meetings.",
+   "ex": 0.85,
+   "mood": "innocent",
+   "cam": [
+    372,
+    500,
+    0.72,
+    0.64
+   ],
+   "tail": 0.6,
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "😬",
+     "t": "VE-0.6",
+     "d": "L-VE+0.55",
+     "x": 880,
+     "y": 330,
+     "size": 210
+    }
+   ],
+   "sfx": [
+    {
+     "n": "laughsmall",
+     "at": "VE+0.1",
+     "g": 0.18
+    }
+   ],
+   "act": [
+    {
+     "g": "sink",
+     "t": 0,
+     "d": 1.4
+    },
+    {
+     "g": "brow",
+     "t": 1.4,
+     "d": "L-1.5"
+    }
+   ],
+   "ur": ""
+  },
+  {
+   "id": "11",
+   "who": "b",
+   "hi": "Thank you for being honest. So from today, you run every morning meeting!",
+   "en": "Thank you for being honest. So from today... YOU run every morning meeting!",
+   "ex": 0.8,
+   "mood": "build",
+   "cam": [
+    396,
+    490,
+    0.8,
+    0.66
+   ],
+   "tail": 0.4,
+   "fx": [
+    {
+     "type": "punch",
+     "t": "VE-0.5",
+     "amt": 0.2,
+     "d": 0.9
+    },
+    {
+     "type": "shake",
+     "t": "VE-0.5",
+     "d": 0.6,
+     "amt": 18
+    },
+    {
+     "type": "flash",
+     "t": "VE-0.5"
+    },
+    {
+     "type": "sticker",
+     "ch": "📋",
+     "t": "VE-0.45",
+     "d": "L-VE+0.4",
+     "x": 880,
+     "y": 330,
+     "size": 280
+    }
+   ],
+   "sfx": [
+    {
+     "n": "riser",
+     "at": "VE-1.5",
+     "g": 0.07
+    },
+    {
+     "n": "vineboom",
+     "at": "VE+0.02",
+     "g": 0.5
+    }
+   ],
+   "act": [
+    {
+     "g": "squint",
+     "t": 0,
+     "d": "VE-1.3"
+    },
+    {
+     "g": "lean",
+     "t": "VE-1.2",
+     "d": "L-VE+1.2"
+    },
+    {
+     "g": "brow",
+     "t": "VE-0.6",
+     "d": "L-VE+0.6"
+    }
+   ],
+   "ur": ""
+  },
+  {
+   "id": "12",
+   "who": "f",
+   "hi": "But Boss, I fall asleep in meetings too!",
+   "en": "But Boss... I fall asleep in meetings TOO!",
+   "ex": 0.85,
+   "mood": "shock",
+   "cam": [
+    372,
+    500,
+    0.7,
+    0.6
+   ],
+   "shock": 1,
+   "tail": 0.5,
+   "fx": [
+    {
+     "type": "shake",
+     "t": 0.05,
+     "d": 0.9,
+     "amt": 14
+    },
+    {
+     "type": "punch",
+     "t": 0.05,
+     "amt": 0.08,
+     "d": 1.2
+    },
+    {
+     "type": "sticker",
+     "ch": "😱",
+     "t": 0.15,
+     "d": "L-0.3",
+     "x": 900,
+     "y": 330,
+     "size": 220
+    }
+   ],
+   "sfx": [
+    {
+     "n": "scratch",
+     "at": -0.35,
+     "g": 0.1
+    },
+    {
+     "n": "laughsmall",
+     "at": "VE+0.1",
+     "g": 0.2
+    }
+   ],
+   "act": [
+    {
+     "g": "brow",
+     "t": 0,
+     "d": "L"
+    },
+    {
+     "g": "no",
+     "t": 0.3,
+     "d": 1.2
+    }
+   ],
+   "ur": ""
+  },
+  {
+   "id": "13",
+   "who": "b",
+   "hi": "Not when you are the one talking, Fox.",
+   "en": "Not when YOU are the one talking, Fox.",
+   "ex": 0.8,
+   "mood": "punch",
+   "cam": [
+    396,
+    490,
+    0.95,
+    0.85
+   ],
+   "tail": 0.7,
+   "fx": [
+    {
+     "type": "push",
+     "amt": 0.1
+    },
+    {
+     "type": "sticker",
+     "ch": "😏",
+     "t": "VE-0.6",
+     "d": "L-VE+0.55",
+     "x": 900,
+     "y": 330,
+     "size": 210
+    }
+   ],
+   "sfx": [
+    {
+     "n": "laugh",
+     "at": "VE+0.15",
+     "g": 0.24
+    }
+   ],
+   "act": [
+    {
+     "g": "smug",
+     "t": 0.1,
+     "d": "VE-0.3"
+    },
+    {
+     "g": "nod",
+     "t": "VE-1.2",
+     "d": 1.0,
+     "amt": 0.6
+    }
+   ],
+   "ur": ""
+  },
+  {
+   "id": "14",
+   "who": "d",
+   "hi": "Boss, should I send this good news to everyone?",
+   "en": "Boss, should I send this good news to EVERYONE?",
+   "ex": 0.65,
+   "mood": "innocent",
+   "cam": [
+    450,
+    640,
+    0.85,
+    0.78
+   ],
+   "tail": 0.5,
+   "fx": [
+    {
+     "type": "shake",
+     "t": 0.05,
+     "d": 0.4,
+     "amt": 8
+    },
+    {
+     "type": "sticker",
+     "ch": "📧",
+     "t": "VE-0.6",
+     "d": "L-VE+0.55",
+     "x": 880,
+     "y": 290,
+     "size": 210
+    }
+   ],
+   "sfx": [],
+   "act": [
+    {
+     "g": "brow",
+     "t": 0.1,
+     "d": "L-0.2"
+    },
+    {
+     "g": "lean",
+     "t": 0.2,
+     "d": "VE"
+    }
+   ],
+   "ur": ""
+  },
+  {
+   "id": "15",
+   "who": "b",
+   "hi": "Yes, Donkey. Reply all!",
+   "en": "Yes, Donkey. REPLY ALL!",
+   "ex": 0.8,
+   "mood": "punch",
+   "cam": [
+    396,
+    490,
+    0.7,
+    0.6
+   ],
+   "tail": 1.0,
+   "more": 1,
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "😏",
+     "t": 0.4,
+     "d": "VE-0.5",
+     "x": 900,
+     "y": 330,
+     "size": 210
+    },
+    {
+     "type": "punch",
+     "t": "VE-0.1",
+     "amt": 0.1,
+     "d": 0.7
+    },
+    {
+     "type": "sticker",
+     "ch": "🤣🤣",
+     "t": "VE-0.05",
+     "d": "L-VE",
+     "x": 540,
+     "y": 330,
+     "size": 400
+    }
+   ],
+   "sfx": [
+    {
+     "n": "laugh",
+     "at": "VE+0.3",
+     "g": 0.32
+    }
+   ],
+   "act": [
+    {
+     "g": "brow1",
+     "t": 0.2,
+     "d": "VE-1.0"
+    },
+    {
+     "g": "smug",
+     "t": "VE-1.0",
+     "d": 1.0
+    },
+    {
+     "g": "laugh",
+     "t": "VE",
+     "d": "L-VE"
+    }
+   ],
+   "ur": ""
+  },
+  {
+   "id": "16",
+   "who": "n",
+   "hi": "Say it to their face, not behind their back! Follow us for more funny stories!",
+   "en": "Say it to their face, not behind their back! Follow us for more funny stories!",
+   "ex": 0.65,
+   "mood": "outro",
+   "cam": [
+    450,
+    620,
+    0.95,
+    0.85
+   ],
+   "cast": "d",
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "👏",
+     "t": 0.6,
+     "d": "L-0.8",
+     "x": 880,
+     "y": 330,
+     "size": 210
+    },
+    {
+     "type": "sticker",
+     "ch": "❤️",
+     "t": 1.2,
+     "d": "L-1.4",
+     "x": 200,
+     "y": 330,
+     "size": 160
+    }
+   ],
+   "sfx": [
+    {
+     "n": "applause",
+     "at": "VE+0.05",
+     "g": 0.07
+    }
+   ],
+   "act": [
+    {
+     "g": "laugh",
+     "t": 0.2,
+     "d": 1.6
+    },
+    {
+     "g": "nod",
+     "t": "VE-1.4",
+     "d": 1.2,
+     "amt": 0.7
+    }
+   ],
+   "ur": ""
+  }
+ ],
+ "lang": "en",
+ "heroes": "heroes_ep21",
+ "music": "sitcom",
+ "note": "Style 3 English episode 21 (2026-12-16 run), own outfits heroes_ep21.",
+ "cover": {
+  "plain": true,
+  "top": "b",
+  "bottom": "f"
+ }
+}
