@@ -1,0 +1,1085 @@
+{
+ "slug": "lion-boss-ep22",
+ "number": 22,
+ "style": 2,
+ "title_ur": "",
+ "title_en": "Secret Santa",
+ "shots": [
+  {
+   "id": "00",
+   "who": "n",
+   "ur": "",
+   "ex": 0.5,
+   "cast": "n",
+   "frames": 40,
+   "mood": "sneaky",
+   "still": "heroes_ep22/f.png",
+   "zk": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.4
+    ],
+    [
+     "L",
+     1.15,
+     0.5,
+     0.33
+    ]
+   ],
+   "fx": [
+    {
+     "type": "sticker",
+     "txt": "SECRET SANTA?",
+     "t": 0.15,
+     "d": "L-.2",
+     "x": 560,
+     "y": 240,
+     "size": 440
+    },
+    {
+     "type": "sticker",
+     "ch": "🎁",
+     "t": 0.1,
+     "d": "L-.15",
+     "x": 170,
+     "y": 420,
+     "size": 170
+    },
+    {
+     "type": "punch",
+     "t": 1.0,
+     "amt": 0.08,
+     "d": 0.5
+    }
+   ],
+   "sfx": [
+    {
+     "n": "tick",
+     "at": 0.1,
+     "g": 0.1
+    },
+    {
+     "n": "vineboomsoft",
+     "at": 1.0,
+     "g": 0.14
+    }
+   ]
+  },
+  {
+   "id": "01",
+   "who": "b",
+   "hi": "Okay team, it's Secret Santa time! Everyone, open your gifts!",
+   "ur": "",
+   "en": "Okay team, it's SECRET SANTA time! Everyone, open your gifts!",
+   "ex": 0.8,
+   "mood": "party",
+   "cam": [
+    396,
+    490,
+    0.8,
+    0.7
+   ],
+   "more": 2,
+   "fx": [
+    {
+     "type": "punch",
+     "t": 0,
+     "amt": 0.12,
+     "d": 0.5
+    },
+    {
+     "type": "sticker",
+     "ch": "🎅",
+     "t": "VE-0.6",
+     "d": "L-VE+0.55",
+     "x": 900,
+     "y": 330,
+     "size": 210
+    }
+   ],
+   "sfx": [
+    {
+     "n": "whoosh",
+     "at": -0.3,
+     "g": 0.25
+    },
+    {
+     "n": "ding",
+     "at": "VE+0.05",
+     "g": 0.1
+    }
+   ],
+   "act": [
+    {
+     "g": "laugh",
+     "t": 0.1,
+     "d": 1.0
+    },
+    {
+     "g": "nod",
+     "t": 1.2,
+     "d": "VE-1.2",
+     "amt": 0.7
+    }
+   ]
+  },
+  {
+   "id": "02",
+   "who": "d",
+   "hi": "Oh, a gift for me! Thank you, Secret Santa!",
+   "ur": "",
+   "en": "Oh, a gift for ME! Thank you, Secret Santa!",
+   "ex": 0.65,
+   "mood": "innocent",
+   "cam": [
+    450,
+    640,
+    0.85,
+    0.78
+   ],
+   "tail": 0.5,
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "🥰",
+     "t": "VE-0.6",
+     "d": "L-VE+0.55",
+     "x": 880,
+     "y": 290,
+     "size": 210
+    }
+   ],
+   "sfx": [
+    {
+     "n": "boing",
+     "at": "VE+0.05",
+     "g": 0.08
+    }
+   ],
+   "act": [
+    {
+     "g": "brow",
+     "t": 0.1,
+     "d": "L-0.2"
+    },
+    {
+     "g": "tilt",
+     "t": 0.2,
+     "d": "L-0.2",
+     "amt": -1
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "who": "d",
+   "hi": "Wait... this is my stapler. It went missing last week!",
+   "ur": "",
+   "en": "Wait... this is MY stapler. It went missing last week!",
+   "ex": 0.65,
+   "mood": "shock",
+   "cam": [
+    450,
+    640,
+    0.85,
+    0.78
+   ],
+   "tail": 0.5,
+   "fx": [
+    {
+     "type": "punch",
+     "t": "VE-0.8",
+     "amt": 0.1,
+     "d": 0.6
+    },
+    {
+     "type": "sticker",
+     "ch": "📎",
+     "t": "VE-0.6",
+     "d": "L-VE+0.55",
+     "x": 880,
+     "y": 290,
+     "size": 210
+    }
+   ],
+   "sfx": [
+    {
+     "n": "vineboomsoft",
+     "at": "VE+0.05",
+     "g": 0.14
+    }
+   ],
+   "act": [
+    {
+     "g": "squint",
+     "t": 0.2,
+     "d": 1.4
+    },
+    {
+     "g": "side",
+     "t": 1.6,
+     "d": "L-1.8",
+     "amt": 1
+    }
+   ]
+  },
+  {
+   "id": "04",
+   "who": "f",
+   "hi": "What a surprise! Santa must have found it for you!",
+   "ur": "",
+   "en": "What a surprise! Santa must have FOUND it for you!",
+   "ex": 0.85,
+   "mood": "punch",
+   "cam": [
+    372,
+    500,
+    0.7,
+    0.6
+   ],
+   "dart": 1,
+   "tail": 0.6,
+   "fx": [
+    {
+     "type": "punch",
+     "t": "VE-0.05",
+     "amt": 0.1,
+     "d": 0.6
+    },
+    {
+     "type": "sticker",
+     "ch": "😇",
+     "t": "VE",
+     "d": "L-VE",
+     "x": 880,
+     "y": 330,
+     "size": 230
+    }
+   ],
+   "sfx": [
+    {
+     "n": "laugh",
+     "at": "VE+0.15",
+     "g": 0.24
+    }
+   ],
+   "act": [
+    {
+     "g": "brow",
+     "t": 0.1,
+     "d": 1.2
+    },
+    {
+     "g": "shrug",
+     "t": "VE-1.0",
+     "d": 1.2
+    }
+   ]
+  },
+  {
+   "id": "05",
+   "who": "b",
+   "hi": "So tell me, Fox. Who was Donkey's Secret Santa?",
+   "ur": "",
+   "en": "So tell me, Fox... WHO was Donkey's Secret Santa?",
+   "ex": 0.8,
+   "mood": "calm",
+   "cam": [
+    396,
+    490,
+    0.95,
+    0.85
+   ],
+   "tail": 0.5,
+   "fx": [
+    {
+     "type": "push",
+     "amt": 0.1
+    },
+    {
+     "type": "sticker",
+     "ch": "🤨",
+     "t": "VE-0.6",
+     "d": "L-VE+0.55",
+     "x": 900,
+     "y": 330,
+     "size": 210
+    }
+   ],
+   "sfx": [
+    {
+     "n": "whooshdown",
+     "at": -0.45,
+     "g": 0.06
+    }
+   ],
+   "act": [
+    {
+     "g": "brow1",
+     "t": 0.2,
+     "d": "L-0.2"
+    },
+    {
+     "g": "tilt",
+     "t": 0.3,
+     "d": "L-0.3",
+     "amt": -0.7
+    }
+   ]
+  },
+  {
+   "id": "06",
+   "who": "f",
+   "hi": "It's a secret, Boss! That's the whole point of Secret Santa!",
+   "ur": "",
+   "en": "It's a SECRET, Boss! That's the whole point of Secret Santa!",
+   "ex": 0.85,
+   "mood": "punch",
+   "cam": [
+    372,
+    500,
+    0.7,
+    0.6
+   ],
+   "dart": 1,
+   "tail": 0.6,
+   "fx": [
+    {
+     "type": "punch",
+     "t": "VE-0.05",
+     "amt": 0.1,
+     "d": 0.6
+    },
+    {
+     "type": "sticker",
+     "ch": "🤫",
+     "t": "VE",
+     "d": "L-VE",
+     "x": 880,
+     "y": 330,
+     "size": 230
+    }
+   ],
+   "sfx": [
+    {
+     "n": "laughsmall",
+     "at": "VE+0.1",
+     "g": 0.2
+    }
+   ],
+   "act": [
+    {
+     "g": "smug",
+     "t": 0.1,
+     "d": "VE-0.6"
+    },
+    {
+     "g": "nod",
+     "t": "VE-0.6",
+     "d": 0.9
+    }
+   ]
+  },
+  {
+   "id": "07",
+   "who": "d",
+   "hi": "Boss, the wrapping paper is last month's sales report.",
+   "ur": "",
+   "en": "Boss, the wrapping paper is last month's SALES REPORT.",
+   "ex": 0.65,
+   "mood": "innocent",
+   "cam": [
+    450,
+    640,
+    0.85,
+    0.78
+   ],
+   "tail": 0.6,
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "📄",
+     "t": "VE-0.6",
+     "d": "L-VE+0.55",
+     "x": 880,
+     "y": 290,
+     "size": 210
+    }
+   ],
+   "sfx": [
+    {
+     "n": "laugh",
+     "at": "VE+0.1",
+     "g": 0.22
+    }
+   ],
+   "act": [
+    {
+     "g": "side",
+     "t": 0.1,
+     "d": "VE",
+     "amt": -1
+    },
+    {
+     "g": "tilt",
+     "t": 0.2,
+     "d": "L-0.2",
+     "amt": 0.8
+    }
+   ]
+  },
+  {
+   "id": "08",
+   "who": "f",
+   "hi": "That's called recycling, Boss! I'm saving the planet!",
+   "ur": "",
+   "en": "That's called RECYCLING, Boss! I'm saving the planet!",
+   "ex": 0.85,
+   "mood": "punch",
+   "cam": [
+    372,
+    500,
+    0.7,
+    0.6
+   ],
+   "dart": 1,
+   "tail": 0.6,
+   "fx": [
+    {
+     "type": "punch",
+     "t": "VE-0.05",
+     "amt": 0.1,
+     "d": 0.6
+    },
+    {
+     "type": "sticker",
+     "ch": "🌍",
+     "t": "VE",
+     "d": "L-VE",
+     "x": 880,
+     "y": 330,
+     "size": 230
+    }
+   ],
+   "sfx": [
+    {
+     "n": "laugh",
+     "at": "VE+0.15",
+     "g": 0.24
+    }
+   ],
+   "act": [
+    {
+     "g": "lean",
+     "t": 0.4,
+     "d": "VE-0.8"
+    },
+    {
+     "g": "brow",
+     "t": 0.4,
+     "d": "VE-0.8"
+    },
+    {
+     "g": "smug",
+     "t": "VE-0.5",
+     "d": "L-VE+0.4"
+    }
+   ]
+  },
+  {
+   "id": "09",
+   "who": "b",
+   "ur": "",
+   "ex": 0.75,
+   "frames": 40,
+   "mood": "stare",
+   "cam": [
+    396,
+    470,
+    0.62,
+    0.5
+   ],
+   "fx": [
+    {
+     "type": "push",
+     "amt": 0.16
+    },
+    {
+     "type": "sticker",
+     "ch": "😐",
+     "t": 0.6,
+     "d": "L-0.7",
+     "x": 900,
+     "y": 330,
+     "size": 200
+    }
+   ],
+   "sfx": [
+    {
+     "n": "crickets",
+     "at": 0,
+     "g": 0.1,
+     "p": 0.3
+    }
+   ],
+   "act": [
+    {
+     "g": "squint",
+     "t": 0.3,
+     "d": "L-0.2"
+    },
+    {
+     "g": "brow1",
+     "t": 0.8,
+     "d": "L-0.8"
+    },
+    {
+     "g": "tilt",
+     "t": 0.5,
+     "d": "L-0.5",
+     "amt": -0.6
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "who": "b",
+   "hi": "Interesting. My gift is a box of chocolates... with three missing.",
+   "ur": "",
+   "en": "Interesting. MY gift is a box of chocolates... with THREE missing.",
+   "ex": 0.8,
+   "mood": "build",
+   "cam": [
+    396,
+    490,
+    0.8,
+    0.7
+   ],
+   "tail": 0.4,
+   "fx": [
+    {
+     "type": "punch",
+     "t": "VE-0.5",
+     "amt": 0.2,
+     "d": 0.9
+    },
+    {
+     "type": "shake",
+     "t": "VE-0.5",
+     "d": 0.6,
+     "amt": 18
+    },
+    {
+     "type": "flash",
+     "t": "VE-0.5"
+    },
+    {
+     "type": "sticker",
+     "ch": "🍫",
+     "t": "VE-0.45",
+     "d": "L-VE+0.4",
+     "x": 880,
+     "y": 330,
+     "size": 280
+    }
+   ],
+   "sfx": [
+    {
+     "n": "riser",
+     "at": "VE-1.5",
+     "g": 0.07
+    },
+    {
+     "n": "vineboom",
+     "at": "VE+0.02",
+     "g": 0.5
+    }
+   ],
+   "act": [
+    {
+     "g": "squint",
+     "t": 0,
+     "d": "VE-1.3"
+    },
+    {
+     "g": "lean",
+     "t": "VE-1.2",
+     "d": "L-VE+1.2"
+    },
+    {
+     "g": "brow",
+     "t": "VE-0.6",
+     "d": "L-VE+0.6"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "who": "f",
+   "hi": "Santa got hungry on the way, Boss! It's a long trip from the North Pole!",
+   "ur": "",
+   "en": "Santa got HUNGRY on the way, Boss! It's a long trip from the North Pole!",
+   "ex": 0.85,
+   "mood": "punch",
+   "cam": [
+    372,
+    500,
+    0.7,
+    0.6
+   ],
+   "dart": 1,
+   "tail": 0.6,
+   "fx": [
+    {
+     "type": "shake",
+     "t": 0.05,
+     "d": 0.6,
+     "amt": 10
+    },
+    {
+     "type": "punch",
+     "t": "VE-0.05",
+     "amt": 0.1,
+     "d": 0.6
+    },
+    {
+     "type": "sticker",
+     "ch": "😂",
+     "t": "VE",
+     "d": "L-VE",
+     "x": 880,
+     "y": 330,
+     "size": 230
+    }
+   ],
+   "sfx": [
+    {
+     "n": "laugh",
+     "at": "VE+0.15",
+     "g": 0.26
+    }
+   ],
+   "act": [
+    {
+     "g": "brow",
+     "t": 0.1,
+     "d": 1.4
+    },
+    {
+     "g": "shrug",
+     "t": "VE-1.0",
+     "d": 1.2
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "who": "b",
+   "hi": "Fox, a gift should come from the heart, not from someone else's desk.",
+   "ur": "",
+   "en": "Fox, a gift should come from the HEART... not from someone else's desk.",
+   "ex": 0.8,
+   "mood": "calm",
+   "cam": [
+    396,
+    490,
+    0.95,
+    0.85
+   ],
+   "tail": 0.5,
+   "fx": [
+    {
+     "type": "push",
+     "amt": 0.1
+    },
+    {
+     "type": "sticker",
+     "ch": "❤️",
+     "t": "VE-0.6",
+     "d": "L-VE+0.55",
+     "x": 900,
+     "y": 330,
+     "size": 210
+    }
+   ],
+   "sfx": [],
+   "act": [
+    {
+     "g": "tilt",
+     "t": 0.1,
+     "d": "L-0.2",
+     "amt": 0.7
+    },
+    {
+     "g": "nod",
+     "t": "VE-1.2",
+     "d": 1.0,
+     "amt": 0.6
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "who": "f",
+   "hi": "Okay, Boss... I forgot to buy gifts. I'm sorry.",
+   "ur": "",
+   "en": "OK Boss... I forgot to buy gifts. I'm sorry.",
+   "ex": 0.85,
+   "mood": "innocent",
+   "cam": [
+    372,
+    500,
+    0.72,
+    0.64
+   ],
+   "tail": 0.6,
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "🥺",
+     "t": "VE-0.6",
+     "d": "L-VE+0.55",
+     "x": 880,
+     "y": 330,
+     "size": 210
+    }
+   ],
+   "sfx": [
+    {
+     "n": "laughsmall",
+     "at": "VE+0.1",
+     "g": 0.16
+    }
+   ],
+   "act": [
+    {
+     "g": "sink",
+     "t": 0,
+     "d": 1.4
+    },
+    {
+     "g": "shrug",
+     "t": 1.5,
+     "d": 1.2
+    },
+    {
+     "g": "brow",
+     "t": 1.5,
+     "d": 1.2
+    }
+   ]
+  },
+  {
+   "id": "14",
+   "who": "b",
+   "hi": "Sorry accepted! So next year, you buy gifts for the whole office!",
+   "ur": "",
+   "en": "Sorry accepted! So next year, YOU buy gifts for the WHOLE office!",
+   "ex": 0.8,
+   "mood": "build",
+   "cam": [
+    396,
+    490,
+    0.8,
+    0.7
+   ],
+   "tail": 0.4,
+   "fx": [
+    {
+     "type": "punch",
+     "t": "VE-0.5",
+     "amt": 0.2,
+     "d": 0.9
+    },
+    {
+     "type": "shake",
+     "t": "VE-0.5",
+     "d": 0.6,
+     "amt": 18
+    },
+    {
+     "type": "flash",
+     "t": "VE-0.5"
+    },
+    {
+     "type": "sticker",
+     "txt": "WHOLE OFFICE!",
+     "t": "VE-0.45",
+     "d": "L-VE+0.4",
+     "x": 540,
+     "y": 330,
+     "size": 400
+    }
+   ],
+   "sfx": [
+    {
+     "n": "vineboom",
+     "at": "VE+0.02",
+     "g": 0.5
+    }
+   ],
+   "act": [
+    {
+     "g": "smug",
+     "t": 0.2,
+     "d": "VE-0.4"
+    },
+    {
+     "g": "laugh",
+     "t": "VE-0.1",
+     "d": "L-VE+0.1"
+    }
+   ]
+  },
+  {
+   "id": "15",
+   "who": "f",
+   "hi": "The whole office? Boss, my wallet will cry!",
+   "ur": "",
+   "en": "The WHOLE office?! Boss, my wallet will CRY!",
+   "ex": 0.85,
+   "mood": "shock",
+   "cam": [
+    372,
+    500,
+    0.7,
+    0.6
+   ],
+   "shock": 1,
+   "tail": 0.5,
+   "fx": [
+    {
+     "type": "shake",
+     "t": 0.05,
+     "d": 0.9,
+     "amt": 14
+    },
+    {
+     "type": "punch",
+     "t": 0.05,
+     "amt": 0.08,
+     "d": 1.2
+    },
+    {
+     "type": "sticker",
+     "ch": "😭",
+     "t": 0.15,
+     "d": "L-0.3",
+     "x": 900,
+     "y": 330,
+     "size": 220
+    }
+   ],
+   "sfx": [
+    {
+     "n": "scratch",
+     "at": -0.35,
+     "g": 0.1
+    },
+    {
+     "n": "laughsmall",
+     "at": "VE+0.1",
+     "g": 0.2
+    }
+   ],
+   "act": [
+    {
+     "g": "brow",
+     "t": 0,
+     "d": "L"
+    },
+    {
+     "g": "no",
+     "t": 0.3,
+     "d": 1.2
+    }
+   ]
+  },
+  {
+   "id": "16",
+   "who": "d",
+   "hi": "Don't worry, Fox. You can borrow my stapler.",
+   "ur": "",
+   "en": "Don't worry, Fox. You can BORROW my stapler.",
+   "ex": 0.65,
+   "mood": "punch",
+   "cam": [
+    450,
+    640,
+    0.85,
+    0.78
+   ],
+   "tail": 0.8,
+   "fx": [
+    {
+     "type": "punch",
+     "t": "VE-0.05",
+     "amt": 0.1,
+     "d": 0.6
+    },
+    {
+     "type": "sticker",
+     "ch": "📎",
+     "t": "VE",
+     "d": "L-VE",
+     "x": 880,
+     "y": 290,
+     "size": 230
+    }
+   ],
+   "sfx": [
+    {
+     "n": "laugh",
+     "at": "VE+0.15",
+     "g": 0.26
+    }
+   ],
+   "act": [
+    {
+     "g": "smug",
+     "t": 0.2,
+     "d": "VE-0.3"
+    },
+    {
+     "g": "nod",
+     "t": "VE-0.3",
+     "d": 0.9
+    }
+   ]
+  },
+  {
+   "id": "17",
+   "who": "b",
+   "hi": "And this time, Fox, buy real wrapping paper!",
+   "ur": "",
+   "en": "And this time, Fox... buy REAL wrapping paper!",
+   "ex": 0.8,
+   "mood": "punch",
+   "cam": [
+    396,
+    490,
+    0.7,
+    0.6
+   ],
+   "more": 1,
+   "tail": 0.8,
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "😏",
+     "t": 0.4,
+     "d": "VE-0.5",
+     "x": 900,
+     "y": 330,
+     "size": 210
+    },
+    {
+     "type": "punch",
+     "t": "VE-0.1",
+     "amt": 0.1,
+     "d": 0.7
+    },
+    {
+     "type": "sticker",
+     "ch": "🤣🤣",
+     "t": "VE-0.05",
+     "d": "L-VE",
+     "x": 540,
+     "y": 330,
+     "size": 400
+    }
+   ],
+   "sfx": [
+    {
+     "n": "laugh",
+     "at": "VE+0.3",
+     "g": 0.32
+    }
+   ],
+   "act": [
+    {
+     "g": "brow1",
+     "t": 0.2,
+     "d": "VE-1.0"
+    },
+    {
+     "g": "smug",
+     "t": "VE-1.0",
+     "d": 1.0
+    },
+    {
+     "g": "laugh",
+     "t": "VE",
+     "d": "L-VE"
+    }
+   ]
+  },
+  {
+   "id": "18",
+   "who": "n",
+   "hi": "A gift should come from the heart, not from someone else's desk! Follow us for more funny stories!",
+   "ur": "",
+   "en": "A gift should come from the heart, not from someone else's desk! Follow us for more funny stories!",
+   "ex": 0.65,
+   "mood": "outro",
+   "cam": [
+    450,
+    620,
+    0.95,
+    0.85
+   ],
+   "cast": "d",
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "🎁",
+     "t": 0.6,
+     "d": "L-0.8",
+     "x": 880,
+     "y": 330,
+     "size": 210
+    },
+    {
+     "type": "sticker",
+     "ch": "❤️",
+     "t": 1.2,
+     "d": "L-1.4",
+     "x": 200,
+     "y": 330,
+     "size": 160
+    }
+   ],
+   "sfx": [
+    {
+     "n": "applause",
+     "at": "VE+0.05",
+     "g": 0.07
+    }
+   ],
+   "act": [
+    {
+     "g": "laugh",
+     "t": 0.2,
+     "d": 1.6
+    },
+    {
+     "g": "nod",
+     "t": "VE-1.4",
+     "d": 1.2,
+     "amt": 0.7
+    }
+   ]
+  }
+ ],
+ "lang": "en",
+ "heroes": "heroes_ep22",
+ "music": "sitcom",
+ "note": "Style 3 English episode 22 (2026-12-16 run), own outfits heroes_ep22.",
+ "cover": {
+  "plain": true,
+  "top": "b",
+  "bottom": "f"
+ }
+}
