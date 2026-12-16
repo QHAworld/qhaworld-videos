@@ -7,7 +7,7 @@ H = os.path.dirname(os.path.abspath(__file__)); LION = os.path.join(os.path.dirn
 EP = os.path.abspath(sys.argv[1]); E = json.load(open(EP)); STAGE = sys.argv[2]
 W = f'/home/claude/storywork/{E["slug"]}'; os.makedirs(W, exist_ok=True); os.chdir(W)
 MD = os.environ.get('LION_MODELS', '/home/claude/models'); VENV = os.environ.get('LION_VENV', '/home/claude/lionvenv')
-SR = 44100; FPS = 24; FW, FH = 1920, 1080
+SR = 44100; FPS = 24; FW, FH = 1280, 720; FS = FW / 1920
 FONT = LION + '/fonts/Poppins-Bold.ttf'; FONTM = LION + '/fonts/Poppins-Medium.ttf'; ANTON = LION + '/fonts/Anton-Regular.ttf'
 NAMES = E.get('names', {})                      # who -> display name ("m": "Milo")
 COL = {'m': (255, 196, 92), 'b': (255, 160, 200), 't': (150, 220, 120), 'o': (140, 200, 255)}
@@ -60,6 +60,24 @@ def voices():
     tot = length(res)
     print('WEAK LINES (reword them, delete raw/ID_* and vo/ID.wav, run voices again):', bad)
     print('FILM LENGTH ESTIMATE %.1f s = %.1f min' % (tot, tot / 60))
+
+
+# ---------------- motion clips (LTX image-to-video) ----------------
+CLIPF = 65                                              # 2.7 s at 24 fps, played at 0.8x speed in the film
+def clips():
+    os.makedirs('cl', exist_ok=True)
+    J = [dict(p=s['move'] + ' The camera is static. Smooth natural motion, adorable 3D animated movie.', img=f"{W}/im/{s['id']}.png", w=768, h=448, n=CLIPF,
+              seed=s.get('vseed', 5), out=f"{W}/cl/{s['id']}.mp4") for s in E['scenes'] if s.get('move')]
+    J = [j for j in J if not os.path.exists(j['out'])]
+    if J: json.dump(J, open('cljobs.json', 'w')); run([sys.executable, LION + '/vid.py', 'cljobs.json'])
+    fs = [f"cl/{s['id']}.mp4" for s in E['scenes'] if os.path.exists(f"cl/{s['id']}.mp4")]
+    for i in range(0, len(fs), 15):    # contact sheet: first, middle and last frame of each clip
+        rows = []
+        for f in fs[i:i + 15]:
+            run(['ffmpeg', '-y', '-loglevel', 'error', '-i', f, '-vf', "select='eq(n\\,0)+eq(n\\,32)+eq(n\\,64)',scale=256:-1,tile=3x1", '-frames:v', '1', '-vsync', '0', f[:-4] + '_s.jpg'])
+            rows.append(f[:-4] + '_s.jpg')
+        run(['montage', '-label', '%t'] + rows + ['-tile', '3x', '-geometry', '+3+3', f'clips{i // 15 + 1}.jpg'])
+    print('LOOK AT', ' '.join(f'{W}/clips{k + 1}.jpg' for k in range((len(fs) + 14) // 15)))
 
 # ---------------- timeline ----------------
 TITLE_T = 4.5; END_T = 7.0; XF = 0.6
@@ -132,59 +150,105 @@ def mix(placements, total, seed, out, music_gain=.30, duck=.09):
     sf.write('mix_raw.wav', y.astype(np.float32), SR)
     run(['ffmpeg', '-y', '-loglevel', 'error', '-i', 'mix_raw.wav', '-af', 'loudnorm=I=-16:TP=-1.5:LRA=11', '-ar', str(SR), out])
 
-# ---------------- render the long film ----------------
+# ---------------- talking close-ups (talk2 engine, faces.json) ----------------
+FACES = json.load(open(H + '/faces.json'))
+GEST = [[{"g": "nod", "t": .3, "d": 1.0, "amt": .6}], [{"g": "tilt", "t": .2, "d": "L", "amt": .7}], [{"g": "brow", "t": .2, "d": 1.2}],
+        [{"g": "tilt", "t": .2, "d": "L", "amt": -.7}], [{"g": "side", "t": .4, "d": .8, "amt": 1}], [{"g": "nod", "t": .5, "d": .9, "amt": .5}, {"g": "brow", "t": .1, "d": .8}]]
+def talk_jobs(V):
+    J = []
+    for k, l in enumerate([l for l in lines() if l['scene'] and l['who'] != 'n']):
+        f = FACES[l['who']]; d = V[l['id']]['dur']; n = int(math.ceil((d + .12 + .4) * 24))
+        act = [dict(g['g'] and g, d=(n / 24 - g['t'] - .1) if g['d'] == 'L' else g['d']) for g in GEST[(k * 7 + E['number']) % len(GEST)]]
+        J.append(dict(img=f"{H}/heroes/{l['who']}.png", who=l['who'], wav=f"{W}/vo/{l['id']}.wav", n=n, off=.12, seed=40 + k, act=act,
+                      cam=[f['head'][0], (f['head'][1] + f['m'][1]) / 2, .82, .76], out=f"{W}/tk/{l['id']}.mp4"))
+    return J
+def talk():
+    os.makedirs('tk', exist_ok=True); V = json.load(open('voices.json')); J = [j for j in talk_jobs(V) if not os.path.exists(j['out'])]
+    print('talking close-ups to make:', len(J), flush=True)
+    for i in range(0, len(J), 8):                       # small batches so a restart loses little
+        json.dump(J[i:i + 8], open('tkjobs.json', 'w')); run([sys.executable, H + '/talk.py', 'tkjobs.json'])
+    J = talk_jobs(V); sel = J[::max(1, len(J) // 6)][:6]; json.dump([dict(j, n=min(j['n'], 60)) for j in sel], open('tkprev.json', 'w'))
+    run([sys.executable, H + '/talk.py', 'tkprev.json', 'talk.jpg']); print('LOOK AT', W + '/talk.jpg')
+def talk_band(j):
+    """Where the face sits in talk2's 1080x1920 output: the 16:9 band to cut out of it."""
+    f = FACES[j['who'].replace('gv_', '')]; cx, cy, z0, z1 = j['cam']; z = (z0 + z1) / 2; vw = 768 * z; vh = vw * 1920 / 1080
+    top = max(cy - .47 * vh, 4); fy = ((f['head'][1] + f['m'][1]) / 2 - top) * 1920 / vh; bh = 1080 * 9 / 16
+    y0 = int(min(max(fy - bh * .5, 0), 1920 - bh)); return y0, int(bh)
+
 def kb_matrix(sid, p, iw, ih):
-    """Ken Burns: slow zoom or pan; p in 0..1. Returns 2x3 affine mapping the image to the 1920x1080 frame."""
-    R = random.Random(sid + E['slug']); mode = R.choice(['in', 'out', 'left', 'right', 'in', 'up'])
-    base = max(FW / iw, FH / ih) * 1.0
-    z = {'in': 1 + .09 * p, 'out': 1.09 - .09 * p}.get(mode, 1.07); s = base * z
-    cx, cy = iw / 2, ih / 2; mx = (iw * s - FW) / (2 * s); my = (ih * s - FH) / (2 * s)
-    if mode == 'left': cx += mx * (0.8 - 1.6 * p)
-    if mode == 'right': cx += mx * (-0.8 + 1.6 * p)
-    if mode == 'up': cy += my * (0.8 - 1.6 * p)
-    return np.float32([[s, 0, FW / 2 - s * cx], [0, s, FH / 2 - s * cy]])
+    """Slow Ken Burns zoom for a still picture (used only when a scene has no motion clip)."""
+    s = max(FW / iw, FH / ih) * (1 + .06 * p); return np.float32([[s, 0, FW / 2 - s * iw / 2], [0, s, FH / 2 - s * ih / 2]])
+
+# ---------------- render the long film ----------------
+SPEED = 0.8
+def read_clip(path, crop=None):
+    import cv2
+    cap = cv2.VideoCapture(path); fr = []
+    while True:
+        ok, f = cap.read()
+        if not ok: break
+        if crop: f = f[crop[0]:crop[0] + crop[1]]
+        h, w = f.shape[:2]; s = max(FW / w, FH / h); f = cv2.resize(f, (int(round(w * s)), int(round(h * s))), interpolation=cv2.INTER_CUBIC)
+        y0, x0 = (f.shape[0] - FH) // 2, (f.shape[1] - FW) // 2; fr.append(f[y0:y0 + FH, x0:x0 + FW])
+    return fr
 def render():
     import cv2
     V = json.load(open('voices.json')); T, total = timeline(V)
-    IM = {s['id']: cv2.imread(f"im/{s['id']}.png") for s in E['scenes']}
     pl = [(f'vo/{i}.wav', t) for sc in T for (i, t, d, l) in sc['segs']]
     mix(pl, total, 100 + E['number'], 'film.wav')
-    # subtitles
-    SUB = []
+    TJ = {os.path.basename(j['out'])[:-4]: j for j in talk_jobs(V)}
+    SUB = []; TALK = []
     for sc in T:
         for (i, t, d, l) in sc['segs']:
             nm = NAMES.get(l['who']) if l['who'] != 'n' else None
-            SUB.append((t, t + d + .25, text_img(l.get('sub', l['text']), 50, 1500, name=nm, ncol=COL.get(l['who'], (255, 220, 120)))))
-    title = text_img(E['title'], 92, 1500, color=(255, 255, 255), stroke=7); series = text_img(E.get('series', 'Green Valley Tales'), 44, 1500, color=(255, 214, 102), stroke=5)
-    lesson_h = text_img('Lesson of the day', 48, 1500, color=(255, 214, 102)); lesson = text_img(E['lesson'], 70, 1500, stroke=6)
-    outro = text_img('A new story every day on QHA World. Subscribe!', 40, 1500, color=(230, 230, 230), stroke=4)
-    nF = int(total * FPS); first, last = T[0]['id'], T[-1]['id']
-    ff = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{FW}x{FH}', '-r', str(FPS), '-i', '-', '-i', 'film.wav',
-                           '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '27', '-tune', 'stillimage', '-pix_fmt', 'yuv420p', '-g', '96',
-                           '-c:a', 'aac', '-b:a', '160k', '-shortest', '-movflags', '+faststart', f'{E["slug"]}.mp4'], stdin=subprocess.PIPE)
+            SUB.append((t, t + d + .25, text_img(l.get('sub', l['text']), int(50 * FS), int(1500 * FS), name=nm, ncol=COL.get(l['who'], (255, 220, 120)), stroke=4)))
+            if i in TJ and os.path.exists(f'tk/{i}.mp4'): TALK.append((t - .12, t + d + .35, i))
+    title = text_img(E['title'], int(92 * FS), int(1500 * FS), stroke=5); series = text_img(E.get('series', 'Green Valley Tales'), int(44 * FS), int(1500 * FS), color=(255, 214, 102), stroke=4)
+    lesson_h = text_img('Lesson of the day', int(48 * FS), int(1500 * FS), color=(255, 214, 102), stroke=4); lesson = text_img(E['lesson'], int(70 * FS), int(1500 * FS), stroke=5)
+    outro = text_img('A new story every day on QHA World. Subscribe!', int(40 * FS), int(1500 * FS), color=(230, 230, 230), stroke=3)
+    nF = int(total * FPS); first, last = T[0]['id'], T[-1]['id']; cache = {}
+    def clipf(sid):
+        if sid not in cache:
+            if len(cache) > 3: cache.pop(next(iter(cache)))
+            p = f'cl/{sid}.mp4'
+            cache[sid] = read_clip(p) if os.path.exists(p) else [cv2.warpAffine(cv2.imread(f'im/{sid}.png'), kb_matrix(sid, 0, 1344, 768), (FW, FH))]
+        return cache[sid]
     def scene_frame(sid, t0, t1, t):
-        im = IM[sid]; p = min(1, max(0, (t - t0) / max(.1, t1 - t0)))
-        return cv2.warpAffine(im, kb_matrix(sid, p, im.shape[1], im.shape[0]), (FW, FH), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
-    si = 0
+        F = clipf(sid); k = min(len(F) - 1, int(max(0, t - t0) * FPS * SPEED)); fr = F[k]
+        p = min(1, max(0, (t - t0) / max(.1, t1 - t0))); z = 1 + .06 * p          # slow push-in over the whole scene
+        M = cv2.getRotationMatrix2D((FW / 2, FH / 2), 0, z); return cv2.warpAffine(fr, M, (FW, FH), borderMode=cv2.BORDER_REFLECT)
+    tk = {}
+    def talk_frame(i, t0, t):
+        if i not in tk:
+            tk.clear(); j = TJ[i]; tk[i] = read_clip(f'tk/{i}.mp4', talk_band(j))
+        F = tk[i]; return F[min(len(F) - 1, max(0, int((t - t0) * FPS)))]
+    ff = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{FW}x{FH}', '-r', str(FPS), '-i', '-', '-i', 'film.wav',
+                           '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '23', '-pix_fmt', 'yuv420p', '-g', '96',
+                           '-c:a', 'aac', '-b:a', '160k', '-shortest', '-movflags', '+faststart', f'{E["slug"]}.mp4'], stdin=subprocess.PIPE)
+    si = 0; ti = 0
     for n in range(nF):
         t = n / FPS
-        if t < TITLE_T:                                   # title card over the first picture, darkened
-            fr = (scene_frame(first, 0, TITLE_T + T[0]['t1'], t) * .45).astype(np.uint8)
-            paste(fr, series, (FW - series.shape[1]) // 2, 360); paste(fr, title, (FW - title.shape[1]) // 2, 440)
+        if t < TITLE_T:
+            fr = (scene_frame(first, 0, TITLE_T, t) * .45).astype(np.uint8)
+            paste(fr, series, (FW - series.shape[1]) // 2, int(360 * FS)); paste(fr, title, (FW - title.shape[1]) // 2, int(440 * FS))
             if t > TITLE_T - XF:
-                b = scene_frame(first, T[0]['t0'], T[0]['t1'], t); a = (t - (TITLE_T - XF)) / XF; fr = cv2.addWeighted(fr, 1 - a, b, a, 0)
-        elif t >= T[-1]['t1']:                              # lesson card
+                b = scene_frame(first, T[0]['t0'], T[0]['t1'], T[0]['t0']); a = (t - (TITLE_T - XF)) / XF; fr = cv2.addWeighted(fr, 1 - a, b, a, 0)
+        elif t >= T[-1]['t1']:
             fr = (scene_frame(last, T[-1]['t0'], total, t) * .4).astype(np.uint8)
-            paste(fr, lesson_h, (FW - lesson_h.shape[1]) // 2, 330); paste(fr, lesson, (FW - lesson.shape[1]) // 2, 420)
-            paste(fr, outro, (FW - outro.shape[1]) // 2, 880)
+            paste(fr, lesson_h, (FW - lesson_h.shape[1]) // 2, int(330 * FS)); paste(fr, lesson, (FW - lesson.shape[1]) // 2, int(420 * FS))
+            paste(fr, outro, (FW - outro.shape[1]) // 2, int(880 * FS))
         else:
             while si < len(T) - 1 and t >= T[si]['t1']: si += 1
-            sc = T[si]; fr = scene_frame(sc['id'], sc['t0'], sc['t1'], t)
-            if si + 1 < len(T) and t > sc['t1'] - XF:      # crossfade into the next scene
-                nx = T[si + 1]; b = scene_frame(nx['id'], nx['t0'], nx['t1'], t); a = (t - (sc['t1'] - XF)) / XF; fr = cv2.addWeighted(fr, 1 - a, b, a, 0)
+            while ti < len(TALK) and t >= TALK[ti][1]: ti += 1
+            if ti < len(TALK) and TALK[ti][0] <= t < TALK[ti][1]:
+                fr = talk_frame(TALK[ti][2], TALK[ti][0], t).copy()                 # cut to the speaker
+            else:
+                sc = T[si]; fr = scene_frame(sc['id'], sc['t0'], sc['t1'], t)
+                if si + 1 < len(T) and t > sc['t1'] - XF:
+                    nx = T[si + 1]; b = scene_frame(nx['id'], nx['t0'], nx['t1'], t); a = (t - (sc['t1'] - XF)) / XF; fr = cv2.addWeighted(fr, 1 - a, b, a, 0)
             for (a0, a1, im) in SUB:
-                if a0 <= t < a1: paste(fr, im, (FW - im.shape[1]) // 2, FH - 60 - im.shape[0])
-        ff.stdin.write(fr.tobytes())
+                if a0 <= t < a1: paste(fr, im, (FW - im.shape[1]) // 2, FH - int(50 * FS) - im.shape[0])
+        ff.stdin.write(np.ascontiguousarray(fr).tobytes())
         if n % 2400 == 0: print('frame', n, '/', nF, flush=True)
     ff.stdin.close(); ff.wait()
     run(['ffmpeg', '-y', '-loglevel', 'error', '-i', f'{E["slug"]}.mp4', '-vf', f'fps=1/{total / 24:.2f},scale=320:-1,tile=6x4', '-frames:v', '1', 'film.jpg'])
@@ -201,7 +265,7 @@ def teaser():
     total = max(t + 3.2, 20.0)
     mix(pl, total, 100 + E['number'], 'teaser.wav', music_gain=.35, duck=.12)
     sc = E.get('teaser_scenes') or [s['id'] for s in E['scenes']][::max(1, len(E['scenes']) // 5)][:5]
-    IM = [cv2.imread(f'im/{s}.png') for s in sc]; seg = (total - 3.0) / len(IM)
+    CL = [read_clip(f'cl/{s}.mp4') if os.path.exists(f'cl/{s}.mp4') else [cv2.imread(f'im/{s}.png')] for s in sc]; IM = [c[0] for c in CL]; seg = (total - 3.0) / len(IM)
     top = text_img(E['title'], 76, 960, stroke=6); badge = text_img(E.get('series', 'Green Valley Tales'), 40, 960, color=(255, 214, 102), stroke=4)
     cta1 = text_img('FULL STORY', 84, 960, color=(255, 214, 102), stroke=7); cta2 = text_img(E.get('teaser_when', 'TODAY AT 5 PM'), 84, 960, stroke=7)
     cta3 = text_img('on QHA World', 46, 960, color=(230, 230, 230), stroke=4)
@@ -213,7 +277,7 @@ def teaser():
     BG = [(b[:, (b.shape[1] - 1080) // 2:(b.shape[1] - 1080) // 2 + 1080] * .5).astype(np.uint8) for b in BG]
     for n in range(nF):
         t = n / FPS; k = min(len(IM) - 1, int(t / seg)); p = (t - k * seg) / seg
-        fr = BG[k].copy(); im = IM[k]; s = 1080 / im.shape[1] * (1.0 + .06 * p); w, h = int(im.shape[1] * s), int(im.shape[0] * s)
+        fr = BG[k].copy(); im = CL[k][min(len(CL[k]) - 1, int((t - k * seg) * FPS * SPEED))]; s = 1080 / im.shape[1] * (1.0 + .06 * p); w, h = int(im.shape[1] * s), int(im.shape[0] * s)
         r = cv2.resize(im, (w, h)); x0 = (w - 1080) // 2; y = 560
         fr[y:y + min(h, 1920 - y), :] = r[:min(h, 1920 - y), x0:x0 + 1080]
         paste(fr, badge, (1080 - badge.shape[1]) // 2, 220); paste(fr, top, (1080 - top.shape[1]) // 2, 290)
@@ -257,4 +321,4 @@ def check():
         print(i, 'heard %.2f' % q, '|', h, flush=True)
     print('CHECK mean %.2f, lowest %.2f' % (np.mean(sc), min(sc)))
 
-dict(voices=voices, images=images, sheet=sheet, render=render, teaser=teaser, thumb=thumb, check=check)[STAGE](); print('STAGE', STAGE, 'OK', flush=True)
+dict(voices=voices, images=images, clips=clips, talk=talk, sheet=sheet, render=render, teaser=teaser, thumb=thumb, check=check)[STAGE](); print('STAGE', STAGE, 'OK', flush=True)

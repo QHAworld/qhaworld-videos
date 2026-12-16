@@ -194,3 +194,55 @@ E = dict(slug='gv01', number=1, series='Green Valley Tales', title='The Broken K
 json.dump(E, open('episodes/gv01.json', 'w'), indent=1, ensure_ascii=False)
 words = sum(len(l['text'].split()) for s in S for l in s['lines'])
 print(len(S), 'scenes', sum(len(s['lines']) for s in S), 'lines', words, 'words, about %.1f min' % (words / 2.5 / 60 + len(S) * 1.5 / 60))
+
+# ---- motion for each scene picture (LTX image-to-video), added 2026-12-17 after the owner asked "the animals should speak and walk"
+MOVE = {
+ 's01': "Gentle wind moves the grass and flowers, the river sparkles, birds fly across the sky.",
+ 's02': "The owl turns its head, blinks and lifts one wing as it speaks, the flags flutter in the wind.",
+ 's03': "The kitten walks forward along the street toward the camera, legs stepping naturally, tail up, flags flutter.",
+ 's04': "The bear cub lifts the kite up proudly and smiles, swaying a little.",
+ 's05': "The kitten looks up in wonder, its eyes widen and its tail swishes.",
+ 's06': "The bunny hops forward into the room carrying the basket, ears bouncing.",
+ 's07': "The bear cub waves goodbye and turns toward the door.",
+ 's08': "The kitten sits still, slowly looking left and right, tail swishing, dust floats in the sunlight.",
+ 's09': "The kitten peeks out of the door, looks around and steps outside.",
+ 's10': "The kitten runs across the meadow, legs galloping, the kite flies high and dances in the wind.",
+ 's11': "Strong wind bends the tree branches, leaves blow across the sky.",
+ 's12': "The torn kite shakes in the branches in the wind, leaves fall.",
+ 's13': "The kitten looks around nervously, ears turning, then looks down.",
+ 's14': "The kitten walks quickly through the grass, looking back over its shoulder.",
+ 's15': "The bear cub walks in, stops and looks around the room in surprise.",
+ 's16': "The kitten points and smiles nervously, eyes darting left and right.",
+ 's17': "The bear cub lowers its head sadly and sighs, shoulders drop.",
+ 's18': "The bear cub walks slowly through the tall grass, looking left and right.",
+ 's19': "The bunny pulls the torn kite out of the bush and looks at it in surprise, ears up.",
+ 's20': "The bunny tilts her head thoughtfully, ears twitching, nose wiggling.",
+ 's21': "The kitten turns over in bed and sighs, the moonlight glows.",
+ 's22': "The kitten looks out of the window at the stars, blinking slowly.",
+ 's23': "The kitten walks along the moonlit path toward the tree, legs stepping naturally.",
+ 's24': "The owl blinks slowly and tilts its head kindly, the candle flickers.",
+ 's25': "The owl nods slowly while talking, the candle flame flickers.",
+ 's26': "Water slowly drips from the crack in the pot, the candle flame flickers.",
+ 's27': "The kitten listens and slowly looks down, the candles flicker.",
+ 's28': "The kitten lifts its head with brave eyes and nods.",
+ 's29': "The kitten walks along the path in the morning light, legs stepping, looking ahead.",
+ 's30': "The bunny stands on the path, smiles and tilts her head, ears moving.",
+ 's31': "The bunny holds out the kite and smiles kindly, ears swaying.",
+ 's32': "The kitten holds the kite and looks down, then up, ears flat.",
+ 's33': "The bear cub looks surprised, then sad, blinking.",
+ 's34': "The bear cub smiles gently and nods, leaning forward.",
+ 's35': "The kitten smiles happily with relief, tail swishing, eyes shining.",
+ 's36': "Paper pieces and ribbons flutter slightly on the table, soft sunlight moves.",
+ 's37': "The owl pulls the string tight with its beak and nods, blinking.",
+ 's38': "The kite ribbon tail moves gently in a soft breeze, sunlight shimmers.",
+ 's39': "Many colorful kites fly and dance in the sky over the hill, flags flutter.",
+ 's40': "The owl spreads its wings wide and flaps them once, kites fly behind.",
+ 's41': "The bear cub runs up the hill holding the kite string, legs galloping, kite rises high.",
+ 's42': "The kite rises higher and higher into the blue sky, its tail dancing.",
+ 's43': "The bear cub holds up the golden ribbon proudly, smiling, swaying happily.",
+ 's44': "The kitten watches the sky, the scarf moves in the breeze, the kite drifts.",
+ 's45': "The sun slowly sets, clouds drift, a kite floats in the orange sky.",
+}
+E = json.load(open('episodes/gv01.json'))
+for s in E['scenes']: s['move'] = MOVE[s['id']]
+json.dump(E, open('episodes/gv01.json', 'w'), indent=1, ensure_ascii=False)

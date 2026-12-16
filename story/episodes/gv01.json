@@ -33,7 +33,8 @@
      "text": "And tomorrow, Green Valley is having its favourite day of the whole year."
     }
    ],
-   "id": "s01"
+   "id": "s01",
+   "move": "Gentle wind moves the grass and flowers, the river sparkles, birds fly across the sky."
   },
   {
    "img": "{o} standing on a tree stump in a village square with colorful flags, one wing raised, speaking",
@@ -51,7 +52,8 @@
      "text": "Everyone cheered. Kites! The golden ribbon! It was all anyone could talk about."
     }
    ],
-   "id": "s02"
+   "id": "s02",
+   "move": "The owl turns its head, blinks and lifts one wing as it speaks, the flags flutter in the wind."
   },
   {
    "img": "{m} jumping with excitement in the village square, colorful flags, morning",
@@ -69,7 +71,8 @@
      "text": "But there was one small problem. Milo did not have a kite."
     }
    ],
-   "id": "s03"
+   "id": "s03",
+   "move": "The kitten walks forward along the street toward the camera, legs stepping naturally, tail up, flags flutter."
   },
   {
    "img": "{t} in a cosy wooden workshop proudly holding up a diamond shaped paper kite, red and yellow, with a long tail",
@@ -88,7 +91,8 @@
     }
    ],
    "id": "s04",
-   "seed": 5004
+   "seed": 5004,
+   "move": "The bear cub lifts the kite up proudly and smiles, swaying a little."
   },
   {
    "img": "{m} staring with big amazed eyes at a red and yellow kite in a wooden workshop",
@@ -106,7 +110,8 @@
      "text": "Seven days? I could never wait that long for anything."
     }
    ],
-   "id": "s05"
+   "id": "s05",
+   "move": "The kitten looks up in wonder, its eyes widen and its tail swishes."
   },
   {
    "img": "one single {b} with long ears, alone, carrying a basket of ribbons in a wooden workshop, smiling",
@@ -125,7 +130,8 @@
     }
    ],
    "id": "s06",
-   "seed": 5006
+   "seed": 5006,
+   "move": "The bunny hops forward into the room carrying the basket, ears bouncing."
   },
   {
    "img": "{t} standing at a workshop door waving goodbye, a red and yellow kite leaning on the wall",
@@ -143,7 +149,8 @@
      "text": "Of course! I will watch it like a hawk. Well, like a kitten."
     }
    ],
-   "id": "s07"
+   "id": "s07",
+   "move": "The bear cub waves goodbye and turns toward the door."
   },
   {
    "img": "{m} sitting alone in a wooden workshop looking at a red and yellow kite, sunlight through the window",
@@ -161,7 +168,8 @@
      "text": "It is such a windy day. A kite like this is made for flying, not for sitting."
     }
    ],
-   "id": "s08"
+   "id": "s08",
+   "move": "The kitten sits still, slowly looking left and right, tail swishing, dust floats in the sunlight."
   },
   {
    "img": "{m} holding a red and yellow kite string and peeking out of a workshop door at a windy meadow",
@@ -175,7 +183,8 @@
      "text": "A small voice inside him whispered, this is not yours, Milo. But the wind was louder."
     }
    ],
-   "id": "s09"
+   "id": "s09",
+   "move": "The kitten peeks out of the door, looks around and steps outside."
   },
   {
    "img": "{m} running happily across a green meadow, a red and yellow diamond kite flying high in the blue sky",
@@ -194,7 +203,8 @@
     }
    ],
    "id": "s10",
-   "seed": 5010
+   "seed": 5010,
+   "move": "The kitten runs across the meadow, legs galloping, the kite flies high and dances in the wind."
   },
   {
    "img": "a red and yellow kite spinning wildly in strong wind towards a big oak tree, dramatic sky, little wooden village houses with round windows in a green meadow",
@@ -212,7 +222,8 @@
      "text": "No, no, no! Come back!"
     }
    ],
-   "id": "s11"
+   "id": "s11",
+   "move": "Strong wind bends the tree branches, leaves blow across the sky."
   },
   {
    "img": "a torn red and yellow kite stuck in the branches of a big oak tree, paper ripped",
@@ -226,7 +237,8 @@
      "text": "When Milo pulled it down, the beautiful paper had a long tear, and one stick was broken."
     }
    ],
-   "id": "s12"
+   "id": "s12",
+   "move": "The torn kite shakes in the branches in the wind, leaves fall."
   },
   {
    "img": "{m} looking scared and guilty holding a torn red and yellow kite under an oak tree",
@@ -244,7 +256,8 @@
      "text": "Milo's heart was beating fast. He looked around. Nobody had seen."
     }
    ],
-   "id": "s13"
+   "id": "s13",
+   "move": "The kitten looks around nervously, ears turning, then looks down."
   },
   {
    "img": "{m} pushing a torn red and yellow kite deep into a green bush, looking over his shoulder",
@@ -258,7 +271,8 @@
      "text": "He pushed the broken kite deep into a thick green bush, and hurried back to the workshop."
     }
    ],
-   "id": "s14"
+   "id": "s14",
+   "move": "The kitten walks quickly through the grass, looking back over its shoulder."
   },
   {
    "img": "{t} standing in an empty wooden workshop looking confused, empty wall where a kite was",
@@ -276,7 +290,8 @@
      "text": "Milo's throat felt dry. The words came out before he could stop them."
     }
    ],
-   "id": "s15"
+   "id": "s15",
+   "move": "The bear cub walks in, stops and looks around the room in surprise."
   },
   {
    "img": "{m} pointing at an open window with a nervous smile, wooden workshop",
@@ -294,7 +309,8 @@
      "text": "It was very, very windy today. Really."
     }
    ],
-   "id": "s16"
+   "id": "s16",
+   "move": "The kitten points and smiles nervously, eyes darting left and right."
   },
   {
    "img": "{t} looking very sad with tears in his eyes in a wooden workshop",
@@ -312,7 +328,8 @@
      "text": "And Teddy walked out into the meadow, calling and searching."
     }
    ],
-   "id": "s17"
+   "id": "s17",
+   "move": "The bear cub lowers its head sadly and sighs, shoulders drop."
   },
   {
    "img": "{t} searching sadly through tall grass in a meadow, late afternoon light",
@@ -326,7 +343,8 @@
      "text": "Milo walked behind him, pretending to search too. Every step felt heavier than the last."
     }
    ],
-   "id": "s18"
+   "id": "s18",
+   "move": "The bear cub walks slowly through the tall grass, looking left and right."
   },
   {
    "img": "{b} with long ears finding a torn red and yellow kite inside a green bush, surprised face",
@@ -344,7 +362,8 @@
      "text": "Bella looked at the broken stick. Then she saw something orange caught on a branch. A few orange hairs."
     }
    ],
-   "id": "s19"
+   "id": "s19",
+   "move": "The bunny pulls the torn kite out of the bush and looks at it in surprise, ears up."
   },
   {
    "img": "{b} with long ears thinking with one paw on her chin near an old oak tree",
@@ -358,7 +377,8 @@
      "text": "Bella did not run to tell everyone. She was a wise little bunny. She decided to wait and see."
     }
    ],
-   "id": "s20"
+   "id": "s20",
+   "move": "The bunny tilts her head thoughtfully, ears twitching, nose wiggling."
   },
   {
    "img": "{m} lying awake in a small bed at night looking worried, moonlight through a round window",
@@ -376,7 +396,8 @@
      "text": "Why do I feel so bad? Nobody knows. I got away with it."
     }
    ],
-   "id": "s21"
+   "id": "s21",
+   "move": "The kitten turns over in bed and sighs, the moonlight glows."
   },
   {
    "img": "{m} looking at a starry night sky from a round window, sad face",
@@ -390,7 +411,8 @@
      "text": "He remembered Teddy's face, and the tears in his eyes, and how hard he had searched."
     }
    ],
-   "id": "s22"
+   "id": "s22",
+   "move": "The kitten looks out of the window at the stars, blinking slowly."
   },
   {
    "img": "one single {m}, alone, walking on a moonlit path toward a big old tree with a glowing window, night",
@@ -405,7 +427,8 @@
     }
    ],
    "id": "s23",
-   "seed": 5023
+   "seed": 5023,
+   "move": "The kitten walks along the moonlit path toward the tree, legs stepping naturally."
   },
   {
    "img": "{o} sitting in a cosy tree house room with old books and a candle, looking kindly down",
@@ -423,7 +446,8 @@
      "text": "Hmm. Someone, you say?"
     }
    ],
-   "id": "s24"
+   "id": "s24",
+   "move": "The owl blinks slowly and tilts its head kindly, the candle flickers."
   },
   {
    "img": "{o} with round glasses telling a story by candlelight, wise and gentle, cosy tree house",
@@ -437,7 +461,8 @@
      "text": "One day I dropped it, and a tiny crack appeared. I was afraid, so I hid the crack and said nothing."
     }
    ],
-   "id": "s25"
+   "id": "s25",
+   "move": "The owl nods slowly while talking, the candle flame flickers."
   },
   {
    "img": "a cracked clay water pot leaking a puddle of water onto a wooden floor, candlelight, no animals",
@@ -456,7 +481,8 @@
     }
    ],
    "id": "s26",
-   "seed": 5026
+   "seed": 5026,
+   "move": "Water slowly drips from the crack in the pot, the candle flame flickers."
   },
   {
    "img": "{m} sitting on a cushion in a cosy tree house by candlelight, looking down thoughtfully",
@@ -474,7 +500,8 @@
      "text": "And Milo, a lie is light to say, but very heavy to carry. You look like you are carrying a big one."
     }
    ],
-   "id": "s27"
+   "id": "s27",
+   "move": "The kitten listens and slowly looks down, the candles flicker."
   },
   {
    "img": "{m} with determined brave eyes in a cosy tree house, candlelight",
@@ -492,7 +519,8 @@
      "text": "Then go and sleep now. Courage works best in the morning."
     }
    ],
-   "id": "s28"
+   "id": "s28",
+   "move": "The kitten lifts its head with brave eyes and nods."
   },
   {
    "img": "{m} walking toward a wooden house door at sunrise, nervous but brave, flowers",
@@ -506,7 +534,8 @@
      "text": "Milo walked to Teddy's house. His legs felt like jelly. Twice, he almost turned back."
     }
    ],
-   "id": "s29"
+   "id": "s29",
+   "move": "The kitten walks along the path in the morning light, legs stepping, looking ahead."
   },
   {
    "img": "{b} with long ears standing on a village path at sunrise holding something behind her back",
@@ -524,7 +553,8 @@
      "text": "Yes. Bella, I have to tell him something. Something true."
     }
    ],
-   "id": "s30"
+   "id": "s30",
+   "move": "The bunny stands on the path, smiles and tilts her head, ears moving."
   },
   {
    "img": "{b} with long ears smiling kindly holding out a torn red and yellow kite, village path, sunrise",
@@ -546,7 +576,8 @@
      "text": "Some things are better when they come from your own mouth."
     }
    ],
-   "id": "s31"
+   "id": "s31",
+   "move": "The bunny holds out the kite and smiles kindly, ears swaying."
   },
   {
    "img": "{m} holding a torn red and yellow kite in front of a wooden house door, morning, nervous but honest",
@@ -564,7 +595,8 @@
      "text": "Then I hid it, and I lied to you. I am so sorry."
     }
    ],
-   "id": "s32"
+   "id": "s32",
+   "move": "The kitten holds the kite and looks down, then up, ears flat."
   },
   {
    "img": "{t} looking hurt and surprised at a torn kite in the doorway of a wooden house",
@@ -582,7 +614,8 @@
      "text": "I know. I was scared you would not be my friend anymore. But I was more scared of keeping the lie."
     }
    ],
-   "id": "s33"
+   "id": "s33",
+   "move": "The bear cub looks surprised, then sad, blinking."
   },
   {
    "img": "{t} with a gentle forgiving smile at the door of a wooden house, gentle morning light",
@@ -600,7 +633,8 @@
      "text": "The kite is broken. Our friendship does not have to be."
     }
    ],
-   "id": "s34"
+   "id": "s34",
+   "move": "The bear cub smiles gently and nods, leaning forward."
   },
   {
    "img": "{m} smiling happily with relief in front of a wooden house, morning sun",
@@ -618,7 +652,8 @@
      "text": "Now, we only have three hours until the festival. Who wants to fix a kite?"
     }
    ],
-   "id": "s35"
+   "id": "s35",
+   "move": "The kitten smiles happily with relief, tail swishing, eyes shining."
   },
   {
    "img": "a torn red and yellow paper kite being repaired on a wooden table with glue, scissors, paper and a pink ribbon, no animals",
@@ -633,7 +668,8 @@
     }
    ],
    "id": "s36",
-   "seed": 5036
+   "seed": 5036,
+   "move": "Paper pieces and ribbons flutter slightly on the table, soft sunlight moves."
   },
   {
    "img": "one single {o}, alone, tying a knot of string on a red and yellow kite at a wooden table",
@@ -648,7 +684,8 @@
     }
    ],
    "id": "s37",
-   "seed": 5037
+   "seed": 5037,
+   "move": "The owl pulls the string tight with its beak and nods, blinking."
   },
   {
    "img": "a patched red and yellow kite with a pink ribbon tail lying on a wooden table, sunlight",
@@ -666,7 +703,8 @@
      "text": "No. I think it is even better. It is our kite now."
     }
    ],
-   "id": "s38"
+   "id": "s38",
+   "move": "The kite ribbon tail moves gently in a soft breeze, sunlight shimmers."
   },
   {
    "img": "a big green hill with festival flags and many colorful kites in the blue sky, dragon kite, fish kite, sunny day",
@@ -680,7 +718,8 @@
      "text": "There was a dragon kite, a fish kite, and even a kite shaped like a giant carrot."
     }
    ],
-   "id": "s39"
+   "id": "s39",
+   "move": "Many colorful kites fly and dance in the sky over the hill, flags flutter."
   },
   {
    "img": "{o} standing on a rock on a green hilltop raising one wing, festival flags, kites",
@@ -694,7 +733,8 @@
      "text": "And all the kites leapt into the sky at once."
     }
    ],
-   "id": "s40"
+   "id": "s40",
+   "move": "The owl spreads its wings wide and flaps them once, kites fly behind."
   },
   {
    "img": "{t} running happily on a green hill holding the string of a kite flying in the sky",
@@ -712,7 +752,8 @@
      "text": "The patched kite climbed, and climbed, and climbed."
     }
    ],
-   "id": "s41"
+   "id": "s41",
+   "move": "The bear cub runs up the hill holding the kite string, legs galloping, kite rises high."
   },
   {
    "img": "a patched red and yellow kite with a pink tail flying very high in a blue sky above other kites",
@@ -726,7 +767,8 @@
      "text": "Soon it was a tiny red and yellow dot, high above the whole of Green Valley."
     }
    ],
-   "id": "s42"
+   "id": "s42",
+   "move": "The kite rises higher and higher into the blue sky, its tail dancing."
   },
   {
    "img": "{t} proudly holding a shiny golden ribbon on a green hilltop, festival flags, happy tears",
@@ -744,7 +786,8 @@
      "text": "This is for my grandma. And for my friends."
     }
    ],
-   "id": "s43"
+   "id": "s43",
+   "move": "The bear cub holds up the golden ribbon proudly, smiling, swaying happily."
   },
   {
    "img": "{m} sitting on a green hilltop at sunset watching a kite in the orange sky, peaceful",
@@ -762,7 +805,8 @@
      "text": "And the best thing I learned is that the truth feels lighter than any lie."
     }
    ],
-   "id": "s44"
+   "id": "s44",
+   "move": "The kitten watches the sky, the scarf moves in the breeze, the kite drifts."
   },
   {
    "img": "a peaceful green valley at sunset with little wooden village houses with round windows in a green meadow, a kite in the orange sky, warm glow",
@@ -780,7 +824,8 @@
      "text": "Remember, friends. Tell the truth, even when it is hard. Follow us for more stories!"
     }
    ],
-   "id": "s45"
+   "id": "s45",
+   "move": "The sun slowly sets, clouds drift, a kite floats in the orange sky."
   }
  ],
  "teaser": [

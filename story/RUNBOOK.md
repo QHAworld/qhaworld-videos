@@ -42,7 +42,15 @@ the narrator says the lesson and "Follow us for more stories!".
    Length must be 9.5-14.5 min; otherwise add or remove whole scenes before going on.
 2. `images` (~45 min, ~55 s a picture): LOOK at sheet1.jpg / sheet2.jpg. Reject: two heads, extra legs, wrong animal, two of the same animal when
    only one was asked, a human, text, anything scary. Fix: give that scene a new "seed", delete im/<id>.png, run images again.
-3. `render` (~15 min): film with Ken Burns moves, crossfades, subtitles with names, title card, lesson card, original gentle music (music.py).
+2b. `clips` (~5 min a scene, ~3.5-4 h for 45): every scene picture becomes a 2.7 s motion clip with LTX-Video (lion/vid.py; needs
+   `LION_STYLE=1 ../lion/setup.sh` for the LTX + T5 models). Each scene needs a "move" sentence (what moves: walks, runs, hops, waves, turns
+   its head, flags flutter...). LOOK at clips*.jpg; a clip that melts or grows extra legs: set "vseed" on the scene, delete cl/<id>.mp4, rerun.
+2c. `talk` (~30-40 min): every line spoken by Milo, Bella, Teddy or Grandpa Owl gets a talking close-up from that character's portrait in
+   `heroes/` (mouth follows the voice, blinks, head moves, a small gesture), made with talk.py (lion/talk2.py engine + `faces.json` face points).
+   LOOK at talk.jpg (mouths open on the mouth, eyes blink in the right place).
+3. `render` (~20 min): 1280x720 film. Each scene plays its motion clip (0.8x speed, then a slow push-in on the last frame); on every character
+   line the film cuts to that character's talking close-up; narrator lines play over the scene. Crossfades between scenes, subtitles with
+   names, title card, lesson card, original gentle music (music.py).
    LOOK at film.jpg. 4. `teaser` (~2 min), LOOK at teaser.jpg. 5. `thumb`, LOOK at thumb.jpg (text readable, not on the face).
 6. `check` (~5 min): every 4th line heard under the music; mean should be .85+.
 
@@ -62,10 +70,14 @@ the narrator says the lesson and "Follow us for more stories!".
 5. `list_posts` (uplika) to confirm both are "scheduled" for the right times. Never publish now, never post a story twice.
 6. Which day: Uplika `list_posts` (status scheduled, sort scheduled) shows the future story posts. The daily run makes ONE episode for the
    first day from TODAY whose 16:00 and 17:00 YouTube story posts are not yet scheduled, but only if that 16:00 is at least 1 hour after the film
-   will be ready (a run takes about 4 hours). If 2 or more future days already have their story, make nothing. Normally the job stays one day
+   will be ready (a run takes about 8 hours with the clips and talk stages). If 2 or more future days already have their story, make nothing. Normally the job stays one day
    ahead (the run on day D makes the story for day D+1). Uplika media links expire about 48 hours after `media_from_url`, so upload and
    schedule in the same run, never more than 1.5 days ahead.
 7. Commit the episode file (+ mk script), update `progress.json` (next number, done list with the date) and add a note below.
+
+## Owner feedback 2026-12-17
+- "the animals should speak and walk": so every scene moves (clips stage) and every character line shows the character talking (talk stage).
+  Never publish a film made only of still pictures again.
 
 ## Notes
 - 2026-12-16: pipeline built. Voice refs: m = ref_f +35% pitch, b = ref_n +22%, t = ref_b +30%, o = ref_d -10% (rubberband), n = ref_n.
