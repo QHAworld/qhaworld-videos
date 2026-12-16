@@ -1,0 +1,79 @@
+# Green Valley Tales: daily long YouTube story (owner request 2026-12-16)
+Owner (Zakir, QHA World): "on youtube everyday make the video up to 15 minutes ... the time for upload is 5 PM, before make one short and upload regarding the upload, then upload the complete video ... choose the subject should be good".
+Owner answers: in ENGLISH, NOT Lion Boss, new characters, a good lesson; the teaser Short goes out at 4:00 PM.
+
+So every day on YouTube "QHA World":
+- 16:00 Asia/Riyadh (+03:00): a vertical teaser Short (20-45 s) that says the full story comes today at 5 PM.
+- 17:00 Asia/Riyadh: the complete story film, 16:9, 10-14 minutes (NEVER 15 minutes or longer: unverified channels cannot upload more than 15 min).
+Both are uploaded through the **Uplika** connector (YouTube account `conn_03e2eb0df1ec64db`), NOT Buffer: Buffer allows only one YouTube post a day
+and the 13:00 Lion Boss Short already uses it. Make's YouTube scenario only takes 5 MB files, so it cannot carry these videos.
+
+## The series
+"Green Valley Tales": a sunny village of little wooden houses in a green meadow. Cast (keep the SAME words in every prompt, `cast` field):
+- m Milo: "a small orange tabby kitten wearing a blue scarf" (curious, quick, sometimes impatient). Voice refs/m.wav
+- b Bella: "a cute little white bunny rabbit with a pink bow" (wise, kind, thoughtful). refs/b.wav
+- t Teddy: "a chubby brown bear cub in a green cap" (gentle, hard-working, loyal). refs/t.wav
+- o Grandpa Owl: "a wise old brown owl with round glasses" (the village elder, tells short wise stories). refs/o.wav
+- n narrator (warm female voice). refs/n.wav
+New side characters are fine (a squirrel, a duckling, a hedgehog...), described in the prompt; no humans.
+Every episode is ONE complete story with ONE clear, universal lesson (honesty, patience, sharing, kindness, gratitude, hard work, saying sorry,
+listening, courage, not judging by looks, keeping promises, teamwork, not giving up, respecting elders, caring for nature...).
+Family-friendly, for an international audience, no religion or politics, no brands, no real people, nothing frightening.
+Story shape: calm opening in Green Valley -> a problem or temptation -> a wrong choice or a struggle -> consequences (feelings) ->
+Grandpa Owl or a friend gives a short wise saying or a small story-within-the-story -> the character makes it right -> warm ending ->
+the narrator says the lesson and "Follow us for more stories!".
+
+## Episode file (`episodes/gvNN.json`, see gv01.json and mk_gv01.py)
+- 40-48 scenes, 2-4 lines each, about 1500-1700 words in total -> 11-13 minutes. Lines short and clear (max ~30 words, plain punctuation,
+  numbers as words, no "...", no stutters, no sound words in CAPS).
+- `img`: ONE character per picture (two characters in one prompt get mixed: two bears, a bunny with the owl's glasses). For a moment with two
+  characters show the one who acts or speaks; wide shots without characters (the valley, a kite in the sky, an object) are good between them.
+  Use {m} {b} {t} {o} placeholders for the cast descriptions. Prompt + style must stay under 77 CLIP tokens (check like in the 2026-12-16 notes).
+  For the bunny always add "with long ears".
+- `teaser`: 4-6 short lines (narrator, one character line is fine): the hook, the problem, a question, and the last line
+  "Watch <title>, the full story, today at five PM!". `teaser_scenes`: 4-5 scene ids. `thumb`: {"scene", "text": 2 short lines in CAPS
+  (max ~12 letters each, a question or shock), "side": "left"|"right" (the side where the text goes, away from the character's face)}.
+
+## Stages (one at a time in the background with nohup; a foreground command may last at most 10 min; every stage resumes)
+`cd story; nohup python3 story.py episodes/gvNN.json <stage> > /tmp/<stage>.log 2>&1 &`
+0. `../lion/setup.sh` first (models: RealVisXL, Chatterbox, whisper). About 15 min.
+1. `voices` (~90 min): one take for every line, speech check; lines under .80 get up to 2 more takes. It prints WEAK LINES and the FILM LENGTH
+   ESTIMATE. A line under .75: reword it, delete raw/ID_* and vo/ID.wav and its entry in voices.json, run voices again.
+   Length must be 9.5-14.5 min; otherwise add or remove whole scenes before going on.
+2. `images` (~45 min, ~55 s a picture): LOOK at sheet1.jpg / sheet2.jpg. Reject: two heads, extra legs, wrong animal, two of the same animal when
+   only one was asked, a human, text, anything scary. Fix: give that scene a new "seed", delete im/<id>.png, run images again.
+3. `render` (~15 min): film with Ken Burns moves, crossfades, subtitles with names, title card, lesson card, original gentle music (music.py).
+   LOOK at film.jpg. 4. `teaser` (~2 min), LOOK at teaser.jpg. 5. `thumb`, LOOK at thumb.jpg (text readable, not on the face).
+6. `check` (~5 min): every 4th line heard under the music; mean should be .85+.
+
+## Publish (Uplika)
+1. Push `<slug>.mp4`, `<slug>-teaser.mp4` and `thumb.jpg` to branch `story-videos` as videos/story/<slug>.mp4 etc. (GitHub refuses files over
+   100 MB: the film is usually 60-90 MB; if it is bigger, render again with a higher -crf). Never overwrite an existing file. Check the
+   raw.githubusercontent.com links return 200.
+2. Uplika `media_from_url` for each (aiGenerated true; thumbnail is an image).
+3. Teaser: `publish` accountIds ["conn_03e2eb0df1ec64db"], mediaIds [teaser], content = description, scheduledAt <date>T16:00:00+03:00,
+   options.youtube {title: "<Title> | Full story today at 5 PM #shorts", privacyStatus "public", categoryId "24" (Entertainment),
+   containsSyntheticMedia true, defaultLanguage "en", tags}.
+4. Film: `publish` with mediaIds [film], scheduledAt <date>T17:00:00+03:00, options.youtube {title: "<Title> | Green Valley Tales | A Story
+   About <Lesson word> for Kids & Families", privacyStatus "public", categoryId "24", containsSyntheticMedia true, defaultLanguage "en",
+   thumbnailMediaId (if YouTube refuses the thumbnail because the channel is not verified, publish again without it and tell the owner), tags}.
+   Description: 2-3 sentence summary, "Lesson: ...", chapters are not needed, "A new Green Valley story every day at 5 PM on QHA World.",
+   "Made with AI pictures and AI voices.", 3-5 hashtags (#storytime #moralstories #kidsstories #bedtimestories #greenvalleytales).
+5. `list_posts` (uplika) to confirm both are "scheduled" for the right times. Never publish now, never post a story twice.
+6. Which day: Uplika `list_posts` (status scheduled, sort scheduled) shows the future story posts. The daily run makes ONE episode for the
+   first day from TODAY whose 16:00 and 17:00 YouTube story posts are not yet scheduled, but only if that 16:00 is at least 1 hour after the film
+   will be ready (a run takes about 4 hours). If 2 or more future days already have their story, make nothing. Normally the job stays one day
+   ahead (the run on day D makes the story for day D+1). Uplika media links expire about 48 hours after `media_from_url`, so upload and
+   schedule in the same run, never more than 1.5 days ahead.
+7. Commit the episode file (+ mk script), update `progress.json` (next number, done list with the date) and add a note below.
+
+## Notes
+- 2026-12-16: pipeline built. Voice refs: m = ref_f +35% pitch, b = ref_n +22%, t = ref_b +30%, o = ref_d -10% (rubberband), n = ref_n.
+  Style suffix "adorable 3D animated movie still, soft warm lighting, vibrant colors, highly detailed, no text" (RealVisXL Lightning).
+  gv01 The Broken Kite (honesty): 45 scenes, 122 lines, 1674 words -> 11.3 min film (59 MB), teaser 24 s. Scheduled 2026-12-17 16:00 / 17:00.
+  Times: voices 75 min (+5 min retakes), images 45 pictures ~55 min + 7 redone ~10 min, render 7 min, teaser 1 min, check 5 min.
+  First image pass: 7 of 45 rejected (two of the same animal in s06/s23/s37 even with one character asked: write "one single ..., alone";
+  kite looked like an umbrella: say "diamond shaped paper kite"; "small paws repairing" drew a pink creature: say "no animals" for object shots).
+  A line that loses its first half (score .66, heard only the end) was a long line with a comma list: split it into two short sentences.
+  The voices stage first ran out of memory in the retake round (whisper + chatterbox together): fixed, R is freed before say.py runs.
+  Speech check under music: mean .99. Thumbnail accepted by Uplika for the long video (check the post after publishing).
