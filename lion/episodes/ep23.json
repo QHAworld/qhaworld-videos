@@ -1,0 +1,1031 @@
+{
+ "slug": "lion-boss-ep23",
+ "number": 23,
+ "style": 2,
+ "title_ur": "",
+ "title_en": "The Third Birthday",
+ "shots": [
+  {
+   "id": "00",
+   "who": "n",
+   "ur": "",
+   "ex": 0.5,
+   "cast": "n",
+   "frames": 44,
+   "mood": "sneaky",
+   "still": "heroes_ep23/f.png",
+   "zk": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.4
+    ],
+    [
+     "L",
+     1.15,
+     0.5,
+     0.33
+    ]
+   ],
+   "fx": [
+    {
+     "type": "sticker",
+     "txt": "BIRTHDAY AGAIN?",
+     "t": 0.15,
+     "d": "L-.2",
+     "x": 560,
+     "y": 240,
+     "size": 440
+    },
+    {
+     "type": "sticker",
+     "ch": "🎂",
+     "t": 0.1,
+     "d": "L-.15",
+     "x": 170,
+     "y": 420,
+     "size": 170
+    },
+    {
+     "type": "punch",
+     "t": 1.0,
+     "amt": 0.08,
+     "d": 0.5
+    }
+   ],
+   "sfx": [
+    {
+     "n": "tick",
+     "at": 0.1,
+     "g": 0.1
+    },
+    {
+     "n": "vineboomsoft",
+     "at": 1.0,
+     "g": 0.14
+    }
+   ]
+  },
+  {
+   "id": "01",
+   "who": "b",
+   "hi": "Why is there a big cake on your desk at nine in the morning, Fox?",
+   "ur": "",
+   "en": "Why is there a BIG CAKE on your desk at nine in the morning, Fox?",
+   "ex": 0.8,
+   "mood": "calm",
+   "cam": [
+    396,
+    490,
+    0.95,
+    0.85
+   ],
+   "tail": 0.5,
+   "fx": [
+    {
+     "type": "push",
+     "amt": 0.1
+    },
+    {
+     "type": "sticker",
+     "ch": "🎂",
+     "t": "VE-0.6",
+     "d": "L-VE+0.55",
+     "x": 900,
+     "y": 330,
+     "size": 210
+    }
+   ],
+   "sfx": [
+    {
+     "n": "whooshdown",
+     "at": -0.45,
+     "g": 0.06
+    }
+   ],
+   "act": [
+    {
+     "g": "brow1",
+     "t": 0.2,
+     "d": "L-0.2"
+    },
+    {
+     "g": "tilt",
+     "t": 0.3,
+     "d": "L-0.3",
+     "amt": -0.7
+    }
+   ]
+  },
+  {
+   "id": "02",
+   "who": "f",
+   "hi": "Because it's my birthday today, Boss! So I can go home early, right?",
+   "ur": "",
+   "en": "It's my BIRTHDAY today, Boss! So I can go home early... right?",
+   "ex": 0.85,
+   "mood": "innocent",
+   "cam": [
+    372,
+    500,
+    0.7,
+    0.6
+   ],
+   "dart": 1,
+   "tail": 0.6,
+   "fx": [
+    {
+     "type": "punch",
+     "t": "VE-0.05",
+     "amt": 0.1,
+     "d": 0.6
+    },
+    {
+     "type": "sticker",
+     "ch": "🥳",
+     "t": "VE",
+     "d": "L-VE",
+     "x": 880,
+     "y": 330,
+     "size": 230
+    }
+   ],
+   "sfx": [
+    {
+     "n": "laugh",
+     "at": "VE+0.15",
+     "g": 0.24
+    }
+   ],
+   "act": [
+    {
+     "g": "brow",
+     "t": 0.1,
+     "d": 1.2
+    },
+    {
+     "g": "shrug",
+     "t": "VE-1.0",
+     "d": 1.2
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "who": "d",
+   "hi": "Boss, he had a birthday in March. And another one in August.",
+   "ur": "",
+   "en": "Boss, he had a birthday in MARCH. And another one in AUGUST.",
+   "ex": 0.65,
+   "mood": "innocent",
+   "cam": [
+    450,
+    640,
+    0.85,
+    0.78
+   ],
+   "tail": 0.6,
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "📅",
+     "t": "VE-0.6",
+     "d": "L-VE+0.55",
+     "x": 880,
+     "y": 290,
+     "size": 210
+    }
+   ],
+   "sfx": [
+    {
+     "n": "laugh",
+     "at": "VE+0.1",
+     "g": 0.22
+    }
+   ],
+   "act": [
+    {
+     "g": "side",
+     "t": 0.1,
+     "d": "VE",
+     "amt": -1
+    },
+    {
+     "g": "tilt",
+     "t": 0.2,
+     "d": "L-0.2",
+     "amt": 0.8
+    }
+   ]
+  },
+  {
+   "id": "04",
+   "who": "f",
+   "hi": "I'm a very popular guy, Boss. One birthday is not enough for me!",
+   "ur": "",
+   "en": "I'm a very POPULAR guy, Boss. One birthday is not enough for me!",
+   "ex": 0.85,
+   "mood": "punch",
+   "cam": [
+    372,
+    500,
+    0.7,
+    0.6
+   ],
+   "dart": 1,
+   "tail": 0.6,
+   "fx": [
+    {
+     "type": "punch",
+     "t": "VE-0.05",
+     "amt": 0.1,
+     "d": 0.6
+    },
+    {
+     "type": "sticker",
+     "ch": "😎",
+     "t": "VE",
+     "d": "L-VE",
+     "x": 880,
+     "y": 330,
+     "size": 230
+    }
+   ],
+   "sfx": [
+    {
+     "n": "laughsmall",
+     "at": "VE+0.1",
+     "g": 0.2
+    }
+   ],
+   "act": [
+    {
+     "g": "smug",
+     "t": 0.1,
+     "d": "VE-0.6"
+    },
+    {
+     "g": "nod",
+     "t": "VE-0.6",
+     "d": 0.9
+    }
+   ]
+  },
+  {
+   "id": "05",
+   "who": "b",
+   "hi": "Interesting. Then show me your ID card, birthday boy.",
+   "ur": "",
+   "en": "Interesting. Then show me your ID CARD, birthday boy.",
+   "ex": 0.8,
+   "mood": "calm",
+   "cam": [
+    396,
+    490,
+    0.95,
+    0.85
+   ],
+   "tail": 0.5,
+   "fx": [
+    {
+     "type": "push",
+     "amt": 0.1
+    },
+    {
+     "type": "sticker",
+     "ch": "💳",
+     "t": "VE-0.6",
+     "d": "L-VE+0.55",
+     "x": 900,
+     "y": 330,
+     "size": 210
+    }
+   ],
+   "sfx": [
+    {
+     "n": "whooshdown",
+     "at": -0.45,
+     "g": 0.06
+    }
+   ],
+   "act": [
+    {
+     "g": "brow1",
+     "t": 0.2,
+     "d": "L-0.2"
+    },
+    {
+     "g": "tilt",
+     "t": 0.3,
+     "d": "L-0.3",
+     "amt": -0.7
+    }
+   ]
+  },
+  {
+   "id": "06",
+   "who": "f",
+   "hi": "My ID card? It's at home, Boss. It's having a party too!",
+   "ur": "",
+   "en": "My ID card? It's at home, Boss. It's having a PARTY too!",
+   "ex": 0.85,
+   "mood": "punch",
+   "cam": [
+    372,
+    500,
+    0.7,
+    0.6
+   ],
+   "dart": 1,
+   "tail": 0.6,
+   "fx": [
+    {
+     "type": "punch",
+     "t": "VE-0.05",
+     "amt": 0.1,
+     "d": 0.6
+    },
+    {
+     "type": "sticker",
+     "ch": "🎉",
+     "t": "VE",
+     "d": "L-VE",
+     "x": 880,
+     "y": 330,
+     "size": 230
+    }
+   ],
+   "sfx": [
+    {
+     "n": "laugh",
+     "at": "VE+0.15",
+     "g": 0.24
+    }
+   ],
+   "act": [
+    {
+     "g": "lean",
+     "t": 0.4,
+     "d": "VE-0.8"
+    },
+    {
+     "g": "brow",
+     "t": 0.4,
+     "d": "VE-0.8"
+    },
+    {
+     "g": "smug",
+     "t": "VE-0.5",
+     "d": "L-VE+0.4"
+    }
+   ]
+  },
+  {
+   "id": "07",
+   "who": "d",
+   "hi": "Boss, I found his ID card. He left it in the printer.",
+   "ur": "",
+   "en": "Boss, I FOUND his ID card. He left it in the printer.",
+   "ex": 0.65,
+   "mood": "innocent",
+   "cam": [
+    450,
+    640,
+    0.85,
+    0.78
+   ],
+   "tail": 0.5,
+   "fx": [
+    {
+     "type": "punch",
+     "t": "VE-0.8",
+     "amt": 0.1,
+     "d": 0.6
+    },
+    {
+     "type": "sticker",
+     "ch": "🔍",
+     "t": "VE-0.6",
+     "d": "L-VE+0.55",
+     "x": 880,
+     "y": 290,
+     "size": 210
+    }
+   ],
+   "sfx": [
+    {
+     "n": "vineboomsoft",
+     "at": "VE+0.05",
+     "g": 0.14
+    }
+   ],
+   "act": [
+    {
+     "g": "squint",
+     "t": 0.2,
+     "d": 1.4
+    },
+    {
+     "g": "side",
+     "t": 1.6,
+     "d": "L-1.8",
+     "amt": 1
+    }
+   ]
+  },
+  {
+   "id": "08",
+   "who": "b",
+   "ur": "",
+   "ex": 0.75,
+   "frames": 40,
+   "mood": "stare",
+   "cam": [
+    396,
+    470,
+    0.62,
+    0.5
+   ],
+   "fx": [
+    {
+     "type": "push",
+     "amt": 0.16
+    },
+    {
+     "type": "sticker",
+     "ch": "😐",
+     "t": 0.6,
+     "d": "L-0.7",
+     "x": 900,
+     "y": 330,
+     "size": 200
+    }
+   ],
+   "sfx": [
+    {
+     "n": "crickets",
+     "at": 0,
+     "g": 0.1,
+     "p": 0.3
+    }
+   ],
+   "act": [
+    {
+     "g": "squint",
+     "t": 0.3,
+     "d": "L-0.2"
+    },
+    {
+     "g": "brow1",
+     "t": 0.8,
+     "d": "L-0.8"
+    },
+    {
+     "g": "tilt",
+     "t": 0.5,
+     "d": "L-0.5",
+     "amt": -0.6
+    }
+   ]
+  },
+  {
+   "id": "09",
+   "who": "b",
+   "hi": "It says your birthday is in June. Today is December.",
+   "ur": "",
+   "en": "It says your birthday is in JUNE. Today is DECEMBER.",
+   "ex": 0.8,
+   "mood": "build",
+   "cam": [
+    396,
+    490,
+    0.8,
+    0.7
+   ],
+   "tail": 0.4,
+   "fx": [
+    {
+     "type": "punch",
+     "t": "VE-0.5",
+     "amt": 0.2,
+     "d": 0.9
+    },
+    {
+     "type": "shake",
+     "t": "VE-0.5",
+     "d": 0.6,
+     "amt": 18
+    },
+    {
+     "type": "flash",
+     "t": "VE-0.5"
+    },
+    {
+     "type": "sticker",
+     "ch": "🤔",
+     "t": "VE-0.45",
+     "d": "L-VE+0.4",
+     "x": 880,
+     "y": 330,
+     "size": 280
+    }
+   ],
+   "sfx": [
+    {
+     "n": "riser",
+     "at": "VE-1.5",
+     "g": 0.07
+    },
+    {
+     "n": "vineboom",
+     "at": "VE+0.02",
+     "g": 0.5
+    }
+   ],
+   "act": [
+    {
+     "g": "squint",
+     "t": 0,
+     "d": "VE-1.3"
+    },
+    {
+     "g": "lean",
+     "t": "VE-1.2",
+     "d": "L-VE+1.2"
+    },
+    {
+     "g": "brow",
+     "t": "VE-0.6",
+     "d": "L-VE+0.6"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "who": "f",
+   "hi": "That's my summer birthday, Boss! Today is my winter birthday!",
+   "ur": "",
+   "en": "That's my SUMMER birthday, Boss! Today is my WINTER birthday!",
+   "ex": 0.85,
+   "mood": "punch",
+   "cam": [
+    372,
+    500,
+    0.7,
+    0.6
+   ],
+   "dart": 1,
+   "tail": 0.6,
+   "fx": [
+    {
+     "type": "shake",
+     "t": 0.05,
+     "d": 0.6,
+     "amt": 10
+    },
+    {
+     "type": "punch",
+     "t": "VE-0.05",
+     "amt": 0.1,
+     "d": 0.6
+    },
+    {
+     "type": "sticker",
+     "ch": "❄️",
+     "t": "VE",
+     "d": "L-VE",
+     "x": 880,
+     "y": 330,
+     "size": 230
+    }
+   ],
+   "sfx": [
+    {
+     "n": "laugh",
+     "at": "VE+0.15",
+     "g": 0.26
+    }
+   ],
+   "act": [
+    {
+     "g": "brow",
+     "t": 0.1,
+     "d": 1.4
+    },
+    {
+     "g": "shrug",
+     "t": "VE-1.0",
+     "d": 1.2
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "who": "b",
+   "hi": "You know, Fox, one lie always needs another lie to cover it.",
+   "ur": "",
+   "en": "You know, Fox... one lie always needs ANOTHER lie to cover it.",
+   "ex": 0.8,
+   "mood": "calm",
+   "cam": [
+    396,
+    490,
+    0.95,
+    0.85
+   ],
+   "tail": 0.5,
+   "fx": [
+    {
+     "type": "push",
+     "amt": 0.1
+    },
+    {
+     "type": "sticker",
+     "ch": "🤥",
+     "t": "VE-0.6",
+     "d": "L-VE+0.55",
+     "x": 900,
+     "y": 330,
+     "size": 210
+    }
+   ],
+   "sfx": [],
+   "act": [
+    {
+     "g": "tilt",
+     "t": 0.1,
+     "d": "L-0.2",
+     "amt": 0.7
+    },
+    {
+     "g": "nod",
+     "t": "VE-1.2",
+     "d": 1.0,
+     "amt": 0.6
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "who": "f",
+   "hi": "Okay, Boss... I just wanted some cake and a short day. I'm sorry.",
+   "ur": "",
+   "en": "Okay, Boss... I just wanted some cake and a short day. I'm sorry.",
+   "ex": 0.85,
+   "mood": "innocent",
+   "cam": [
+    372,
+    500,
+    0.72,
+    0.64
+   ],
+   "tail": 0.6,
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "🥺",
+     "t": "VE-0.6",
+     "d": "L-VE+0.55",
+     "x": 880,
+     "y": 330,
+     "size": 210
+    }
+   ],
+   "sfx": [
+    {
+     "n": "laughsmall",
+     "at": "VE+0.1",
+     "g": 0.16
+    }
+   ],
+   "act": [
+    {
+     "g": "sink",
+     "t": 0,
+     "d": 1.4
+    },
+    {
+     "g": "shrug",
+     "t": 1.5,
+     "d": 1.2
+    },
+    {
+     "g": "brow",
+     "t": 1.5,
+     "d": 1.2
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "who": "b",
+   "hi": "Sorry accepted! So today you stay late and cut cake for the whole office!",
+   "ur": "",
+   "en": "Sorry accepted! So today you stay LATE and cut cake for the WHOLE office!",
+   "ex": 0.8,
+   "mood": "build",
+   "cam": [
+    396,
+    490,
+    0.8,
+    0.7
+   ],
+   "tail": 0.4,
+   "fx": [
+    {
+     "type": "punch",
+     "t": "VE-0.5",
+     "amt": 0.2,
+     "d": 0.9
+    },
+    {
+     "type": "shake",
+     "t": "VE-0.5",
+     "d": 0.6,
+     "amt": 18
+    },
+    {
+     "type": "flash",
+     "t": "VE-0.5"
+    },
+    {
+     "type": "sticker",
+     "txt": "WHOLE OFFICE!",
+     "t": "VE-0.45",
+     "d": "L-VE+0.4",
+     "x": 540,
+     "y": 330,
+     "size": 400
+    }
+   ],
+   "sfx": [
+    {
+     "n": "vineboom",
+     "at": "VE+0.02",
+     "g": 0.5
+    }
+   ],
+   "act": [
+    {
+     "g": "smug",
+     "t": 0.2,
+     "d": "VE-0.4"
+    },
+    {
+     "g": "laugh",
+     "t": "VE-0.1",
+     "d": "L-VE+0.1"
+    }
+   ]
+  },
+  {
+   "id": "14",
+   "who": "f",
+   "hi": "The whole office? But Boss, it's my birthday!",
+   "ur": "",
+   "en": "The WHOLE office? But Boss, it's my birthday!",
+   "ex": 0.85,
+   "mood": "shock",
+   "cam": [
+    372,
+    500,
+    0.7,
+    0.6
+   ],
+   "shock": 1,
+   "tail": 0.5,
+   "fx": [
+    {
+     "type": "shake",
+     "t": 0.05,
+     "d": 0.9,
+     "amt": 14
+    },
+    {
+     "type": "punch",
+     "t": 0.05,
+     "amt": 0.08,
+     "d": 1.2
+    },
+    {
+     "type": "sticker",
+     "ch": "😱",
+     "t": 0.15,
+     "d": "L-0.3",
+     "x": 900,
+     "y": 330,
+     "size": 220
+    }
+   ],
+   "sfx": [
+    {
+     "n": "scratch",
+     "at": -0.35,
+     "g": 0.1
+    },
+    {
+     "n": "laughsmall",
+     "at": "VE+0.1",
+     "g": 0.2
+    }
+   ],
+   "act": [
+    {
+     "g": "brow",
+     "t": 0,
+     "d": "L"
+    },
+    {
+     "g": "no",
+     "t": 0.3,
+     "d": 1.2
+    }
+   ]
+  },
+  {
+   "id": "15",
+   "who": "d",
+   "hi": "Don't worry, Fox. We will sing for you... three times!",
+   "ur": "",
+   "en": "Don't worry, Fox. We will sing for you... THREE times!",
+   "ex": 0.65,
+   "mood": "punch",
+   "cam": [
+    450,
+    640,
+    0.85,
+    0.78
+   ],
+   "tail": 0.8,
+   "fx": [
+    {
+     "type": "punch",
+     "t": "VE-0.05",
+     "amt": 0.1,
+     "d": 0.6
+    },
+    {
+     "type": "sticker",
+     "ch": "🎤",
+     "t": "VE",
+     "d": "L-VE",
+     "x": 880,
+     "y": 290,
+     "size": 230
+    }
+   ],
+   "sfx": [
+    {
+     "n": "laugh",
+     "at": "VE+0.15",
+     "g": 0.26
+    }
+   ],
+   "act": [
+    {
+     "g": "smug",
+     "t": 0.2,
+     "d": "VE-0.3"
+    },
+    {
+     "g": "nod",
+     "t": "VE-0.3",
+     "d": 0.9
+    }
+   ]
+  },
+  {
+   "id": "16",
+   "who": "b",
+   "hi": "Happy birthday, Fox. See you in June!",
+   "ur": "",
+   "en": "Happy birthday, Fox. See you in JUNE!",
+   "ex": 0.8,
+   "mood": "punch",
+   "cam": [
+    396,
+    490,
+    0.7,
+    0.6
+   ],
+   "more": 1,
+   "tail": 0.8,
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "🎈",
+     "t": 0.4,
+     "d": "VE-0.5",
+     "x": 900,
+     "y": 330,
+     "size": 210
+    },
+    {
+     "type": "punch",
+     "t": "VE-0.1",
+     "amt": 0.1,
+     "d": 0.7
+    },
+    {
+     "type": "sticker",
+     "ch": "🎈",
+     "t": "VE-0.05",
+     "d": "L-VE",
+     "x": 540,
+     "y": 330,
+     "size": 400
+    }
+   ],
+   "sfx": [
+    {
+     "n": "laugh",
+     "at": "VE+0.3",
+     "g": 0.32
+    }
+   ],
+   "act": [
+    {
+     "g": "brow1",
+     "t": 0.2,
+     "d": "VE-1.0"
+    },
+    {
+     "g": "smug",
+     "t": "VE-1.0",
+     "d": 1.0
+    },
+    {
+     "g": "laugh",
+     "t": "VE",
+     "d": "L-VE"
+    }
+   ]
+  },
+  {
+   "id": "17",
+   "who": "n",
+   "hi": "One lie always needs another lie! Follow us for more funny stories!",
+   "ur": "",
+   "en": "One lie always needs ANOTHER lie! Follow us for more funny stories!",
+   "ex": 0.65,
+   "mood": "outro",
+   "cam": [
+    450,
+    620,
+    0.95,
+    0.85
+   ],
+   "cast": "d",
+   "fx": [
+    {
+     "type": "sticker",
+     "ch": "🎁",
+     "t": 0.6,
+     "d": "L-0.8",
+     "x": 880,
+     "y": 330,
+     "size": 210
+    },
+    {
+     "type": "sticker",
+     "ch": "❤️",
+     "t": 1.2,
+     "d": "L-1.4",
+     "x": 200,
+     "y": 330,
+     "size": 160
+    }
+   ],
+   "sfx": [
+    {
+     "n": "applause",
+     "at": "VE+0.05",
+     "g": 0.07
+    }
+   ],
+   "act": [
+    {
+     "g": "laugh",
+     "t": 0.2,
+     "d": 1.6
+    },
+    {
+     "g": "nod",
+     "t": "VE-1.4",
+     "d": 1.2,
+     "amt": 0.7
+    }
+   ]
+  }
+ ],
+ "lang": "en",
+ "heroes": "heroes_ep23",
+ "music": "sitcom",
+ "note": "Style 3 English episode 23 (2026-12-17 run), own outfits heroes_ep23.",
+ "cover": {
+  "plain": true,
+  "top": "b",
+  "bottom": "f"
+ }
+}
