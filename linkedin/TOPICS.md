@@ -1,10 +1,10 @@
 # LinkedIn topics (ACCA technical + practical). Take the first unused one; vary areas (reporting, audit, tax, management accounting, finance).
 ## Used
 - IFRS 15 Revenue from Contracts with Customers: the 5-step model (2026-12-16)
+- ISA 320 Materiality: overall materiality, performance materiality, clearly trivial threshold (2026-12-17)
 
 ## Ideas
 - IAS 16 Property, Plant and Equipment: recognition, depreciation, revaluation, derecognition
-- ISA 320 Materiality: overall materiality, performance materiality, clearly trivial threshold
 - IFRS 16 Leases (lessee): right-of-use asset, lease liability, short-term and low-value exemptions
 - Bank reconciliation: purpose, timing differences, controls, red flags
 - IAS 2 Inventories: cost, NRV, cost formulas, write-downs

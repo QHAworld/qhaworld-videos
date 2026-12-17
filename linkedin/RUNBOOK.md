@@ -37,3 +37,4 @@ Facts must be correct under the CURRENT standards (IFRS/IAS, ISA). If unsure abo
 
 ## Done
 - 2026-12-16 IFRS 15 Revenue (made by hand with the owner, 19:30).
+- 2026-12-17 ISA 320 Materiality (auto, 19:45, Buffer 6b23c9a7db27d2eb87f740e9, photo audit.png).
