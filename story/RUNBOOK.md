@@ -97,3 +97,18 @@ Grandpa Owl says the lesson and "Follow us for more stories!" (no narrator).
   (head and shoulders) in the middle of the 16:9 frame, sides a blurred copy; a 16:9 band was far too tight (faces cut off).
   Portraits: heroes/m b t o (cartoon style; the first realistic ones did not match the story pictures). The Uplika posts were updated with
   update_post (mediaIds only, options kept). The machine restarted once during clips: everything on disk survived, the stage resumed.
+
+## DAILY SCHEDULE (owner 2026-12-17, replaces Lion Boss and Ahmed ki Kahani, which are stopped)
+Each Green Valley episode goes out on ONE day:
+- TikTok @qhaworld1 (through Buffer, channel 6b0b06dc8541f09ecbd59235, AI label on): the film in 3 vertical parts (`story.py ... parts`,
+  cut at scene starts near 1/3 and 2/3, 3-3.5 min each) at **09:00, 13:00 and 19:00** Asia/Riyadh. Upload each part with Buffer upload_asset
+  (raw GitHub url), create_post mode customScheduled, schedulingType automatic, metadata {"tiktok":{"isAiGenerated":true,"title":"<Title> 🪁 Part N"}}.
+  Captions: "<Title> <emoji> Part N of 3" + one teaser line + "Part 2 today at 1 PM 👇" / "Part 3 today at 7 PM 👇" / "Full film on YouTube: QHA World 🎬".
+- YouTube "QHA World" (through Uplika, conn_03e2eb0df1ec64db): teaser Short at **16:00**, full film at **17:00** (as above).
+- HASHTAGS (owner 2026-12-17: "should hit the whole world, same on YouTube and TikTok"): the SAME worldwide set everywhere:
+  `#storytime #animation #cartoon #kidsstories #moralstories #bedtimestories #fyp #foryou #viral #greenvalleytales` on TikTok;
+  on YouTube the same without #fyp #foryou (YouTube shows the first 3 above the title: keep #storytime #animation #kidsstories first;
+  the teaser Short starts with #shorts), plus YouTube tags: storytime, animation, cartoon, kids stories, moral stories, bedtime stories,
+  animated story, story for kids, cartoon for kids, green valley tales, <lesson word>, english story.
+- A run takes ~8 hours, so the run on day D makes the episode for day D+1 (all 5 posts for D+1 scheduled before midnight).
+- 2026-12-17: gv01 The Broken Kite went out this way (TikTok parts 191.9 s / 186.3 s / 197.8 s).

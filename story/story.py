@@ -331,4 +331,30 @@ def check():
         print(i, 'heard %.2f' % q, '|', h, flush=True)
     print('CHECK mean %.2f, lowest %.2f' % (np.mean(sc), min(sc)))
 
-dict(voices=voices, images=images, clips=clips, talk=talk, sheet=sheet, render=render, teaser=teaser, thumb=thumb, check=check)[STAGE](); print('STAGE', STAGE, 'OK', flush=True)
+
+# ---------------- TikTok parts (owner 2026-12-17: the film in 3 vertical parts on TikTok at 09:00, 13:00, 19:00) ----------------
+PART_NEXT = ['Part 2 today at 1 PM', 'Part 3 today at 7 PM', 'Full film on YouTube: QHA World']
+def parts():
+    import cv2
+    V = json.load(open('voices.json')); T, total = timeline(V); n = 3
+    cuts = [0.0]
+    for k in range(1, n):                                  # cut at the scene start nearest to k/3 of the film
+        cuts.append(min((sc['t0'] for sc in T[1:]), key=lambda x: abs(x - total * k / n)))
+    cuts.append(total)
+    for k in range(n):
+        a, b = cuts[k], cuts[k + 1]; out = f'{E["slug"]}-part{k + 1}.mp4'
+        top = text_img(E['title'], 78, 980, stroke=6); badge = text_img(f'Part {k + 1} of {n}', 56, 980, color=(255, 214, 102), stroke=5)
+        nxt = text_img(PART_NEXT[k], 50, 980, color=(255, 255, 255), stroke=5); ser = text_img(E.get('series', 'Green Valley Tales'), 40, 980, color=(200, 220, 255), stroke=4)
+        ov = np.zeros((1920, 1080, 4), np.uint8)
+        def put(im, y):
+            x = (1080 - im.shape[1]) // 2; h = im.shape[0]; ov[y:y + h, x:x + im.shape[1]] = np.maximum(ov[y:y + h, x:x + im.shape[1]], im)
+        put(ser, 300); put(top, 370); put(badge, 480); put(nxt, 1420)
+        cv2.imwrite('ov.png', cv2.cvtColor(ov, cv2.COLOR_RGBA2BGRA))
+        fc = ('[0:v]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=30:2,eq=brightness=-0.25[bg];'
+              '[0:v]scale=1080:-2[fg];[bg][fg]overlay=0:(H-h)/2[v1];[v1][1:v]overlay=0:0[v]')
+        run(['ffmpeg', '-y', '-loglevel', 'error', '-ss', f'{a:.2f}', '-to', f'{b:.2f}', '-i', f'{E["slug"]}.mp4', '-i', 'ov.png', '-filter_complex', fc,
+             '-map', '[v]', '-map', '0:a', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '23', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '160k',
+             '-movflags', '+faststart', out])
+        print('PART', k + 1, out, '%.1f s (%.1f-%.1f)' % (b - a, a, b), flush=True)
+
+dict(voices=voices, images=images, clips=clips, talk=talk, parts=parts, sheet=sheet, render=render, teaser=teaser, thumb=thumb, check=check)[STAGE](); print('STAGE', STAGE, 'OK', flush=True)
