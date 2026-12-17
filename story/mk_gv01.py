@@ -246,3 +246,60 @@ MOVE = {
 E = json.load(open('episodes/gv01.json'))
 for s in E['scenes']: s['move'] = MOVE[s['id']]
 json.dump(E, open('episodes/gv01.json', 'w'), indent=1, ensure_ascii=False)
+
+# ---- owner 2026-12-17: "no single word should speak behind, all should speak only characters": NO narrator, only characters speak.
+m, b, t, o = 'm', 'b', 't', 'o'
+LINES = {
+ 's01': [(o, "Good morning, Green Valley! The sun is up, the river is singing, and tomorrow is our favourite day of the year."), (b, "It is so beautiful here, Grandpa Owl. I love our little wooden houses.")],
+ 's02': [(o, "Listen, everyone! Tomorrow is the Green Valley Kite Festival!"), (o, "Bring your best kite to the big hill. The kite that flies the highest wins the golden ribbon!")],
+ 's03': [(m, "A kite festival! A golden ribbon! This is going to be the best day ever!"), (m, "Oh no. Wait a minute. I do not even have a kite.")],
+ 's04': [(t, "Milo! Come and see! I finished my kite last night!"), (t, "It is red and yellow, like the morning sun. And look at this long ribbon tail!")],
+ 's05': [(m, "Wow, Teddy. It is the most beautiful kite I have ever seen."), (t, "I made every part myself. The sticks, the paper and the tail. It took me seven whole days."), (m, "Seven days? I could never wait that long for anything.")],
+ 's06': [(b, "Hello, you two! Oh, Teddy, your kite is lovely."), (b, "I am sure it will fly the highest of all."), (t, "I hope so. My grandma used to fly kites on that hill. I want to win the ribbon for her.")],
+ 's07': [(t, "That is my mother calling me. It is time for lunch."), (t, "Milo, can you look after my kite for a little while? Please do not let anything happen to it."), (m, "Of course! I will watch it like a hawk. Well, like a kitten.")],
+ 's08': [(m, "One minute. Two minutes. Five minutes. Watching a kite is so boring."), (m, "And the wind outside is whistling such a happy song.")],
+ 's09': [(m, "A kite like this is made for flying, not for sitting. Maybe just one little flight."), (m, "Only for a moment. Teddy will never know.")],
+ 's10': [(m, "Wheee! Look at it go! I am the best kite flyer in Green Valley!"), (m, "Higher! Higher! It is dancing over the flowers!")],
+ 's11': [(m, "Oh no, the wind is too strong! The string is slipping!"), (m, "No, no, no! Come back!")],
+ 's12': [(m, "It crashed into the old oak tree."), (m, "The paper is torn, and one stick is broken.")],
+ 's13': [(m, "Teddy worked on this for seven days. He will be so angry."), (m, "He will never be my friend again. Did anybody see me?"), (m, "No. Nobody saw.")],
+ 's14': [(m, "I will hide it in this bush. Deep, deep inside. Then I will run back before Teddy comes.")],
+ 's15': [(t, "Thank you for waiting, Milo. That honey was delicious."), (t, "Wait. Where is my kite?")],
+ 's16': [(m, "Um. The window was open. Maybe the wind took it?"), (t, "The wind? But the kite was right here, against the wall."), (m, "It was very, very windy today. Really.")],
+ 's17': [(t, "My kite. My beautiful kite. And the festival is tomorrow."), (t, "I have to find it. I will look everywhere.")],
+ 's18': [(t, "Is it behind the rocks? No. By the river? No. Under the bridge? No."), (t, "Milo, can you help me look?"), (m, "Yes. Of course. I will look too.")],
+ 's19': [(b, "I was picking berries near the old oak tree. What is this?"), (b, "It is Teddy's kite! But it is torn, and somebody hid it in a bush.")],
+ 's20': [(b, "And look. There are a few orange hairs on this branch."), (b, "The wind does not hide things in bushes. I will not tell anyone yet. I will wait and see.")],
+ 's21': [(m, "I cannot sleep. I turn left. I turn right. My tummy feels full of stones."), (m, "Why do I feel so bad? Nobody knows.")],
+ 's22': [(m, "But I know. I keep seeing Teddy's sad face, and the tears in his eyes.")],
+ 's23': [(m, "Grandpa Owl is always awake at night. Maybe he can help me.")],
+ 's24': [(o, "Well, well. Little Milo. It is very late for kittens. Is something troubling you?"), (m, "Grandpa Owl, what if someone did something wrong, and then said something that was not true?"), (o, "Hmm. Someone, you say?")],
+ 's25': [(o, "Let me tell you about a clay pot I had when I was young."), (o, "One day I dropped it, and a tiny crack appeared. I was afraid, so I hid the crack and said nothing.")],
+ 's26': [(o, "Every day, the crack grew a little bigger. Until one morning, all the water ran out."), (o, "If I had shown it on the first day, it could have been fixed in a minute."), (o, "A lie is like that crack, Milo. It is small to make, but it grows when you hide it.")],
+ 's27': [(m, "But what if the truth makes my friend angry?"), (o, "Maybe it will, for a little while. But a true friend can forgive a mistake. It is much harder to forgive a lie."), (o, "A lie is light to say, but very heavy to carry. You look like you are carrying a big one.")],
+ 's28': [(m, "I know what I have to do."), (o, "Then go and sleep now. Courage works best in the morning.")],
+ 's29': [(m, "Good morning, Green Valley. The festival is only a few hours away."), (m, "My legs feel like jelly. But I have to go to Teddy's house.")],
+ 's30': [(b, "Good morning, Milo. Are you going to see Teddy?"), (m, "Yes, Bella. I have to tell him something. Something true.")],
+ 's31': [(b, "Then I think you need this. I found it yesterday."), (b, "I was hoping you would come and say it yourself."), (m, "You knew? And you did not tell anyone?"), (b, "Some things are better when they come from your own mouth.")],
+ 's32': [(m, "Teddy, the wind did not take your kite. I did. I flew it without asking, and it broke on the oak tree."), (m, "Then I hid it, and I lied to you. I am so sorry.")],
+ 's33': [(t, "You lied to me. I searched all day, Milo. All day."), (m, "I know. I was scared you would not be my friend anymore. But I was more scared of keeping the lie.")],
+ 's34': [(t, "I am sad about the kite. But I am glad you told me the truth. That took courage."), (t, "The kite is broken. Our friendship does not have to be.")],
+ 's35': [(m, "Thank you, Teddy. The heavy stones in my tummy are gone."), (m, "I promise I will never hide the truth from you again."), (b, "Now, we only have three hours until the festival. Who wants to fix a kite?")],
+ 's36': [(b, "I brought paper and my best pink ribbon."), (t, "And I found a new stick. Milo, can you hold it steady while the glue dries?"), (m, "I will hold it like a statue.")],
+ 's37': [(o, "Let me tie the knots. I tie the strongest knots in all of Green Valley."), (o, "A kite that has been mended by friends is stronger than a new one. You will see.")],
+ 's38': [(t, "It has a patch in the middle now, and a pink tail. It is not perfect anymore."), (m, "No. I think it is even better. It is our kite now.")],
+ 's39': [(b, "Look at the big hill! There are kites of every colour!"), (m, "A dragon kite, a fish kite, and even a kite shaped like a giant carrot!")],
+ 's40': [(o, "Ready, everyone? One, two, three. Fly!")],
+ 's41': [(m, "Let it out a little more, Teddy! The wind is with us now!"), (t, "It is climbing! It is climbing!")],
+ 's42': [(b, "Look! It flew past the fish kite, past the dragon kite, and even past the giant carrot!"), (m, "It is just a tiny red dot now, high above Green Valley!")],
+ 's43': [(o, "The highest kite of the day belongs to Teddy, Milo and Bella!"), (t, "Thank you, Grandpa Owl. This ribbon is for my grandma. And for my friends.")],
+ 's44': [(t, "You know, Milo, the ribbon is nice. But the best thing I got today was a friend who tells me the truth."), (m, "And the best thing I learned is that the truth feels lighter than any lie.")],
+ 's45': [(o, "A mistake can be mended with glue and paper. But trust is mended only with the truth."), (o, "Remember, friends. Tell the truth, even when it is hard. Follow us for more stories!")],
+}
+E = json.load(open('episodes/gv01.json'))
+for s in E['scenes']: s['lines'] = [dict(who=w, text=x) for w, x in LINES[s['id']]]
+E['teaser'] = [dict(who=t, text="Milo, can you look after my kite for a little while?"), dict(who=m, text="Maybe just one little flight. Teddy will never know."),
+               dict(who=m, text="Oh no! Come back!"), dict(who=t, text="Wait. Where is my kite?"), dict(who=o, text="Watch The Broken Kite, the full story, today at five PM!")]
+assert not any(l['who'] == 'n' for s in E['scenes'] for l in s['lines'])
+json.dump(E, open('episodes/gv01.json', 'w'), indent=1, ensure_ascii=False)
+print('no narrator:', sum(len(s['lines']) for s in E['scenes']), 'lines,', sum(len(l['text'].split()) for s in E['scenes'] for l in s['lines']), 'words')

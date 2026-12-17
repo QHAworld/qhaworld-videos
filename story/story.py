@@ -84,7 +84,7 @@ TITLE_T = 4.5; END_T = 7.0; XF = 0.6
 def timeline(V):
     T = []; t = TITLE_T; sub = []
     for s in E['scenes']:
-        c = t + 0.45; segs = []
+        c = t + (2.4 if os.path.exists(f"{W}/cl/{s['id']}.mp4") else 0.45); segs = []   # open on the moving scene before anyone speaks
         for k, l in enumerate(s['lines']):
             i = f"{s['id']}_{k}"; d = V[i]['dur']; segs.append((i, c, d, l)); c += d + (0.5 if l['who'] == 'n' else 0.35)
         end = max(c + 0.35, t + s.get('min', 4.0))

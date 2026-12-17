@@ -21,16 +21,12 @@
    "img": "a sunny green valley at morning with little wooden village houses with round windows in a green meadow, a river and colorful flowers, wide view",
    "lines": [
     {
-     "who": "n",
-     "text": "Far away, between two gentle hills, there is a sunny little place called Green Valley."
+     "who": "o",
+     "text": "Good morning, Green Valley! The sun is up, the river is singing, and tomorrow is our favourite day of the year."
     },
     {
-     "who": "n",
-     "text": "The houses are small and wooden, the river sings all day, and the friends who live there are kind."
-    },
-    {
-     "who": "n",
-     "text": "And tomorrow, Green Valley is having its favourite day of the whole year."
+     "who": "b",
+     "text": "It is so beautiful here, Grandpa Owl. I love our little wooden houses."
     }
    ],
    "id": "s01",
@@ -46,10 +42,6 @@
     {
      "who": "o",
      "text": "Bring your best kite to the big hill. The kite that flies the highest wins the golden ribbon!"
-    },
-    {
-     "who": "n",
-     "text": "Everyone cheered. Kites! The golden ribbon! It was all anyone could talk about."
     }
    ],
    "id": "s02",
@@ -59,16 +51,12 @@
    "img": "{m} jumping with excitement in the village square, colorful flags, morning",
    "lines": [
     {
-     "who": "n",
-     "text": "Nobody cheered louder than Milo, a small orange kitten with a blue scarf."
+     "who": "m",
+     "text": "A kite festival! A golden ribbon! This is going to be the best day ever!"
     },
     {
      "who": "m",
-     "text": "A kite festival! This is going to be the best day ever!"
-    },
-    {
-     "who": "n",
-     "text": "But there was one small problem. Milo did not have a kite."
+     "text": "Oh no. Wait a minute. I do not even have a kite."
     }
    ],
    "id": "s03",
@@ -78,16 +66,12 @@
    "img": "{t} in a cosy wooden workshop proudly holding up a diamond shaped paper kite, red and yellow, with a long tail",
    "lines": [
     {
-     "who": "n",
-     "text": "His best friend Teddy, a chubby bear cub in a green cap, had been busy all week."
+     "who": "t",
+     "text": "Milo! Come and see! I finished my kite last night!"
     },
     {
      "who": "t",
-     "text": "Milo! Come and see! I finished it last night!"
-    },
-    {
-     "who": "n",
-     "text": "Teddy held up a beautiful red and yellow kite. It had a long ribbon tail."
+     "text": "It is red and yellow, like the morning sun. And look at this long ribbon tail!"
     }
    ],
    "id": "s04",
@@ -103,7 +87,7 @@
     },
     {
      "who": "t",
-     "text": "I made every part myself. The sticks, the paper, and the tail. It took me seven whole days."
+     "text": "I made every part myself. The sticks, the paper and the tail. It took me seven whole days."
     },
     {
      "who": "m",
@@ -117,12 +101,12 @@
    "img": "one single {b} with long ears, alone, carrying a basket of ribbons in a wooden workshop, smiling",
    "lines": [
     {
-     "who": "n",
-     "text": "Just then, Bella the little white bunny hopped in with a basket of ribbons."
+     "who": "b",
+     "text": "Hello, you two! Oh, Teddy, your kite is lovely."
     },
     {
      "who": "b",
-     "text": "Hello, you two! Oh, Teddy, your kite is lovely. It will surely fly the highest."
+     "text": "I am sure it will fly the highest of all."
     },
     {
      "who": "t",
@@ -137,8 +121,8 @@
    "img": "{t} standing at a workshop door waving goodbye, a red and yellow kite leaning on the wall",
    "lines": [
     {
-     "who": "n",
-     "text": "At noon, Teddy's mother called him home for lunch."
+     "who": "t",
+     "text": "That is my mother calling me. It is time for lunch."
     },
     {
      "who": "t",
@@ -156,16 +140,12 @@
    "img": "{m} sitting alone in a wooden workshop looking at a red and yellow kite, sunlight through the window",
    "lines": [
     {
-     "who": "n",
-     "text": "So Milo sat and watched the kite. He watched it for one minute. Then two minutes. Then five."
-    },
-    {
-     "who": "n",
-     "text": "The sun was warm, and the wind outside was whistling a happy song."
+     "who": "m",
+     "text": "One minute. Two minutes. Five minutes. Watching a kite is so boring."
     },
     {
      "who": "m",
-     "text": "It is such a windy day. A kite like this is made for flying, not for sitting."
+     "text": "And the wind outside is whistling such a happy song."
     }
    ],
    "id": "s08",
@@ -176,11 +156,11 @@
    "lines": [
     {
      "who": "m",
-     "text": "Maybe just one little flight. Only for a moment. Teddy will never know."
+     "text": "A kite like this is made for flying, not for sitting. Maybe just one little flight."
     },
     {
-     "who": "n",
-     "text": "A small voice inside him whispered, this is not yours, Milo. But the wind was louder."
+     "who": "m",
+     "text": "Only for a moment. Teddy will never know."
     }
    ],
    "id": "s09",
@@ -190,16 +170,12 @@
    "img": "{m} running happily across a green meadow, a red and yellow diamond kite flying high in the blue sky",
    "lines": [
     {
-     "who": "n",
-     "text": "Milo ran out into the meadow, and the kite jumped up into the sky."
-    },
-    {
      "who": "m",
      "text": "Wheee! Look at it go! I am the best kite flyer in Green Valley!"
     },
     {
-     "who": "n",
-     "text": "Higher and higher it climbed, dancing over the flowers."
+     "who": "m",
+     "text": "Higher! Higher! It is dancing over the flowers!"
     }
    ],
    "id": "s10",
@@ -210,12 +186,8 @@
    "img": "a red and yellow kite spinning wildly in strong wind towards a big oak tree, dramatic sky, little wooden village houses with round windows in a green meadow",
    "lines": [
     {
-     "who": "n",
-     "text": "Then, suddenly, a big gust of wind came rushing over the hill."
-    },
-    {
-     "who": "n",
-     "text": "The kite spun around and around, and the string slipped from Milo's paws."
+     "who": "m",
+     "text": "Oh no, the wind is too strong! The string is slipping!"
     },
     {
      "who": "m",
@@ -229,12 +201,12 @@
    "img": "a torn red and yellow kite stuck in the branches of a big oak tree, paper ripped",
    "lines": [
     {
-     "who": "n",
-     "text": "The kite crashed into the old oak tree. There was a loud, terrible sound. Rrrrip."
+     "who": "m",
+     "text": "It crashed into the old oak tree."
     },
     {
-     "who": "n",
-     "text": "When Milo pulled it down, the beautiful paper had a long tear, and one stick was broken."
+     "who": "m",
+     "text": "The paper is torn, and one stick is broken."
     }
    ],
    "id": "s12",
@@ -245,15 +217,15 @@
    "lines": [
     {
      "who": "m",
-     "text": "Oh no. Oh no, no, no. Teddy worked on this for seven days."
+     "text": "Teddy worked on this for seven days. He will be so angry."
     },
     {
      "who": "m",
-     "text": "He will be so angry. He will never be my friend again."
+     "text": "He will never be my friend again. Did anybody see me?"
     },
     {
-     "who": "n",
-     "text": "Milo's heart was beating fast. He looked around. Nobody had seen."
+     "who": "m",
+     "text": "No. Nobody saw."
     }
    ],
    "id": "s13",
@@ -263,12 +235,8 @@
    "img": "{m} pushing a torn red and yellow kite deep into a green bush, looking over his shoulder",
    "lines": [
     {
-     "who": "n",
-     "text": "So Milo did something he had never done before."
-    },
-    {
-     "who": "n",
-     "text": "He pushed the broken kite deep into a thick green bush, and hurried back to the workshop."
+     "who": "m",
+     "text": "I will hide it in this bush. Deep, deep inside. Then I will run back before Teddy comes."
     }
    ],
    "id": "s14",
@@ -278,16 +246,12 @@
    "img": "{t} standing in an empty wooden workshop looking confused, empty wall where a kite was",
    "lines": [
     {
-     "who": "n",
-     "text": "Soon, Teddy came back, licking honey from his paws."
+     "who": "t",
+     "text": "Thank you for waiting, Milo. That honey was delicious."
     },
     {
      "who": "t",
-     "text": "Thank you for waiting, Milo. Wait. Where is my kite?"
-    },
-    {
-     "who": "n",
-     "text": "Milo's throat felt dry. The words came out before he could stop them."
+     "text": "Wait. Where is my kite?"
     }
    ],
    "id": "s15",
@@ -316,16 +280,12 @@
    "img": "{t} looking very sad with tears in his eyes in a wooden workshop",
    "lines": [
     {
-     "who": "n",
-     "text": "Teddy's eyes filled with tears. He did not say anything for a long time."
+     "who": "t",
+     "text": "My kite. My beautiful kite. And the festival is tomorrow."
     },
     {
      "who": "t",
-     "text": "Then I have to find it. The festival is tomorrow."
-    },
-    {
-     "who": "n",
-     "text": "And Teddy walked out into the meadow, calling and searching."
+     "text": "I have to find it. I will look everywhere."
     }
    ],
    "id": "s17",
@@ -335,12 +295,16 @@
    "img": "{t} searching sadly through tall grass in a meadow, late afternoon light",
    "lines": [
     {
-     "who": "n",
-     "text": "He searched behind the rocks, by the river, and under every bridge."
+     "who": "t",
+     "text": "Is it behind the rocks? No. By the river? No. Under the bridge? No."
     },
     {
-     "who": "n",
-     "text": "Milo walked behind him, pretending to search too. Every step felt heavier than the last."
+     "who": "t",
+     "text": "Milo, can you help me look?"
+    },
+    {
+     "who": "m",
+     "text": "Yes. Of course. I will look too."
     }
    ],
    "id": "s18",
@@ -350,16 +314,12 @@
    "img": "{b} with long ears finding a torn red and yellow kite inside a green bush, surprised face",
    "lines": [
     {
-     "who": "n",
-     "text": "Later that afternoon, Bella was picking berries near the old oak tree."
+     "who": "b",
+     "text": "I was picking berries near the old oak tree. What is this?"
     },
     {
      "who": "b",
-     "text": "What is this? It looks like Teddy's kite. But it is torn, and it is hidden in a bush."
-    },
-    {
-     "who": "n",
-     "text": "Bella looked at the broken stick. Then she saw something orange caught on a branch. A few orange hairs."
+     "text": "It is Teddy's kite! But it is torn, and somebody hid it in a bush."
     }
    ],
    "id": "s19",
@@ -370,11 +330,11 @@
    "lines": [
     {
      "who": "b",
-     "text": "The wind does not hide things in bushes. Someone did this."
+     "text": "And look. There are a few orange hairs on this branch."
     },
     {
-     "who": "n",
-     "text": "Bella did not run to tell everyone. She was a wise little bunny. She decided to wait and see."
+     "who": "b",
+     "text": "The wind does not hide things in bushes. I will not tell anyone yet. I will wait and see."
     }
    ],
    "id": "s20",
@@ -384,16 +344,12 @@
    "img": "{m} lying awake in a small bed at night looking worried, moonlight through a round window",
    "lines": [
     {
-     "who": "n",
-     "text": "That night, Milo could not sleep."
-    },
-    {
-     "who": "n",
-     "text": "He turned to the left. He turned to the right. His tummy felt like it was full of stones."
+     "who": "m",
+     "text": "I cannot sleep. I turn left. I turn right. My tummy feels full of stones."
     },
     {
      "who": "m",
-     "text": "Why do I feel so bad? Nobody knows. I got away with it."
+     "text": "Why do I feel so bad? Nobody knows."
     }
    ],
    "id": "s21",
@@ -403,12 +359,8 @@
    "img": "{m} looking at a starry night sky from a round window, sad face",
    "lines": [
     {
-     "who": "n",
-     "text": "But Milo knew. And that was enough to keep him awake."
-    },
-    {
-     "who": "n",
-     "text": "He remembered Teddy's face, and the tears in his eyes, and how hard he had searched."
+     "who": "m",
+     "text": "But I know. I keep seeing Teddy's sad face, and the tears in his eyes."
     }
    ],
    "id": "s22",
@@ -418,12 +370,8 @@
    "img": "one single {m}, alone, walking on a moonlit path toward a big old tree with a glowing window, night",
    "lines": [
     {
-     "who": "n",
-     "text": "Finally, Milo climbed out of bed and walked to the big old tree at the edge of the village."
-    },
-    {
-     "who": "n",
-     "text": "Inside lived Grandpa Owl, who was always awake at night."
+     "who": "m",
+     "text": "Grandpa Owl is always awake at night. Maybe he can help me."
     }
    ],
    "id": "s23",
@@ -439,7 +387,7 @@
     },
     {
      "who": "m",
-     "text": "Grandpa Owl, can I ask you something? What if someone did something wrong, and then said something that was not true?"
+     "text": "Grandpa Owl, what if someone did something wrong, and then said something that was not true?"
     },
     {
      "who": "o",
@@ -497,7 +445,7 @@
     },
     {
      "who": "o",
-     "text": "And Milo, a lie is light to say, but very heavy to carry. You look like you are carrying a big one."
+     "text": "A lie is light to say, but very heavy to carry. You look like you are carrying a big one."
     }
    ],
    "id": "s27",
@@ -506,10 +454,6 @@
   {
    "img": "{m} with determined brave eyes in a cosy tree house, candlelight",
    "lines": [
-    {
-     "who": "n",
-     "text": "Milo was quiet for a long time. Then he took a deep breath."
-    },
     {
      "who": "m",
      "text": "I know what I have to do."
@@ -526,12 +470,12 @@
    "img": "{m} walking toward a wooden house door at sunrise, nervous but brave, flowers",
    "lines": [
     {
-     "who": "n",
-     "text": "The next morning, the sun rose over Green Valley. The festival was only a few hours away."
+     "who": "m",
+     "text": "Good morning, Green Valley. The festival is only a few hours away."
     },
     {
-     "who": "n",
-     "text": "Milo walked to Teddy's house. His legs felt like jelly. Twice, he almost turned back."
+     "who": "m",
+     "text": "My legs feel like jelly. But I have to go to Teddy's house."
     }
    ],
    "id": "s29",
@@ -541,16 +485,12 @@
    "img": "{b} with long ears standing on a village path at sunrise holding something behind her back",
    "lines": [
     {
-     "who": "n",
-     "text": "On the path, he met Bella. She was holding something behind her back."
-    },
-    {
      "who": "b",
      "text": "Good morning, Milo. Are you going to see Teddy?"
     },
     {
      "who": "m",
-     "text": "Yes. Bella, I have to tell him something. Something true."
+     "text": "Yes, Bella. I have to tell him something. Something true."
     }
    ],
    "id": "s30",
@@ -560,12 +500,12 @@
    "img": "{b} with long ears smiling kindly holding out a torn red and yellow kite, village path, sunrise",
    "lines": [
     {
-     "who": "n",
-     "text": "Bella smiled, and she brought out the torn kite."
+     "who": "b",
+     "text": "Then I think you need this. I found it yesterday."
     },
     {
      "who": "b",
-     "text": "I think you might need this. I found it yesterday. I was hoping you would come and say it yourself."
+     "text": "I was hoping you would come and say it yourself."
     },
     {
      "who": "m",
@@ -583,10 +523,6 @@
    "img": "{m} holding a torn red and yellow kite in front of a wooden house door, morning, nervous but honest",
    "lines": [
     {
-     "who": "n",
-     "text": "Teddy opened the door. His eyes were still red from crying."
-    },
-    {
      "who": "m",
      "text": "Teddy, the wind did not take your kite. I did. I flew it without asking, and it broke on the oak tree."
     },
@@ -601,10 +537,6 @@
   {
    "img": "{t} looking hurt and surprised at a torn kite in the doorway of a wooden house",
    "lines": [
-    {
-     "who": "n",
-     "text": "For a moment, nobody said a word. Teddy looked at the kite, and then at Milo."
-    },
     {
      "who": "t",
      "text": "You lied to me. I searched all day, Milo. All day."
@@ -621,10 +553,6 @@
    "img": "{t} with a gentle forgiving smile at the door of a wooden house, gentle morning light",
    "lines": [
     {
-     "who": "n",
-     "text": "Teddy took a long, deep breath. Then he put his paw on Milo's shoulder."
-    },
-    {
      "who": "t",
      "text": "I am sad about the kite. But I am glad you told me the truth. That took courage."
     },
@@ -640,12 +568,12 @@
    "img": "{m} smiling happily with relief in front of a wooden house, morning sun",
    "lines": [
     {
-     "who": "n",
-     "text": "Milo felt the heavy stones in his tummy disappear, all at once."
+     "who": "m",
+     "text": "Thank you, Teddy. The heavy stones in my tummy are gone."
     },
     {
      "who": "m",
-     "text": "Thank you, Teddy. I promise I will never hide the truth from you again."
+     "text": "I promise I will never hide the truth from you again."
     },
     {
      "who": "b",
@@ -659,12 +587,16 @@
    "img": "a torn red and yellow paper kite being repaired on a wooden table with glue, scissors, paper and a pink ribbon, no animals",
    "lines": [
     {
-     "who": "n",
-     "text": "The three friends got to work. Bella brought paper and her best pink ribbon."
+     "who": "b",
+     "text": "I brought paper and my best pink ribbon."
     },
     {
-     "who": "n",
-     "text": "Teddy found a new stick, and Milo held everything steady while the glue dried."
+     "who": "t",
+     "text": "And I found a new stick. Milo, can you hold it steady while the glue dries?"
+    },
+    {
+     "who": "m",
+     "text": "I will hold it like a statue."
     }
    ],
    "id": "s36",
@@ -675,8 +607,8 @@
    "img": "one single {o}, alone, tying a knot of string on a red and yellow kite at a wooden table",
    "lines": [
     {
-     "who": "n",
-     "text": "Even Grandpa Owl came to help. He tied the strongest knots in all of Green Valley."
+     "who": "o",
+     "text": "Let me tie the knots. I tie the strongest knots in all of Green Valley."
     },
     {
      "who": "o",
@@ -691,12 +623,8 @@
    "img": "a patched red and yellow kite with a pink ribbon tail lying on a wooden table, sunlight",
    "lines": [
     {
-     "who": "n",
-     "text": "When they finished, the kite looked different. There was a patch in the middle, and a pink ribbon on the tail."
-    },
-    {
      "who": "t",
-     "text": "It is not perfect anymore."
+     "text": "It has a patch in the middle now, and a pink tail. It is not perfect anymore."
     },
     {
      "who": "m",
@@ -710,12 +638,12 @@
    "img": "a big green hill with festival flags and many colorful kites in the blue sky, dragon kite, fish kite, sunny day",
    "lines": [
     {
-     "who": "n",
-     "text": "At noon, everyone climbed the big hill. There were kites of every colour."
+     "who": "b",
+     "text": "Look at the big hill! There are kites of every colour!"
     },
     {
-     "who": "n",
-     "text": "There was a dragon kite, a fish kite, and even a kite shaped like a giant carrot."
+     "who": "m",
+     "text": "A dragon kite, a fish kite, and even a kite shaped like a giant carrot!"
     }
    ],
    "id": "s39",
@@ -727,10 +655,6 @@
     {
      "who": "o",
      "text": "Ready, everyone? One, two, three. Fly!"
-    },
-    {
-     "who": "n",
-     "text": "And all the kites leapt into the sky at once."
     }
    ],
    "id": "s40",
@@ -740,16 +664,12 @@
    "img": "{t} running happily on a green hill holding the string of a kite flying in the sky",
    "lines": [
     {
-     "who": "n",
-     "text": "Teddy held the string, and Milo ran beside him, shouting with joy."
-    },
-    {
      "who": "m",
      "text": "Let it out a little more, Teddy! The wind is with us now!"
     },
     {
-     "who": "n",
-     "text": "The patched kite climbed, and climbed, and climbed."
+     "who": "t",
+     "text": "It is climbing! It is climbing!"
     }
    ],
    "id": "s41",
@@ -759,12 +679,12 @@
    "img": "a patched red and yellow kite with a pink tail flying very high in a blue sky above other kites",
    "lines": [
     {
-     "who": "n",
-     "text": "It flew past the fish kite. It flew past the dragon kite. Even past the giant carrot."
+     "who": "b",
+     "text": "Look! It flew past the fish kite, past the dragon kite, and even past the giant carrot!"
     },
     {
-     "who": "n",
-     "text": "Soon it was a tiny red and yellow dot, high above the whole of Green Valley."
+     "who": "m",
+     "text": "It is just a tiny red dot now, high above Green Valley!"
     }
    ],
    "id": "s42",
@@ -778,12 +698,8 @@
      "text": "The highest kite of the day belongs to Teddy, Milo and Bella!"
     },
     {
-     "who": "n",
-     "text": "Everyone clapped and cheered. Grandpa Owl gave Teddy the golden ribbon."
-    },
-    {
      "who": "t",
-     "text": "This is for my grandma. And for my friends."
+     "text": "Thank you, Grandpa Owl. This ribbon is for my grandma. And for my friends."
     }
    ],
    "id": "s43",
@@ -792,10 +708,6 @@
   {
    "img": "{m} sitting on a green hilltop at sunset watching a kite in the orange sky, peaceful",
    "lines": [
-    {
-     "who": "n",
-     "text": "That evening, the three friends sat on top of the hill, watching the sun go down."
-    },
     {
      "who": "t",
      "text": "You know, Milo, the ribbon is nice. But the best thing I got today was a friend who tells me the truth."
@@ -812,15 +724,11 @@
    "img": "a peaceful green valley at sunset with little wooden village houses with round windows in a green meadow, a kite in the orange sky, warm glow",
    "lines": [
     {
-     "who": "n",
-     "text": "And so, in Green Valley, the story of the broken kite was told for many years."
+     "who": "o",
+     "text": "A mistake can be mended with glue and paper. But trust is mended only with the truth."
     },
     {
-     "who": "n",
-     "text": "Because a mistake can be mended with glue and paper. But trust is mended only with the truth."
-    },
-    {
-     "who": "n",
+     "who": "o",
      "text": "Remember, friends. Tell the truth, even when it is hard. Follow us for more stories!"
     }
    ],
@@ -830,23 +738,23 @@
  ],
  "teaser": [
   {
-   "who": "n",
-   "text": "Milo had just one job: look after his best friend's kite."
-  },
-  {
-   "who": "n",
-   "text": "But one big gust of wind changed everything."
+   "who": "t",
+   "text": "Milo, can you look after my kite for a little while?"
   },
   {
    "who": "m",
-   "text": "Teddy will never know."
+   "text": "Maybe just one little flight. Teddy will never know."
   },
   {
-   "who": "n",
-   "text": "Will Milo hide the truth, or find the courage to tell it?"
+   "who": "m",
+   "text": "Oh no! Come back!"
   },
   {
-   "who": "n",
+   "who": "t",
+   "text": "Wait. Where is my kite?"
+  },
+  {
+   "who": "o",
    "text": "Watch The Broken Kite, the full story, today at five PM!"
   }
  ],

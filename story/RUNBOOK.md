@@ -14,14 +14,16 @@ and the 13:00 Lion Boss Short already uses it. Make's YouTube scenario only take
 - b Bella: "a cute little white bunny rabbit with a pink bow" (wise, kind, thoughtful). refs/b.wav
 - t Teddy: "a chubby brown bear cub in a green cap" (gentle, hard-working, loyal). refs/t.wav
 - o Grandpa Owl: "a wise old brown owl with round glasses" (the village elder, tells short wise stories). refs/o.wav
-- n narrator (warm female voice). refs/n.wav
+- NO NARRATOR (owner 2026-12-17: "no single word should speak behind, all should speak only characters"). Every line is spoken by a
+  character (who m/b/t/o or a new side character with its own portrait + faces.json entry); Grandpa Owl opens and closes the story and
+  says the lesson + "Follow us for more stories!". The teaser lines are character lines too. refs/n.wav is not used any more.
 New side characters are fine (a squirrel, a duckling, a hedgehog...), described in the prompt; no humans.
 Every episode is ONE complete story with ONE clear, universal lesson (honesty, patience, sharing, kindness, gratitude, hard work, saying sorry,
 listening, courage, not judging by looks, keeping promises, teamwork, not giving up, respecting elders, caring for nature...).
 Family-friendly, for an international audience, no religion or politics, no brands, no real people, nothing frightening.
 Story shape: calm opening in Green Valley -> a problem or temptation -> a wrong choice or a struggle -> consequences (feelings) ->
 Grandpa Owl or a friend gives a short wise saying or a small story-within-the-story -> the character makes it right -> warm ending ->
-the narrator says the lesson and "Follow us for more stories!".
+Grandpa Owl says the lesson and "Follow us for more stories!" (no narrator).
 
 ## Episode file (`episodes/gvNN.json`, see gv01.json and mk_gv01.py)
 - 40-48 scenes, 2-4 lines each, about 1500-1700 words in total -> 11-13 minutes. Lines short and clear (max ~30 words, plain punctuation,
@@ -30,7 +32,7 @@ the narrator says the lesson and "Follow us for more stories!".
   characters show the one who acts or speaks; wide shots without characters (the valley, a kite in the sky, an object) are good between them.
   Use {m} {b} {t} {o} placeholders for the cast descriptions. Prompt + style must stay under 77 CLIP tokens (check like in the 2026-12-16 notes).
   For the bunny always add "with long ears".
-- `teaser`: 4-6 short lines (narrator, one character line is fine): the hook, the problem, a question, and the last line
+- `teaser`: 4-6 short CHARACTER lines (no narrator): the hook, the problem, a question, and the last line
   "Watch <title>, the full story, today at five PM!". `teaser_scenes`: 4-5 scene ids. `thumb`: {"scene", "text": 2 short lines in CAPS
   (max ~12 letters each, a question or shock), "side": "left"|"right" (the side where the text goes, away from the character's face)}.
 
@@ -49,7 +51,7 @@ the narrator says the lesson and "Follow us for more stories!".
    `heroes/` (mouth follows the voice, blinks, head moves, a small gesture), made with talk.py (lion/talk2.py engine + `faces.json` face points).
    LOOK at talk.jpg (mouths open on the mouth, eyes blink in the right place).
 3. `render` (~20 min): 1280x720 film. Each scene plays its motion clip (0.8x speed, then a slow push-in on the last frame); on every character
-   line the film cuts to that character's talking close-up; narrator lines play over the scene. Crossfades between scenes, subtitles with
+   line the film cuts to that character's talking shot (there are no narrator lines). Crossfades between scenes, subtitles with
    names, title card, lesson card, original gentle music (music.py).
    LOOK at film.jpg. 4. `teaser` (~2 min), LOOK at teaser.jpg. 5. `thumb`, LOOK at thumb.jpg (text readable, not on the face).
 6. `check` (~5 min): every 4th line heard under the music; mean should be .85+.
@@ -77,6 +79,7 @@ the narrator says the lesson and "Follow us for more stories!".
 
 ## Owner feedback 2026-12-17
 - "the animals should speak and walk": so every scene moves (clips stage) and every character line shows the character talking (talk stage).
+- "no single word should speak behind, all should speak only characters": NO narrator lines anywhere (CHECK that no line has who "n"). Each scene opens on its moving clip for 2.4 s, then cuts to each speaker's talking shot.
   Never publish a film made only of still pictures again.
 
 ## Notes
