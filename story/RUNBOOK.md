@@ -89,3 +89,8 @@ the narrator says the lesson and "Follow us for more stories!".
   A line that loses its first half (score .66, heard only the end) was a long line with a comma list: split it into two short sentences.
   The voices stage first ran out of memory in the retake round (whisper + chatterbox together): fixed, R is freed before say.py runs.
   Speech check under music: mean .99. Thumbnail accepted by Uplika for the long video (check the post after publishing).
+- 2026-12-17: gv01 remade after the owner's "animals should speak and walk": 45 LTX clips (~5 min each, 3.7 h; all usable on the first try),
+  60 talking close-ups (~25 min), render 8 min (68 MB at 1280x720). Talking shots: a 1080x1080 square from talk2's 1080x1920 output
+  (head and shoulders) in the middle of the 16:9 frame, sides a blurred copy; a 16:9 band was far too tight (faces cut off).
+  Portraits: heroes/m b t o (cartoon style; the first realistic ones did not match the story pictures). The Uplika posts were updated with
+  update_post (mediaIds only, options kept). The machine restarted once during clips: everything on disk survived, the stage resumed.

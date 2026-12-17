@@ -170,11 +170,21 @@ def talk():
     J = talk_jobs(V); sel = J[::max(1, len(J) // 6)][:6]; json.dump([dict(j, n=min(j['n'], 60)) for j in sel], open('tkprev.json', 'w'))
     run([sys.executable, H + '/talk.py', 'tkprev.json', 'talk.jpg']); print('LOOK AT', W + '/talk.jpg')
 def talk_band(j):
-    """Where the face sits in talk2's 1080x1920 output: the 16:9 band to cut out of it."""
+    """Where the face sits in talk2's 1080x1920 output: a 1080x1080 square around head and shoulders."""
     f = FACES[j['who'].replace('gv_', '')]; cx, cy, z0, z1 = j['cam']; z = (z0 + z1) / 2; vw = 768 * z; vh = vw * 1920 / 1080
-    top = max(cy - .47 * vh, 4); fy = ((f['head'][1] + f['m'][1]) / 2 - top) * 1920 / vh; bh = 1080 * 9 / 16
-    y0 = int(min(max(fy - bh * .5, 0), 1920 - bh)); return y0, int(bh)
-
+    top = max(cy - .47 * vh, 4); fy = ((f['head'][1] + f['m'][1]) / 2 - top) * 1920 / vh
+    y0 = int(min(max(fy - 1080 * .45, 0), 1920 - 1080)); return y0, 1080
+def talk_compose(sq):
+    """Square talking shot in the middle of the 16:9 frame, the sides filled with a soft blurred copy."""
+    import cv2
+    fg = cv2.resize(sq, (FH, FH), interpolation=cv2.INTER_AREA)
+    bg = cv2.GaussianBlur(cv2.resize(sq, (160, 160), interpolation=cv2.INTER_AREA), (0, 0), 6)
+    bg = cv2.resize(bg, (FW, FW), interpolation=cv2.INTER_LINEAR)[(FW - FH) // 2:(FW - FH) // 2 + FH]
+    fr = (bg * .55).astype(np.uint8); x = (FW - FH) // 2; fr[:, x:x + FH] = fg
+    sh = np.linspace(.35, 1, 24)                       # soft shadow edge around the square
+    for k in range(24):
+        fr[:, x - 24 + k] = (fr[:, x - 24 + k] * sh[k]).astype(np.uint8); fr[:, x + FH + 23 - k] = (fr[:, x + FH + 23 - k] * sh[k]).astype(np.uint8)
+    return fr
 def kb_matrix(sid, p, iw, ih):
     """Slow Ken Burns zoom for a still picture (used only when a scene has no motion clip)."""
     s = max(FW / iw, FH / ih) * (1 + .06 * p); return np.float32([[s, 0, FW / 2 - s * iw / 2], [0, s, FH / 2 - s * ih / 2]])
@@ -187,7 +197,7 @@ def read_clip(path, crop=None):
     while True:
         ok, f = cap.read()
         if not ok: break
-        if crop: f = f[crop[0]:crop[0] + crop[1]]
+        if crop: fr.append(talk_compose(f[crop[0]:crop[0] + crop[1]])); continue
         h, w = f.shape[:2]; s = max(FW / w, FH / h); f = cv2.resize(f, (int(round(w * s)), int(round(h * s))), interpolation=cv2.INTER_CUBIC)
         y0, x0 = (f.shape[0] - FH) // 2, (f.shape[1] - FW) // 2; fr.append(f[y0:y0 + FH, x0:x0 + FW])
     return fr
