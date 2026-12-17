@@ -1,9 +1,9 @@
 # Green Valley Tales: story ideas (one lesson each). Take one, move it to Used with the date. Vary the main character.
 ## Used
 - gv01 The Broken Kite (Milo; honesty) 2026-12-17
+- gv02 The Last Strawberry (Teddy; sharing) 2026-12-18
 
 ## Ideas
-- The Last Strawberry (Teddy; sharing) - Teddy finds the last big strawberry and eats it alone; a hungry little duckling...
 - Bella's Big Race (Bella; not judging by looks) - Bella laughs at a slow tortoise newcomer who turns out to know the forest path
 - The Promise Seed (Milo; patience) - Grandpa Owl gives seeds; Milo digs his up every day to check
 - The Lost Lantern (Teddy; courage) - Teddy is afraid of the dark but must bring a lantern to Grandpa Owl

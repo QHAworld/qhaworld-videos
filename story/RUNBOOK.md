@@ -112,3 +112,11 @@ Each Green Valley episode goes out on ONE day:
   animated story, story for kids, cartoon for kids, green valley tales, <lesson word>, english story.
 - A run takes ~8 hours, so the run on day D makes the episode for day D+1 (all 5 posts for D+1 scheduled before midnight).
 - 2026-12-17: gv01 The Broken Kite went out this way (TikTok parts 191.9 s / 186.3 s / 197.8 s).
+- 2026-12-17 run: gv02 The Last Strawberry (sharing) for 2026-12-18: 48 scenes, 110 lines, 1430 words -> film 701 s (11.7 min, 74 MB),
+  teaser 24.8 s, check mean 1.00, TikTok parts 238.0 / 223.1 / 240.2 s. 1334 words first gave only 9.4 min: write ~1450 words
+  (no-narrator lines are short). Extra lines appended at the END of scenes keep the existing voice ids (EXTRA in mk_gv02.py).
+  Times: setup 10 min, voices 75 min, images 48 x ~55 s + 8 redone, clips ~3.5 h (+5 redone, 25 min), talk 25 min, render 8 min.
+  Pictures: the word 'red' in a bear prompt makes his cap red (say 'hungry', not 'looking at a red strawberry'); a prompt with
+  'strawberry stem' still drew berries (avoid the fruit word for an empty shot); 'lying in a bed' drew two bears ('sleeping').
+  Clips: a bear that bows his head turns into a cap blob, 'hops' blurs the bunny, falling leaves bury things, a bear under a big
+  tree grew a second bear face in the trunk: use calm moves (blinks, sighs, ears twitch) and a new vseed.

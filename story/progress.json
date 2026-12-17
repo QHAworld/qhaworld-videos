@@ -1,5 +1,5 @@
 {
- "next_episode": 2,
+ "next_episode": 3,
  "done": [
   {
    "n": 1,
@@ -7,6 +7,13 @@
    "title": "The Broken Kite",
    "lesson": "honesty",
    "date": "2026-12-17"
+  },
+  {
+   "n": 2,
+   "slug": "gv02",
+   "title": "The Last Strawberry",
+   "lesson": "sharing",
+   "date": "2026-12-18"
   }
  ]
 }
