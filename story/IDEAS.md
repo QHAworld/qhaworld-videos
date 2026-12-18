@@ -2,13 +2,13 @@
 ## Used
 - gv01 The Broken Kite (Milo; honesty) 2026-12-17
 - gv02 The Last Strawberry (Teddy; sharing) 2026-12-18
+- gv03 The Thank You Jar (Bella; gratitude) 2026-12-19
 
 ## Ideas
 - Bella's Big Race (Bella; not judging by looks) - Bella laughs at a slow tortoise newcomer who turns out to know the forest path
 - The Promise Seed (Milo; patience) - Grandpa Owl gives seeds; Milo digs his up every day to check
 - The Lost Lantern (Teddy; courage) - Teddy is afraid of the dark but must bring a lantern to Grandpa Owl
 - Too Busy to Listen (Milo; listening) - Milo never listens to Bella's warning about the river bridge
-- The Thank You Jar (Bella; gratitude) - Bella forgets to say thank you; a jar of notes
 - The Messy Tree House (the friends; responsibility) - everyone thinks someone else will clean up
 - Milo and the Magic Word (Milo; politeness) - nobody helps Milo until he says please
 - The Rainy Day Picnic (Teddy; making the best of things)

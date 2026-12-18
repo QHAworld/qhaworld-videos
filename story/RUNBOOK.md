@@ -120,3 +120,12 @@ Each Green Valley episode goes out on ONE day:
   'strawberry stem' still drew berries (avoid the fruit word for an empty shot); 'lying in a bed' drew two bears ('sleeping').
   Clips: a bear that bows his head turns into a cap blob, 'hops' blurs the bunny, falling leaves bury things, a bear under a big
   tree grew a second bear face in the trunk: use calm moves (blinks, sighs, ears twitch) and a new vseed.
+- 2026-12-18 run: gv03 The Thank You Jar (gratitude, Bella) for 2026-12-19: 47 scenes, 107 lines, 1480 words -> estimate 10.0 min,
+  film 691 s (11.5 min, 71 MB), teaser 24.1 s, check mean .98 (lowest .92), TikTok parts 233.2 / 234.5 / 223.5 s. Only m/b/t/o speak
+  (a new speaking side character needs a portrait, faces.json points and a voice ref: pick ideas without one, or prepare those first).
+  Times: setup 30 min (t5 download), voices 90 min, images 47 x ~55 s + decode ~40 s each on CPU (~65 min), 5 redone; clips 3.6 h + 3 redone,
+  talk 17 min, render 9 min, teaser/thumb/check/parts ~15 min. Whole run ~7.5 h.
+  Pictures: 'one single bunny' still drew two bunnies (s03, s15: a clay pot became a second bunny: say 'empty brown clay pot'); 'hugging a
+  glass jar' put a little creature inside the jar (say 'jar full of colorful paper notes'); 'prize ribbon rosette' gave the owl a third lens.
+  Clips: a night house grew a rock pile that looked like a face at the edge, a still-life drifted off the jar, the owl lost his glasses:
+  new vseed + moves that say 'stays still' / 'behind its round glasses' fixed all three.

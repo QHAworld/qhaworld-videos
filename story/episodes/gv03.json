@@ -1,0 +1,823 @@
+{
+ "slug": "gv03",
+ "number": 3,
+ "series": "Green Valley Tales",
+ "title": "The Thank You Jar",
+ "lesson": "Two small words, thank you, make kindness grow.",
+ "names": {
+  "m": "Milo",
+  "b": "Bella",
+  "t": "Teddy",
+  "o": "Grandpa Owl"
+ },
+ "cast": {
+  "m": "a small orange tabby kitten wearing a blue scarf",
+  "b": "a cute little white bunny rabbit with a pink bow",
+  "t": "a chubby brown bear cub in a green cap",
+  "o": "a wise old brown owl with round glasses"
+ },
+ "scenes": [
+  {
+   "img": "a sunny green valley at morning with little wooden village houses with round windows in a green meadow, a river and colorful flowers, wide view",
+   "move": "Gentle wind moves the grass and flowers, the river sparkles, birds fly across the sky.",
+   "lines": [
+    {
+     "who": "o",
+     "text": "Good morning, Green Valley! Hoo, hoo. Look at all the flowers. It is almost time for the big flower show."
+    },
+    {
+     "who": "o",
+     "text": "Today, I will tell you a story about a busy little bunny, and two small words that are bigger than they look."
+    }
+   ],
+   "id": "s01"
+  },
+  {
+   "img": "a flower garden with roses and tall sunflowers, sunny morning, small wooden fence, no animals",
+   "move": "The flowers sway gently in the breeze, butterflies fly, sunlight sparkles on the petals.",
+   "lines": [
+    {
+     "who": "b",
+     "text": "This is my flower garden. I planted every seed myself, and I talk to my flowers every morning."
+    },
+    {
+     "who": "b",
+     "text": "In three days it is the Green Valley Flower Show. And this year, I want to have the most beautiful flower stand of all."
+    }
+   ],
+   "id": "s02"
+  },
+  {
+   "img": "one single {b} with long ears, alone, watering roses with a small watering can, sunny garden",
+   "move": "The bunny tips the watering can, water sprinkles on the roses, her long ears bounce.",
+   "lines": [
+    {
+     "who": "b",
+     "text": "There you go, roses. Drink up and grow strong."
+    },
+    {
+     "who": "b",
+     "text": "Oh dear, I have so much to do. More soil, more pots, a wooden stand, and I have lost my pink bow!"
+    }
+   ],
+   "id": "s03",
+   "seed": 7003
+  },
+  {
+   "img": "one single {t}, alone, carrying a big heavy sack of soil on his back along a garden path",
+   "move": "The bear cub walks forward carrying the heavy sack, legs stepping, puffing a little.",
+   "lines": [
+    {
+     "who": "t",
+     "text": "Good morning, Bella! I brought you a big sack of soil from the river bank. It was very heavy."
+    },
+    {
+     "who": "b",
+     "text": "Put it there, by the roses. Quickly, Teddy. And now I need the watering cans from the shed."
+    }
+   ],
+   "id": "s04"
+  },
+  {
+   "img": "one single {t}, alone, standing in a garden holding an empty sack, puzzled face",
+   "move": "The bear cub stands still, blinks, scratches his head and looks around.",
+   "lines": [
+    {
+     "who": "t",
+     "text": "Oh. She did not even look up. Not even a smile."
+    },
+    {
+     "who": "t",
+     "text": "Well, she is very busy. I am sure she did not mean it. I will get the watering cans."
+    },
+    {
+     "who": "t",
+     "text": "Watering cans, watering cans. Where does she keep them? Ah, there they are."
+    }
+   ],
+   "id": "s05"
+  },
+  {
+   "img": "one single {m}, alone, running through a garden holding a pink ribbon bow in his paw, happy",
+   "move": "The kitten runs through the garden toward the camera, legs galloping, the scarf flutters.",
+   "lines": [
+    {
+     "who": "m",
+     "text": "Bella! Bella! Look what I found! Your pink bow was stuck in the blackberry bushes."
+    },
+    {
+     "who": "b",
+     "text": "My bow! Good, give it here. I need it for the show. Now go, Milo, I am very busy."
+    }
+   ],
+   "id": "s06"
+  },
+  {
+   "img": "one single {m}, alone, sitting in a garden touching a tiny scratch on his nose, ears down",
+   "move": "The kitten sits and touches his nose, his ears droop and his tail curls.",
+   "lines": [
+    {
+     "who": "m",
+     "text": "Go? That is all? Those bushes were full of thorns. I scratched my nose to get that bow."
+    },
+    {
+     "who": "m",
+     "text": "No thank you. Not even a little one. Maybe she just forgot."
+    },
+    {
+     "who": "m",
+     "text": "I will not be sad about it. Friends help friends. That is what friends do."
+    }
+   ],
+   "id": "s07"
+  },
+  {
+   "img": "one single {o}, alone, sitting on a low branch above a flower garden, looking down kindly",
+   "move": "The owl turns its head, blinks slowly and ruffles its feathers.",
+   "lines": [
+    {
+     "who": "o",
+     "text": "Hoo, hoo, Bella. Your sunflowers are very tall. Tie them to wooden sticks, so the wind cannot bend them."
+    },
+    {
+     "who": "b",
+     "text": "Yes, yes, I know that, Grandpa Owl. I mean, all right. Bye!"
+    }
+   ],
+   "id": "s08"
+  },
+  {
+   "img": "one single {o}, alone, on a branch, thoughtful, one wing on his chin, soft morning light",
+   "move": "The owl tilts its head, blinks behind its glasses and slowly nods.",
+   "lines": [
+    {
+     "who": "o",
+     "text": "Hoo. Such a busy little bunny. She is growing beautiful flowers."
+    },
+    {
+     "who": "o",
+     "text": "But I think she has forgotten to water something else. Something even more important."
+    }
+   ],
+   "id": "s09"
+  },
+  {
+   "img": "one single {b} with long ears, alone, sitting at a wooden table writing a list on paper, evening, lamp light",
+   "move": "The bunny writes on the paper, taps her chin with the pencil and nods, her ears twitch.",
+   "lines": [
+    {
+     "who": "b",
+     "text": "Let me check my list. Soil, done. Pink bow, done. Sticks for the sunflowers, done."
+    },
+    {
+     "who": "b",
+     "text": "Everything is going perfectly. I did so much today. I am a very busy bunny."
+    }
+   ],
+   "id": "s10"
+  },
+  {
+   "img": "one single {m}, alone, sitting on a wooden fence at sunset, looking thoughtful",
+   "move": "The kitten sits on the fence, his tail swings slowly, he turns his head.",
+   "lines": [
+    {
+     "who": "m",
+     "text": "Teddy, can I ask you something? Did Bella say thank you to you today?"
+    },
+    {
+     "who": "t",
+     "text": "No. She did not. Did she say thank you to you?"
+    },
+    {
+     "who": "m",
+     "text": "No. Not for the bow. Not for anything."
+    }
+   ],
+   "id": "s11"
+  },
+  {
+   "img": "one single {t}, alone, sitting on a log at sunset, gentle and a little sad",
+   "move": "The bear cub sits on the log, sighs and looks at the sunset, his ears move.",
+   "lines": [
+    {
+     "who": "t",
+     "text": "Maybe she does not need our help. Maybe she does not even notice it."
+    },
+    {
+     "who": "t",
+     "text": "I still like helping. But a little thank you makes a helper's heart feel warm."
+    },
+    {
+     "who": "m",
+     "text": "You are right, Teddy. Even a tiny thank you would feel like sunshine."
+    }
+   ],
+   "id": "s12"
+  },
+  {
+   "img": "a small cozy bunny house with a round glowing window at night, stars and moon, no animals",
+   "move": "The stars twinkle softly and the warm window light glows, everything else stays still.",
+   "lines": [
+    {
+     "who": "b",
+     "text": "Only two more days until the flower show. I must get up very early tomorrow."
+    },
+    {
+     "who": "b",
+     "text": "Good night, roses. Good night, sunflowers. Grow tall for me."
+    }
+   ],
+   "id": "s13",
+   "vseed": 21
+  },
+  {
+   "img": "tall bright yellow sunflowers tied to wooden sticks in a garden, morning sun, no animals",
+   "move": "The sunflowers sway gently in the breeze, bees fly around the yellow petals.",
+   "lines": [
+    {
+     "who": "b",
+     "text": "Good morning, sunflowers! You are the tallest in all of Green Valley."
+    },
+    {
+     "who": "b",
+     "text": "Today I must carry all my pots to the meadow and build a stand for the show."
+    }
+   ],
+   "id": "s14"
+  },
+  {
+   "img": "one single {b} with long ears, alone, pushing a big empty brown clay pot in a garden, struggling",
+   "move": "The bunny pulls at the heavy pot, leans back, her long ears shake.",
+   "lines": [
+    {
+     "who": "b",
+     "text": "Oof! This pot is too heavy for me. I cannot lift it at all."
+    },
+    {
+     "who": "b",
+     "text": "Teddy! Teddy, come here! You need to carry these pots for me!"
+    }
+   ],
+   "id": "s15",
+   "seed": 7015
+  },
+  {
+   "img": "one single {t}, alone, standing at the round door of a small wooden house, hesitating",
+   "move": "The bear cub stands at the door, looks down, then slowly lifts his head.",
+   "lines": [
+    {
+     "who": "t",
+     "text": "Coming, Bella."
+    },
+    {
+     "who": "t",
+     "text": "Coming again, I mean. I am always coming. I wonder if she knows that."
+    }
+   ],
+   "id": "s16"
+  },
+  {
+   "img": "one single {t}, alone, carrying a big clay flower pot with red roses, walking in a garden",
+   "move": "The bear cub walks carefully carrying the big pot, legs stepping, the roses sway.",
+   "lines": [
+    {
+     "who": "t",
+     "text": "Where do you want this one, Bella?"
+    },
+    {
+     "who": "b",
+     "text": "There! No, wait, over there. Hurry, Teddy, there are six more pots."
+    },
+    {
+     "who": "t",
+     "text": "Six more pots? My arms are already shaking. But all right, Bella."
+    }
+   ],
+   "id": "s17"
+  },
+  {
+   "img": "one single {m}, alone, holding a small hammer next to a simple wooden flower stand, proud smile",
+   "move": "The kitten lifts the little hammer, smiles proudly and his tail goes up.",
+   "lines": [
+    {
+     "who": "m",
+     "text": "Bella, look! I built the wooden stand for your flowers, just like you asked. I worked all morning."
+    },
+    {
+     "who": "b",
+     "text": "Hmm. It is a bit crooked. Fix the left side, Milo."
+    }
+   ],
+   "id": "s18"
+  },
+  {
+   "img": "one single {m}, alone, standing in a garden with flat ears and a hurt face, holding a hammer",
+   "move": "The kitten's ears go flat, he lowers the hammer and his tail drops.",
+   "lines": [
+    {
+     "who": "m",
+     "text": "A bit crooked? That is all you can say?"
+    },
+    {
+     "who": "m",
+     "text": "Bella, you never say thank you. Not once. Not for the bow, not for the soil, not for the stand. Never."
+    }
+   ],
+   "id": "s19"
+  },
+  {
+   "img": "one single {b} with long ears, alone, looking surprised with wide eyes in a garden, ears straight up",
+   "move": "The bunny's eyes go wide, her long ears shoot up, she blinks.",
+   "lines": [
+    {
+     "who": "b",
+     "text": "What? Of course I say thank you. I always say thank you. I always do."
+    },
+    {
+     "who": "b",
+     "text": "Do I?"
+    }
+   ],
+   "id": "s20"
+  },
+  {
+   "img": "one single {t}, alone, standing in a garden looking down kindly but sad",
+   "move": "The bear cub looks down, sighs softly and slowly shakes his head.",
+   "lines": [
+    {
+     "who": "t",
+     "text": "We love helping you, Bella. We really do."
+    },
+    {
+     "who": "t",
+     "text": "But this week, it felt like we were invisible. Like you only saw your flowers."
+    }
+   ],
+   "id": "s21"
+  },
+  {
+   "img": "one single {m}, alone, walking away along a village path holding a kite, back view",
+   "move": "The kitten walks away along the path, legs stepping, the kite tail flutters.",
+   "lines": [
+    {
+     "who": "m",
+     "text": "Come on, Teddy. Let us go and fly our kite by the river."
+    },
+    {
+     "who": "m",
+     "text": "Bella can finish her flower stand all by herself."
+    }
+   ],
+   "id": "s22"
+  },
+  {
+   "img": "one single {b} with long ears, alone, sitting on the ground among flower pots, sad, afternoon",
+   "move": "The bunny sits still among the pots, her ears droop slowly, she sighs.",
+   "lines": [
+    {
+     "who": "b",
+     "text": "Invisible? My friends felt invisible? Because of me?"
+    },
+    {
+     "who": "b",
+     "text": "I was so busy looking at my flowers that I stopped looking at my friends."
+    },
+    {
+     "who": "b",
+     "text": "Milo is right. I did not say thank you. Not even one time."
+    }
+   ],
+   "id": "s23"
+  },
+  {
+   "img": "one single {b} with long ears, alone, walking slowly along a path toward a big old tree, afternoon",
+   "move": "The bunny walks slowly along the path, legs stepping, her ears hang low.",
+   "lines": [
+    {
+     "who": "b",
+     "text": "Grandpa Owl always knows what to do. I hope he is home."
+    },
+    {
+     "who": "b",
+     "text": "I do not like this feeling in my tummy. It is heavy, like a big stone."
+    }
+   ],
+   "id": "s24"
+  },
+  {
+   "img": "one single {o}, alone, sitting on a branch of a big old tree, looking down kindly, afternoon",
+   "move": "The owl turns its head, blinks and ruffles its feathers gently.",
+   "lines": [
+    {
+     "who": "o",
+     "text": "Hoo, hoo. Why are such long ears hanging so low today, little Bella?"
+    },
+    {
+     "who": "b",
+     "text": "Grandpa Owl, Milo says I never say thank you. Is it true? Am I really like that?"
+    }
+   ],
+   "id": "s25"
+  },
+  {
+   "img": "one single {o}, alone, on a branch, gentle and wise, one wing raised",
+   "move": "The owl lifts one wing gently while speaking and nods slowly.",
+   "lines": [
+    {
+     "who": "o",
+     "text": "What do you think, Bella? Think about this week."
+    },
+    {
+     "who": "b",
+     "text": "Teddy carried the heavy soil. Milo found my bow in the thorns. You told me about the sticks."
+    },
+    {
+     "who": "b",
+     "text": "And I said nothing. Not one single thank you."
+    }
+   ],
+   "id": "s26"
+  },
+  {
+   "img": "one single {o}, alone, holding an old glass jar full of folded paper notes on a branch, smiling",
+   "move": "The owl holds up the jar, tilts its head and smiles behind its glasses.",
+   "lines": [
+    {
+     "who": "o",
+     "text": "Let me show you something special. This is my thank you jar."
+    },
+    {
+     "who": "o",
+     "text": "I have kept it for many, many years. Longer than you can imagine."
+    }
+   ],
+   "id": "s27"
+  },
+  {
+   "img": "an old glass jar full of colorful folded paper notes on a wooden shelf, soft light, no animals",
+   "move": "Soft light moves over the jar, the colorful notes glow gently.",
+   "lines": [
+    {
+     "who": "o",
+     "text": "Every time someone was kind to me, I wrote a little note that said thank you."
+    },
+    {
+     "who": "o",
+     "text": "One note I gave to my friend. And one note I kept in this jar, so I would never forget."
+    }
+   ],
+   "id": "s28"
+  },
+  {
+   "img": "one single {o}, alone, reading a tiny paper note through round glasses, smiling warmly",
+   "move": "The owl reads the little note, blinks slowly and smiles warmly.",
+   "lines": [
+    {
+     "who": "o",
+     "text": "Here is one. Thank you, little sparrow, for bringing me a warm blanket when I had a cold."
+    },
+    {
+     "who": "o",
+     "text": "That was sixty years ago. And it still makes my heart smile."
+    },
+    {
+     "who": "b",
+     "text": "Sixty years? And you still remember that little kindness?"
+    }
+   ],
+   "id": "s29"
+  },
+  {
+   "img": "one small wilted flower with a bent drooping stem and brown dry leaves in dry soil, soft light, no animals",
+   "move": "The drooping flower sways a little in a soft breeze, a leaf falls slowly.",
+   "lines": [
+    {
+     "who": "o",
+     "text": "Kindness is like a flower, Bella. When a friend is kind to you, a little flower grows between you."
+    },
+    {
+     "who": "o",
+     "text": "But if nobody ever waters it, it gets tired, and it slowly droops."
+    }
+   ],
+   "id": "s30",
+   "seed": 7030
+  },
+  {
+   "img": "one bright pink flower blooming with water drops on its petals, sunshine, no animals",
+   "move": "Water drops sparkle on the petals, the flower opens gently in the sunlight.",
+   "lines": [
+    {
+     "who": "o",
+     "text": "A thank you is the water. Only two small words, and the kindness blooms again."
+    },
+    {
+     "who": "o",
+     "text": "And it grows bigger and stronger than before. You know about flowers, Bella. You know this."
+    }
+   ],
+   "id": "s31"
+  },
+  {
+   "img": "one single {b} with long ears, alone, standing under a tree with a paw on her chin, then smiling, idea",
+   "move": "The bunny taps her chin thoughtfully, then her ears go up and she smiles.",
+   "lines": [
+    {
+     "who": "b",
+     "text": "Two small words. Thank you. But I owe my friends so many of them."
+    },
+    {
+     "who": "b",
+     "text": "Saying it only once is not enough. Grandpa Owl, I have an idea! Thank you!"
+    },
+    {
+     "who": "o",
+     "text": "Hoo, hoo. There it is. Was that so hard?"
+    }
+   ],
+   "id": "s32"
+  },
+  {
+   "img": "one single {b} with long ears, alone, sitting at a wooden table writing small paper notes, evening, lamp light",
+   "move": "The bunny writes a little note, folds it carefully, her ears twitch.",
+   "lines": [
+    {
+     "who": "b",
+     "text": "Dear Teddy. Thank you for carrying the heavy soil from the river."
+    },
+    {
+     "who": "b",
+     "text": "Dear Milo. Thank you for finding my bow in the thorny bushes. I am sorry about your nose."
+    }
+   ],
+   "id": "s33"
+  },
+  {
+   "img": "a small glass jar with a pink ribbon, filling with colorful folded paper notes on a wooden table, lamp light, no animals",
+   "move": "The lamp light flickers softly, the colorful notes in the jar glow, the camera stays still.",
+   "lines": [
+    {
+     "who": "b",
+     "text": "Thank you, Teddy, for carrying my pots. Thank you, Milo, for building my stand."
+    },
+    {
+     "who": "b",
+     "text": "Thank you, Grandpa Owl, for your wise words. The jar is getting full!"
+    }
+   ],
+   "id": "s34",
+   "vseed": 22
+  },
+  {
+   "img": "one single {b} with long ears, alone, yawning at a table at night, moonlight through a round window",
+   "move": "The bunny yawns and stretches, her long ears flop, the moonlight glows.",
+   "lines": [
+    {
+     "who": "b",
+     "text": "It is so late. But I cannot stop now."
+    },
+    {
+     "who": "b",
+     "text": "I never knew my friends did so many kind things for me. More than I could count."
+    }
+   ],
+   "id": "s35"
+  },
+  {
+   "img": "a colorful flower show in a sunny meadow with flower stands and little flags, morning, no animals",
+   "move": "Little flags flutter in the wind, the flowers sway, butterflies fly over the stands.",
+   "lines": [
+    {
+     "who": "m",
+     "text": "It is the flower show! Teddy, look at all the beautiful flowers!"
+    },
+    {
+     "who": "t",
+     "text": "But Bella's stand is still empty. Where is Bella? Is she not coming?"
+    },
+    {
+     "who": "m",
+     "text": "Bella is here! And look, she is carrying a big glass jar."
+    }
+   ],
+   "id": "s36"
+  },
+  {
+   "img": "one single {b} with long ears, alone, walking quickly along a meadow path holding a glass jar, morning",
+   "move": "The bunny walks quickly along the path holding the jar, legs stepping, ears bouncing.",
+   "lines": [
+    {
+     "who": "b",
+     "text": "Milo! Teddy! Wait, please wait! I have something for you."
+    },
+    {
+     "who": "b",
+     "text": "I was up almost all night making it."
+    }
+   ],
+   "id": "s37"
+  },
+  {
+   "img": "one single {b} with long ears, alone, holding out a glass jar full of paper notes with a shy smile",
+   "move": "The bunny holds out the jar with both paws, smiles shyly and her ears lift.",
+   "lines": [
+    {
+     "who": "b",
+     "text": "I am sorry. I was so busy with my flowers that I forgot the most important thing of all."
+    },
+    {
+     "who": "b",
+     "text": "This is a thank you jar. Every note inside says thank you for something you did for me."
+    }
+   ],
+   "id": "s38"
+  },
+  {
+   "img": "one single {t}, alone, reading a small paper note, smiling, eyes shining, meadow",
+   "move": "The bear cub reads the note, smiles wider and wider, his ears wiggle.",
+   "lines": [
+    {
+     "who": "t",
+     "text": "Thank you, Teddy, for always coming when I call, even when I forget to say please."
+    },
+    {
+     "who": "t",
+     "text": "Bella, nobody ever wrote me a note before. My heart feels so warm."
+    }
+   ],
+   "id": "s39"
+  },
+  {
+   "img": "one single {m}, alone, reading a small paper note, laughing, tail up, meadow",
+   "move": "The kitten reads the note and laughs, his tail swishes happily.",
+   "lines": [
+    {
+     "who": "m",
+     "text": "I am sorry about your nose. Ha! You noticed my scratched nose?"
+    },
+    {
+     "who": "b",
+     "text": "I notice now, Milo. And your stand is not crooked. It is the best stand in all of Green Valley."
+    }
+   ],
+   "id": "s40"
+  },
+  {
+   "img": "one single {t}, alone, happily carrying two flower pots across a sunny meadow",
+   "move": "The bear cub walks quickly carrying the pots, legs stepping, smiling.",
+   "lines": [
+    {
+     "who": "t",
+     "text": "Come on, everybody! We still have time! I will carry the pots!"
+    },
+    {
+     "who": "m",
+     "text": "And I will fix the left side of the stand. Just a little bit."
+    }
+   ],
+   "id": "s41"
+  },
+  {
+   "img": "a beautiful wooden flower stand with sunflowers and red roses in pots at a meadow flower show, no animals",
+   "move": "The flowers sway gently, sunlight sparkles, little flags flutter behind.",
+   "lines": [
+    {
+     "who": "b",
+     "text": "Thank you, Teddy. Thank you, Milo. Thank you, thank you, thank you!"
+    },
+    {
+     "who": "m",
+     "text": "Bella, you can stop now! You have said thank you twenty times!"
+    },
+    {
+     "who": "b",
+     "text": "I have a lot of them saved up."
+    }
+   ],
+   "id": "s42"
+  },
+  {
+   "img": "one single {o}, alone, standing at a flower show holding a blue prize ribbon, proud and happy",
+   "move": "The owl holds up the ribbon, opens one wing and blinks happily.",
+   "lines": [
+    {
+     "who": "o",
+     "text": "Hoo, hoo! The prize for the happiest flower stand in Green Valley goes to Bella and her friends!"
+    },
+    {
+     "who": "b",
+     "text": "Thank you, Grandpa Owl. But this ribbon does not belong only to me. It belongs to all of us."
+    }
+   ],
+   "id": "s43",
+   "seed": 7043
+  },
+  {
+   "img": "one single {b} with long ears, alone, holding a glass jar full of colorful paper notes, smiling, golden sunset, meadow",
+   "move": "The bunny hugs the jar, sways happily, her ears bounce in the warm light.",
+   "lines": [
+    {
+     "who": "b",
+     "text": "Grandpa Owl, tonight I will start a new thank you jar, just for me, like yours."
+    },
+    {
+     "who": "b",
+     "text": "And every day, I will put one new thank you inside it."
+    },
+    {
+     "who": "b",
+     "text": "One thank you every day. That is my new promise to myself."
+    }
+   ],
+   "id": "s44",
+   "seed": 7044
+  },
+  {
+   "img": "one single {m}, alone, sitting in a meadow at sunset holding a small empty jar, smiling",
+   "move": "The kitten holds up the jar, smiles and his tail curls happily.",
+   "lines": [
+    {
+     "who": "m",
+     "text": "Me too! I am going to make one too. My first note is for Teddy, for sharing his honey."
+    },
+    {
+     "who": "t",
+     "text": "And my first note is for Bella. For teaching us something new today."
+    }
+   ],
+   "id": "s45"
+  },
+  {
+   "img": "one single {o}, alone, sitting on a branch at sunset, peaceful and happy, warm glow",
+   "move": "The owl blinks slowly behind its round glasses, its feathers move in the breeze, the sunset glows.",
+   "lines": [
+    {
+     "who": "o",
+     "text": "Look at that. Three new thank you jars in one day. This is the best prize of the whole flower show."
+    },
+    {
+     "who": "o",
+     "text": "Kindness is growing all over Green Valley."
+    }
+   ],
+   "id": "s46",
+   "vseed": 23
+  },
+  {
+   "img": "a peaceful green valley at sunset with little wooden village houses with round windows in a green meadow, colorful flower gardens, warm orange glow",
+   "move": "The sun slowly sets, clouds drift, the windows of the little houses glow.",
+   "lines": [
+    {
+     "who": "o",
+     "text": "So, my friends, remember the story of the thank you jar."
+    },
+    {
+     "who": "o",
+     "text": "Two small words, thank you, make kindness grow. Never forget to say them to the ones who help you."
+    },
+    {
+     "who": "o",
+     "text": "Follow us for more stories!"
+    }
+   ],
+   "id": "s47"
+  }
+ ],
+ "teaser": [
+  {
+   "who": "m",
+   "text": "Bella, I found your pink bow in the thorny bushes!"
+  },
+  {
+   "who": "b",
+   "text": "Good, give it here. Now go, Milo, I am very busy."
+  },
+  {
+   "who": "m",
+   "text": "Bella, you never say thank you. Not once."
+  },
+  {
+   "who": "b",
+   "text": "My friends felt invisible? Because of me?"
+  },
+  {
+   "who": "o",
+   "text": "Watch The Thank You Jar, the full story, today at five PM!"
+  }
+ ],
+ "teaser_scenes": [
+  "s06",
+  "s18",
+  "s19",
+  "s20",
+  "s23"
+ ],
+ "thumb": {
+  "scene": "s20",
+  "text": [
+   "NO THANK",
+   "YOU?!"
+  ],
+  "side": "left"
+ }
+}
