@@ -3,10 +3,10 @@
 - IFRS 15 Revenue from Contracts with Customers: the 5-step model (2026-12-16)
 - ISA 320 Materiality: overall materiality, performance materiality, clearly trivial threshold (2026-12-17)
 - IAS 16 Property, Plant and Equipment: recognition, depreciation, revaluation, derecognition (2026-12-18)
+- Bank reconciliation: purpose, timing differences, controls, red flags (2026-12-22)
 
 ## Ideas
 - IFRS 16 Leases (lessee): right-of-use asset, lease liability, short-term and low-value exemptions
-- Bank reconciliation: purpose, timing differences, controls, red flags
 - IAS 2 Inventories: cost, NRV, cost formulas, write-downs
 - Internal controls: segregation of duties in purchases and payments
 - IAS 37 Provisions, contingent liabilities and contingent assets: recognition criteria

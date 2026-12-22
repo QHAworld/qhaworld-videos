@@ -39,3 +39,4 @@ Facts must be correct under the CURRENT standards (IFRS/IAS, ISA). If unsure abo
 - 2026-12-16 IFRS 15 Revenue (made by hand with the owner, 19:30).
 - 2026-12-17 ISA 320 Materiality (auto, 19:45, Buffer 6b23c9a7db27d2eb87f740e9, photo audit.png).
 - 2026-12-18 IAS 16 Property, Plant and Equipment (auto, 19:45, Buffer 6b251b2f18f908a548cddc28, photo ledger.png).
+- 2026-12-22 Bank Reconciliation (auto, 20:55 - run fired at 20:43 so the quarter-hour slots had passed; Buffer 6b2ab6fdfa9d6c9e0496d3d4, photo office.png).
