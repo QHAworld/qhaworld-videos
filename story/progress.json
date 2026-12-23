@@ -1,5 +1,5 @@
 {
- "next_episode": 4,
+ "next_episode": 5,
  "done": [
   {
    "n": 1,
@@ -21,6 +21,13 @@
    "title": "The Thank You Jar",
    "lesson": "gratitude",
    "date": "2026-12-19"
+  },
+  {
+   "n": 4,
+   "slug": "gv04",
+   "title": "The Promise Seed",
+   "lesson": "patience",
+   "date": "made 2026-12-22, NOT posted (owner: wait for instructions)"
   }
  ]
 }

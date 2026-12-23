@@ -1,0 +1,855 @@
+{
+ "slug": "gv04",
+ "number": 4,
+ "series": "Green Valley Tales",
+ "title": "The Promise Seed",
+ "lesson": "Good things take time to grow. Be patient.",
+ "names": {
+  "m": "Milo",
+  "b": "Bella",
+  "t": "Teddy",
+  "o": "Grandpa Owl"
+ },
+ "cast": {
+  "m": "a small orange tabby kitten wearing a blue scarf",
+  "b": "a cute little white bunny rabbit with a pink bow",
+  "t": "a chubby brown bear cub in a green cap",
+  "o": "a wise old brown owl with round glasses"
+ },
+ "scenes": [
+  {
+   "img": "a sunny green valley at morning with little wooden village houses with round windows in a green meadow, a river and colorful flowers, wide view",
+   "move": "Gentle wind moves the grass and flowers, the river sparkles, birds fly across the sky.",
+   "lines": [
+    {
+     "who": "o",
+     "text": "Good morning, Green Valley! Hoo, hoo. The sun is warm, the soil is soft, and it is a perfect day for planting."
+    },
+    {
+     "who": "o",
+     "text": "Today, I will tell you a story about a little kitten, a tiny seed, and the hardest thing in the whole world. Waiting."
+    }
+   ],
+   "id": "s01"
+  },
+  {
+   "img": "one single {o}, alone, sitting on a low branch of a big old tree, smiling kindly, sunny morning",
+   "move": "The owl blinks slowly behind its round glasses, turns its head and ruffles its feathers.",
+   "lines": [
+    {
+     "who": "o",
+     "text": "Milo, Bella, Teddy, come here, my little friends. I have a present for each of you."
+    },
+    {
+     "who": "m",
+     "text": "A present? Is it a cake? Is it a toy? Is it a new kite?"
+    },
+    {
+     "who": "o",
+     "text": "Hoo, hoo. It is something much smaller than a kite, Milo. But it can become something much bigger."
+    }
+   ],
+   "id": "s02"
+  },
+  {
+   "img": "three small brown seeds on an old wooden table, close-up, warm sunlight, no animals",
+   "move": "Sunlight moves slowly across the table, tiny dust sparkles float in the air, the seeds stay still.",
+   "lines": [
+    {
+     "who": "o",
+     "text": "These are three very special seeds. Each one has a big surprise sleeping inside it."
+    },
+    {
+     "who": "o",
+     "text": "Plant it, give it water and sunshine, and give it time. Then you will see something wonderful."
+    },
+    {
+     "who": "t",
+     "text": "Something wonderful? What will it be, Grandpa Owl?"
+    }
+   ],
+   "id": "s03"
+  },
+  {
+   "img": "one single {o}, alone, on a branch, one wing raised gently, wise smile, soft morning light",
+   "move": "The owl lifts one wing gently, nods slowly and blinks behind its round glasses.",
+   "lines": [
+    {
+     "who": "o",
+     "text": "That is the surprise. But I will tell you one secret about seeds."
+    },
+    {
+     "who": "o",
+     "text": "A seed does its best work in the dark, under the soil, where nobody can see it."
+    },
+    {
+     "who": "b",
+     "text": "Thank you, Grandpa Owl. I will take very good care of mine."
+    }
+   ],
+   "id": "s04"
+  },
+  {
+   "img": "one single {m}, alone, running happily along a village path, holding a tiny seed in his paw",
+   "move": "The kitten runs along the path toward the camera, legs galloping, the blue scarf flutters.",
+   "lines": [
+    {
+     "who": "m",
+     "text": "Thank you, Grandpa Owl! I am going to plant mine right now."
+    },
+    {
+     "who": "m",
+     "text": "It will be the biggest surprise in all of Green Valley! Come on, little seed, let us go home!"
+    },
+    {
+     "who": "m",
+     "text": "I bet it will be a giant tree with cookies on every branch. Or a castle!"
+    }
+   ],
+   "id": "s05"
+  },
+  {
+   "img": "one single {m}, alone, kneeling in a vegetable garden with neat rows of brown soil, digging a small hole with his paws, sunny",
+   "move": "The kitten digs in the soil with his front paws, his tail swings happily.",
+   "lines": [
+    {
+     "who": "m",
+     "text": "Dig, dig, dig. A nice little hole for a nice little seed."
+    },
+    {
+     "who": "m",
+     "text": "In you go. Now a soft blanket of soil on top. And now some water."
+    }
+   ],
+   "id": "s06"
+  },
+  {
+   "img": "close-up of one single {b} with long ears, alone, holding a small watering can in a garden, sunny",
+   "move": "The bunny tips the watering can, water sprinkles on the soil, her long ears twitch.",
+   "lines": [
+    {
+     "who": "b",
+     "text": "Here is your little home, seed. I will water you every morning."
+    },
+    {
+     "who": "b",
+     "text": "Grandpa Owl said to give you time. So I will be patient, and let you sleep."
+    }
+   ],
+   "id": "s07",
+   "seed": 8007
+  },
+  {
+   "img": "one single {t}, alone, kneeling in a garden, patting brown soil with his paws, gentle smile",
+   "move": "The bear cub pats the soil gently with his paws, smiles and nods.",
+   "lines": [
+    {
+     "who": "t",
+     "text": "There. All tucked in. Sleep well, little seed."
+    },
+    {
+     "who": "t",
+     "text": "I will put a small stick next to you, so I always remember where you are."
+    },
+    {
+     "who": "t",
+     "text": "Grandpa Owl said time. So I will wait, and I will not worry."
+    }
+   ],
+   "id": "s08"
+  },
+  {
+   "img": "one single {m}, alone, sitting in a garden staring at a patch of brown soil, impatient",
+   "move": "The kitten sits and stares at the soil, his tail taps the ground, he tilts his head.",
+   "lines": [
+    {
+     "who": "m",
+     "text": "Okay, seed. I watered you. Now grow!"
+    },
+    {
+     "who": "m",
+     "text": "Hmm. Nothing is happening. Why is nothing happening?"
+    },
+    {
+     "who": "m",
+     "text": "Maybe I need to wait a little bit longer. Like five minutes."
+    },
+    {
+     "who": "m",
+     "text": "I counted to five. Still nothing. Oh, waiting is so boring."
+    }
+   ],
+   "id": "s09"
+  },
+  {
+   "img": "one single {m}, alone, lying on his back in green grass looking up at clouds, bored, afternoon",
+   "move": "The clouds drift slowly, the kitten's tail swishes in the grass, he blinks.",
+   "lines": [
+    {
+     "who": "m",
+     "text": "Five minutes is so long. I counted all the clouds. Two times."
+    },
+    {
+     "who": "m",
+     "text": "Teddy, has your seed grown yet?"
+    },
+    {
+     "who": "t",
+     "text": "Milo, we planted them this morning. Seeds take many days, not minutes."
+    }
+   ],
+   "id": "s10"
+  },
+  {
+   "img": "one single {t}, alone, sitting in a meadow, smiling kindly, afternoon sun",
+   "move": "The bear cub sits on the log, smiles, his round ears move and he nods slowly.",
+   "lines": [
+    {
+     "who": "t",
+     "text": "My grandma says the best things grow slowly. Like honey, and friendship, and big trees."
+    },
+    {
+     "who": "m",
+     "text": "Many days? But I want to see my surprise today!"
+    },
+    {
+     "who": "t",
+     "text": "Then you will have to learn to wait, my friend."
+    }
+   ],
+   "id": "s11",
+   "seed": 8011
+  },
+  {
+   "img": "a small cozy wooden house with a round glowing window at night, stars and moon, no animals",
+   "move": "The stars twinkle softly and the warm window light glows, everything else stays still.",
+   "lines": [
+    {
+     "who": "m",
+     "text": "I cannot sleep. I keep thinking about my seed."
+    },
+    {
+     "who": "m",
+     "text": "What if it is cold down there? What if it forgot to grow? I need to check on it."
+    }
+   ],
+   "id": "s12"
+  },
+  {
+   "img": "one single {m}, alone, digging in a vegetable garden with neat rows of brown soil with his paws, early morning, curious face",
+   "move": "The kitten digs quickly with his paws, his ears point forward, his whiskers twitch.",
+   "lines": [
+    {
+     "who": "m",
+     "text": "Good morning, seed! Let me just take a tiny look."
+    },
+    {
+     "who": "m",
+     "text": "There you are. Hmm. You look exactly the same as yesterday."
+    },
+    {
+     "who": "m",
+     "text": "I will put you back. Grow faster, please!"
+    },
+    {
+     "who": "m",
+     "text": "Nobody saw me. It was just a tiny look. That is not a problem, right?"
+    }
+   ],
+   "id": "s13"
+  },
+  {
+   "img": "one single {b} with long ears, alone, standing in a garden looking surprised, ears straight up",
+   "move": "The bunny's eyes go wide, her long ears shoot up, she blinks.",
+   "lines": [
+    {
+     "who": "b",
+     "text": "Milo! What are you doing? Did you just dig up your seed?"
+    },
+    {
+     "who": "m",
+     "text": "Only a little bit. I wanted to see if it was growing."
+    }
+   ],
+   "id": "s14"
+  },
+  {
+   "img": "one single {b} with long ears, alone, in a garden, gentle face, one paw raised, morning",
+   "move": "The bunny raises one paw gently, her long ears tilt, she speaks kindly.",
+   "lines": [
+    {
+     "who": "b",
+     "text": "But Milo, Grandpa Owl said a seed does its work in the dark. You have to leave it alone."
+    },
+    {
+     "who": "m",
+     "text": "I know, I know. I will leave it alone. Tomorrow."
+    }
+   ],
+   "id": "s15"
+  },
+  {
+   "img": "one single {m}, alone, tiptoeing through a garden at dawn, sneaky smile, pink sky",
+   "move": "The kitten tiptoes slowly forward, looks left and right, his tail held high.",
+   "lines": [
+    {
+     "who": "m",
+     "text": "Shh. Nobody is awake yet. Just one more tiny look."
+    },
+    {
+     "who": "m",
+     "text": "Still nothing! This seed is so slow. Maybe it is a lazy seed."
+    },
+    {
+     "who": "m",
+     "text": "I will put you back again, lazy seed. But tomorrow, you must grow."
+    }
+   ],
+   "id": "s16"
+  },
+  {
+   "img": "one single {t}, alone, leaning on a wooden fence, worried face, morning",
+   "move": "The bear cub leans on the fence, sighs and slowly shakes his head.",
+   "lines": [
+    {
+     "who": "t",
+     "text": "Milo, every day you dig it up, and every day you put it back. That cannot be good for it."
+    },
+    {
+     "who": "m",
+     "text": "It is fine, Teddy. I am very careful. I only look with one eye."
+    }
+   ],
+   "id": "s17"
+  },
+  {
+   "img": "a tiny green sprout with two small leaves in brown garden soil, morning dew, close-up, no animals",
+   "move": "The tiny leaves tremble in the soft breeze, dew drops sparkle in the sunlight.",
+   "lines": [
+    {
+     "who": "b",
+     "text": "Teddy! Milo! Come quickly! Look at my garden!"
+    },
+    {
+     "who": "b",
+     "text": "A tiny green sprout! Two little leaves! My seed woke up!"
+    },
+    {
+     "who": "b",
+     "text": "I watered it every morning, and I never looked under the soil. And look!"
+    }
+   ],
+   "id": "s18"
+  },
+  {
+   "img": "one single {t}, alone, standing in a garden, very happy, pointing down at the soil",
+   "move": "The bear cub points down and smiles wide, his ears wiggle, he bounces a little.",
+   "lines": [
+    {
+     "who": "t",
+     "text": "Mine too! There is a little green sprout next to my stick. It is so small and so beautiful."
+    },
+    {
+     "who": "t",
+     "text": "Milo, go and look at yours! Maybe it woke up too!"
+    }
+   ],
+   "id": "s19"
+  },
+  {
+   "img": "one single {m}, alone, running fast through a garden, excited face, morning sun",
+   "move": "The kitten runs fast through the garden, legs galloping, the blue scarf flies.",
+   "lines": [
+    {
+     "who": "m",
+     "text": "My seed! My seed! It must be the biggest sprout of all!"
+    },
+    {
+     "who": "m",
+     "text": "I am coming, little seed!"
+    }
+   ],
+   "id": "s20"
+  },
+  {
+   "img": "an empty patch of bare brown soil in a garden, no plants, morning light, no animals",
+   "move": "A soft breeze moves a few grains of soil, the light changes slowly, everything else stays still.",
+   "lines": [
+    {
+     "who": "m",
+     "text": "Where is it? There is nothing here. No sprout. No leaves. Nothing at all."
+    },
+    {
+     "who": "m",
+     "text": "Maybe it is hiding. I will dig it up and see."
+    },
+    {
+     "who": "m",
+     "text": "Hello? Little seed? Are you still sleeping down there?"
+    }
+   ],
+   "id": "s21"
+  },
+  {
+   "img": "one single {m}, alone, sitting in a garden looking sadly at a tiny seed in his paw, ears down",
+   "move": "The kitten looks down at his paw, his ears droop slowly, his tail curls.",
+   "lines": [
+    {
+     "who": "m",
+     "text": "Oh no. My seed has a tiny white root, but it is broken."
+    },
+    {
+     "who": "m",
+     "text": "Bella's seed grew. Teddy's seed grew. Why did mine not grow? It is not fair!"
+    }
+   ],
+   "id": "s22"
+  },
+  {
+   "img": "one single {m}, alone, sitting under a big tree, sad, ears down, afternoon",
+   "move": "The kitten sits still under the tree and blinks slowly, his ears droop, the camera stays still.",
+   "lines": [
+    {
+     "who": "m",
+     "text": "Maybe Grandpa Owl gave me a bad seed. A broken seed."
+    },
+    {
+     "who": "m",
+     "text": "Or maybe I am just not good at growing things."
+    },
+    {
+     "who": "m",
+     "text": "Everybody has a sprout except me. I am the only one."
+    }
+   ],
+   "id": "s23",
+   "vseed": 31
+  },
+  {
+   "img": "one single {b} with long ears, alone, walking along a garden path, kind worried face",
+   "move": "The bunny walks slowly forward along the path, legs stepping, her ears tilt.",
+   "lines": [
+    {
+     "who": "b",
+     "text": "Milo, I do not think it was a bad seed. I think it never had the time to grow."
+    },
+    {
+     "who": "b",
+     "text": "Let us go and see Grandpa Owl together. He will know what to do."
+    }
+   ],
+   "id": "s24"
+  },
+  {
+   "img": "one single {o}, alone, sitting on a branch of a big old tree, looking down kindly, afternoon",
+   "move": "The owl turns its head, blinks behind its round glasses and ruffles its feathers gently.",
+   "lines": [
+    {
+     "who": "o",
+     "text": "Hoo, hoo. Why does my little Milo have such a sad face today?"
+    },
+    {
+     "who": "m",
+     "text": "Grandpa Owl, my seed did not grow. Bella's grew and Teddy's grew. Mine has a broken root."
+    },
+    {
+     "who": "o",
+     "text": "A broken root, you say? Hmm. Come and sit with me, little one."
+    }
+   ],
+   "id": "s25"
+  },
+  {
+   "img": "one single {o}, alone, on a branch, thoughtful, one wing on his chin, soft light",
+   "move": "The owl tilts its head, blinks behind its round glasses and slowly nods.",
+   "lines": [
+    {
+     "who": "o",
+     "text": "Hmm. Tell me, Milo. What did you do every morning?"
+    },
+    {
+     "who": "m",
+     "text": "I watered it. And then I dug it up to check if it was growing. Every single day."
+    },
+    {
+     "who": "m",
+     "text": "Oh. Oh no. Now I understand."
+    }
+   ],
+   "id": "s26"
+  },
+  {
+   "img": "one single {o}, alone, on a branch telling a story, one wing raised, warm afternoon light",
+   "move": "The owl lifts one wing slowly while speaking, blinks behind its round glasses.",
+   "lines": [
+    {
+     "who": "o",
+     "text": "Let me tell you a little story. When I was a young owl, I knew a little mole named Pip."
+    },
+    {
+     "who": "o",
+     "text": "Pip planted carrots. And every morning, he pulled on the green tops to help them grow faster."
+    }
+   ],
+   "id": "s27"
+  },
+  {
+   "img": "rows of carrot plants with green leafy tops in a sunny garden, no animals",
+   "move": "The green carrot leaves sway gently in the breeze, sunlight moves over the garden.",
+   "lines": [
+    {
+     "who": "o",
+     "text": "He pulled a little every day. Grow faster, carrots! Grow faster!"
+    },
+    {
+     "who": "o",
+     "text": "And what do you think happened to Pip's carrots?"
+    },
+    {
+     "who": "m",
+     "text": "Did they grow big and long?"
+    }
+   ],
+   "id": "s28"
+  },
+  {
+   "img": "a few dry wilted green leaves lying on brown soil in a garden, hot sun, no animals",
+   "move": "The dry leaves move slightly in the warm breeze, the sunlight shimmers, everything else stays still.",
+   "lines": [
+    {
+     "who": "o",
+     "text": "No, Milo. He pulled them right out of the soil, and their roots dried in the sun."
+    },
+    {
+     "who": "o",
+     "text": "Pip wanted to see them grow so much, that he never let them grow at all."
+    }
+   ],
+   "id": "s29"
+  },
+  {
+   "img": "close-up portrait of one single {o}, alone, on a branch, gentle wise face, golden light",
+   "move": "The owl blinks slowly behind its round glasses, its feathers move softly, the camera stays still.",
+   "lines": [
+    {
+     "who": "o",
+     "text": "A seed is like a little promise. You give it water, sunshine and time."
+    },
+    {
+     "who": "o",
+     "text": "Then you must trust it, and wait. Good things grow slowly, in the dark, where we cannot see them."
+    }
+   ],
+   "id": "s30",
+   "seed": 8030,
+   "vseed": 32
+  },
+  {
+   "img": "one single {m}, alone, sitting on the grass looking up, thoughtful, afternoon",
+   "move": "The kitten looks up slowly, blinks, his ears move forward and his tail curls.",
+   "lines": [
+    {
+     "who": "m",
+     "text": "So I was like Pip. I wanted it so much, that I broke it."
+    },
+    {
+     "who": "m",
+     "text": "Grandpa Owl, I am sorry. I did not take good care of your present."
+    },
+    {
+     "who": "m",
+     "text": "My seed was working in the dark, and I kept pulling it into the light."
+    }
+   ],
+   "id": "s31"
+  },
+  {
+   "img": "one single {o}, alone, on a branch holding a small cloth bag in one wing, smiling",
+   "move": "The owl blinks slowly behind its round glasses and smiles, the leaves move softly, the camera stays still.",
+   "lines": [
+    {
+     "who": "o",
+     "text": "Hoo, hoo. Do not be sad. Making a mistake is how we learn."
+    },
+    {
+     "who": "o",
+     "text": "I have one more seed. It is the very last one. Can you give it time?"
+    },
+    {
+     "who": "m",
+     "text": "Yes! I promise. I will not dig it up. Not even once."
+    }
+   ],
+   "id": "s32",
+   "vseed": 33
+  },
+  {
+   "img": "one single {m}, alone, kneeling in a vegetable garden with neat rows of brown soil, gently planting a seed with his paws, calm",
+   "move": "The kitten gently pats the soil with his paws, smiles softly and nods.",
+   "lines": [
+    {
+     "who": "m",
+     "text": "There you go, little seed. This time, I will leave you in the dark to do your work."
+    },
+    {
+     "who": "m",
+     "text": "Sleep well. I will see you when you are ready. Not one day before."
+    }
+   ],
+   "id": "s33"
+  },
+  {
+   "img": "one single {m}, alone, sitting next to a patch of brown soil, paws held tight, tempted face",
+   "move": "The kitten sits still, his paws twitch, he squeezes his eyes shut and shakes his head.",
+   "lines": [
+    {
+     "who": "m",
+     "text": "Oh, this is so hard. My paws want to dig. Just one tiny look."
+    },
+    {
+     "who": "m",
+     "text": "No! I made a promise. Bella! Teddy! Help me, please!"
+    }
+   ],
+   "id": "s34"
+  },
+  {
+   "img": "one single {b} with long ears, alone, sitting in a garden, smiling kindly, morning",
+   "move": "The bunny smiles, her long ears twitch and she nods gently.",
+   "lines": [
+    {
+     "who": "b",
+     "text": "Milo, when I want to check on something too much, I keep my paws busy with something else."
+    },
+    {
+     "who": "b",
+     "text": "Why not draw a picture of your garden every day? Then you can see how it changes."
+    }
+   ],
+   "id": "s35"
+  },
+  {
+   "img": "one single {t}, alone, carrying a wooden basket of honey jars along a village path, smiling",
+   "move": "The bear cub walks forward carrying the basket, legs stepping, the jars shine.",
+   "lines": [
+    {
+     "who": "t",
+     "text": "And you can help me carry honey jars to the market. Busy paws are happy paws!"
+    },
+    {
+     "who": "m",
+     "text": "Busy paws. Okay. I can do that."
+    },
+    {
+     "who": "t",
+     "text": "Come on, Milo. The market is this way. Carry the small basket, please."
+    }
+   ],
+   "id": "s36"
+  },
+  {
+   "img": "one single {m}, alone, sitting at a wooden table drawing on paper with crayons, morning light",
+   "move": "The kitten draws on the paper, taps his chin with a crayon and smiles, his ears twitch.",
+   "lines": [
+    {
+     "who": "m",
+     "text": "Day one. I watered my seed and drew a picture of brown soil. Very nice soil."
+    },
+    {
+     "who": "m",
+     "text": "Day two. More water, more soil. I did not dig. I am very proud of me."
+    },
+    {
+     "who": "m",
+     "text": "Day three. Still just soil in my picture. But I kept my promise."
+    }
+   ],
+   "id": "s37"
+  },
+  {
+   "img": "one single {m}, alone, flying a diamond shaped paper kite on a green hill, sunny afternoon",
+   "move": "The kite floats in the sky, its tail flutters, the kitten holds the string, the grass moves.",
+   "lines": [
+    {
+     "who": "m",
+     "text": "Day four. I flew my kite with Teddy all afternoon. I almost forgot to think about my seed."
+    },
+    {
+     "who": "m",
+     "text": "Well, almost. Only a little bit."
+    }
+   ],
+   "id": "s38"
+  },
+  {
+   "img": "a starry night sky over a quiet garden, a bright moon, no animals",
+   "move": "The stars twinkle softly and the moon glows, everything else stays still.",
+   "lines": [
+    {
+     "who": "m",
+     "text": "Good night, little seed. Day six is over, and I still did not dig."
+    },
+    {
+     "who": "m",
+     "text": "Grandpa Owl said good things grow slowly. I hope you are growing slowly, but very well."
+    }
+   ],
+   "id": "s39"
+  },
+  {
+   "img": "one single {m}, alone, sitting in a garden with wide surprised eyes, looking down, morning",
+   "move": "The kitten's eyes go wide, his ears shoot up, he leans forward slowly.",
+   "lines": [
+    {
+     "who": "m",
+     "text": "Day seven. I will just water, and then go inside to draw."
+    },
+    {
+     "who": "m",
+     "text": "Wait. What is that? Something green is poking out of the soil!"
+    }
+   ],
+   "id": "s40"
+  },
+  {
+   "img": "one small green sprout with two round leaves growing from brown soil, bright sunlight, close-up, no animals",
+   "move": "The two little leaves tremble in the breeze, sunlight sparkles on them.",
+   "lines": [
+    {
+     "who": "m",
+     "text": "A sprout! My very own little sprout! Bella! Teddy! Come quickly!"
+    },
+    {
+     "who": "b",
+     "text": "Oh, Milo, it is perfect! You waited, and it grew!"
+    }
+   ],
+   "id": "s41"
+  },
+  {
+   "img": "one single {t}, alone, clapping his paws happily in a garden, big smile, sunny",
+   "move": "The bear cub claps his paws, smiles wide and his ears wiggle.",
+   "lines": [
+    {
+     "who": "t",
+     "text": "Hooray for Milo! Hooray for the little sprout!"
+    },
+    {
+     "who": "t",
+     "text": "See, Milo? It was a good seed all along. It just needed time."
+    },
+    {
+     "who": "b",
+     "text": "Now you know the secret, Milo. Good things are worth the wait."
+    }
+   ],
+   "id": "s42"
+  },
+  {
+   "img": "one very tall bright yellow sunflower in a garden, blue summer sky, no animals",
+   "move": "The big sunflower sways gently in the breeze, bees fly around the yellow petals.",
+   "lines": [
+    {
+     "who": "m",
+     "text": "And many weeks later, look at my little sprout now!"
+    },
+    {
+     "who": "m",
+     "text": "It is taller than me, taller than Teddy, almost as tall as a little house!"
+    }
+   ],
+   "id": "s43"
+  },
+  {
+   "img": "one single {m}, alone, standing proudly next to a tall yellow sunflower, sunny garden",
+   "move": "The kitten smiles proudly, his tail goes up, the sunflower sways behind him.",
+   "lines": [
+    {
+     "who": "m",
+     "text": "So that was the wonderful surprise. A giant sunflower, full of new seeds."
+    },
+    {
+     "who": "m",
+     "text": "And now I have lots of seeds to give to my friends. And I will tell them the secret."
+    }
+   ],
+   "id": "s44"
+  },
+  {
+   "img": "close-up portrait of one single {o}, alone, on a branch at sunset, proud warm smile",
+   "move": "The owl blinks slowly behind its round glasses, its feathers move in the breeze, the sunset glows.",
+   "lines": [
+    {
+     "who": "o",
+     "text": "Hoo, hoo. Well done, Milo. And what is the secret?"
+    },
+    {
+     "who": "m",
+     "text": "Water, sunshine, and time. And no digging!"
+    },
+    {
+     "who": "o",
+     "text": "That is right, little one."
+    }
+   ],
+   "id": "s45",
+   "seed": 8045
+  },
+  {
+   "img": "a peaceful green valley at sunset with little wooden village houses with round windows in a green meadow, tall sunflowers, warm orange glow",
+   "move": "The sun slowly sets, clouds drift, the windows of the little houses glow.",
+   "lines": [
+    {
+     "who": "o",
+     "text": "So, my friends, remember the story of the promise seed."
+    },
+    {
+     "who": "o",
+     "text": "Good things take time to grow. Be patient, do your part, and trust that they are growing, even when you cannot see them."
+    },
+    {
+     "who": "o",
+     "text": "Follow us for more stories!"
+    }
+   ],
+   "id": "s46"
+  }
+ ],
+ "teaser": [
+  {
+   "who": "o",
+   "text": "Plant it, give it water and sunshine, and give it time."
+  },
+  {
+   "who": "m",
+   "text": "Good morning, seed! Let me just take a tiny look."
+  },
+  {
+   "who": "b",
+   "text": "Milo! Did you just dig up your seed?"
+  },
+  {
+   "who": "m",
+   "text": "Bella's seed grew. Teddy's seed grew. Why did mine not grow?"
+  },
+  {
+   "who": "o",
+   "text": "Watch The Promise Seed, the full story, today at five PM!"
+  }
+ ],
+ "teaser_scenes": [
+  "s03",
+  "s13",
+  "s14",
+  "s21",
+  "s22"
+ ],
+ "thumb": {
+  "scene": "s22",
+  "text": [
+   "WHY NOT",
+   "MINE?!"
+  ],
+  "side": "right"
+ }
+}

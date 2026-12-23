@@ -77,6 +77,12 @@ Grandpa Owl says the lesson and "Follow us for more stories!" (no narrator).
    schedule in the same run, never more than 1.5 days ahead.
 7. Commit the episode file (+ mk script), update `progress.json` (next number, done list with the date) and add a note below.
 
+## OWNER HOLD 2026-12-22 (read first)
+During the 2026-12-22 run the owner wrote: "do not upload anything on tiktok wait for my instructions" and then "and also youtube as well".
+So: NO Buffer (TikTok) posts and NO Uplika (YouTube) posts until the owner gives new instructions in a session. A scheduled run may still
+make the episode files, but must not publish. gv04 The Promise Seed is finished and waiting on story-videos (videos/story/gv04*.mp4,
+gv04-thumb.jpg); Uplika media links expire ~48 h after media_from_url, so upload them only on the day they are posted.
+
 ## Owner feedback 2026-12-17
 - "the animals should speak and walk": so every scene moves (clips stage) and every character line shows the character talking (talk stage).
 - "no single word should speak behind, all should speak only characters": NO narrator lines anywhere (CHECK that no line has who "n"). Each scene opens on its moving clip for 2.4 s, then cuts to each speaker's talking shot.
@@ -129,3 +135,12 @@ Each Green Valley episode goes out on ONE day:
   glass jar' put a little creature inside the jar (say 'jar full of colorful paper notes'); 'prize ribbon rosette' gave the owl a third lens.
   Clips: a night house grew a rock pile that looked like a face at the edge, a still-life drifted off the jar, the owl lost his glasses:
   new vseed + moves that say 'stays still' / 'behind its round glasses' fixed all three.
+- 2026-12-22 run: gv04 The Promise Seed (patience, Milo): 46 scenes, 117 lines, 1531 words -> estimate 10.0 min, film 691.5 s (11.5 min, 76 MB),
+  teaser 25.1 s, check mean .99 (lowest .83), TikTok parts 228.4 / 232.1 / 231.0 s. NOT posted (owner hold, see above).
+  Voices: a one-word line ("Oh.") crashed chatterbox (out-of-range tokens in s3gen flow): never write a line under ~4 words.
+  "One, two, three, four, five" scored .70 (whisper writes digits): avoid counting lines. Times: setup 25 min, voices 95 min, images 75 min,
+  clips 4.2 h + 3 redone 20 min, talk 17 min, render 9 min, teaser/thumb/check/parts 15 min.
+  Pictures: two bunnies (s07), two owls on a branch (s30, s45) even with 'one single ... alone': 'close-up portrait of one single ...' fixed
+  them; 'sitting on a log' put a stump creature next to the bear (drop the log). Clips: kitten slid out of frame behind a tree, owl's glasses
+  faded, an odd object grew in the owl's wing (holding a bag): new vseed + '..., the camera stays still' fixed all three.
+  Thumbnail: the kitten in s22 was on the left, so side 'right' (check the face side on the picture before choosing).
