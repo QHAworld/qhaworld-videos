@@ -1,5 +1,5 @@
 {
- "next_episode": 5,
+ "next_episode": 6,
  "done": [
   {
    "n": 1,
@@ -28,6 +28,13 @@
    "title": "The Promise Seed",
    "lesson": "patience",
    "date": "made 2026-12-22, NOT posted (owner: wait for instructions)"
+  },
+  {
+   "n": 5,
+   "slug": "gv05",
+   "title": "The Rainy Day Picnic",
+   "lesson": "making the best of things",
+   "date": "made 2026-12-23, NOT posted (owner hold: wait for instructions)"
   }
  ]
 }

@@ -1,0 +1,899 @@
+{
+ "slug": "gv05",
+ "number": 5,
+ "series": "Green Valley Tales",
+ "title": "The Rainy Day Picnic",
+ "lesson": "We cannot choose the weather, but we can make the best of every day.",
+ "names": {
+  "m": "Milo",
+  "b": "Bella",
+  "t": "Teddy",
+  "o": "Grandpa Owl"
+ },
+ "cast": {
+  "m": "a small orange tabby kitten wearing a blue scarf",
+  "b": "a cute little white bunny rabbit with a pink bow",
+  "t": "a chubby brown bear cub in a green cap",
+  "o": "a wise old brown owl with round glasses"
+ },
+ "scenes": [
+  {
+   "img": "a sunny green valley at morning with little wooden village houses with round windows in a green meadow, a river and colorful flowers, wide view",
+   "move": "Gentle wind moves the grass and flowers, the river sparkles, birds fly across the sky.",
+   "lines": [
+    {
+     "who": "o",
+     "text": "Good morning, Green Valley! Hoo, hoo. What a lovely sunny day it is today."
+    },
+    {
+     "who": "o",
+     "text": "But the sky can change its mind, my friends. Today I will tell you a story about a little bear, a big plan, and a very rainy day."
+    }
+   ],
+   "id": "s01"
+  },
+  {
+   "img": "close-up portrait of one single {o}, alone, sitting on a branch of a big old tree, smiling kindly, sunny morning",
+   "move": "The owl blinks slowly behind its round glasses and smiles, its feathers move softly, the camera stays still.",
+   "lines": [
+    {
+     "who": "o",
+     "text": "Our friend Teddy had been planning something special for many, many days."
+    },
+    {
+     "who": "o",
+     "text": "Every evening, he sat at his table, drawing and writing and smiling to himself."
+    },
+    {
+     "who": "o",
+     "text": "He was so busy and so happy, that he even forgot to eat his honey once. Can you believe it?"
+    }
+   ],
+   "id": "s02",
+   "vseed": 41
+  },
+  {
+   "img": "one single {t}, alone, sitting at a wooden table writing on paper with a pencil, happy, warm lamp light",
+   "move": "The bear cub writes on the paper, taps the pencil on his chin and smiles, his ears wiggle.",
+   "lines": [
+    {
+     "who": "t",
+     "text": "Honey cakes, check. Apple juice, check. A big blue blanket, check."
+    },
+    {
+     "who": "t",
+     "text": "This will be the best picnic in the whole history of Green Valley!"
+    },
+    {
+     "who": "t",
+     "text": "Saturday on Sunflower Hill. I cannot wait to tell my friends."
+    }
+   ],
+   "id": "s03"
+  },
+  {
+   "img": "a woven picnic basket with a checkered cloth on a green hill, sunny, no animals",
+   "move": "The checkered cloth flutters softly in the breeze, the grass moves, the basket stays still.",
+   "lines": [
+    {
+     "who": "t",
+     "text": "I will carry the basket all the way up the hill, and we will eat under the big sky."
+    },
+    {
+     "who": "t",
+     "text": "We can fly kites, roll down the grass and watch the clouds all afternoon."
+    }
+   ],
+   "id": "s04"
+  },
+  {
+   "img": "one single {t}, alone, walking happily along a village path, waving one paw, sunny",
+   "move": "The bear cub walks forward along the path, legs stepping, he waves one paw happily.",
+   "lines": [
+    {
+     "who": "t",
+     "text": "Milo! Bella! I have a big surprise for you!"
+    },
+    {
+     "who": "t",
+     "text": "On Saturday, I am making a picnic for all of us on Sunflower Hill."
+    },
+    {
+     "who": "t",
+     "text": "There will be honey cakes, apple juice, and the biggest blanket you have ever seen."
+    }
+   ],
+   "id": "s05"
+  },
+  {
+   "img": "one single {m}, alone, jumping with joy in a green meadow, big smile, sunny",
+   "move": "The kitten bounces up and down happily, his tail goes up, the blue scarf flutters.",
+   "lines": [
+    {
+     "who": "m",
+     "text": "A picnic? With honey cakes? Teddy, you are the best friend in the world!"
+    },
+    {
+     "who": "m",
+     "text": "I will bring my kite. The big one with the long tail."
+    },
+    {
+     "who": "m",
+     "text": "Saturday is only two sleeps away. I will be the first one at the hill!"
+    }
+   ],
+   "id": "s06"
+  },
+  {
+   "img": "close-up of one single {b} with long ears, alone, smiling in a flower garden, sunny",
+   "move": "The bunny smiles warmly, her long ears twitch and she nods gently.",
+   "lines": [
+    {
+     "who": "b",
+     "text": "Oh, Teddy, how lovely! I will bake my carrot muffins for everyone."
+    },
+    {
+     "who": "b",
+     "text": "Thank you for planning all of this. It must have taken you a long time."
+    },
+    {
+     "who": "b",
+     "text": "And I will pick some yellow flowers to put in a little jar in the middle."
+    }
+   ],
+   "id": "s07"
+  },
+  {
+   "img": "close-up of one single {t}, alone, in a cozy kitchen stirring a big bowl with a wooden spoon, happy",
+   "move": "The bear cub stirs the bowl with the spoon, hums and sways happily, his ears wiggle.",
+   "lines": [
+    {
+     "who": "t",
+     "text": "Friday evening. Time to bake my famous honey cakes."
+    },
+    {
+     "who": "t",
+     "text": "A spoon of honey for the cakes, and a little spoon of honey for me. Mmm."
+    },
+    {
+     "who": "t",
+     "text": "The kitchen smells so sweet. Tomorrow my friends will love these."
+    }
+   ],
+   "id": "s08",
+   "seed": 9008
+  },
+  {
+   "img": "a small cozy wooden house with a round glowing window at night, stars and moon, no animals",
+   "move": "The stars twinkle softly and the warm window light glows, everything else stays still.",
+   "lines": [
+    {
+     "who": "t",
+     "text": "Good night, honey cakes. Good night, picnic basket."
+    },
+    {
+     "who": "t",
+     "text": "Tomorrow will be perfect. I just know it."
+    }
+   ],
+   "id": "s09"
+  },
+  {
+   "img": "a green valley under heavy grey clouds in the morning, little wooden village houses with round windows in a green meadow, no animals, wide view",
+   "move": "Grey clouds roll slowly across the sky, the grass bends in the wind, everything else stays still.",
+   "lines": [
+    {
+     "who": "t",
+     "text": "Good morning, picnic day! Wait. Why is it so dark outside?"
+    },
+    {
+     "who": "t",
+     "text": "Where is the sun? Those clouds look very grey and very heavy."
+    }
+   ],
+   "id": "s10"
+  },
+  {
+   "img": "one single {t}, alone, looking out of a round window, worried face, grey light",
+   "move": "The bear cub blinks slowly and his ears droop a little, raindrops run down the glass, the camera stays still.",
+   "lines": [
+    {
+     "who": "t",
+     "text": "Please, clouds, go away. Not today. Any day but today."
+    },
+    {
+     "who": "t",
+     "text": "Oh no. I can hear it on the roof. Tap, tap, tap."
+    },
+    {
+     "who": "t",
+     "text": "Maybe it is only a small cloud. Maybe the sun will come out in a minute."
+    }
+   ],
+   "id": "s11",
+   "vseed": 42
+  },
+  {
+   "img": "rain falling on a garden with big puddles and wet flowers, grey sky, no animals",
+   "move": "Raindrops fall and splash in the puddles, the wet flowers bounce, the camera stays still.",
+   "lines": [
+    {
+     "who": "t",
+     "text": "It is raining. It is really, really raining."
+    },
+    {
+     "who": "t",
+     "text": "No hill. No sunshine. No picnic. Everything is ruined!"
+    },
+    {
+     "who": "t",
+     "text": "My honey cakes, my blanket, my beautiful plan. All for nothing."
+    }
+   ],
+   "id": "s12"
+  },
+  {
+   "img": "one single {t}, alone, sitting on the floor of a cozy wooden living room with a round window with paws crossed, grumpy face",
+   "move": "The bear cub sits with crossed paws, frowns and huffs, his ears droop.",
+   "lines": [
+    {
+     "who": "t",
+     "text": "All my planning for nothing. This is the worst day ever."
+    },
+    {
+     "who": "t",
+     "text": "I am not going to smile today. Not even one little bit."
+    },
+    {
+     "who": "t",
+     "text": "Why did it have to rain today, of all the days in the year?"
+    }
+   ],
+   "id": "s13"
+  },
+  {
+   "img": "one single {m}, alone, standing in light rain in a village, holding a big green leaf over his head, smiling",
+   "move": "Raindrops fall around the kitten, he holds the leaf and smiles, his tail swishes.",
+   "lines": [
+    {
+     "who": "m",
+     "text": "Teddy! Teddy! Open the door! It is me, Milo!"
+    },
+    {
+     "who": "m",
+     "text": "Look at all this rain! The puddles are as big as ponds!"
+    },
+    {
+     "who": "m",
+     "text": "I made a little umbrella from a leaf. Do you like it?"
+    }
+   ],
+   "id": "s14"
+  },
+  {
+   "img": "one single {t}, alone, standing at an open wooden door, grumpy face, rainy day",
+   "move": "The bear cub stands in the doorway, frowns and shakes his head slowly.",
+   "lines": [
+    {
+     "who": "t",
+     "text": "Milo, why are you so happy? Our picnic is ruined. Go home."
+    },
+    {
+     "who": "m",
+     "text": "Ruined? But Teddy, we are still together. We can still have fun."
+    }
+   ],
+   "id": "s15"
+  },
+  {
+   "img": "one single {b} with long ears, alone, holding a basket of muffins, standing in light rain, kind face",
+   "move": "Raindrops fall softly, the bunny holds the basket and her long ears twitch.",
+   "lines": [
+    {
+     "who": "b",
+     "text": "Hello, Teddy! I brought the carrot muffins anyway. I thought we could eat them inside."
+    },
+    {
+     "who": "b",
+     "text": "Maybe we could have a picnic in your house? On the floor, with the blue blanket?"
+    },
+    {
+     "who": "b",
+     "text": "We could play games and listen to the rain. It could be fun, Teddy."
+    }
+   ],
+   "id": "s16"
+  },
+  {
+   "img": "one single {t}, alone, standing in a cozy wooden living room with a round window, frowning, stamping one foot",
+   "move": "The bear cub frowns and stamps one foot, his paws in fists, his ears flatten.",
+   "lines": [
+    {
+     "who": "t",
+     "text": "A picnic inside is not a picnic! A picnic needs a hill and the sun!"
+    },
+    {
+     "who": "t",
+     "text": "No. I do not want a silly inside picnic. I do not want anything today!"
+    },
+    {
+     "who": "t",
+     "text": "Just leave me alone. A rainy day is a bad day, and that is that."
+    }
+   ],
+   "id": "s17"
+  },
+  {
+   "img": "one single {m}, alone, standing in the rain with ears down, sad face, wet scarf",
+   "move": "Rain falls gently, the kitten's ears droop slowly, he looks down and sighs.",
+   "lines": [
+    {
+     "who": "m",
+     "text": "Okay, Teddy. I only wanted to help."
+    },
+    {
+     "who": "m",
+     "text": "I think I will go home now. Bye."
+    }
+   ],
+   "id": "s18"
+  },
+  {
+   "img": "one single {b} with long ears, alone, walking away along a rainy village path, looking back sadly",
+   "move": "The bunny walks slowly away along the wet path, legs stepping, her ears droop.",
+   "lines": [
+    {
+     "who": "b",
+     "text": "We will leave the muffins on your step, Teddy. Maybe you will feel better later."
+    },
+    {
+     "who": "b",
+     "text": "Come on, Milo. Teddy needs some time alone."
+    },
+    {
+     "who": "m",
+     "text": "I thought rain was fun. But Teddy looked so angry with us."
+    }
+   ],
+   "id": "s19"
+  },
+  {
+   "img": "one single {t}, alone, sitting by a round window on a rainy day, chin on his paws, lonely",
+   "move": "Raindrops run down the window glass, the bear cub sighs and blinks slowly.",
+   "lines": [
+    {
+     "who": "t",
+     "text": "Now it is very quiet. Too quiet."
+    },
+    {
+     "who": "t",
+     "text": "No sun, no picnic, and now no friends either. This day is getting worse and worse."
+    },
+    {
+     "who": "t",
+     "text": "Maybe Grandpa Owl can make the rain stop. He knows everything."
+    },
+    {
+     "who": "t",
+     "text": "Their muffins are on my step. They were kind to me, and I was not kind to them."
+    }
+   ],
+   "id": "s20"
+  },
+  {
+   "img": "one single {t}, alone, walking through light rain on a village path, head down",
+   "move": "Raindrops fall around the bear cub, he walks slowly forward, legs stepping, head low.",
+   "lines": [
+    {
+     "who": "t",
+     "text": "Grandpa Owl! Grandpa Owl, are you home?"
+    },
+    {
+     "who": "o",
+     "text": "Hoo, hoo. Come in, little Teddy, come in out of the rain."
+    }
+   ],
+   "id": "s21"
+  },
+  {
+   "img": "close-up portrait of one single {o}, alone, inside a cozy dry tree hollow, kind smile, rainy day",
+   "move": "The owl blinks slowly and tilts its head a little, its feathers move softly, the camera stays still.",
+   "lines": [
+    {
+     "who": "t",
+     "text": "Grandpa Owl, can you please stop the rain? It ruined my picnic, and my whole day."
+    },
+    {
+     "who": "o",
+     "text": "Oh, my dear Teddy. Nobody can stop the rain. Not even a very old owl."
+    },
+    {
+     "who": "o",
+     "text": "Come, sit down by me. It is warm and dry in here."
+    }
+   ],
+   "id": "s22",
+   "seed": 9022,
+   "vseed": 43
+  },
+  {
+   "img": "close-up portrait of one single {o}, alone, gentle wise face, soft warm light",
+   "move": "The owl blinks slowly behind its round glasses, its feathers move softly, the camera stays still.",
+   "lines": [
+    {
+     "who": "o",
+     "text": "But tell me. Did the rain ruin your day? Or did something else?"
+    },
+    {
+     "who": "t",
+     "text": "The rain did. And then Milo and Bella came, and they were happy, and I was angry."
+    },
+    {
+     "who": "t",
+     "text": "I told them to go home."
+    }
+   ],
+   "id": "s23",
+   "seed": 9023
+  },
+  {
+   "img": "one single {o}, alone, in a tree hollow telling a story, one wing raised, warm light",
+   "move": "The owl lifts one wing slowly while speaking, blinks behind its round glasses.",
+   "lines": [
+    {
+     "who": "o",
+     "text": "Hmm. Let me tell you a little story. Long ago, two little sparrows lived in a tall tree."
+    },
+    {
+     "who": "o",
+     "text": "Their names were Pim and Pom. And they each had a beautiful little nest."
+    },
+    {
+     "who": "t",
+     "text": "What happened to them, Grandpa Owl? Please tell me."
+    }
+   ],
+   "id": "s24"
+  },
+  {
+   "img": "an empty bird nest made of twigs on a tree branch, strong wind, grey sky, no animals",
+   "move": "The branch sways in the wind, a few twigs fall from the nest, the leaves shake.",
+   "lines": [
+    {
+     "who": "o",
+     "text": "One night, a big wind came. In the morning, both nests had fallen to the ground."
+    },
+    {
+     "who": "o",
+     "text": "Pim sat on the branch all day and cried. It is not fair. My nest is gone. Everything is ruined."
+    }
+   ],
+   "id": "s25"
+  },
+  {
+   "img": "a brand new round bird nest of twigs and soft moss on a tree branch, sunny, no animals",
+   "move": "Sunlight moves softly over the nest, the leaves sway gently, the nest stays still.",
+   "lines": [
+    {
+     "who": "o",
+     "text": "But Pom looked around and said, look at all these new twigs the wind brought me!"
+    },
+    {
+     "who": "o",
+     "text": "And Pom built a new nest, even bigger and softer than the old one."
+    },
+    {
+     "who": "o",
+     "text": "So, Teddy, which little sparrow had the better day?"
+    },
+    {
+     "who": "t",
+     "text": "Pom did, of course. Pim was sad all day, and Pom had a brand new home."
+    }
+   ],
+   "id": "s26"
+  },
+  {
+   "img": "one single {t}, alone, sitting on a wooden stool listening, thoughtful face, warm light",
+   "move": "The bear cub tilts his head, blinks slowly and rubs his chin with one paw.",
+   "lines": [
+    {
+     "who": "t",
+     "text": "So the same wind came to both of them. But Pim saw only the broken nest."
+    },
+    {
+     "who": "t",
+     "text": "And Pom saw new twigs."
+    }
+   ],
+   "id": "s27"
+  },
+  {
+   "img": "close-up portrait of one single {o}, alone, wise warm smile, soft golden light",
+   "move": "The owl blinks slowly behind its round glasses and smiles, the camera stays still.",
+   "lines": [
+    {
+     "who": "o",
+     "text": "Yes, Teddy. We cannot choose the weather. But we can choose what we do with it."
+    },
+    {
+     "who": "o",
+     "text": "A rainy day is only a ruined day if we decide it is."
+    },
+    {
+     "who": "o",
+     "text": "The rain will fall on everyone. But the smile is yours to keep or to lose."
+    }
+   ],
+   "id": "s28"
+  },
+  {
+   "img": "one single {t}, alone, standing with a slow smile, paw on his chest, warm light",
+   "move": "The bear cub looks up slowly, his ears lift and a smile grows on his face.",
+   "lines": [
+    {
+     "who": "t",
+     "text": "Bella wanted an inside picnic, and Milo wanted to play in the puddles."
+    },
+    {
+     "who": "t",
+     "text": "They were seeing new twigs. And I was only seeing the broken nest."
+    },
+    {
+     "who": "t",
+     "text": "And I sent them away. Oh, Grandpa Owl, I was very unkind to my friends."
+    }
+   ],
+   "id": "s29"
+  },
+  {
+   "img": "one single {o}, alone, on a branch nodding kindly, one wing pointing to the side",
+   "move": "The owl nods slowly, points with one wing and blinks behind its round glasses.",
+   "lines": [
+    {
+     "who": "o",
+     "text": "Then you know what to do. It is never too late to say sorry."
+    },
+    {
+     "who": "t",
+     "text": "Thank you, Grandpa Owl! I am going right now!"
+    }
+   ],
+   "id": "s30"
+  },
+  {
+   "img": "one single {t}, alone, running happily through light rain on a village path, splashing",
+   "move": "The bear cub runs forward through the rain, legs galloping, water splashes at his feet.",
+   "lines": [
+    {
+     "who": "t",
+     "text": "Milo! Bella! Wait for me!"
+    },
+    {
+     "who": "t",
+     "text": "I do not even mind the rain now. It is just water. Splash, splash!"
+    }
+   ],
+   "id": "s31"
+  },
+  {
+   "img": "one single {m}, alone, sitting on a wet doorstep of a little house, surprised face, rainy",
+   "move": "The kitten looks up, his ears lift, his eyes go wide and he blinks.",
+   "lines": [
+    {
+     "who": "m",
+     "text": "Teddy? You came out in the rain?"
+    },
+    {
+     "who": "t",
+     "text": "Milo, I am sorry I was grumpy and sent you away. You only wanted to help."
+    },
+    {
+     "who": "m",
+     "text": "That is okay, Teddy. Everybody has a grumpy morning sometimes."
+    },
+    {
+     "who": "t",
+     "text": "Thank you, Milo. Now come with me. I must say sorry to Bella too!"
+    }
+   ],
+   "id": "s32"
+  },
+  {
+   "img": "close-up of one single {b} with long ears, alone, at a window, happy smile, rainy day",
+   "move": "The bunny smiles and blinks slowly, her ears stay still, the camera stays still.",
+   "lines": [
+    {
+     "who": "t",
+     "text": "Bella, I am sorry too. Your idea was a good idea. Can we still have the inside picnic?"
+    },
+    {
+     "who": "b",
+     "text": "Of course we can, Teddy! I was hoping you would ask."
+    },
+    {
+     "who": "b",
+     "text": "Let me get my basket of muffins from your step. They are only a little bit wet!"
+    }
+   ],
+   "id": "s33",
+   "vseed": 47
+  },
+  {
+   "img": "a cozy wooden living room with a round window with a big blue blanket on the floor, cushions, a basket and a glowing lantern, rain outside, no animals",
+   "move": "Rain runs down the window, the lantern glows and flickers softly, everything else stays still.",
+   "lines": [
+    {
+     "who": "t",
+     "text": "Welcome, everybody, to the first ever Green Valley Rainy Day Picnic!"
+    },
+    {
+     "who": "b",
+     "text": "Oh, Teddy, it looks so cozy. The lantern is like a little sun."
+    },
+    {
+     "who": "m",
+     "text": "It is like a picnic in a little sunny room. I love it!"
+    }
+   ],
+   "id": "s34"
+  },
+  {
+   "img": "one single {m}, alone, building a blanket tent with cushions in a cozy living room, excited",
+   "move": "The kitten smiles and blinks, his ears twitch and his tail swishes, the blanket stays still, the camera stays still.",
+   "lines": [
+    {
+     "who": "m",
+     "text": "And every picnic needs a tent! Two cushions here, one blanket there."
+    },
+    {
+     "who": "m",
+     "text": "Look, a secret picnic cave! Only friends may come inside."
+    }
+   ],
+   "id": "s35",
+   "vseed": 45
+  },
+  {
+   "img": "one single {t}, alone, holding a plate of golden honey cakes, smiling proudly, cozy room",
+   "move": "The bear cub holds out the plate, smiles proudly and his ears wiggle.",
+   "lines": [
+    {
+     "who": "t",
+     "text": "Honey cakes for everybody! I made them last night, with lots of love."
+    },
+    {
+     "who": "m",
+     "text": "And a little spoon of honey for the baker?"
+    },
+    {
+     "who": "t",
+     "text": "Maybe two little spoons."
+    },
+    {
+     "who": "b",
+     "text": "These are the most delicious honey cakes I have ever eaten, Teddy."
+    }
+   ],
+   "id": "s36"
+  },
+  {
+   "img": "close-up of one single {b} with long ears, alone, sitting on a blanket listening, eyes closed, smiling",
+   "move": "The bunny closes her eyes and smiles, her long ears turn gently from side to side.",
+   "lines": [
+    {
+     "who": "b",
+     "text": "Shh. Listen, everyone. Can you hear the rain on the roof?"
+    },
+    {
+     "who": "b",
+     "text": "It sounds like music. Tip, tap, tip, tap. The sky is singing to us."
+    },
+    {
+     "who": "m",
+     "text": "And the drops on the window are racing each other. Look, that one is winning!"
+    }
+   ],
+   "id": "s37"
+  },
+  {
+   "img": "one single {t}, alone, sitting on a blanket with eyes closed, peaceful smile, lantern light",
+   "move": "The bear cub closes his eyes, smiles and sways gently from side to side.",
+   "lines": [
+    {
+     "who": "t",
+     "text": "You are right, Bella. I never listened to the rain before."
+    },
+    {
+     "who": "t",
+     "text": "On a sunny day, we would not hear this song at all."
+    }
+   ],
+   "id": "s38"
+  },
+  {
+   "img": "one single {m}, alone, holding a small folded paper boat, excited face, cozy room",
+   "move": "The kitten holds the paper boat still, blinks and his ears perk up, the camera stays still.",
+   "lines": [
+    {
+     "who": "m",
+     "text": "I have an idea! I folded paper boats. Who wants to race them in the big puddle?"
+    },
+    {
+     "who": "t",
+     "text": "Me! The old Teddy wanted to stay dry. The new Teddy wants to splash!"
+    }
+   ],
+   "id": "s39",
+   "vseed": 46
+  },
+  {
+   "img": "three small white paper boats floating on a big puddle in light rain, no animals",
+   "move": "The paper boats float and drift slowly on the rippling puddle, raindrops splash softly.",
+   "lines": [
+    {
+     "who": "m",
+     "text": "Ready, steady, go! Blow, everybody, blow!"
+    },
+    {
+     "who": "b",
+     "text": "My boat is winning! No, wait, Teddy's boat is catching up!"
+    },
+    {
+     "who": "t",
+     "text": "Go, little boat, go! Do not sink, little boat!"
+    }
+   ],
+   "id": "s40"
+  },
+  {
+   "img": "one single {t}, alone, jumping in a big puddle, laughing, light rain, water splashing",
+   "move": "The bear cub jumps up and down in the puddle, water splashes, he laughs.",
+   "lines": [
+    {
+     "who": "t",
+     "text": "Jumping in puddles is the best game in the world! Why did nobody tell me?"
+    },
+    {
+     "who": "m",
+     "text": "We tried to tell you this morning, Teddy!"
+    },
+    {
+     "who": "t",
+     "text": "I know, Milo. This time I am listening."
+    }
+   ],
+   "id": "s41"
+  },
+  {
+   "img": "close-up portrait of one single {o}, alone, on a branch, gentle smile, soft rain",
+   "move": "The owl blinks slowly behind its round glasses and smiles, rain falls softly behind.",
+   "lines": [
+    {
+     "who": "o",
+     "text": "Hoo, hoo. What is all this happy noise on such a rainy day?"
+    },
+    {
+     "who": "t",
+     "text": "Grandpa Owl! We are having a rainy day picnic. Please, come and have a honey cake!"
+    },
+    {
+     "who": "o",
+     "text": "A honey cake? Well, I never say no to a honey cake. Hoo, hoo."
+    }
+   ],
+   "id": "s42",
+   "seed": 9042
+  },
+  {
+   "img": "a colorful rainbow over a green valley after rain, little wooden village houses with round windows in a green meadow, wet grass sparkling, no animals",
+   "move": "The rainbow glows softly, clouds drift away, sunlight spreads over the wet valley.",
+   "lines": [
+    {
+     "who": "b",
+     "text": "Look, everyone! The rain is stopping! And look up at the sky!"
+    },
+    {
+     "who": "m",
+     "text": "A rainbow! A giant rainbow over Sunflower Hill!"
+    },
+    {
+     "who": "t",
+     "text": "Wow. I have never seen so many colors in the sky."
+    }
+   ],
+   "id": "s43"
+  },
+  {
+   "img": "one single {t}, alone, sitting on a blue blanket on a green hill after rain, laughing happily",
+   "move": "The bear cub laughs and sways happily, the grass moves, the rainbow glows behind him.",
+   "lines": [
+    {
+     "who": "t",
+     "text": "Quick, bring the blanket! We can finish our picnic on the hill after all!"
+    },
+    {
+     "who": "t",
+     "text": "If the sun had shone all day, we would never have seen this rainbow."
+    },
+    {
+     "who": "b",
+     "text": "I am so happy we did not give up on our picnic, Teddy."
+    }
+   ],
+   "id": "s44",
+   "seed": 9044
+  },
+  {
+   "img": "one single {t}, alone, standing on a hill at sunset, warm smile, paw on his chest",
+   "move": "The bear cub smiles softly, his ears move in the breeze, the sunset glows.",
+   "lines": [
+    {
+     "who": "t",
+     "text": "This morning I said this was the worst day ever. But it was the best picnic of all."
+    },
+    {
+     "who": "t",
+     "text": "The rain did not ruin my day. Only my grumpy face almost did."
+    }
+   ],
+   "id": "s45"
+  },
+  {
+   "img": "a peaceful green valley at sunset with little wooden village houses with round windows in a green meadow, a rainbow fading in the sky, warm orange glow",
+   "move": "The sun slowly sets, the clouds drift, the windows of the little houses glow.",
+   "lines": [
+    {
+     "who": "o",
+     "text": "So, my friends, remember the story of the rainy day picnic."
+    },
+    {
+     "who": "o",
+     "text": "We cannot choose the weather, but we can choose to make the best of every day. Look for the new twigs, not the broken nest."
+    },
+    {
+     "who": "o",
+     "text": "Follow us for more stories!"
+    }
+   ],
+   "id": "s46"
+  }
+ ],
+ "teaser": [
+  {
+   "who": "t",
+   "text": "This will be the best picnic in the whole history of Green Valley!"
+  },
+  {
+   "who": "t",
+   "text": "It is raining. No hill. No sunshine. Everything is ruined!"
+  },
+  {
+   "who": "b",
+   "text": "Maybe we could have a picnic in your house?"
+  },
+  {
+   "who": "t",
+   "text": "A picnic inside is not a picnic!"
+  },
+  {
+   "who": "o",
+   "text": "Watch The Rainy Day Picnic, the full story, today at five PM!"
+  }
+ ],
+ "teaser_scenes": [
+  "s03",
+  "s12",
+  "s13",
+  "s16",
+  "s17"
+ ],
+ "thumb": {
+  "scene": "s13",
+  "text": [
+   "PICNIC",
+   "RUINED?!"
+  ],
+  "side": "right"
+ }
+}

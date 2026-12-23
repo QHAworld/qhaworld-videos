@@ -144,3 +144,14 @@ Each Green Valley episode goes out on ONE day:
   them; 'sitting on a log' put a stump creature next to the bear (drop the log). Clips: kitten slid out of frame behind a tree, owl's glasses
   faded, an odd object grew in the owl's wing (holding a bag): new vseed + '..., the camera stays still' fixed all three.
   Thumbnail: the kitten in s22 was on the left, so side 'right' (check the face side on the picture before choosing).
+- 2026-12-23 run: owner hold still in force (no newer instruction), Buffer and Uplika had nothing scheduled for 12-24..12-25, so gv05 was MADE
+  but NOT posted. gv05 The Rainy Day Picnic (making the best of things, Teddy): 46 scenes, 127 lines, 1612 words -> estimate 10.8 min,
+  film 738.3 s (12.3 min, 74 MB), teaser 24.6 s, check mean .99 (lowest .95), TikTok parts 242.0 / 246.9 / 249.4 s. Files on story-videos
+  (videos/story/gv05*.mp4, gv05-thumb.jpg). Times: setup 6 min, voices 85 min, images 45 min (+5 redone), clips 2.5 h (~3.2 min each)
+  + 7 redone, talk 17 min, render 18 min, teaser/thumb/check/parts 20 min. Whole run ~6.5 h.
+  Voices: a teaser line came back with stray extra words in both takes (score .88 but heard "I do care" added): reword such lines.
+  Pictures: two bears again in a kitchen shot (s08: 'close-up of one single' fixed it); the owl often loses his glasses in a tree hollow
+  ('close-up portrait of one single {o}' brings them back); the word 'rainbow' in a bear prompt made his cap rainbow coloured.
+  Clips: a bear behind a round window melted into his cap, the owl turned his back, a wing blob grew from a hollow, the kitten grew a jacket
+  holding a paper boat, the bunny's ear stretched: new vseed + calm moves ending 'the camera stays still' fixed all of them.
+  Two finished episodes now wait for the owner: gv04 and gv05 (upload to Uplika/Buffer only on the day they are posted).
