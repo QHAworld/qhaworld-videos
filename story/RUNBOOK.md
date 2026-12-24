@@ -155,3 +155,8 @@ Each Green Valley episode goes out on ONE day:
   Clips: a bear behind a round window melted into his cap, the owl turned his back, a wing blob grew from a hollow, the kitten grew a jacket
   holding a paper boat, the bunny's ear stretched: new vseed + calm moves ending 'the camera stays still' fixed all of them.
   Two finished episodes now wait for the owner: gv04 and gv05 (upload to Uplika/Buffer only on the day they are posted).
+- 2026-12-24: the TikTok @qhaworld1 channel in Buffer was reconnected: its channel id is now **6b2c0cc601be4a856ccc4578** (the old
+  6b0b06dc8541f09ecbd59235 answers "Channel not found"). Use list_channels if it changes again.
+  The owner asked live for a Punjabi "Mian Biwi" double-meaning comedy (not Green Valley) and said "Upload this now to the tik tok":
+  videos/comedy/mianbiwi01.mp4 (story-videos) went to TikTok with shareNow, AI label on. This was for that one video only; the hold on the
+  Green Valley posts (gv04, gv05) stays until the owner says otherwise.
