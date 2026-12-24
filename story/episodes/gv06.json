@@ -1,0 +1,875 @@
+{
+ "slug": "gv06",
+ "number": 6,
+ "series": "Green Valley Tales",
+ "title": "The Little Gardener",
+ "lesson": "Take care of nature, and nature will take care of you.",
+ "names": {
+  "m": "Milo",
+  "b": "Bella",
+  "t": "Teddy",
+  "o": "Grandpa Owl"
+ },
+ "cast": {
+  "m": "a small orange tabby kitten wearing a blue scarf",
+  "b": "a cute little white bunny rabbit with a pink bow",
+  "t": "a chubby brown bear cub in a green cap",
+  "o": "a wise old brown owl with round glasses"
+ },
+ "scenes": [
+  {
+   "img": "a sunny green valley at morning with little wooden village houses with round windows in a green meadow, a meadow full of wildflowers, a river, wide view",
+   "move": "Gentle wind moves the grass and the wildflowers, the river sparkles, birds fly across the sky.",
+   "lines": [
+    {
+     "who": "o",
+     "text": "Good morning, Green Valley! Hoo, hoo. Look at our meadow, so full of flowers."
+    },
+    {
+     "who": "o",
+     "text": "Today I will tell you a story about a little bunny, a beautiful garden, and a very quiet meadow."
+    }
+   ],
+   "id": "s01"
+  },
+  {
+   "img": "close-up portrait of one single {o}, alone, on a branch, kind smile, sunny morning",
+   "move": "The owl blinks slowly behind its round glasses and smiles, its feathers move softly, the camera stays still.",
+   "lines": [
+    {
+     "who": "o",
+     "text": "Every summer, Green Valley has a Flower Fair. Everybody brings their most beautiful flowers."
+    },
+    {
+     "who": "o",
+     "text": "And this year, our friend Bella wanted to win it more than anything."
+    },
+    {
+     "who": "o",
+     "text": "She had been working in her little garden since the first warm day of spring."
+    }
+   ],
+   "id": "s02",
+   "seed": 9002,
+   "vseed": 41
+  },
+  {
+   "img": "one single {b} with long ears, alone, watering flowers with a small watering can in a small garden with a white picket fence, sunny",
+   "move": "The bunny tips the watering can, water sprinkles on the flowers, her long ears twitch.",
+   "lines": [
+    {
+     "who": "b",
+     "text": "Good morning, little flowers. Drink up. The Flower Fair is in only one week."
+    },
+    {
+     "who": "b",
+     "text": "I have tulips and daisies and three little roses. But is it enough to win?"
+    }
+   ],
+   "id": "s03"
+  },
+  {
+   "img": "a small garden with a white picket fence with only a few small flowers and lots of brown soil, sunny, no animals",
+   "move": "A soft breeze moves the few flowers, the camera stays still.",
+   "lines": [
+    {
+     "who": "b",
+     "text": "Oh dear. My garden looks so small and so plain."
+    },
+    {
+     "who": "b",
+     "text": "The other gardens in the village are full of colors. Mine is mostly brown soil."
+    },
+    {
+     "who": "b",
+     "text": "How can I win with a garden like this? I need more flowers, and I need them fast."
+    }
+   ],
+   "id": "s04"
+  },
+  {
+   "img": "a wide meadow full of colorful wildflowers, poppies, daisies and blue cornflowers, butterflies, sunny, no animals",
+   "move": "The wildflowers sway in the wind, butterflies flutter from flower to flower.",
+   "lines": [
+    {
+     "who": "b",
+     "text": "But look at the meadow! It has more flowers than all the gardens put together."
+    },
+    {
+     "who": "b",
+     "text": "Yellow, purple, blue, and white. Thousands of them, and nobody owns them."
+    }
+   ],
+   "id": "s05"
+  },
+  {
+   "img": "one single {b} with long ears, alone, standing in a meadow of wildflowers with a big idea, excited smile",
+   "move": "The bunny's eyes go wide, her long ears pop up and she smiles big.",
+   "lines": [
+    {
+     "who": "b",
+     "text": "I know! I will take the meadow flowers and plant them in my garden!"
+    },
+    {
+     "who": "b",
+     "text": "Then my garden will be the most colorful garden in all of Green Valley."
+    }
+   ],
+   "id": "s06"
+  },
+  {
+   "img": "one single {b} with long ears, alone, picking a flower in a wildflower meadow, a basket beside her, sunny",
+   "move": "The bunny bends down and picks flowers, puts them in the basket, her long ears bounce.",
+   "lines": [
+    {
+     "who": "b",
+     "text": "One for the basket, and one more, and one more."
+    },
+    {
+     "who": "b",
+     "text": "The judges will say, oh, Bella, how did you grow so many flowers?"
+    },
+    {
+     "who": "b",
+     "text": "My garden will look like a painting. Everybody will want to see it."
+    }
+   ],
+   "id": "s07",
+   "seed": 9007
+  },
+  {
+   "img": "one single {m}, alone, walking through a meadow with a curious face, sunny",
+   "move": "The kitten walks forward through the grass, legs stepping, he tilts his head, the blue scarf flutters.",
+   "lines": [
+    {
+     "who": "m",
+     "text": "Bella? What are you doing with that huge basket?"
+    },
+    {
+     "who": "b",
+     "text": "I am collecting flowers for my garden, Milo. For the Flower Fair!"
+    },
+    {
+     "who": "m",
+     "text": "But you are taking so many. The meadow is starting to look empty."
+    }
+   ],
+   "id": "s08"
+  },
+  {
+   "img": "one single {b} with long ears, alone, digging in the ground with a small garden shovel, busy, sunny",
+   "move": "The bunny digs with the small shovel, soil moves, her long ears twitch.",
+   "lines": [
+    {
+     "who": "b",
+     "text": "Do not worry, Milo. There are so many flowers. Nobody will miss a few."
+    },
+    {
+     "who": "b",
+     "text": "And I will dig up the biggest ones, with their roots, so they grow in my garden."
+    }
+   ],
+   "id": "s09"
+  },
+  {
+   "img": "close-up of a cute fuzzy bumblebee sitting on a yellow daisy flower, sunny meadow",
+   "move": "The bumblebee moves slowly on the flower, its little wings flutter, the flower sways.",
+   "lines": [
+    {
+     "who": "m",
+     "text": "Look, Bella. There is a bumblebee on that daisy. It is drinking from the flower."
+    },
+    {
+     "who": "b",
+     "text": "It can find another flower, Milo. This daisy is going in my basket."
+    },
+    {
+     "who": "m",
+     "text": "But that bee looks so busy and so happy. I think it lives in this meadow."
+    }
+   ],
+   "id": "s10"
+  },
+  {
+   "img": "one single {t}, alone, holding an empty wooden bowl, walking along a village path, worried face",
+   "move": "The bear cub walks slowly along the path, legs stepping, he looks around and blinks.",
+   "lines": [
+    {
+     "who": "t",
+     "text": "Hello, Milo! Hello, Bella! What are you two doing in the meadow?"
+    },
+    {
+     "who": "t",
+     "text": "Bella, wait. My honey comes from the bees, and the bees need the meadow flowers."
+    },
+    {
+     "who": "b",
+     "text": "Teddy, the bees can fly anywhere. My garden needs these flowers more."
+    }
+   ],
+   "id": "s11"
+  },
+  {
+   "img": "one single {b} with long ears, alone, pulling up tall clover and grass with both paws, determined face",
+   "move": "The bunny pulls at the green clover with both paws, her long ears bounce.",
+   "lines": [
+    {
+     "who": "b",
+     "text": "And this messy clover must go too. A neat garden has no weeds in it."
+    },
+    {
+     "who": "m",
+     "text": "Bella, the bunnies and the bees love that clover. It is not a weed."
+    },
+    {
+     "who": "b",
+     "text": "In my garden it is a weed, Milo. I want it neat and tidy."
+    },
+    {
+     "who": "t",
+     "text": "Please, Bella, leave some flowers for the bees. Just a few, for my honey."
+    }
+   ],
+   "id": "s12"
+  },
+  {
+   "img": "a small garden with a white picket fence packed with colorful wildflowers in neat rows, sunny, no animals",
+   "move": "The flowers sway softly in the breeze, sunlight glows over the garden, the camera stays still.",
+   "lines": [
+    {
+     "who": "b",
+     "text": "There! Look at my garden now. It is a rainbow of flowers."
+    },
+    {
+     "who": "b",
+     "text": "Yellow here, purple there, and blue all along the fence. It is perfect."
+    },
+    {
+     "who": "b",
+     "text": "Now that looks much better. Only the best flowers in my garden."
+    }
+   ],
+   "id": "s13"
+  },
+  {
+   "img": "an empty brown meadow with bare soil and holes in the ground, a few broken stems, cloudy, no animals",
+   "move": "A dry wind blows over the bare soil, a few broken stems shake, the camera stays still.",
+   "lines": [
+    {
+     "who": "m",
+     "text": "Teddy, look at the meadow. Where did all the colors go?"
+    },
+    {
+     "who": "t",
+     "text": "It is all brown now. I have never seen the meadow so empty and sad."
+    }
+   ],
+   "id": "s14"
+  },
+  {
+   "img": "one single {b} with long ears, alone, standing proudly in front of a white picket fence at sunset, smiling",
+   "move": "The bunny smiles proudly, puts her paws on her hips, her long ears move in the breeze.",
+   "lines": [
+    {
+     "who": "b",
+     "text": "The meadow will grow back. Meadows always do."
+    },
+    {
+     "who": "b",
+     "text": "Good night, my beautiful garden. In one week, we will win the Flower Fair!"
+    }
+   ],
+   "id": "s15"
+  },
+  {
+   "img": "close-up of wilted drooping flowers with brown dry leaves in a garden bed, morning light, no animals",
+   "move": "The wilted flowers droop and hang down, a soft breeze moves the brown leaves, the camera stays still.",
+   "lines": [
+    {
+     "who": "b",
+     "text": "Good morning, flowers! Oh. Oh no. What happened to you?"
+    },
+    {
+     "who": "b",
+     "text": "Your heads are hanging down. Your leaves are brown. You were so happy yesterday!"
+    },
+    {
+     "who": "b",
+     "text": "Please, little flowers, wake up. The Flower Fair is only six days away."
+    }
+   ],
+   "id": "s16",
+   "seed": 9016
+  },
+  {
+   "img": "one single {b} with long ears, alone, kneeling in a garden holding a drooping flower, worried face",
+   "move": "The bunny holds the drooping flower gently, her long ears droop slowly, she blinks.",
+   "lines": [
+    {
+     "who": "b",
+     "text": "I gave you water. I gave you soft soil. Why are you not growing?"
+    },
+    {
+     "who": "b",
+     "text": "Maybe the meadow flowers do not want to live in a garden. Maybe they were happy where they were."
+    }
+   ],
+   "id": "s17"
+  },
+  {
+   "img": "one single {t}, alone, holding an empty wooden bowl, sad face, sitting on the grass",
+   "move": "The bear cub blinks slowly and sighs, his ears droop a little, his face stays up, the camera stays still.",
+   "lines": [
+    {
+     "who": "t",
+     "text": "Bella, the bees are gone. They flew away from Green Valley this morning."
+    },
+    {
+     "who": "t",
+     "text": "There are no flowers left for them. No flowers means no honey. Not one drop."
+    }
+   ],
+   "id": "s18",
+   "vseed": 42
+  },
+  {
+   "img": "one single {m}, alone, standing in an empty brown field, ears down, sad face, cloudy",
+   "move": "The kitten looks around slowly, his ears droop, the wind moves his blue scarf.",
+   "lines": [
+    {
+     "who": "m",
+     "text": "And the butterflies are gone too. And the little birds that ate the seeds."
+    },
+    {
+     "who": "m",
+     "text": "Listen. The meadow is so quiet. There is no buzzing and no singing at all."
+    },
+    {
+     "who": "m",
+     "text": "Even the river sounds lonely without the birds singing."
+    }
+   ],
+   "id": "s19"
+  },
+  {
+   "img": "close-up of one single {b} with long ears, alone, sad face with teary eyes, sitting in a garden",
+   "move": "The bunny's long ears droop down, she sniffs and blinks slowly, the camera stays still.",
+   "lines": [
+    {
+     "who": "b",
+     "text": "This is my fault. I took all the flowers, and now everything is sad."
+    },
+    {
+     "who": "b",
+     "text": "The bees, the butterflies, the birds, and Teddy's honey. And my garden is dying anyway."
+    },
+    {
+     "who": "b",
+     "text": "I only wanted to win. I did not think about anybody else."
+    }
+   ],
+   "id": "s20"
+  },
+  {
+   "img": "one single {b} with long ears, alone, walking slowly along a village path toward a big tree, head down",
+   "move": "The bunny walks slowly forward along the path, legs stepping, her long ears droop.",
+   "lines": [
+    {
+     "who": "b",
+     "text": "Grandpa Owl will know what to do. He always knows."
+    },
+    {
+     "who": "b",
+     "text": "Grandpa Owl? Are you there? I need your help, please."
+    }
+   ],
+   "id": "s21"
+  },
+  {
+   "img": "close-up portrait of one single {o}, alone, kind face, soft warm light",
+   "move": "The owl blinks slowly behind its round glasses, its feathers move softly, the camera stays still.",
+   "lines": [
+    {
+     "who": "o",
+     "text": "Hoo, hoo. Little Bella. Why are your ears so low today?"
+    },
+    {
+     "who": "b",
+     "text": "Grandpa Owl, I took all the meadow flowers for my garden. Now the meadow is empty."
+    },
+    {
+     "who": "b",
+     "text": "And the bees and butterflies are gone, and my flowers are wilting. I ruined everything."
+    },
+    {
+     "who": "o",
+     "text": "Tell me everything, little one. Slowly, from the beginning."
+    }
+   ],
+   "id": "s22",
+   "seed": 9022,
+   "vseed": 43
+  },
+  {
+   "img": "close-up portrait of one single {o}, alone, gentle wise face, soft warm light",
+   "move": "The owl blinks slowly behind its round glasses, its feathers move softly, the camera stays still.",
+   "lines": [
+    {
+     "who": "o",
+     "text": "I see. You took a lot, and you gave nothing back. That is a hard lesson, little one."
+    },
+    {
+     "who": "o",
+     "text": "Come, sit by me. Let me tell you a little story about two squirrels."
+    }
+   ],
+   "id": "s23"
+  },
+  {
+   "img": "one single {o}, alone, on a branch telling a story, one wing raised, warm light",
+   "move": "The owl lifts one wing slowly while speaking, blinks behind its round glasses.",
+   "lines": [
+    {
+     "who": "o",
+     "text": "Long ago, two squirrels named Nip and Hazel lived next to a great old nut tree."
+    },
+    {
+     "who": "o",
+     "text": "Every autumn, the tree gave them all the nuts they could eat."
+    }
+   ],
+   "id": "s24"
+  },
+  {
+   "img": "a great old nut tree full of brown nuts and green leaves on a hill, sunny, no animals",
+   "move": "The leaves of the big tree sway in the wind, sunlight flickers through the branches.",
+   "lines": [
+    {
+     "who": "o",
+     "text": "Nip was greedy. He wanted every single nut, even the small green ones."
+    },
+    {
+     "who": "o",
+     "text": "So he broke off the branches to reach them all, and took every nut on the tree."
+    }
+   ],
+   "id": "s25"
+  },
+  {
+   "img": "a bare broken old tree with no leaves on a grey hill, cloudy sky, no animals",
+   "move": "Grey clouds drift slowly past the bare tree, the camera stays still.",
+   "lines": [
+    {
+     "who": "o",
+     "text": "The next autumn, the broken tree was tired and sick. It gave no nuts at all."
+    },
+    {
+     "who": "o",
+     "text": "And Nip was hungry all winter long."
+    },
+    {
+     "who": "b",
+     "text": "Poor Nip. He took everything, and then there was nothing left."
+    }
+   ],
+   "id": "s26"
+  },
+  {
+   "img": "a sunny hill covered with many young green nut trees, sunny, no animals",
+   "move": "The young trees sway gently in the breeze, sunlight moves over the hill.",
+   "lines": [
+    {
+     "who": "o",
+     "text": "But Hazel took only what she needed. And every autumn, she planted one nut in the ground."
+    },
+    {
+     "who": "o",
+     "text": "Years later, Hazel had a whole forest of nut trees. She was never hungry again."
+    }
+   ],
+   "id": "s27"
+  },
+  {
+   "img": "one single {b} with long ears, alone, sitting and listening, thoughtful face, warm light",
+   "move": "The bunny tilts her head, her long ears turn gently and she blinks slowly.",
+   "lines": [
+    {
+     "who": "b",
+     "text": "I was like Nip. I took everything, and I did not think about tomorrow."
+    },
+    {
+     "who": "b",
+     "text": "But how can I be like Hazel now? The flowers are already gone."
+    }
+   ],
+   "id": "s28"
+  },
+  {
+   "img": "close-up portrait of one single {o}, alone, wise warm smile, soft golden light",
+   "move": "The owl blinks slowly behind its round glasses and smiles, the camera stays still.",
+   "lines": [
+    {
+     "who": "o",
+     "text": "Nature gives us so much, Bella. Flowers, honey, fruit, and clean water."
+    },
+    {
+     "who": "o",
+     "text": "When we take care of nature, nature takes care of us. Take a little, and give back more."
+    },
+    {
+     "who": "o",
+     "text": "Wilted flowers still have seeds, little one. And seeds are new beginnings."
+    }
+   ],
+   "id": "s29"
+  },
+  {
+   "img": "one single {b} with long ears, alone, standing with a determined smile, paw raised, warm light",
+   "move": "The bunny's long ears pop up, she smiles and raises one paw with a nod.",
+   "lines": [
+    {
+     "who": "b",
+     "text": "Seeds! Of course! I can give the meadow back its flowers."
+    },
+    {
+     "who": "b",
+     "text": "Thank you, Grandpa Owl. I know what to do now."
+    },
+    {
+     "who": "b",
+     "text": "I must hurry. The sooner the seeds are in the ground, the sooner the meadow will bloom."
+    }
+   ],
+   "id": "s30"
+  },
+  {
+   "img": "one single {b} with long ears, alone, collecting seeds from dry flower heads into a small cloth bag, garden",
+   "move": "The bunny shakes a dry flower head over the little bag, her long ears twitch.",
+   "lines": [
+    {
+     "who": "b",
+     "text": "Every wilted flower has a little treasure inside. Tiny seeds, hundreds of them."
+    },
+    {
+     "who": "b",
+     "text": "I will put back everything I took. And then I will plant even more."
+    }
+   ],
+   "id": "s31"
+  },
+  {
+   "img": "one single {m}, alone, walking up to a garden fence with a friendly smile, sunny",
+   "move": "The kitten looks at the camera, blinks and smiles, his ears twitch, the camera stays still.",
+   "lines": [
+    {
+     "who": "b",
+     "text": "Milo, I am sorry. You tried to tell me, and I did not listen."
+    },
+    {
+     "who": "m",
+     "text": "That is okay, Bella. What are you doing with that little bag?"
+    },
+    {
+     "who": "b",
+     "text": "I am going to plant the meadow again. Will you help me?"
+    }
+   ],
+   "id": "s32",
+   "vseed": 44
+  },
+  {
+   "img": "one single {m}, alone, holding a small watering can, excited smile, sunny",
+   "move": "The kitten holds up the watering can, his tail goes up and he grins.",
+   "lines": [
+    {
+     "who": "m",
+     "text": "Of course I will help! I can carry the water."
+    },
+    {
+     "who": "m",
+     "text": "Teddy! Teddy, come quick! We are bringing back the flowers!"
+    }
+   ],
+   "id": "s33"
+  },
+  {
+   "img": "one single {t}, alone, holding a big garden shovel, ready to work, happy face",
+   "move": "The bear cub lifts the shovel, smiles and his ears wiggle.",
+   "lines": [
+    {
+     "who": "b",
+     "text": "Teddy, I am so sorry about your honey. The bees left because of me."
+    },
+    {
+     "who": "t",
+     "text": "Thank you for saying sorry, Bella. Now, let us make the meadow happy again."
+    },
+    {
+     "who": "t",
+     "text": "I am strong. I will dig all the little holes for the seeds."
+    },
+    {
+     "who": "b",
+     "text": "Milo, can you bring some water? These little seeds will be very thirsty."
+    }
+   ],
+   "id": "s34"
+  },
+  {
+   "img": "one single {b} with long ears, alone, kneeling in brown soil planting seeds with her paws, sunny",
+   "move": "The bunny drops seeds into the soil and pats it softly, her long ears twitch.",
+   "lines": [
+    {
+     "who": "b",
+     "text": "Little seeds, go back home. Grow big and strong in your meadow."
+    },
+    {
+     "who": "b",
+     "text": "And I will plant the flowers that I dug up, right back where they came from."
+    }
+   ],
+   "id": "s35"
+  },
+  {
+   "img": "one single {t}, alone, digging soil with a shovel in a field, working hard, sunny",
+   "move": "The bear cub pushes the shovel into the soil, lifts it and smiles, his ears wiggle.",
+   "lines": [
+    {
+     "who": "t",
+     "text": "One hole, and another hole, and another. Digging is my favorite job!"
+    },
+    {
+     "who": "m",
+     "text": "And here comes the water! Drink up, little seeds!"
+    }
+   ],
+   "id": "s36"
+  },
+  {
+   "img": "one single {m}, alone, pouring water from a watering can onto soil, happy, sunny",
+   "move": "The kitten tips the watering can, water sprinkles down, his tail swishes.",
+   "lines": [
+    {
+     "who": "m",
+     "text": "Bella, there is more clover over there. Should we pull it out?"
+    },
+    {
+     "who": "b",
+     "text": "No, Milo. Let it grow. The clover is food for the bees, and the bunnies too."
+    },
+    {
+     "who": "m",
+     "text": "Look, Bella. A little blue butterfly is already sitting on the stones."
+    }
+   ],
+   "id": "s37"
+  },
+  {
+   "img": "one single {b} with long ears, alone, putting small stones in a shallow dish of water in a garden",
+   "move": "The bunny places a small stone in the water dish, the water ripples, her long ears twitch.",
+   "lines": [
+    {
+     "who": "b",
+     "text": "And I am making a little water dish with stones in it."
+    },
+    {
+     "who": "b",
+     "text": "When the bees come back, they can stand on the stones and drink."
+    }
+   ],
+   "id": "s38"
+  },
+  {
+   "img": "a corner of a small garden with a white picket fence left wild with tall grass, clover and wildflowers, sunny, no animals",
+   "move": "The tall grass and clover sway gently in the breeze, the camera stays still.",
+   "lines": [
+    {
+     "who": "b",
+     "text": "And this corner of my garden will stay wild, just for the little creatures."
+    },
+    {
+     "who": "b",
+     "text": "A garden is not only for our eyes. It is a home for many friends."
+    },
+    {
+     "who": "t",
+     "text": "Grow, little sprouts, grow! The bees are waiting for you."
+    }
+   ],
+   "id": "s39"
+  },
+  {
+   "img": "tiny green sprouts coming out of brown soil in a meadow, morning sunshine, no animals",
+   "move": "The tiny sprouts move softly in the breeze, the morning light grows brighter.",
+   "lines": [
+    {
+     "who": "m",
+     "text": "Bella! Teddy! Come and look! Tiny green leaves everywhere!"
+    },
+    {
+     "who": "b",
+     "text": "The seeds are waking up! Hello, little ones! Welcome back!"
+    }
+   ],
+   "id": "s40"
+  },
+  {
+   "img": "a wide meadow blooming again with colorful wildflowers and butterflies, sunny, no animals",
+   "move": "The wildflowers sway in the wind, butterflies flutter from flower to flower.",
+   "lines": [
+    {
+     "who": "t",
+     "text": "The meadow is full of colors again. It is even more beautiful than before."
+    },
+    {
+     "who": "m",
+     "text": "And listen! Can you hear it? The butterflies and the birds are back!"
+    }
+   ],
+   "id": "s41"
+  },
+  {
+   "img": "close-up of two cute fuzzy bumblebees on a purple wildflower, sunny meadow",
+   "move": "The bumblebees move slowly on the flower, their little wings flutter, the flower sways.",
+   "lines": [
+    {
+     "who": "b",
+     "text": "Buzz, buzz. The bees have come home!"
+    },
+    {
+     "who": "t",
+     "text": "Hello, my little friends. I missed your happy buzzing so much."
+    },
+    {
+     "who": "b",
+     "text": "Thank you, little bees. Thank you for coming back to us."
+    }
+   ],
+   "id": "s42"
+  },
+  {
+   "img": "one single {t}, alone, holding a jar of golden honey, big happy smile, sunny",
+   "move": "The bear cub holds up the honey jar, smiles big and his ears wiggle.",
+   "lines": [
+    {
+     "who": "t",
+     "text": "Look, everybody! The first honey of the summer! Sweet and golden."
+    },
+    {
+     "who": "t",
+     "text": "The meadow takes care of the bees, and the bees take care of me."
+    }
+   ],
+   "id": "s43"
+  },
+  {
+   "img": "a village flower fair with wooden stalls, colorful flower pots and bunting flags, sunny, no animals",
+   "move": "The bunting flags flutter in the breeze, the flowers sway, the camera stays still.",
+   "lines": [
+    {
+     "who": "m",
+     "text": "It is Flower Fair day! Bella, are you sad that your garden is not ready?"
+    },
+    {
+     "who": "b",
+     "text": "Not at all, Milo. I did not bring flowers. I brought the whole meadow!"
+    },
+    {
+     "who": "m",
+     "text": "Bella, look how many friends came to see your meadow!"
+    }
+   ],
+   "id": "s44"
+  },
+  {
+   "img": "close-up portrait of one single {o}, alone, wise proud smile, sunny day",
+   "move": "The owl blinks slowly behind its round glasses and smiles, its feathers move softly, the camera stays still.",
+   "lines": [
+    {
+     "who": "o",
+     "text": "Hoo, hoo. Everyone, this year the judges give one special prize."
+    },
+    {
+     "who": "o",
+     "text": "It goes to Bella, for the most beautiful garden in Green Valley. Our meadow, full of life again."
+    },
+    {
+     "who": "o",
+     "text": "Bella, you made a mistake. But then you gave back more than you took."
+    }
+   ],
+   "id": "s45"
+  },
+  {
+   "img": "one single {b} with long ears, alone, holding a bunch of wildflowers in a sunny meadow, happy smile",
+   "move": "The bunny holds the flowers and smiles, her long ears bounce, the grass sways.",
+   "lines": [
+    {
+     "who": "b",
+     "text": "Thank you, Grandpa Owl. But this prize belongs to all of us."
+    },
+    {
+     "who": "b",
+     "text": "To Milo, to Teddy, and to the bees and the butterflies too."
+    }
+   ],
+   "id": "s46"
+  },
+  {
+   "img": "a peaceful green valley at sunset with little wooden village houses with round windows in a green meadow, a meadow full of wildflowers, warm orange glow",
+   "move": "The sun slowly sets, the wildflowers sway, the windows of the little houses glow.",
+   "lines": [
+    {
+     "who": "o",
+     "text": "So, my friends, remember the story of the little gardener."
+    },
+    {
+     "who": "o",
+     "text": "Take care of nature, and nature will take care of you. Take a little, and give back more."
+    },
+    {
+     "who": "o",
+     "text": "Follow us for more stories!"
+    }
+   ],
+   "id": "s47"
+  }
+ ],
+ "teaser": [
+  {
+   "who": "b",
+   "text": "I will take the meadow flowers and plant them in my garden!"
+  },
+  {
+   "who": "m",
+   "text": "But you are taking so many. The meadow is starting to look empty."
+  },
+  {
+   "who": "t",
+   "text": "There are no flowers left for the bees. No flowers means no honey."
+  },
+  {
+   "who": "b",
+   "text": "This is my fault. How can I make it right?"
+  },
+  {
+   "who": "o",
+   "text": "Watch The Little Gardener, the full story, today at five PM!"
+  }
+ ],
+ "teaser_scenes": [
+  "s06",
+  "s07",
+  "s14",
+  "s18",
+  "s20"
+ ],
+ "thumb": {
+  "scene": "s20",
+  "text": [
+   "WHERE DID",
+   "THEY GO?"
+  ],
+  "side": "right"
+ }
+}

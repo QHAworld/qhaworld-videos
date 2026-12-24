@@ -160,3 +160,14 @@ Each Green Valley episode goes out on ONE day:
   The owner asked live for a Punjabi "Mian Biwi" double-meaning comedy (not Green Valley) and said "Upload this now to the tik tok":
   videos/comedy/mianbiwi01.mp4 (story-videos) went to TikTok with shareNow, AI label on. This was for that one video only; the hold on the
   Green Valley posts (gv04, gv05) stays until the owner says otherwise.
+- 2026-12-24 run: owner hold still in force (no newer Green Valley instruction), Buffer and Uplika had nothing scheduled for 12-25, so gv06
+  was MADE but NOT posted. gv06 The Little Gardener (caring for nature, Bella): 47 scenes, 120 lines, 1570 words -> estimate 10.7 min,
+  no weak lines, film 736.5 s (12.3 min, 72 MB), teaser 27.1 s, check mean .99 (lowest .93), TikTok parts 247.2 / 247.2 / 242.1 s.
+  Files on story-videos (videos/story/gv06*.mp4, gv06-thumb.jpg). Times: setup 7 min, voices 80 min, images 70 min (+4 redone 8 min),
+  clips 2.6 h (~3.3 min each) + 4 redone 15 min, talk 15 min, render 18 min, teaser/thumb/check/parts 15 min. Whole run ~6 h.
+  Pictures: the owl lost his glasses on a branch and in a hollow (the hollow also grew a second face in the trunk): 'close-up portrait of
+  one single {o}' fixed both again; 'picking flowers into a basket' put the bunny inside the basket ('a basket beside her' fixed it);
+  'drooping wilted wildflowers in a garden' drew a healthy garden ('close-up of wilted drooping flowers with brown dry leaves').
+  Bumblebee close-ups (no cast) came out fine. Clips: owl turned his back, owl's glasses slid off, bear's face vanished under the cap,
+  kitten turned away: new vseed + calm moves ending 'the camera stays still' fixed all four.
+  Three finished episodes now wait for the owner: gv04, gv05, gv06.

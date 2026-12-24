@@ -1,5 +1,5 @@
 {
- "next_episode": 6,
+ "next_episode": 7,
  "done": [
   {
    "n": 1,
@@ -35,6 +35,13 @@
    "title": "The Rainy Day Picnic",
    "lesson": "making the best of things",
    "date": "made 2026-12-23, NOT posted (owner hold: wait for instructions)"
+  },
+  {
+   "n": 6,
+   "slug": "gv06",
+   "title": "The Little Gardener",
+   "lesson": "caring for nature",
+   "date": "made 2026-12-24, NOT posted (owner hold: wait for instructions)"
   }
  ]
 }

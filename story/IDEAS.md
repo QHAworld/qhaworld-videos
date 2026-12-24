@@ -5,6 +5,7 @@
 - gv03 The Thank You Jar (Bella; gratitude) 2026-12-19
 - gv04 The Promise Seed (Milo; patience) made 2026-12-22, not posted yet
 - gv05 The Rainy Day Picnic (Teddy; making the best of things) made 2026-12-23, not posted yet (owner hold)
+- gv06 The Little Gardener (Bella; caring for nature) made 2026-12-24, not posted yet (owner hold)
 
 ## Ideas
 - Bella's Big Race (Bella; not judging by looks) - Bella laughs at a slow tortoise newcomer who turns out to know the forest path
@@ -20,6 +21,5 @@
 - The Grumpy Hedgehog (Bella; patience with others, there is always a reason)
 - The Broken Promise (Teddy; keeping promises)
 - Milo Wants Everything (Milo; greed and contentment)
-- The Little Gardener (Bella; caring for nature)
 - The Wrong Path (Milo; admitting you are lost)
 - The New Neighbour (Teddy; welcoming others)
