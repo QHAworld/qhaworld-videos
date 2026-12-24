@@ -5,10 +5,10 @@
 - IAS 16 Property, Plant and Equipment: recognition, depreciation, revaluation, derecognition (2026-12-18)
 - Bank reconciliation: purpose, timing differences, controls, red flags (2026-12-22)
 - IFRS 16 Leases (lessee): right-of-use asset, lease liability, short-term and low-value exemptions (2026-12-23)
+- Internal controls: segregation of duties in purchases and payments (2026-12-24)
 
 ## Ideas
 - IAS 2 Inventories: cost, NRV, cost formulas, write-downs
-- Internal controls: segregation of duties in purchases and payments
 - IAS 37 Provisions, contingent liabilities and contingent assets: recognition criteria
 - Accruals and prepayments: the matching concept at month-end
 - IAS 36 Impairment of Assets: indicators, recoverable amount, CGUs

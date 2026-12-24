@@ -41,3 +41,4 @@ Facts must be correct under the CURRENT standards (IFRS/IAS, ISA). If unsure abo
 - 2026-12-18 IAS 16 Property, Plant and Equipment (auto, 19:45, Buffer 6b251b2f18f908a548cddc28, photo ledger.png).
 - 2026-12-22 Bank Reconciliation (auto, 20:55 - run fired at 20:43 so the quarter-hour slots had passed; Buffer 6b2ab6fdfa9d6c9e0496d3d4, photo office.png).
 - 2026-12-23 IFRS 16 Leases (lessee) (auto, 19:30, Buffer 6b2bb2b8b55a186b85667d12, photo charts.png).
+- 2026-12-24 Internal Controls: Segregation of Duties in Purchases and Payments (auto, 19:45, Buffer 6b2d042ca67e7d5caa8c38aa, photo desk.png).
