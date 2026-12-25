@@ -1,0 +1,454 @@
+{
+ "series": "islamic",
+ "slug": "is01-parosi-ka-chulha",
+ "title": {
+  "ur": "پڑوسی کا ٹھنڈا چولہا",
+  "sub": "The Neighbour's Cold Stove"
+ },
+ "caption": "Next door, the stove had not been lit for two days... and only a little boy noticed. 🌙\nکہیں آپ کا پڑوسی بھوکا تو نہیں؟ 🤲\n\n#islamic #islamicstory #islamicreminder #muslim #urdustory #moralstory #sabaq #fyp #foryou #viral",
+ "shots": [
+  {
+   "id": "s01",
+   "mood": "calm",
+   "n": 54,
+   "scene": "out",
+   "cam": "at:0,2.2,1.55,3.9",
+   "high": 0.1
+  },
+  {
+   "id": "s02",
+   "who": "beta",
+   "mood": "happy",
+   "hi": "अम्मी जान, सालन की ख़ुशबू तो पूरी गली में फैल गई है!",
+   "ur": "امی جان، سالن کی خوشبو تو پوری گلی میں پھیل گئی ہے!",
+   "sub": "Ammi, the smell of the curry has filled the whole street!",
+   "scene": "k",
+   "cam": "two",
+   "pose": {
+    "beta": "open",
+    "ammi": "down"
+   },
+   "moods": {
+    "ammi": "happy"
+   }
+  },
+  {
+   "id": "s03",
+   "who": "ammi",
+   "mood": "happy",
+   "hi": "बस बेटा, रोटी भी तैयार है, बाबा को बुला लो!",
+   "ur": "بس بیٹا، روٹی بھی تیار ہے، بابا کو بلا لو!",
+   "sub": "The bread is ready too, my son. Call your grandfather!",
+   "scene": "k",
+   "cam": "close:ammi",
+   "pose": {
+    "ammi": "open"
+   }
+  },
+  {
+   "id": "s04",
+   "who": "beta",
+   "mood": "sad",
+   "hi": "अम्मी, पड़ोस के घर में दो दिन से चूल्हा नहीं जला।",
+   "ur": "امی، پڑوس کے گھر میں دو دن سے چولہا نہیں جلا۔",
+   "sub": "Ammi, next door the stove has not been lit for two days.",
+   "scene": "k",
+   "cam": "close:beta",
+   "pose": {
+    "beta": "heart"
+   }
+  },
+  {
+   "id": "s05",
+   "who": "ammi",
+   "mood": "shock",
+   "hi": "दो दिन से? बेटा, तुम्हें यह कैसे पता चला?",
+   "ur": "دو دن سے؟ بیٹا، تمہیں یہ کیسے پتا چلا؟",
+   "sub": "Two days? Son, how do you know this?",
+   "scene": "k",
+   "cam": "two",
+   "pose": {
+    "ammi": "cheeks"
+   },
+   "moods": {
+    "beta": "sad"
+   }
+  },
+  {
+   "id": "s06",
+   "who": "beta",
+   "mood": "sad",
+   "hi": "उनका बेटा मेरा दोस्त है, आज वह भूखा सो गया।",
+   "ur": "ان کا بیٹا میرا دوست ہے، آج وہ بھوکا سو گیا۔",
+   "sub": "Their son is my friend. Tonight he went to sleep hungry.",
+   "scene": "k",
+   "cam": "close:beta",
+   "pose": {
+    "beta": "down"
+   }
+  },
+  {
+   "id": "s07",
+   "who": "ammi",
+   "mood": "sad",
+   "hi": "मगर बेटा, सालन तो बस हमारे लिए ही पूरा है।",
+   "ur": "مگر بیٹا، سالن تو بس ہمارے لیے ہی پورا ہے۔",
+   "sub": "But son, there is only just enough curry for us.",
+   "scene": "k3",
+   "cam": "two",
+   "pose": {
+    "ammi": "open"
+   },
+   "moods": {
+    "beta": "sad"
+   }
+  },
+  {
+   "id": "s08",
+   "who": "baba",
+   "mood": "calm",
+   "hi": "हदीस में है, सालन पकाओ तो पानी ज़्यादा डालो, और पड़ोसियों का ख़याल रखो।",
+   "ur": "حدیث میں ہے، سالن پکاؤ تو پانی زیادہ ڈالو، اور پڑوسیوں کا خیال رکھو۔",
+   "sub": "A hadith teaches: when you cook curry, add more water, and look after your neighbours.",
+   "scene": "k3",
+   "cam": "close:baba",
+   "pose": {
+    "baba": "open"
+   },
+   "source": "Meaning of the hadith: Sahih Muslim 2625",
+   "show": [
+    "baba"
+   ],
+   "look": {
+    "baba": [
+     -0.3,
+     -0.6,
+     1.3
+    ]
+   }
+  },
+  {
+   "id": "s09",
+   "who": "ammi",
+   "mood": "happy",
+   "hi": "तो फिर देर किस बात की? मैं अभी पानी डालती हूं!",
+   "ur": "تو پھر دیر کس بات کی؟ میں ابھی پانی ڈالتی ہوں!",
+   "sub": "Then why wait? I will add water right now!",
+   "scene": "k3",
+   "cam": "close:ammi",
+   "pose": {
+    "ammi": "point"
+   },
+   "show": [
+    "ammi"
+   ],
+   "look": {
+    "ammi": [
+     0,
+     -0.3,
+     1.2
+    ]
+   }
+  },
+  {
+   "id": "s10",
+   "mood": "build",
+   "n": 48,
+   "scene": "t",
+   "cam": "at:0,-.42,.74,.80",
+   "high": 0.3
+  },
+  {
+   "id": "s11",
+   "who": "baba",
+   "mood": "happy",
+   "hi": "भाई, यह सालन हमारे घर से आपके बच्चों के लिए है।",
+   "ur": "بھائی، یہ سالن ہمارے گھر سے آپ کے بچوں کے لیے ہے۔",
+   "sub": "Brother, this curry is from our home, for your children.",
+   "scene": "d",
+   "cam": "two",
+   "pose": {
+    "baba": "carry"
+   },
+   "hold": {
+    "baba": "handi"
+   },
+   "moods": {
+    "mian": "shock",
+    "beta": "happy"
+   }
+  },
+  {
+   "id": "s12",
+   "who": "mian",
+   "mood": "sad",
+   "hi": "चाचा जी, मैं शर्म से किसी को बता नहीं सका।",
+   "ur": "چچا جی، میں شرم سے کسی کو بتا نہیں سکا۔",
+   "sub": "Uncle, I was too ashamed to tell anyone.",
+   "scene": "d",
+   "cam": "close:mian",
+   "pose": {
+    "mian": "heart"
+   },
+   "label": "Parosi",
+   "show": [
+    "mian"
+   ],
+   "look": {
+    "mian": [
+     -0.3,
+     -0.5,
+     1.35
+    ]
+   }
+  },
+  {
+   "id": "s13",
+   "who": "baba",
+   "mood": "sad",
+   "hi": "शर्म तो हमें आनी चाहिए, पड़ोसी होकर हमने पूछा नहीं।",
+   "ur": "شرم تو ہمیں آنی چاہیے، پڑوسی ہو کر ہم نے پوچھا نہیں۔",
+   "sub": "We should be ashamed. We are your neighbours, and we never asked.",
+   "scene": "d",
+   "cam": "close:baba",
+   "pose": {
+    "baba": "carry"
+   },
+   "hold": {
+    "baba": "handi"
+   },
+   "show": [
+    "baba"
+   ],
+   "look": {
+    "baba": [
+     0.6,
+     -0.6,
+     1.4
+    ]
+   }
+  },
+  {
+   "id": "s14",
+   "who": "beta",
+   "mood": "happy",
+   "hi": "चाचा, मेरे दोस्त को जगा दें, हम मिलकर खाएंगे!",
+   "ur": "چچا، میرے دوست کو جگا دیں، ہم مل کر کھائیں گے!",
+   "sub": "Uncle, please wake my friend. We will eat together!",
+   "scene": "d",
+   "cam": "close:beta",
+   "pose": {
+    "beta": "open"
+   },
+   "show": [
+    "beta"
+   ],
+   "look": {
+    "beta": [
+     0.5,
+     -0.6,
+     1.4
+    ]
+   }
+  },
+  {
+   "id": "s15",
+   "who": "mian",
+   "mood": "happy",
+   "hi": "अल्लाह आपके घर में हमेशा बरकत रखे!",
+   "ur": "اللہ آپ کے گھر میں ہمیشہ برکت رکھے!",
+   "sub": "May Allah always keep blessing in your home!",
+   "scene": "d",
+   "cam": "two",
+   "pose": {
+    "mian": "dua",
+    "baba": "carry",
+    "beta": "down"
+   },
+   "moods": {
+    "baba": "happy",
+    "beta": "happy"
+   },
+   "label": "Parosi",
+   "hold": {
+    "baba": "handi"
+   }
+  },
+  {
+   "id": "s16",
+   "who": "beta",
+   "mood": "party",
+   "hi": "अम्मी, सालन आधा रह गया, मगर मज़ा दुगना हो गया!",
+   "ur": "امی، سالن آدھا رہ گیا، مگر مزہ دگنا ہو گیا!",
+   "sub": "Ammi, only half the curry is left, but it tastes twice as good!",
+   "scene": "k3",
+   "cam": "two",
+   "pose": {
+    "beta": "cheer",
+    "ammi": "open"
+   },
+   "moods": {
+    "ammi": "happy",
+    "baba": "happy"
+   }
+  },
+  {
+   "id": "s17",
+   "who": "baba",
+   "mood": "calm",
+   "hi": "आज सोने से पहले सोचिए, कहीं आपका पड़ोसी भूखा तो नहीं?",
+   "ur": "آج سونے سے پہلے سوچیے، کہیں آپ کا پڑوسی بھوکا تو نہیں؟",
+   "sub": "Before you sleep tonight, think: is your neighbour hungry?",
+   "scene": "k3",
+   "cam": "med:baba",
+   "pose": {
+    "baba": "heart"
+   },
+   "look": {
+    "baba": "cam"
+   },
+   "tail": 0.9,
+   "show": [
+    "baba"
+   ]
+  }
+ ],
+ "scenes": {
+  "out": {
+   "set": "street",
+   "night": true,
+   "chars": {}
+  },
+  "k": {
+   "set": "kitchen",
+   "night": true,
+   "chars": {
+    "ammi": [
+     -0.42,
+     -0.05,
+     22
+    ],
+    "beta": [
+     0.42,
+     -0.05,
+     -22
+    ]
+   }
+  },
+  "k3": {
+   "set": "kitchen",
+   "night": true,
+   "chars": {
+    "ammi": [
+     -0.68,
+     0.12,
+     20
+    ],
+    "beta": [
+     0,
+     0.12,
+     0
+    ],
+    "baba": [
+     0.68,
+     0.12,
+     -20
+    ]
+   },
+   "props": [
+    [
+     "table",
+     [
+      0,
+      -0.45,
+      0
+     ]
+    ],
+    [
+     "handi",
+     [
+      -0.36,
+      -0.42,
+      0.56
+     ]
+    ],
+    [
+     "roti",
+     [
+      0.32,
+      -0.45,
+      0.56
+     ]
+    ]
+   ]
+  },
+  "t": {
+   "set": "kitchen",
+   "night": true,
+   "chars": {},
+   "props": [
+    [
+     "table",
+     [
+      0,
+      -0.4,
+      0
+     ]
+    ],
+    [
+     "handi",
+     [
+      -0.1,
+      -0.4,
+      0.56
+     ]
+    ],
+    [
+     "cup",
+     [
+      0.13,
+      -0.5,
+      0.56
+     ]
+    ],
+    [
+     "roti",
+     [
+      0.24,
+      -0.32,
+      0.56
+     ]
+    ],
+    [
+     "pour",
+     [
+      -0.1,
+      -0.4,
+      0.71
+     ]
+    ]
+   ]
+  },
+  "d": {
+   "set": "street",
+   "night": true,
+   "chars": {
+    "beta": [
+     -0.68,
+     -0.02,
+     20
+    ],
+    "baba": [
+     -0.05,
+     0.12,
+     14
+    ],
+    "mian": [
+     0.68,
+     0.05,
+     -24
+    ]
+   }
+  }
+ }
+}

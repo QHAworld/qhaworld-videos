@@ -78,7 +78,7 @@ def shot(sh, sc, S, cam, chars, i):
             # who is looked at: the speaker looks at the listener (and partly at us), listeners look at the speaker
             foc = sh.get('look', {}).get(w); tgt = None
             if foc == 'cam': tgt = p
-            elif foc in chars: tgt = Vector(chars[foc].root.location) + Vector((0, 0, 1.4 * chars[foc].sp.get('scale', 1)))
+            elif isinstance(foc, str) and foc in chars: tgt = Vector(chars[foc].root.location) + Vector((0, 0, 1.4 * chars[foc].sp.get('scale', 1)))
             elif isinstance(foc, list): tgt = Vector(foc)
             elif not talk and who in chars and who in vis: tgt = (Vector(chars[who].root.location) + Vector((0, 0, 1.4 * chars[who].sp.get('scale', 1)))).lerp(p, .16)
             else:
