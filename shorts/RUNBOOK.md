@@ -70,3 +70,4 @@ islamic: #islamic #islamicstory #islamicreminder #muslim #urdustory #moralstory 
 - Subtitles cover the picture from about 60% down: keep hands and props that matter above that, or show them in a silent `at:` shot (as the jar in dm01 s10).
 - 2026-12-25: 3D cast, sets and tools built. The original project files of "Imandari ka Inam" were not in the repo, so the look was rebuilt from the published video.
   Whisper needs max_tokens_per_second 40, or it cuts Hindi lines off and good voices look weak.
+- 2026-12-25 dm01 Zor Naal Ji (comedy): 15 shots, 13 lines, 67.8 s, 27 MB, speech mean .88. Voices 15 min, preview 2 min, film about 2 h of drawing, render + check 2 min.
