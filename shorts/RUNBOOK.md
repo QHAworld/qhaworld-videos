@@ -22,7 +22,10 @@ repeated commands. Do not end the turn while a stage runs. Every stage resumes i
 2. `python3 shorts/make.py shorts/episodes/<slug>.json voices` (~15 min). Reword any line scoring under .70 and run it again (only changed lines are redone).
 3. `... preview` (~2 min): one frame per shot. LOOK at preview.jpg: right people, right props, nobody cut off, faces visible, nobody inside furniture. Fix and repeat
    (`... preview s04 s07` draws only those).
-4. `... film` (~2 h at 2 cores, ~8 s a frame, 12 poses a second). Do not start it before the preview is right.
+4. `... film` (~2-2.5 h at 2 cores, ~9 s a frame, 12 poses a second). Do not start it before the preview is right. Start it as
+   `setsid nohup bash -c 'for k in 1 2 3 4 5; do python3 shorts/make.py shorts/episodes/<slug>.json film && break; sleep 3; done' > /tmp/film.log 2>&1 < /dev/null &`
+   and keep waiting with `sleep 590` commands until every shot has printed SHOT (the log shows them). The machine sometimes restarts and kills it: start the same
+   command again, finished frames are kept. One shot only: add its id after `film` (`film s07`). A change of kit3d.py makes every shot render again.
 5. `... render` (~3 min) and LOOK at film.jpg; `... check` must print `PUBLISH OK`. Never publish without it.
 6. Publish (below), then update progress.json, IDEAS.md and the Notes here, commit and `git pull --rebase` + push to `daily-shorts`.
 
@@ -64,5 +67,6 @@ Caption: one hook line + one Urdu line + 8-11 hashtags. expat: #pardesi #gulflif
 islamic: #islamic #islamicstory #islamicreminder #muslim #urdustory #moralstory #sabaq #fyp #foryou #viral. comedy: #punjabicomedy #desicomedy #punjabifunny #doublemeaning #mianbiwi #funnyvideos #comedy #fyp #foryou #viral.
 
 ## Notes
+- Subtitles cover the picture from about 60% down: keep hands and props that matter above that, or show them in a silent `at:` shot (as the jar in dm01 s10).
 - 2026-12-25: 3D cast, sets and tools built. The original project files of "Imandari ka Inam" were not in the repo, so the look was rebuilt from the published video.
   Whisper needs max_tokens_per_second 40, or it cuts Hindi lines off and good voices look weak.

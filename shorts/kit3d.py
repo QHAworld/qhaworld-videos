@@ -155,7 +155,7 @@ class Char:
                     tt = t * ex; ring.append((R3[0] * f * math.sin(tt) * math.cos(a), -R3[1] * f * math.cos(tt) - (.02 if i == 0 else 0), R3[2] * f * math.sin(tt) * math.sin(a)))
                 Rr.append(ring)
             V, F = grid(Rr, True, False); mesh(P + 'scarfh', V, F, sm, H, sub=1, solid=.014)
-            lathe(P + 'drape', [(.94, .15, .14, .01), (.86, .205, .185, .005), (.74, .265, .225), (.60, .30, .25), (.46, .315, .265), (.34, .325, .275)], sm, s.root, n=64, sub=1, caps=False, solid=.012, fold=.07, k=11).location.z = .14
+            lathe(P + 'drape', [(.97, .16, .15, .01), (.905, .225, .195, .003), (.83, .262, .222), (.74, .282, .240), (.60, .30, .25), (.46, .315, .265), (.34, .325, .275)], sm, s.torso, n=64, sub=1, caps=False, solid=.012, fold=.07, k=11).location.z = -.28
         if sp.get('cap'):
             cm = mat(P + 'cap', sp['cap'], .8, .3, noise=.5, scale=120); o = lathe(P + 'capm', [(.105, .283, .268), (.15, .285, .270), (.24, .262, .248), (.285, .235, .222), (.305, .16, .15), (.310, .01, .01)], cm, H, (0, .012, 0), sub=2); o.rotation_euler.x = -.10
         if sp.get('earrings'):

@@ -96,7 +96,7 @@ function draw(l){c.clearRect(0,0,1080,1920);c.textBaseline='middle';const B=l.bg
  if(l.source){c.font='500 32px Pop';let q=wrap(l.source,900);rr(50,240,980,30+q.length*48,22,B);c.textAlign='center';c.fillStyle='#ffe9a8';q.forEach((s,i)=>c.fillText(s,540,278+i*48))}
  if(!l.ur)return c.canvas.toDataURL();
  c.font='700 60px Nas';let u=wrap(l.ur,880);c.font='500 36px Pop';let e=wrap(l.sub,880);
- let h=76+u.length*112+e.length*50,y0=1620-h;rr(50,y0,980,h,30,B);
+ let h=76+u.length*112+e.length*50,y0=1650-h;rr(50,y0,980,h,30,B);
  c.font='700 32px Pop';let q=c.measureText(l.name).width+50;rr(80,y0-30,q,58,18,l.ncol);c.fillStyle='#22151c';c.textAlign='center';c.fillText(l.name,80+q/2,y0);
  u.forEach((s,i)=>U(s,540,y0+82+i*112,60,'#fff'));c.textAlign='center';c.font='500 36px Pop';c.fillStyle='#ffe9a8';e.forEach((s,i)=>c.fillText(s,540,y0+48+u.length*112+i*50));return c.canvas.toDataURL()}
 </script>"""

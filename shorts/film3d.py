@@ -8,7 +8,7 @@ from mathutils import Vector
 E = json.load(open(sys.argv[1])); PRE = 'preview' in sys.argv; ONLY = [a for a in sys.argv[2:] if a != 'preview']; W = '/home/claude/work/' + E['slug']; os.chdir(W); os.makedirs('sh3', exist_ok=True)
 CUE = json.load(open('cues3d.json')); SPEC = json.load(open(H + '/cast3d.json')); FP, OFF = 12, .12; RW, RH = 608, 1080; SPP = int(os.environ.get('SPP', 4))
 VT = 2 * math.tan(math.radians(20))                              # visible height = VT * distance
-KIT = hashlib.md5(open(H + '/kit3d.py', 'rb').read() + open(H + '/cast3d.json', 'rb').read()).hexdigest()[:8]
+KIT = hashlib.md5(open(H + '/kit3d.py', 'rb').read()).hexdigest()[:8]
 def ss(x): x = np.clip(x, 0, 1); return x * x * (3 - 2 * x)
 def wob(seed, t, per): r = np.random.default_rng(seed); a, b = r.uniform(0, 6.28, 2); return .6 * math.sin(2 * math.pi * t / per + a) + .4 * math.sin(2 * math.pi * t / per * 1.73 + b)
 def speech(f, n):
@@ -37,7 +37,7 @@ def framing(sh, sc, chars):
         top = max([1.38 * c.sp.get('scale', 1) for c in chars.values()] or [1.2]); t = Vector(((max(xs) + min(xs)) / 2, sum(ys) / len(ys), top - (.05 if cam == 'two' else .25))); d = w / (VT * RW / RH); up = .18
     p = t + Vector((math.sin(az) * d, -math.cos(az) * d, up)); return p, t, d
 def shot(sh, sc, S, cam, chars, i):
-    sid = sh['id']; n24 = CUE[sid]['n']; n = math.ceil(n24 / 2); key = hashlib.md5((json.dumps([sh, sc, n24, SPP, E.get('look')], sort_keys=True) + KIT).encode()).hexdigest()[:10]
+    sid = sh['id']; n24 = CUE[sid]['n']; n = math.ceil(n24 / 2); key = hashlib.md5((json.dumps([sh, sc, n24, SPP, {w: SPEC[w] for w in sc.get('chars', {})}], sort_keys=True) + KIT).encode()).hexdigest()[:10]
     out = f'sh3/{sid}.mp4'; kf = f'sh3/{sid}.key'
     if not PRE and os.path.exists(out) and os.path.exists(kf) and open(kf).read() == key: return
     fd = f'fr/{sid}_{key}'; os.makedirs(fd, exist_ok=True); who = sh.get('who'); amp, wid = speech(f'vo/{sid}.wav', n) if who else (np.zeros(n), np.zeros(n))
@@ -51,7 +51,7 @@ def shot(sh, sc, S, cam, chars, i):
         kind, _, side = spec.partition(':'); o = K.prop(kind); held += [o] + list(o.children_recursive)
         if side: h = chars[w].arm[1 if side == 'r' else 0][2]; o.parent = h; o.location = (0, -.045, -.05); o.rotation_euler = (math.radians(180 if kind == 'phone' else 0), 0, 0)
         else: o.parent = chars[w].torso; o.location = (0, -.36, .30)
-    p, t, d = framing(sh, sc, {k: v for k, v in chars.items() if k in vis}); cam.location = p; cam.rotation_euler = (t - p).to_track_quat('-Z', 'Y').to_euler(); cam.data.shift_y = -.12 if ':' in sh.get('cam', 'two') and not sh['cam'].startswith('at:') else (-.05 if not sh.get('cam', 'two').startswith('at:') else 0)
+    p, t, d = framing(sh, sc, {k: v for k, v in chars.items() if k in vis}); cam.location = p; cam.rotation_euler = (t - p).to_track_quat('-Z', 'Y').to_euler(); cam.data.shift_y = -.12 if ':' in sh.get('cam', 'two') and not sh['cam'].startswith('at:') else (-.12 if not sh.get('cam', 'two').startswith('at:') else 0)
     cam.data.dof.use_dof = sh.get('cam', '').startswith(('close', 'med')); cam.data.dof.focus_distance = d - .2; cam.data.dof.aperture_fstop = 1.6
     rg = np.random.default_rng(900 + i); bl = {}
     for w in chars:
@@ -105,7 +105,7 @@ def shot(sh, sc, S, cam, chars, i):
     if PRE:
         f = min(n - 1, int(np.argmax(amp)) if who else n // 2); pose_at(f); R.use_border = False; R.filepath = f'{W}/{fd}/pre.png'; bpy.ops.render.render(write_still=True); im = cv2.imread(R.filepath); cv2.putText(im, sid, (12, 50), 0, 1.4, (255, 255, 255), 3)
         [bpy.data.objects.remove(o, do_unlink=True) for o in held]; return im
-    base = None; t0 = time.time()
+    pose_at(0); b0 = bbox(); base = None; t0 = time.time()      # b0: where the people stand in the first frame (must be redrawn too, or they leave a ghost)
     for f in range(n):
         fn = f'{fd}/{f:04d}.png'
         if os.path.exists(fn) and base is None and f == 0: base = cv2.imread(fn)
@@ -114,7 +114,7 @@ def shot(sh, sc, S, cam, chars, i):
             if f: os.link(f'{fd}/0000.png', fn); continue
         pose_at(f); R.use_border = False
         if base is not None:
-            x0, x1, y0, y1 = bbox(); R.use_border = True; R.use_crop_to_border = True; R.border_min_x, R.border_max_x, R.border_min_y, R.border_max_y = x0, x1, y0, y1
+            x0, x1, y0, y1 = bbox(); x0, x1, y0, y1 = min(x0, b0[0]), max(x1, b0[1]), min(y0, b0[2]), max(y1, b0[3]); R.use_border = True; R.use_crop_to_border = True; R.border_min_x, R.border_max_x, R.border_min_y, R.border_max_y = x0, x1, y0, y1
         R.filepath = f'{W}/{fd}/tmp.png'; bpy.ops.render.render(write_still=True); im = cv2.imread(R.filepath)
         if base is None: base = im
         elif im.shape[:2] != base.shape[:2]:

@@ -28,5 +28,15 @@
   "name": "Beta",
   "color": "#ffd98a",
   "ref": "beta"
+ },
+ "ammi": {
+  "name": "Ammi Ji",
+  "color": "#cbb2ee",
+  "ref": "begum"
+ },
+ "manager": {
+  "name": "Manager",
+  "color": "#b9d3ea",
+  "ref": "mian"
  }
 }
