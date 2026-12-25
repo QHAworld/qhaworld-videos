@@ -1,6 +1,5 @@
 # Story ideas (move a used one to "Used" with its date; add new ones when a list gets under 8)
 ## expat
-1. The one-minute call home that costs the whole evening (everybody at home wants a word)
 2. First day cooking in the dorm: one pot, five head chefs
 3. The suitcase scale at the airport: 30 kg allowed, the family's list weighs 60
 4. The one good pair of shoes that goes to every interview in the room
@@ -41,3 +40,4 @@
 - comedy: the pickle jar that would not open (neighbour listens at the wall), dm01, 2026-12-25
 - expat: "I am the manager" on the phone, he is the tea man, and home already knew and is proud, ex01, 2026-12-26
 - islamic: the neighbour's cold stove, water added to the curry (Sahih Muslim 2625), is01, 2026-12-26
+- expat: the one-minute call home that lasts three hours, then the room is too quiet, ex02, made 2026-12-25, WAITING for 2026-12-27

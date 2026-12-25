@@ -1,0 +1,423 @@
+{
+ "series": "expat",
+ "slug": "ex02-ikk-minute-call",
+ "title": {
+  "ur": "بس اک منٹ دی کال!",
+  "sub": "Bas Ikk Minute Di Call!"
+ },
+ "caption": "Bas ikk minute di call... te raat de 2 vajj gaye! 😂📞 Tuhadi ammi vi eho puchhdi ae? Aakhir tak dekho ❤️\nبس اک منٹ دی کال، تے رات دے دو وج گئے 😂\n\n#pardesi #gulflife #saudiarabia #expatlife #overseaspakistani #punjabicomedy #desicomedy #funnyvideos #fyp #foryou #viral",
+ "shots": [
+  {
+   "id": "s01",
+   "mood": "sneaky",
+   "scene": "d",
+   "cam": "wide",
+   "n": 54,
+   "hold": {
+    "pardesi": "phone:r"
+   },
+   "pose": {
+    "pardesi": "phone",
+    "dost": "hips"
+   },
+   "moods": {
+    "pardesi": "happy",
+    "dost": "sneaky"
+   }
+  },
+  {
+   "id": "s02",
+   "mood": "happy",
+   "scene": "d",
+   "cam": "two",
+   "who": "pardesi",
+   "hi": "यार, बस इक मिनट घर कॉल करनी है, फेर सो जाणा है!",
+   "ur": "یار، بس اک منٹ گھر کال کرنی اے، فیر سو جانا اے!",
+   "sub": "Yaar, bas ikk minute ghar call karni ae, pher so jaana ae!",
+   "hold": {
+    "pardesi": "phone:r"
+   },
+   "pose": {
+    "pardesi": "phone",
+    "dost": "hips"
+   },
+   "moods": {
+    "dost": "stare"
+   }
+  },
+  {
+   "id": "s03",
+   "mood": "sneaky",
+   "scene": "d",
+   "cam": "close:dost",
+   "who": "dost",
+   "hi": "इक मिनट? तेरा इक मिनट मैं चंगी तरह जाणदा हां!",
+   "ur": "اک منٹ؟ تیرا اک منٹ میں چنگی طرح جاندا ہاں!",
+   "sub": "Ikk minute? Tera ikk minute main changi tarah jaanda haan!",
+   "pose": {
+    "dost": "point"
+   },
+   "look": {
+    "dost": "cam"
+   },
+   "show": [
+    "dost"
+   ]
+  },
+  {
+   "id": "s04",
+   "mood": "happy",
+   "scene": "h",
+   "cam": "close:ammi",
+   "who": "ammi",
+   "hi": "पुत्तर, पैहलां एह दस्स, रोटी खाधी है कि नहीं?",
+   "ur": "پتر، پہلاں ایہہ دس، روٹی کھادی اے کہ نئیں؟",
+   "sub": "Puttar, pehlan eh dass, roti khaadhi ae ke nahi?",
+   "hold": {
+    "ammi": "phone:r"
+   },
+   "pose": {
+    "ammi": "phone"
+   },
+   "look": {
+    "ammi": "cam"
+   },
+   "show": [
+    "ammi"
+   ]
+  },
+  {
+   "id": "s05",
+   "mood": "innocent",
+   "scene": "d",
+   "cam": "close:pardesi",
+   "who": "pardesi",
+   "hi": "अम्मी जी, खा लई है! बस खैरियत दस्सो, सवेरे ड्यूटी है!",
+   "ur": "امی جی، کھا لئی اے! بس خیریت دسو، سویرے ڈیوٹی اے!",
+   "sub": "Ammi ji, kha layi ae! Bas khairiyat dasso, savere duty ae!",
+   "hold": {
+    "pardesi": "phone:r"
+   },
+   "pose": {
+    "pardesi": "phone"
+   },
+   "look": {
+    "pardesi": "cam"
+   },
+   "show": [
+    "pardesi"
+   ]
+  },
+  {
+   "id": "s06",
+   "mood": "sad",
+   "scene": "h",
+   "cam": "two",
+   "who": "ammi",
+   "hi": "तेरी आवाज़ कमज़ोर लगदी है, फेर दस्स, की खाधा सी?",
+   "ur": "تیری آواز کمزور لگدی اے، فیر دس، کی کھادا سی؟",
+   "sub": "Teri awaaz kamzor lagdi ae, pher dass, ki khaadha si?",
+   "hold": {
+    "ammi": "phone:r"
+   },
+   "pose": {
+    "ammi": "phone",
+    "beta": "raise",
+    "begum": "hips"
+   },
+   "moods": {
+    "beta": "happy",
+    "begum": "stare"
+   },
+   "look": {
+    "ammi": "cam"
+   }
+  },
+  {
+   "id": "s07",
+   "mood": "party",
+   "scene": "h",
+   "cam": "close:beta",
+   "who": "beta",
+   "hi": "अब्बू जी! मेरी साइकल कदों आएगी? लाल रंग दी लैणी है!",
+   "ur": "ابو جی! میری سائیکل کدوں آئے گی؟ لال رنگ دی لینی اے!",
+   "sub": "Abbu ji! Meri cycle kadon aayegi? Laal rang di laini ae!",
+   "hold": {
+    "beta": "phone:r"
+   },
+   "pose": {
+    "beta": "phone"
+   },
+   "look": {
+    "beta": "cam"
+   },
+   "show": [
+    "beta"
+   ]
+  },
+  {
+   "id": "s08",
+   "mood": "angry",
+   "scene": "h",
+   "cam": "close:begum",
+   "who": "begum",
+   "hi": "पैहलां मेरी गल सुणो! गैस दा बिल आ गिआ है!",
+   "ur": "پہلاں میری گل سنو! گیس دا بل آ گیا اے!",
+   "sub": "Pehlan meri gal suno! Gas da bill aa gaya ae!",
+   "hold": {
+    "begum": "phone:r"
+   },
+   "pose": {
+    "begum": "phone"
+   },
+   "look": {
+    "begum": "cam"
+   },
+   "show": [
+    "begum"
+   ]
+  },
+  {
+   "id": "s09",
+   "mood": "happy",
+   "scene": "c",
+   "cam": "med:baba",
+   "who": "baba",
+   "hi": "पुत्तर, मज्झ वी तैनूं बड़ा याद करदी है, लै उहदे नाल गल कर!",
+   "ur": "پتر، مجھ وی تینوں بڑا یاد کردی اے، لے اوہدے نال گل کر!",
+   "sub": "Puttar, majjh vi tainu bada yaad kardi ae, lai ohde naal gal kar!",
+   "hold": {
+    "baba": "phone:r"
+   },
+   "pose": {
+    "baba": "phone"
+   },
+   "look": {
+    "baba": "cam"
+   }
+  },
+  {
+   "id": "s10",
+   "mood": "shock",
+   "scene": "d",
+   "cam": "close:pardesi",
+   "who": "pardesi",
+   "hi": "मज्झ नाल गल? अब्बा जी, रात दे दो वज गए ने!",
+   "ur": "مجھ نال گل؟ ابا جی، رات دے دو وج گئے نیں!",
+   "sub": "Majjh naal gal?! Abba ji, raat de do vajj gaye ne!",
+   "hold": {
+    "pardesi": "phone:r"
+   },
+   "pose": {
+    "pardesi": "phone"
+   },
+   "look": {
+    "pardesi": "cam"
+   },
+   "show": [
+    "pardesi"
+   ]
+  },
+  {
+   "id": "s11",
+   "mood": "angry",
+   "scene": "d",
+   "cam": "two",
+   "who": "dost",
+   "hi": "ओए, तेरा इक मिनट तिन घंटे दा हो गिआ है!",
+   "ur": "اوئے، تیرا اک منٹ تن گھنٹے دا ہو گیا اے!",
+   "sub": "Oye, tera ikk minute tinn ghante da ho gaya ae!",
+   "hold": {
+    "pardesi": "phone:r"
+   },
+   "pose": {
+    "pardesi": "phone",
+    "dost": "open"
+   },
+   "moods": {
+    "pardesi": "innocent"
+   }
+  },
+  {
+   "id": "s12",
+   "mood": "shock",
+   "scene": "d",
+   "cam": "close:pardesi",
+   "who": "pardesi",
+   "hi": "हाए ओए! फोन दी बैटरी मुक गई, कॉल कट गई!",
+   "ur": "ہائے اوئے! فون دی بیٹری مک گئی، کال کٹ گئی!",
+   "sub": "Haye oye! Phone di battery mukk gayi, call katt gayi!",
+   "pose": {
+    "pardesi": "cheeks"
+   },
+   "look": {
+    "pardesi": "cam"
+   },
+   "show": [
+    "pardesi"
+   ],
+   "hold": {
+    "pardesi": "phone:r"
+   }
+  },
+  {
+   "id": "s13",
+   "mood": "party",
+   "scene": "d",
+   "cam": "close:dost",
+   "who": "dost",
+   "hi": "शुकर है! चल हुण लाइट बंद कर, ते सो जा!",
+   "ur": "شکر اے! چل ہن لائٹ بند کر، تے سو جا!",
+   "sub": "Shukar ae! Chal hun light band kar, te so ja!",
+   "pose": {
+    "dost": "cheer"
+   },
+   "show": [
+    "dost"
+   ]
+  },
+  {
+   "id": "s14",
+   "mood": "sad",
+   "scene": "d",
+   "cam": "close:pardesi",
+   "who": "pardesi",
+   "hi": "यार, एह कमरा किन्ना चुप हो गिआ है, नींद नहीं आउंदी!",
+   "ur": "یار، ایہہ کمرہ کنا چپ ہو گیا اے، نیند نئیں آؤندی!",
+   "sub": "Yaar, eh kamra kinna chup ho gaya ae, neend nahi aundi!",
+   "pose": {
+    "pardesi": "heart"
+   },
+   "show": [
+    "pardesi"
+   ]
+  },
+  {
+   "id": "s15",
+   "mood": "happy",
+   "scene": "d",
+   "cam": "two",
+   "who": "dost",
+   "hi": "एह लै मेरा फोन, इक मिनट होर गल कर लै!",
+   "ur": "ایہہ لے میرا فون، اک منٹ ہور گل کر لے!",
+   "sub": "Eh lai mera phone, ikk minute hor gal kar lai!",
+   "hold": {
+    "dost": "phone:l"
+   },
+   "pose": {
+    "dost": "give",
+    "pardesi": "heart"
+   },
+   "moods": {
+    "pardesi": "happy"
+   }
+  },
+  {
+   "id": "s16",
+   "mood": "party",
+   "scene": "e",
+   "cam": "two",
+   "who": "ammi",
+   "hi": "पुत्तर, फोन क्यों कट्टिआ? चल दस्स, रोटी खाधी है कि नहीं?",
+   "ur": "پتر، فون کیوں کٹیا؟ چل دس، روٹی کھادی اے کہ نئیں؟",
+   "sub": "Puttar, phone kyon kattya? Chal dass, roti khaadhi ae ke nahi?",
+   "laugh": true,
+   "hold": {
+    "ammi": "phone:r"
+   },
+   "pose": {
+    "ammi": "phone",
+    "beta": "cheer",
+    "begum": "cheeks",
+    "baba": "raise"
+   },
+   "moods": {
+    "beta": "party",
+    "begum": "happy",
+    "baba": "happy"
+   },
+   "look": {
+    "ammi": "cam",
+    "beta": "cam",
+    "begum": "cam",
+    "baba": "cam"
+   }
+  }
+ ],
+ "scenes": {
+  "d": {
+   "set": "dorm",
+   "night": true,
+   "chars": {
+    "pardesi": [
+     -0.42,
+     -0.05,
+     22
+    ],
+    "dost": [
+     0.42,
+     -0.05,
+     -22
+    ]
+   }
+  },
+  "h": {
+   "set": "living",
+   "night": true,
+   "chars": {
+    "ammi": [
+     -0.68,
+     0.05,
+     16
+    ],
+    "beta": [
+     0,
+     -0.05,
+     0
+    ],
+    "begum": [
+     0.68,
+     0.05,
+     -16
+    ]
+   }
+  },
+  "c": {
+   "set": "courtyard",
+   "night": true,
+   "chars": {
+    "baba": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "e": {
+   "set": "living",
+   "night": true,
+   "chars": {
+    "ammi": [
+     -0.26,
+     -0.1,
+     6
+    ],
+    "beta": [
+     0.24,
+     -0.28,
+     -5
+    ],
+    "begum": [
+     0.66,
+     0.12,
+     -14
+    ],
+    "baba": [
+     -0.76,
+     0.2,
+     14
+    ]
+   }
+  }
+ }
+}

@@ -82,3 +82,7 @@ islamic: #islamic #islamicstory #islamicreminder #muslim #urdustory #moralstory 
 - 2026-12-25 is01 Parosi ka Chulha (islamic): run by hand in the evening, so scheduled for 2026-12-26 11:09 (new window; Buffer post 6b2eac78b153ef714d42277d).
   **The islamic slot of 2026-12-26 is therefore FULL: the islamic run of 2026-12-26 (03:23) makes nothing.** Always check Buffer for the window in the table above, not the one in an old prompt. 17 shots, 15 lines, 82.8 s, 31 MB, speech mean .93. Film 2 h 10.
   In a scene of three, close shots cut the others in half: use `show` [speaker] and `look` {speaker: [x,y,z]} (fixed in film3d.py). Run the `sleep` waits one per message: several in one message run at the same time.
+- 2026-12-25 ex02 Ikk Minute Di Call (expat): 16 shots, 15 lines, 74.6 s, 30 MB, speech mean .86, PUBLISH OK. NOT POSTED: another run had scheduled ex01 for the same night while this one was
+  starting. It is in `waiting` in progress.json and already on `story-videos`: the next expat run only uploads and schedules it (no new film, no setup).
+  Look at Buffer and `git fetch` progress.json AGAIN just before the film stage (another run may have filled the slot). Pose `phone` now holds the phone beside the cheek, where it is seen (before, the head hid it).
+  Close shots: `show` [speaker] keeps the others out of the picture. The name tag sits higher, so it no longer covers long Urdu lines.

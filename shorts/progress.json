@@ -1,10 +1,21 @@
 {
  "next": {
-  "expat": 2,
+  "expat": 3,
   "islamic": 2,
   "comedy": 2
  },
- "waiting": [],
+ "waiting": [
+  {
+   "series": "expat",
+   "slug": "ex02-ikk-minute-call",
+   "title": "Bas Ikk Minute Di Call!",
+   "seconds": 74.6,
+   "check": "PUBLISH OK",
+   "video": "https://raw.githubusercontent.com/QHAworld/qhaworld-videos/story-videos/videos/shorts/ex02-ikk-minute-call.mp4",
+   "caption": "in shorts/episodes/ex02-ikk-minute-call.json",
+   "use": "next free expat window: 2026-12-27 03:02-03:26 +03:00"
+  }
+ ],
  "done": [
   {
    "series": "comedy",
