@@ -1,0 +1,41 @@
+# Story ideas (move a used one to "Used" with its date; add new ones when a list gets under 8)
+## expat
+1. The one-minute call home that costs the whole evening (everybody at home wants a word)
+2. First day cooking in the dorm: one pot, five head chefs
+3. The suitcase scale at the airport: 30 kg allowed, the family's list weighs 60
+4. "I am the manager here": what he tells home, and what he really does (warm ending: they already knew, and are proud)
+5. The room-mate's alarm rings for everybody except the room-mate
+6. Vacation leave approved: he packs four months early
+7. Sending a photo home: borrowing one good jacket for the whole room
+8. The laundry day mix-up: the whole dorm in pink
+9. Counting days on the wall calendar, and the calendar is last year's
+10. The mango parcel from home that must be hidden from ten friends
+11. AC remote war at midnight
+12. Eid far from home: the room becomes a family
+## islamic (stories, a quotation only if checked in the run)
+1. Good to the neighbour: the smell of food and the quiet house next door
+2. The boy who was sharp with his mother, and the glass of water
+3. The shopkeeper who told the customer about the fault in his goods
+4. The angry man who sat down and stayed silent
+5. A small charity in secret
+6. Removing a stone from the road
+7. The borrowed thing that came back late
+8. Two friends who stopped talking, and who said salam first
+9. Thankful with a little: the farmer and the broken cart
+10. Waste at the wedding table
+11. The promise made to a child
+12. Backbiting stopped with one sentence
+## comedy
+1. The new mattress: too hard, too soft (neighbour listens)
+2. The flat tyre and the air pump
+3. The wedding ring stuck on the finger, soap and all
+4. The garden pipe with no pressure
+5. Learning to drive: "slowly, slowly, now press"
+6. The tight new shoes in the shop
+7. Threading the needle in the dark
+8. The gas cylinder that must be changed at night
+9. The tandoor and the first roti
+10. The stuck window on a hot night
+11. Kneading dough: "with both hands"
+12. The old bed that squeaks (it is the cat)
+## Used

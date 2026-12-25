@@ -1,0 +1,5 @@
+{
+ "expat":   {"head": "GULF EXPAT COMEDY", "head_ur": "پردیسی دی کہانی", "color": "#ffd23f", "bg": "rgba(25,18,20,.84)", "music": "desi"},
+ "islamic": {"head": "ISLAMIC STORY", "head_ur": "سبق آموز کہانی", "color": "#8fe3b0", "bg": "rgba(8,34,28,.86)", "music": "none"},
+ "comedy":  {"head": "DESI PUNJABI COMEDY", "head_ur": "مزے دار گل", "color": "#ffd23f", "bg": "rgba(25,18,20,.84)", "music": "desi"}
+}

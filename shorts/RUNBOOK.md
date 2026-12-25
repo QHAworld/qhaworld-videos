@@ -1,0 +1,68 @@
+# QHA World daily TikTok shorts (owner request 2026-12-25)
+Owner (Zakir): "One expat video between 2am to 2:30am and Islamic video 10am to 10:30am and third double meaning video 6pm to 6:30pm, each video
+should be more than 1 minute but less than 1:30 and quality should be good like these recent videos, these should be automatically upload to TikTok only."
+Then: "today you create the characters in Imandari ka Inam and speaking is good, also please create the characters like in other videos as well."
+So: ALL three series use the 3D cast in this folder. Never go back to flat portraits or still pictures.
+
+| series | slug | goes out (Asia/Riyadh) | language |
+|---|---|---|---|
+| `expat` Gulf expat comedy | exNN-... | 02:00-02:30 | Punjabi voice, Shahmukhi + Roman subtitles |
+| `islamic` Islamic story with a lesson | isNN-... | 10:00-10:30 | Urdu voice, Urdu + English subtitles |
+| `comedy` Punjabi double-meaning comedy | dmNN-... | 18:00-18:30 | Punjabi voice, Shahmukhi + Roman subtitles |
+
+TikTok only (@qhaworld1), through Buffer. Nothing to YouTube, Instagram or anywhere else.
+The older hold on Green Valley Tales (gv04, gv05, ...) is still in force: never post those.
+
+## Make an episode
+Work from the repo root of branch `daily-shorts`. A foreground command may last at most 10 minutes: run long stages with nohup and wait with short
+repeated commands. Do not end the turn while a stage runs. Every stage resumes if it stopped.
+0. `nohup bash shorts/setup.sh > /tmp/setup.log 2>&1 &` until `SHORTS SETUP OK` (about 10 min).
+1. Write `shorts/episodes/<slug>.json` (copy the shape of `episodes/dm01.json`), a NEW story from IDEAS.md that is not in progress.json.
+   15-17 shots, 13-15 spoken lines of 6-13 words. 13 lines gave 68 s. Target 66-84 s; the stages refuse anything outside 62-88 s.
+2. `python3 shorts/make.py shorts/episodes/<slug>.json voices` (~15 min). Reword any line scoring under .70 and run it again (only changed lines are redone).
+3. `... preview` (~2 min): one frame per shot. LOOK at preview.jpg: right people, right props, nobody cut off, faces visible, nobody inside furniture. Fix and repeat
+   (`... preview s04 s07` draws only those).
+4. `... film` (~2 h at 2 cores, ~8 s a frame, 12 poses a second). Do not start it before the preview is right.
+5. `... render` (~3 min) and LOOK at film.jpg; `... check` must print `PUBLISH OK`. Never publish without it.
+6. Publish (below), then update progress.json, IDEAS.md and the Notes here, commit and `git pull --rebase` + push to `daily-shorts`.
+
+## Episode file
+- `scenes`: name -> `set` (kitchen living dorm street masjid courtyard market office), `night`, `chars` {who: [x, y, turn]}, `props` [[kind, [x,y,z], turn]].
+  Two people: x -.42 and .42, turn 22 and -22. Three: -.68 0 .68. Children stand the same way. The camera looks from -y. Table top height is .56 (table prop at [0,-.45,0]).
+- cast (`cast3d.json` = looks, `cast.json` = voice, name, colour): mian, begum, pardesi, dost, baba, beta, ammi, manager. A new person needs an entry in both.
+  Change looks with the keys described in `Char` in kit3d.py. A caller who is only heard needs cast.json only.
+- props: jar phone money purse coins roti cup wrap suitcase gift book basket table wall. New ones go into `prop()` in kit3d.py; draw a preview first.
+- shot: `scene`, `cam` (wide | two | close:who | med:who | at:x,y,z,width), `who`, `mood`, `hi`, `ur`, `sub`, optional `label` (name on the subtitle), `pose` {who: ...},
+  `moods` {listener: ...}, `look` {who: "cam" | other | [x,y,z]}, `hold` {who: "jar" (both hands) | "phone:r" (right hand)}, `walk` {who: [x0,y0,x1,y1]}, `show` [who], `effort` who,
+  `laugh` true (last shot), `source` (small line on top). A silent shot has `n` frames (24 = 1 s) and no `who`. The first shot is silent and shows the title.
+- moods: calm happy party sad angry shock sneaky innocent punch stare build. poses: down hips open raise cheer point phone hold think dua heart cheeks cross give ear push.
+- Change the camera on almost every line (two, close, close, two...). Put the joke or the turn of the story on a close shot.
+- Voices: `hi` is the Devanagari spelling of the Punjabi/Urdu line. No line under 4 words, no stutters, no digits, no "...".
+
+## Rules for each series
+**expat**: funny, warm stories of Pakistani workers in the Gulf (dorm, salary, calls home, cooking, flights, duty, room-mates). Laugh with them, never at them. No real
+companies, no named real people, no jokes about a nationality, a country, its laws or its rulers. End with a smile or a true feeling.
+**islamic**: a short everyday story about good character (honesty, parents, neighbours, patience, thanks, charity, forgiveness...) told by baba, beta, ammi and others.
+- Never show, voice or draw any prophet, companion, angel or member of the Prophet's family, not even from behind.
+- At most ONE quotation (an ayah meaning or a hadith), and only after opening it on quran.com or sunnah.com in this run. Give the meaning in simple Urdu with the exact reference in
+  `source` ("Sahih al-Bukhari 6018"). Only Sahih or Hasan. If it cannot be checked, use no quotation: the story alone is fine. Never invent or half-remember one.
+- Do not voice Arabic ayat with the AI voice (it mispronounces them). No fatwas, no sects, no politics, no "share or you will be punished".
+- No instruments: the series is set to a soft breeze only.
+**comedy**: innuendo by misunderstanding only. The words are always about an innocent thing (a jar, a tyre, a mattress, a tap...) and the reveal shows that innocent thing.
+- Adults only in the cast (never beta or any child, never school things). No explicit words, body parts, sex acts, nudity, touching or suggestive poses. Everybody stays fully dressed.
+- No religion, no prayer, no masjid, nobody forced or insulted. If a line is only funny because it is dirty, cut it. It must pass TikTok's rules and be watchable by the owner's relatives.
+
+## Publish (TikTok through Buffer)
+Organization 6b0b061041bf8785cd4a4f9a; TikTok channel 6b2c0cc601be4a856ccc4578 (check with list_channels: the id changed once after a reconnect).
+1. `list_posts` with a dueAt filter for the slot window. If this series already has a post there, make nothing. Buffer holds at most 10 scheduled posts.
+2. Push the film to branch `story-videos` as `videos/shorts/<slug>.mp4` (never overwrite) and check that the raw.githubusercontent.com link answers 200.
+3. `upload_asset` with that url, wait until it is ready, then `create_post`: schedulingType automatic, mode customScheduled, dueAt at a random minute 02-26 inside the window (+03:00),
+   the caption, metadata {"tiktok": {"isAiGenerated": true}}. Confirm status "scheduled", the time, and isAiGenerated true.
+4. Film late? Schedule it if at least 5 minutes of the window are left; otherwise keep it for the next day's window, note that in progress.json (`waiting`) and do not post it at another time.
+   A waiting film is used first by the next run, which then makes no new one.
+Caption: one hook line + one Urdu line + 8-11 hashtags. expat: #pardesi #gulflife #saudiarabia #expatlife #overseaspakistani #punjabicomedy #desicomedy #funnyvideos #fyp #foryou #viral.
+islamic: #islamic #islamicstory #islamicreminder #muslim #urdustory #moralstory #sabaq #fyp #foryou #viral. comedy: #punjabicomedy #desicomedy #punjabifunny #doublemeaning #mianbiwi #funnyvideos #comedy #fyp #foryou #viral.
+
+## Notes
+- 2026-12-25: 3D cast, sets and tools built. The original project files of "Imandari ka Inam" were not in the repo, so the look was rebuilt from the published video.
+  Whisper needs max_tokens_per_second 40, or it cuts Hindi lines off and good voices look weak.

@@ -1,0 +1,363 @@
+{
+ "series": "comedy",
+ "slug": "dm01-achar-jar",
+ "title": {
+  "ur": "زور نال جی، زور نال!",
+  "sub": "Zor Naal Ji, Zor Naal!"
+ },
+ "caption": "Zor naal ji, zor naal! 😂 Gwandhi ne kandh de peechhe ki suneya? Aakhir tak dekho! 🤣\nزور نال جی، زور نال 😂\n\n#punjabicomedy #desicomedy #punjabifunny #doublemeaning #mianbiwi #funnyvideos #comedy #husbandwife #fyp #foryou #viral",
+ "shots": [
+  {
+   "id": "s01",
+   "mood": "sneaky",
+   "n": 54,
+   "scene": "out",
+   "cam": "at:.2,2.3,1.75,3.6",
+   "high": -0.2
+  },
+  {
+   "id": "s02",
+   "who": "begum",
+   "mood": "angry",
+   "hi": "ज़ोर नाल जी, थोड़ा होर ज़ोर नाल!",
+   "ur": "زور نال جی، تھوڑا ہور زور نال!",
+   "sub": "Zor naal ji, thoda hor zor naal!",
+   "scene": "k",
+   "cam": "two",
+   "hold": {
+    "mian": "jar"
+   },
+   "pose": {
+    "mian": "push",
+    "begum": "hips"
+   },
+   "moods": {
+    "mian": "sad"
+   },
+   "effort": "mian"
+  },
+  {
+   "id": "s03",
+   "who": "mian",
+   "mood": "sad",
+   "hi": "बेगम, मैं पूरा ज़ोर ला रिहा हां, बड़ा टाइट है!",
+   "ur": "بیگم، میں پورا زور لا رہیا ہاں، بڑا ٹائٹ اے!",
+   "sub": "Begum, main poora zor la reha haan, bada tight ae!",
+   "scene": "k",
+   "cam": "close:mian",
+   "pose": {
+    "mian": "push"
+   },
+   "effort": "mian"
+  },
+  {
+   "id": "s04",
+   "who": "dost",
+   "mood": "shock",
+   "label": "Gwandhi",
+   "hi": "हाए ओए! एह गुआंढी अद्धी रात नूं की कर रहे ने?",
+   "ur": "ہائے اوئے! ایہہ گوانڈی ادھی رات نوں کی کر رہے نیں؟",
+   "sub": "Haye oye! Eh gwandhi addhi raat nu ki kar rahe ne?",
+   "scene": "n",
+   "cam": "two",
+   "pose": {
+    "dost": "ear"
+   },
+   "look": {
+    "dost": "cam"
+   }
+  },
+  {
+   "id": "s05",
+   "who": "begum",
+   "mood": "sneaky",
+   "hi": "पैहलां थोड़ा तेल ला लओ, फेर आराम नाल हो जाएगा!",
+   "ur": "پہلاں تھوڑا تیل لا لو، فیر آرام نال ہو جائے گا!",
+   "sub": "Pehlan thoda tel la lo, pher aaram naal ho jayega!",
+   "scene": "k",
+   "cam": "close:begum",
+   "pose": {
+    "begum": "open"
+   }
+  },
+  {
+   "id": "s06",
+   "who": "mian",
+   "mood": "sneaky",
+   "hi": "तेल वी ला लिया, हुण तां हथ वी फिसल रिहा है!",
+   "ur": "تیل وی لا لیا، ہن تے ہتھ وی پھسل رہیا اے!",
+   "sub": "Tel vi la leya, hun taan hath vi phisal reha ae!",
+   "scene": "k",
+   "cam": "close:mian",
+   "pose": {
+    "mian": "open"
+   }
+  },
+  {
+   "id": "s07",
+   "who": "dost",
+   "label": "Gwandhi",
+   "mood": "shock",
+   "hi": "तौबा तौबा! कंध नाल कन्न ला के सुणदा हां!",
+   "ur": "توبہ توبہ! کندھ نال کن لا کے سندا ہاں!",
+   "sub": "Tauba tauba! Kandh naal kann la ke sunda haan!",
+   "scene": "n",
+   "cam": "close:dost",
+   "pose": {
+    "dost": "ear"
+   },
+   "look": {
+    "dost": "cam"
+   }
+  },
+  {
+   "id": "s08",
+   "who": "begum",
+   "mood": "angry",
+   "hi": "तुसीं छड्डो जी, तुहाडे कोलों नहीं होणा, मैं आप कर लैंदी हां!",
+   "ur": "تسیں چھڈو جی، تہاڈے کولوں نئیں ہونا، میں آپ کر لیندی ہاں!",
+   "sub": "Tusi chhaddo ji, tuhade kolon nahi hona, main aap kar laindi haan!",
+   "scene": "k",
+   "cam": "two",
+   "hold": {
+    "mian": "jar"
+   },
+   "pose": {
+    "mian": "push",
+    "begum": "give"
+   },
+   "moods": {
+    "mian": "sad"
+   }
+  },
+  {
+   "id": "s09",
+   "who": "mian",
+   "mood": "punch",
+   "hi": "नहीं नहीं! बस दो मिनट होर, अज मैं हार नहीं मन्नणी!",
+   "ur": "نئیں نئیں! بس دو منٹ ہور، اج میں ہار نئیں مننی!",
+   "sub": "Nahi nahi! Bas do minute hor, ajj main haar nahi mannani!",
+   "scene": "k",
+   "cam": "close:mian",
+   "pose": {
+    "mian": "point"
+   }
+  },
+  {
+   "id": "s10",
+   "mood": "build",
+   "n": 44,
+   "scene": "t",
+   "cam": "at:0,-.42,.68,.62",
+   "high": 0.12
+  },
+  {
+   "id": "s11",
+   "who": "mian",
+   "mood": "party",
+   "hi": "खुल गिआ! बेगम, खुल गिआ! अचार दा डब्बा खुल गिआ!",
+   "ur": "کھل گیا! بیگم، کھل گیا! اچار دا ڈبہ کھل گیا!",
+   "sub": "Khul gaya! Begum, khul gaya! Achaar da dabba khul gaya!",
+   "scene": "k",
+   "cam": "two",
+   "pose": {
+    "mian": "cheer",
+    "begum": "cheeks"
+   },
+   "moods": {
+    "begum": "happy"
+   }
+  },
+  {
+   "id": "s12",
+   "who": "dost",
+   "label": "Gwandhi",
+   "mood": "stare",
+   "hi": "अचार दा डब्बा? मैं तां कुझ होर ही समझिआ सी!",
+   "ur": "اچار دا ڈبہ؟ میں تے کجھ ہور ای سمجھیا سی!",
+   "sub": "Achaar da dabba?! Main taan kujh hor hi samjheya si!",
+   "scene": "n",
+   "cam": "close:dost",
+   "pose": {
+    "dost": "open"
+   },
+   "look": {
+    "dost": "cam"
+   }
+  },
+  {
+   "id": "s13",
+   "who": "begum",
+   "mood": "punch",
+   "hi": "भाई जान, कंध तों कन्न हटाओ, ते रोटी लै के आ जाओ!",
+   "ur": "بھائی جان، کندھ توں کن ہٹاؤ، تے روٹی لے کے آ جاؤ!",
+   "sub": "Bhai jaan, kandh ton kann hatao, te roti le ke aa jao!",
+   "scene": "k",
+   "cam": "close:begum",
+   "pose": {
+    "begum": "point"
+   },
+   "look": {
+    "begum": "cam"
+   }
+  },
+  {
+   "id": "s14",
+   "who": "mian",
+   "mood": "punch",
+   "hi": "ते अगली वार डब्बा खोलण वास्ते, तुहानूं ही बुलावांगे!",
+   "ur": "تے اگلی وار ڈبہ کھولن واسطے، تہانوں ای بلاواں گے!",
+   "sub": "Te agli vaar dabba kholan vaaste, tuhanu hi bulavange!",
+   "scene": "k",
+   "cam": "two",
+   "pose": {
+    "mian": "open",
+    "begum": "hips"
+   },
+   "moods": {
+    "begum": "happy"
+   },
+   "look": {
+    "mian": "cam"
+   }
+  },
+  {
+   "id": "s15",
+   "who": "dost",
+   "label": "Gwandhi",
+   "mood": "party",
+   "laugh": true,
+   "hi": "अचार तां कमाल दा है! पर दिल मेरा अजे वी धक धक करदा है!",
+   "ur": "اچار تے کمال دا اے! پر دل میرا اجے وی دھک دھک کردا اے!",
+   "sub": "Achaar taan kamaal da ae! Par dil mera aje vi dhak dhak karda ae!",
+   "scene": "end",
+   "cam": "two",
+   "pose": {
+    "dost": "heart",
+    "mian": "hips",
+    "begum": "down"
+   },
+   "moods": {
+    "mian": "happy",
+    "begum": "happy"
+   },
+   "look": {
+    "dost": "cam"
+   }
+  }
+ ],
+ "scenes": {
+  "out": {
+   "set": "street",
+   "night": true,
+   "chars": {}
+  },
+  "k": {
+   "set": "kitchen",
+   "night": true,
+   "chars": {
+    "mian": [
+     -0.42,
+     -0.05,
+     22
+    ],
+    "begum": [
+     0.42,
+     -0.05,
+     -22
+    ]
+   }
+  },
+  "t": {
+   "set": "kitchen",
+   "night": true,
+   "chars": {},
+   "props": [
+    [
+     "table",
+     [
+      0,
+      -0.4,
+      0
+     ]
+    ],
+    [
+     "jar",
+     [
+      0,
+      -0.42,
+      0.56
+     ]
+    ]
+   ]
+  },
+  "n": {
+   "set": "living",
+   "night": true,
+   "chars": {
+    "dost": [
+     0.12,
+     0.1,
+     -14
+    ]
+   },
+   "props": [
+    [
+     "wall",
+     [
+      -0.62,
+      -0.3,
+      0
+     ]
+    ]
+   ]
+  },
+  "end": {
+   "set": "kitchen",
+   "night": true,
+   "chars": {
+    "mian": [
+     -0.68,
+     0.12,
+     20
+    ],
+    "dost": [
+     0,
+     0.12,
+     0
+    ],
+    "begum": [
+     0.68,
+     0.12,
+     -20
+    ]
+   },
+   "props": [
+    [
+     "table",
+     [
+      0,
+      -0.45,
+      0
+     ]
+    ],
+    [
+     "roti",
+     [
+      -0.02,
+      -0.5,
+      0.56
+     ]
+    ],
+    [
+     "jar",
+     [
+      0.3,
+      -0.42,
+      0.56
+     ]
+    ]
+   ]
+  }
+ }
+}

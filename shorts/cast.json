@@ -1,0 +1,32 @@
+{
+ "mian": {
+  "name": "Mian",
+  "color": "#ffd23f",
+  "ref": "mian"
+ },
+ "begum": {
+  "name": "Begum",
+  "color": "#ff7eb3",
+  "ref": "begum"
+ },
+ "pardesi": {
+  "name": "Pardesi",
+  "color": "#ffd23f",
+  "ref": "pardesi"
+ },
+ "dost": {
+  "name": "Dost",
+  "color": "#7ed0ff",
+  "ref": "dost"
+ },
+ "baba": {
+  "name": "Baba Ji",
+  "color": "#8fe3b0",
+  "ref": "baba"
+ },
+ "beta": {
+  "name": "Beta",
+  "color": "#ffd98a",
+  "ref": "beta"
+ }
+}

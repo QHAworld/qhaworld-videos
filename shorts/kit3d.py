@@ -1,0 +1,354 @@
+"""QHA World 3D cast + sets for Blender (bpy).  Original characters, same look as "Imandari ka Inam":
+big round heads, big eyes, sculpted hair, full clothes, real sets, mouths that follow the voice.
+Units: metres. A character faces -Y, x to its left/right, z up. Head features are laid on the head ellipsoid."""
+import bpy, bmesh, math, random, numpy as np
+from mathutils import Vector, Matrix, Euler
+R3 = (.285, .265, .29)                       # head ellipsoid
+def surf(x, z, off=0.):                      # y of the face surface at x,z
+    q = 1 - (x / R3[0]) ** 2 - (z / R3[2]) ** 2
+    return -R3[1] * math.sqrt(max(q, .02)) - off
+_M = {}
+def mat(name, col, rough=.55, sheen=0., metal=0., emit=0., noise=0., scale=30., col2=None, wave=None, coat=0.):
+    if name in _M: return _M[name]
+    m = bpy.data.materials.new(name)
+    if m.node_tree is None: m.use_nodes = True
+    n = m.node_tree.nodes; l = m.node_tree.links; b = n.get('Principled BSDF')
+    c = lambda h: tuple((int(h[i:i + 2], 16) / 255) ** 2.2 for i in (1, 3, 5)) + (1,) if isinstance(h, str) else tuple(h) + (1,)
+    b.inputs['Base Color'].default_value = c(col); b.inputs['Roughness'].default_value = rough; b.inputs['Metallic'].default_value = metal
+    if sheen: b.inputs['Sheen Weight'].default_value = sheen
+    if coat: b.inputs['Coat Weight'].default_value = coat
+    if emit: b.inputs['Emission Color'].default_value = c(col); b.inputs['Emission Strength'].default_value = emit
+    if col2:
+        t = n.new('ShaderNodeTexWave' if wave else 'ShaderNodeTexNoise'); t.inputs['Scale'].default_value = scale
+        co = n.new('ShaderNodeTexCoord'); l.new(co.outputs['Object'], t.inputs['Vector'])
+        if wave: t.bands_direction = wave; t.inputs['Distortion'].default_value = 2.
+        r = n.new('ShaderNodeValToRGB'); r.color_ramp.elements[0].color = c(col); r.color_ramp.elements[1].color = c(col2)
+        r.color_ramp.elements[0].position = .35; r.color_ramp.elements[1].position = .65
+        l.new(t.outputs[0], r.inputs[0]); l.new(r.outputs[0], b.inputs['Base Color'])
+    if noise:
+        t = n.new('ShaderNodeTexNoise'); t.inputs['Scale'].default_value = scale; u = n.new('ShaderNodeBump'); u.inputs['Strength'].default_value = noise
+        u.inputs['Distance'].default_value = .02; l.new(t.outputs[0], u.inputs['Height']); l.new(u.outputs[0], b.inputs['Normal'])
+    _M[name] = m; return m
+def link(o, parent=None):
+    bpy.context.scene.collection.objects.link(o)
+    if parent: o.parent = parent
+    return o
+def empty(name, parent=None, loc=(0, 0, 0)):
+    o = bpy.data.objects.new(name, None); o.location = loc; return link(o, parent)
+def mesh(name, V, F, m, parent=None, loc=(0, 0, 0), smooth=True, sub=0, solid=0.):
+    me = bpy.data.meshes.new(name); me.from_pydata([tuple(v) for v in V], [], F); me.update()
+    o = bpy.data.objects.new(name, me); o.location = loc
+    for x in (m if isinstance(m, (list, tuple)) else [m]): me.materials.append(x)
+    if smooth: me.polygons.foreach_set('use_smooth', [True] * len(me.polygons))
+    if solid: s = o.modifiers.new('s', 'SOLIDIFY'); s.thickness = solid; s.offset = 0
+    if sub: s = o.modifiers.new('d', 'SUBSURF'); s.levels = s.render_levels = sub
+    return link(o, parent)
+def grid(rings, close=True, caps=True):      # rings: list of equal-length point lists
+    n = len(rings[0]); V = [p for r in rings for p in r]; F = []
+    for i in range(len(rings) - 1):
+        for j in range(n if close else n - 1): k = (j + 1) % n; F.append((i * n + j, i * n + k, (i + 1) * n + k, (i + 1) * n + j))
+    if caps and close: F.append(tuple(range(n))[::-1]); F.append(tuple((len(rings) - 1) * n + j for j in range(n)))
+    return V, F
+def lathe(name, prof, m, parent=None, loc=(0, 0, 0), n=32, sub=1, caps=True, solid=0., fold=0., k=9):   # prof [(z, rx, ry[, y])]; fold = cloth folds growing to the hem
+    R = []
+    for i, p in enumerate(prof):
+        z, rx, ry = p[:3]; y0 = p[3] if len(p) > 3 else 0; f = fold * i / (len(prof) - 1)
+        R.append([((rx * (1 + f * math.sin(k * a))) * math.cos(a), y0 + (ry * (1 + f * math.sin(k * a))) * math.sin(a), z) for a in (2 * math.pi * j / n for j in range(n))])
+    if prof[0][0] > prof[-1][0]: R = R[::-1]
+    V, F = grid(R, True, caps); return mesh(name, V, F, m, parent, loc, sub=sub, solid=solid)
+def ball(name, r, m, parent=None, loc=(0, 0, 0), rot=(0, 0, 0), seg=32):
+    if not isinstance(r, (tuple, list)): r = (r, r, r)
+    bm = bmesh.new(); bmesh.ops.create_uvsphere(bm, u_segments=seg, v_segments=seg // 2 + 4, radius=1); bmesh.ops.scale(bm, vec=r, verts=bm.verts)
+    me = bpy.data.meshes.new(name); bm.to_mesh(me); bm.free(); me.materials.append(m); me.polygons.foreach_set('use_smooth', [True] * len(me.polygons))
+    o = bpy.data.objects.new(name, me); o.location = loc; o.rotation_euler = rot; return link(o, parent)
+def box(name, size, m, parent=None, loc=(0, 0, 0), rot=(0, 0, 0), bev=.012):
+    x, y, z = [s / 2 for s in size]; V = [(a * x, b * y, c * z) for a in (-1, 1) for b in (-1, 1) for c in (-1, 1)]
+    F = [(0, 1, 3, 2), (4, 6, 7, 5), (0, 4, 5, 1), (2, 3, 7, 6), (0, 2, 6, 4), (1, 5, 7, 3)]
+    o = mesh(name, V, F, m, parent, loc, smooth=False); o.rotation_euler = rot
+    if bev: b = o.modifiers.new('b', 'BEVEL'); b.width = bev; b.segments = 3
+    return o
+def cyl(name, r, h, m, parent=None, loc=(0, 0, 0), rot=(0, 0, 0), r2=None, bev=.008, n=40):
+    r2 = r if r2 is None else r2; b = min(bev, r * .4, h * .3)
+    P = [(-h / 2, r - b, r - b), (-h / 2 + b, r, r), (h / 2 - b, r2, r2), (h / 2, max(r2 - b, .001), max(r2 - b, .001))]
+    o = lathe(name, P, m, parent, loc, n=n, sub=0); o.rotation_euler = rot; return o
+def tubes(name, paths, m, r, parent=None, loc=(0, 0, 0)):        # paths: [[(x,y,z,radius factor)...]...]
+    c = bpy.data.curves.new(name, 'CURVE'); c.dimensions = '3D'; c.bevel_depth = r; c.bevel_resolution = 2; c.resolution_u = 4; c.use_fill_caps = True
+    for p in paths:
+        s = c.splines.new('NURBS'); s.points.add(len(p) - 1); s.use_endpoint_u = True; s.order_u = min(4, len(p))
+        for q, v in zip(s.points, p): q.co = (*v[:3], 1); q.radius = v[3] if len(v) > 3 else 1
+    c.materials.append(m); o = bpy.data.objects.new(name, c); o.location = loc; return link(o, parent)
+def capsule(name, L, r1, r2, m, parent=None):                    # hangs down -Z from the origin
+    P = [(r1 * .95, .001, .001)] + [(r1 * math.sin(a), r1 * math.cos(a), r1 * math.cos(a)) for a in (1.2, .8, .4, 0)]
+    P += [(-L * t, r1 + (r2 - r1) * t, r1 + (r2 - r1) * t) for t in (.33, .66, 1)] + [(-L - r2 * math.sin(a), r2 * math.cos(a), r2 * math.cos(a)) for a in (.4, .8, 1.2)] + [(-L - r2 * .95, .001, .001)]
+    return lathe(name, P, m, parent, n=24, sub=0)
+
+HAIR = {'black': ('#17110e', '#2c1f18'), 'brown': ('#2e1a10', '#5a3520'), 'white': ('#d9d6d0', '#f6f4f0'), 'grey': ('#6d6a68', '#9a9794')}
+class Char:
+    """spec keys: skin, cloth, cloth2, hair (colour), style short|curly|bald|none, moustache 0-2, beard 0-1, scarf (colour), cap (colour),
+    vest (colour), uniform (bool: trousers + belt), belly 0-1, scale, glasses, earrings"""
+    def __init__(s, name, sp):
+        s.name = name; s.sp = sp; rg = random.Random(name); P = name + '_'
+        s.root = empty(P + 'root'); s.root.scale = (sp.get('scale', 1),) * 3; s.torso = empty(P + 'torso', s.root, (0, 0, .42)); s.neck = empty(P + 'neck', s.torso, (0, 0, .69)); s.headp = empty(P + 'head', s.neck, (0, -.01, .27))
+        skin = mat(P + 'skin', sp['skin'], .48, coat=.08); cloth = mat(P + 'cloth', sp['cloth'], .85, .4, noise=.25, scale=260); cl2 = mat(P + 'cl2', sp.get('cloth2', sp['cloth']), .85, .3, noise=.25, scale=260)
+        s._head(P, skin, sp, rg); s._body(P, skin, cloth, cl2, sp); s._pose = {}
+    def _head(s, P, skin, sp, rg):
+        H = s.headp; ball(P + 'skull', R3, skin, H, seg=56)
+        for k in (-1, 1): ball(P + 'ear', (.035, .05, .068), skin, H, (k * .283, .015, -.01), (0, k * .15, 0)); ball(P + 'cheek', (.055, .03, .042), mat(P + 'blush', sp.get('blush', sp['skin']), .6), H, (k * .158, surf(k * .158, -.08) + .0265, -.08))
+        ball(P + 'nose', (.040, .042, .034) if not sp.get('bignose') else (.056, .055, .045), skin, H, (0, surf(0, -.045) - .012, -.045))
+        ball(P + 'neckm', (.085, .08, .12), skin, s.neck, (0, 0, .02))
+        W, I, K = mat('eyewhite', '#f7f5f0', .12, coat=.6), mat(P + 'iris', sp.get('eye', '#3d2212'), .15, coat=.6), mat('pupil', '#050404', .1, coat=.8)
+        s.eyes = []; s.lids = []; s.low = []; r = .083
+        for k in (-1, 1):
+            c = (k * .102, surf(.102, .045) + .047, .045); o = empty(P + 'eye', H, c); V = []; F = []; mi = []; n = 40; T = [0] + [math.radians(x) for x in (4, 8, 12, 15, 15.3, 20, 25, 29, 29.4, 36, 50, 70, 90, 110, 130, 150, 170)]
+            for t in T[1:]: V += [(r * math.sin(t) * math.cos(a), -r * math.cos(t), r * math.sin(t) * math.sin(a)) for a in (2 * math.pi * j / n for j in range(n))]
+            for i in range(len(T) - 2):
+                for j in range(n): F.append((i * n + j, i * n + (j + 1) % n, (i + 1) * n + (j + 1) % n, (i + 1) * n + j)); mi.append(2 if T[i + 2] <= math.radians(15.1) else 1 if T[i + 2] <= math.radians(29.1) else 0)
+            F.append(tuple(range(n))[::-1]); mi.append(2); e = mesh(P + 'eyeb', V, F, [W, I, K], o); e.data.polygons.foreach_set('material_index', mi)
+            ball(P + 'glint', (.011, .0028, .011), mat('glint', '#ffffff', .3, emit=1.5), o, (-.022, -r * .945, .026), (-.30, 0, -.27), seg=16); s.eyes.append(o)
+            for up, L in ((1, s.lids), (0, s.low)):          # half shells turning about X
+                q = r * 1.045; Rr = [[(q * math.sin(t) * math.cos(a), -q * math.sin(t) * math.sin(a), q * math.cos(t)) for a in (math.pi * (j / 24 * 1.3 - .15) for j in range(25))] for t in (math.radians(2 + 88 * i / 14) for i in range(15))]
+                V, F = grid(Rr, False, False); d = mesh(P + 'lid', V, F, skin, H, c, solid=.006); d['up'] = up; L.append(d)
+                if up and sp.get('lash'): tubes(P + 'lash', [[(q * 1.02 * math.cos(a), -q * 1.02 * math.sin(a), 0, .6 + .5 * math.sin(a)) for a in (math.pi * j / 12 for j in range(13))]], mat('lash', '#0c0806', .5), .0052, d)
+        hc = HAIR.get(sp.get('hair', 'black'), HAIR['black']); hm = mat(P + 'hair', hc[0], .62, col2=hc[1], scale=14); s.brows = []
+        for k in (-1, 1):
+            o = empty(P + 'brow', H, (k * .105, 0, .165)); w = sp.get('browr', .0115); s.brows.append(o)
+            tubes(P + 'browm', [[(x, surf(k * .105 + x, .165 + z, .006), z, f) for x, z, f in [(-k * .058, -.008, .8), (-k * .03, .010, 1.15), (0, .017, 1.2), (k * .03, .012, .95), (k * .058, -.006, .4)]]], hm, w, o)
+        s._mouth(P, H, sp)
+        def dirp(th, az, f): return Vector((R3[0] * f * math.sin(th) * math.sin(az), -R3[1] * f * math.sin(th) * math.cos(az), R3[2] * f * math.cos(th)))
+        def line(az): c = math.cos(az); return math.radians(sp.get('hairline', 47)) + math.radians(74) * (1 - c) / 2 + (math.radians(10) * max(0, math.sin(abs(az) * 2)) if abs(az) < 1.6 else 0)   # hairline: front high, back low
+        st = sp.get('style', 'short')
+        if st in ('short', 'curly') and not sp.get('scarf'):
+            Rr = [[dirp(line(a) * t * .97, a, 1.035) for a in (2 * math.pi * j / 48 for j in range(48))] for t in [.02] + [i / 10 for i in range(1, 11)]]; V, F = grid(Rr, True, True); mesh(P + 'scalp', V, F, hm, H, sub=1)
+            pa = []; whorl = .35
+            for i in range(560 if st == 'short' else 520):
+                a = rg.uniform(-math.pi, math.pi); L = line(a); t0 = L * math.sqrt(rg.uniform(.0, .85)); t1 = min(L * rg.uniform(1.0, 1.10), t0 + rg.uniform(.45, .8)); sw = rg.uniform(.15, .45) * (1 if sp.get('part', 1) > 0 else -1); lift = rg.uniform(1.05, 1.13); p = []
+                for j in range(6):
+                    u = j / 5; th = t0 + (t1 - t0) * u; az = a + sw * u * (.4 + math.sin(th)); f = 1.03 + (lift - 1.03) * math.sin(math.pi * min(1, u * .9 + .1))
+                    if st == 'curly': f += .035 * math.sin(u * 13 + i); az += .10 * math.cos(u * 13 + i) / max(.4, math.sin(th))
+                    p.append((*dirp(th, az, f), (.5 + .7 * math.sin(math.pi * (u * .85 + .12)))))
+                pa.append(p)
+            tubes(P + 'strands', pa, hm, .0125 if st == 'short' else .017, H)
+        if st == 'bald' :
+            pa = [[(*dirp(math.radians(t), az * k, 1.02), 1 - .5 * u) for u, t in enumerate((74, 86, 98))] for k in (-1, 1) for az in np.linspace(1.45, 3.1, 34)]; tubes(P + 'side', [[(*q[:3], 1 - .3 * i) for i, q in enumerate(p)] for p in pa], hm, .013, H)
+        b = sp.get('beard', 0)
+        if b:
+            pa = []
+            for i in range(1500):
+                a = rg.uniform(-1.62, 1.62); lo = math.radians(100 if abs(a) > 1.0 else 128 - 0 * abs(a)); th = rg.uniform(lo, math.radians(158)); q = dirp(th, a, 1.0)
+                if abs(q.x) < .098 and q.z > -.215 and q.y < 0: continue
+                L = b * rg.uniform(.35, .75); d = Vector((q.x * .5, -abs(q.y) * .25 - .02, -.35)).normalized(); pa.append([(*q, 1), (*(q + d * .05 * L + q.normalized() * .018), .9), (*(q + d * .12 * L + q.normalized() * .012), .25)])
+            tubes(P + 'beard', pa, hm, .0058, H)
+            V, F = grid([[dirp(math.radians(t), a, 1.012) for a in np.linspace(-1.6, 1.6, 40)] for t in np.linspace(134, 160, 8)], False, False); mesh(P + 'beardb', V, F, hm, H)
+        mo = sp.get('moustache', 0)
+        if mo:
+            pa = []
+            for k in (-1, 1):
+                for i in range(9):
+                    h = i / 8; pa.append([(k * x * (1 if mo == 1 else 1.35), surf(k * x * (1 if mo == 1 else 1.35), z, .010 + .012 * (1 - abs(h - .5))), z, f) for x, z, f in [(.006, -.088 - .020 * h, .9), (.035, -.090 - .022 * h, 1.2), (.066, -.103 - .016 * h, 1.0), (.092, -.108 - .004 * h + (.022 if mo == 2 else -.008), .35)]])
+            tubes(P + 'mo', pa, hm, .0072 if mo == 1 else .0088, H)
+        if sp.get('scarf'):
+            sm = mat(P + 'scarf', sp['scarf'], .8, .5, noise=.3, scale=180); n = 48; Rr = []
+            for i in range(17):                               # pole at -Y: a clean oval opening for the face
+                t = math.radians(48 + 124 * (i / 16)); ring = []
+                for j in range(n):
+                    a = 2 * math.pi * j / n; f = 1.09 + .035 * min(1, i / 4) + .012 * math.sin(7 * a + i * .5) * min(1, i / 5); ex = 1 + (.10 if math.sin(a) < 0 else -.06) * math.sin(a) ** 2 * (1 - i / 16)
+                    tt = t * ex; ring.append((R3[0] * f * math.sin(tt) * math.cos(a), -R3[1] * f * math.cos(tt) - (.02 if i == 0 else 0), R3[2] * f * math.sin(tt) * math.sin(a)))
+                Rr.append(ring)
+            V, F = grid(Rr, True, False); mesh(P + 'scarfh', V, F, sm, H, sub=1, solid=.014)
+            lathe(P + 'drape', [(.94, .15, .14, .01), (.86, .205, .185, .005), (.74, .265, .225), (.60, .30, .25), (.46, .315, .265), (.34, .325, .275)], sm, s.root, n=64, sub=1, caps=False, solid=.012, fold=.07, k=11).location.z = .14
+        if sp.get('cap'):
+            cm = mat(P + 'cap', sp['cap'], .8, .3, noise=.5, scale=120); o = lathe(P + 'capm', [(.105, .283, .268), (.15, .285, .270), (.24, .262, .248), (.285, .235, .222), (.305, .16, .15), (.310, .01, .01)], cm, H, (0, .012, 0), sub=2); o.rotation_euler.x = -.10
+        if sp.get('earrings'):
+            for k in (-1, 1): ball(P + 'er', (.016, .016, .030), mat('gold', '#e8b23a', .25, metal=1), H, (k * .285, -.02, -.10), seg=16)
+        if sp.get('glasses'):
+            g = mat('frame', '#1b1b1e', .3)
+            for k in (-1, 1): tubes(P + 'gl', [[(k * .105 + .085 * math.cos(a), surf(.105, .045) - .062, .045 + .078 * math.sin(a), 1) for a in (2 * math.pi * j / 20 for j in range(22))]], g, .006, H)
+            tubes(P + 'gb', [[(-.022, surf(0, .05) - .05, .06, 1), (0, surf(0, .05) - .055, .066, 1), (.022, surf(0, .05) - .05, .06, 1)]], g, .006, H)
+    def _mouth(s, P, H, sp):
+        zc = -.142; N = 40; W = .070
+        def shape(op, wide, smile, kind):
+            V = []; w = W * (1 + .22 * wide); h = .0045 + .058 * op
+            def pt(x, z, off): z2 = zc + z + smile * .030 * ((x / W) ** 2 - .35); return (x, surf(x, z2, off), z2)
+            if kind == 'lips':
+                for i in range(N):
+                    a = 2 * math.pi * i / N; x = w * math.cos(a); up = math.sin(a) > 0; z = (h * .45 if up else h) * math.sin(a); r = (.0085 if up else .0105) * (.55 + .45 * abs(math.sin(a)))
+                    for j in range(8): b = 2 * math.pi * j / 8; V.append(pt(x + r * math.cos(b) * math.cos(a), z + r * math.cos(b) * (math.sin(a) or .01), .004 + r * .9 * math.sin(b)))
+            else:
+                k = {'in': (1, 1, -.0, .0020), 'teeth': (.72, .36, .30, .0034), 'tongue': (.55, .42, -.52, .0032)}[kind]
+                for i in range(9):
+                    t = i / 8
+                    for j in range(N): a = 2 * math.pi * j / N; x = w * k[0] * t * math.cos(a); zz = math.sin(a) * t; z = (h * .45 if zz > 0 else h) * zz * k[1] + h * k[2] * (.45 if k[2] > 0 else 1); V.append(pt(x, z, k[3]))
+            return V
+        F1 = [(i * 8 + j, i * 8 + (j + 1) % 8, ((i + 1) % N) * 8 + (j + 1) % 8, ((i + 1) % N) * 8 + j) for i in range(N) for j in range(8)]
+        F2 = [(i * N + j, (i + 1) * N + j, (i + 1) * N + (j + 1) % N, i * N + (j + 1) % N) for i in range(8) for j in range(N)]; s.mk = []
+        for kind, F, m in (('in', F2, mat('mouthin', '#2a0a0c', .6)), ('tongue', F2, mat('tongue', '#b8474c', .4)), ('teeth', F2, mat('teeth', '#f4f0e6', .25)), ('lips', F1, mat(P + 'lips', sp.get('lips', '#a85a4a'), .4))):
+            o = mesh(P + kind, shape(0, 0, 0, kind), F, m, H); o.shape_key_add(name='Basis')
+            for kn, a in (('open', (1, 0, 0)), ('wide', (0, 1, 0)), ('smile', (0, 0, 1))):
+                kb = o.shape_key_add(name=kn); kb.slider_min = -1; kb.slider_max = 1.5
+                for v, q in zip(kb.data, shape(*a, kind)): v.co = q
+            s.mk.append(o)
+    def _body(s, P, skin, cloth, cl2, sp):
+        b = sp.get('belly', .2); T = s.torso; uni = sp.get('uniform'); shoe = mat(P + 'shoe', sp.get('shoe', '#3a2418'), .4)
+        hem = -.02 if uni else -.16
+        lathe(P + 'shirt', [(.70, .07, .065), (.665, .13, .10), (.62, .185, .13), (.54, .215, .15), (.42, .225 + .02 * b, .16 + .05 * b, -.02 * b), (.27, .23 + .05 * b, .165 + .10 * b, -.05 * b), (.12, .235 + .045 * b, .17 + .07 * b, -.03 * b), (hem, .245 + .03 * b, .18 + .04 * b), (hem - .012, .235 + .03 * b, .17 + .04 * b)], cloth, T, n=48, sub=2, fold=0 if uni else .03, k=8)
+        lathe(P + 'collar', [(.655, .108, .10), (.70, .098, .092), (.735, .094, .088)], cl2 if sp.get('cloth2') else cloth, T, n=32, sub=1, caps=False, solid=.014)
+        bt = mat(P + 'btn', sp.get('btn', '#7a5230'), .3)
+        for i in range(3 if not uni else 5): z = .60 - i * .075; ry = np.interp(z, [.12, .27, .42, .54, .62], [.17 + .10 * b, .165 + .15 * b, .16 + .07 * b, .15, .13]); ball(P + 'b', (.010, .006, .010), bt, T, (0, -ry - .002, z), seg=12)
+        if not uni: tubes(P + 'placket', [[(0, -.125, .625, 1), (0, -.152, .53, 1), (0, -.166 - .07 * b, .41, 1)]], cl2, .010, T)
+        if sp.get('vest'):
+            vm = mat(P + 'vest', sp['vest'], .7, .3, noise=.3, scale=200); n = 40; prof = [(.655, .14, .112), (.60, .200, .148), (.50, .228, .172), (.38, .24 + .02 * b, .185 + .06 * b), (.22, .25 + .05 * b, .19 + .11 * b), (.06, .26 + .04 * b, .195 + .08 * b)]
+            Rr = [[(rx * math.cos(a), ry * math.sin(a), z) for a in (math.radians(-90 + g + (360 - 2 * g) * j / n) for j in range(n + 1))] for (z, rx, ry), g in zip(prof, (38, 26, 19, 14, 12, 14))]; V, F = grid(Rr, False, False); mesh(P + 'vestm', V, F, vm, T, sub=1, solid=.014)
+        if uni: lathe(P + 'belt', [(.035, .243 + .03 * b, .178 + .05 * b), (-.005, .243 + .03 * b, .178 + .05 * b)], mat('belt', '#23170f', .4), T, n=40, sub=1, caps=False, solid=.012); box(P + 'buckle', (.05, .012, .036), mat('gold', '#e8b23a', .25, metal=1), T, (0, -.19 - .05 * b, .015), bev=.004)
+        leg = mat(P + 'leg', sp.get('trouser', sp['cloth']), .85, .3, noise=.25, scale=260); s.legs = []
+        lathe(P + 'hip', [(.06, .20, .15), (-.02, .215, .155), (-.12, .18, .13)], leg, T, n=32, sub=1)
+        for k in (-1, 1):
+            g = empty(P + 'leg', s.root, (k * .095, 0, .40)); s.legs.append(g)
+            lathe(P + 'legm', [(.03, .10, .11), (-.12, .098, .105), (-.25, .088, .09), (-.33, .072 if not uni else .078, .078), (-.345, .066 if not uni else .076, .072)], leg, g, n=28, sub=1); ball(P + 'shoe', (.062, .115, .048), shoe, g, (0, -.045, -.355))
+        s.arm = []; s.L1, s.L2 = .225, .215
+        for k in (-1, 1):
+            sh = empty(P + 'sh', T, (k * .185, 0, .575)); el = empty(P + 'el', T); u = capsule(P + 'up', s.L1, .073, .062, cloth, sh); capsule(P + 'fo', s.L2 - .035, .062, .056 if not uni else .05, cloth, el)
+            lathe(P + 'cuff', [(-.165, .060, .060), (-.20, .062, .062)], cl2 if sp.get('cloth2') else cloth, el, n=24, sub=1, caps=False, solid=.010)
+            h = empty(P + 'hand', el, (0, 0, -s.L2 - .03)); ball(P + 'palm', (.042, .026, .048), skin, h, seg=24)
+            for i in range(4): x = (i - 1.5) * .019; tubes(P + 'f', [[(x, 0, -.030, 1), (x * 1.08, -.004, -.060, 1), (x * 1.1, -.014, -.082 + .006 * abs(i - 1.3), .85)]], skin, .0112, h)
+            tubes(P + 'th', [[(-k * .034, -.004, .008, 1.05), (-k * .055, -.012, -.014, 1.05), (-k * .058, -.020, -.040, .85)]], skin, .0125, h); s.arm.append((sh, el, h, k))
+    # ---- posing -------------------------------------------------------------------------------------------------
+    def hand(s, i, tgt):                                       # 2-bone reach, tgt in torso space
+        sh, el, h, k = s.arm[i]; A = Vector(sh.location); d = Vector(tgt) - A; L = min(max(d.length, .12), s.L1 + s.L2 - .004); d.normalize()
+        a = math.acos(max(-1, min(1, (s.L1 ** 2 + L * L - s.L2 ** 2) / (2 * s.L1 * L)))); pole = Vector((k * .75, .45, -.55)); pole = (pole - d * pole.dot(d)).normalized()
+        E = A + (d * math.cos(a) + pole * math.sin(a)) * s.L1; T = A + d * L
+        def aim(o, p, v): z = -v.normalized(); x = Vector((1, 0, 0)); y = z.cross(x); y = y.normalized() if y.length > .05 else Vector((0, 1, 0)); x = y.cross(z).normalized(); o.matrix_local = Matrix.Translation(p) @ Matrix((x, y, z)).transposed().to_4x4()
+        aim(sh, A, E - A); aim(el, E, T - E)
+    def face(s, op=0, wide=0, smile=0, blink=0, gaze=(0, 0), brow=0, brow1=0, tilt=0, squint=0):
+        for o in s.mk: k = o.data.shape_keys.key_blocks; k['open'].value = op; k['wide'].value = wide; k['smile'].value = smile
+        for e in s.eyes: e.rotation_euler = (-gaze[1] * .38, 0, gaze[0] * .50)
+        c = max(blink, squint * .45)
+        for l in s.lids: l.rotation_euler.x = math.radians(-44 + 50 * c)            # upper lid: back over the eye -> down in front
+        for l in s.low: l.rotation_euler = (math.radians(180 + 50 - 24 * max(blink * .6, squint)), 0, 0)
+        for i, b in enumerate(s.brows): k = -1 if i == 0 else 1; b.location.z = .165 + .030 * brow + (.030 * brow1 if i == 0 else -.010 * brow1); b.rotation_euler.y = k * tilt * .35; b.location.y = -.004 * abs(brow)
+
+POSE = {  # (left-screen hand, right-screen hand) in torso space (x, y, z); None = relaxed
+ 'down': ((-.29, -.05, .20), (.29, -.05, .20)), 'hips': ((-.27, -.04, .16), (.27, -.04, .16)), 'open': ((-.36, -.25, .38), (.36, -.25, .38)),
+ 'raise': ((-.40, -.10, .86), (.29, -.05, .20)), 'cheer': ((-.40, -.08, .90), (.40, -.08, .90)), 'point': ((-.18, -.42, .55), (.29, -.05, .20)),
+ 'phone': ((-.29, -.05, .20), (.27, -.10, .80)), 'hold': ((-.10, -.34, .36), (.10, -.34, .36)), 'think': ((-.29, -.05, .20), (.09, -.32, .66)),
+ 'dua': ((-.09, -.32, .52), (.09, -.32, .52)), 'heart': ((-.02, -.24, .47), (.29, -.05, .20)), 'cheeks': ((-.22, -.26, .74), (.22, -.26, .74)),
+ 'cross': ((.10, -.25, .36), (-.10, -.27, .32)), 'give': ((-.12, -.46, .40), (.29, -.05, .20)), 'ear': ((-.33, -.10, .92), (.29, -.05, .20)), 'push': ((-.14, -.42, .50), (.14, -.42, .50))}
+MOOD = {  # smile, brow, brow1, tilt, squint
+ 'calm': (.35, 0, 0, 0, 0), 'happy': (1, .35, 0, 0, .15), 'party': (1.1, .6, 0, 0, .25), 'sad': (-.8, .15, 0, -.9, .25), 'angry': (-.6, -.55, 0, .9, .25), 'shock': (-.1, 1.3, 0, -.3, 0),
+ 'sneaky': (.7, -.1, .8, .3, .5), 'innocent': (.4, .8, 0, -.5, 0), 'punch': (.8, .2, .9, .2, .25), 'stare': (-.2, -.25, .7, .2, .45), 'build': (.2, .4, 0, 0, 0)}
+
+# ================================================== SETS =========================================================
+def area(loc, tgt, size, power, col=(1, .9, .78)):
+    l = bpy.data.lights.new('a', 'AREA'); l.size = size; l.energy = power; l.color = col; o = bpy.data.objects.new('a', l); o.location = loc; o.rotation_euler = (Vector(tgt) - Vector(loc)).to_track_quat('-Z', 'Y').to_euler(); return link(o)
+def point(loc, power, col=(1, .7, .4), r=.08): l = bpy.data.lights.new('p', 'POINT'); l.energy = power; l.color = col; l.shadow_soft_size = r; o = bpy.data.objects.new('p', l); o.location = loc; return link(o)
+def sun(rot, power, col, ang=.06): l = bpy.data.lights.new('s', 'SUN'); l.energy = power; l.color = col; l.angle = ang; o = bpy.data.objects.new('s', l); o.rotation_euler = rot; return link(o)
+def sky(c, s=1.):
+    w = bpy.data.worlds.new('w'); bpy.context.scene.world = w
+    if w.node_tree is None: w.use_nodes = True
+    b = w.node_tree.nodes.get('Background'); b.inputs[0].default_value = (*c, 1); b.inputs[1].default_value = s
+def arch(loc, w, h, m, parent=None, depth=.05):        # filled pointed arch panel facing -Y
+    P = [(-w / 2, 0), (w / 2, 0), (w / 2, h * .62)] + [(w / 2 * math.cos(t) ** 1.0, h * .62 + h * .38 * math.sin(t) ** .85) for t in np.linspace(.12, math.pi - .12, 18)] + [(-w / 2, h * .62)]
+    n = len(P); V = [(x, 0, z) for x, z in P] + [(x, depth, z) for x, z in P]; F = [tuple(range(n)), tuple(range(n, 2 * n))[::-1]] + [(i, i + n, (i + 1) % n + n, (i + 1) % n) for i in range(n)]
+    return mesh('arch', V, F, m, parent, loc, smooth=False)
+def lantern(loc, power=18): cyl('lt', .05, .03, mat('brass', '#a8752c', .3, metal=1), None, (loc[0], loc[1], loc[2] + .10)); ball('lg', (.07, .07, .09), mat('lampglow', '#ffd9a0', .3, emit=5), None, loc, seg=20); cyl('lb', .045, .025, mat('brass', '#a8752c', .3, metal=1), None, (loc[0], loc[1], loc[2] - .10)); tubes('lc', [[(loc[0], loc[1], loc[2] + .1, 1), (loc[0], loc[1], 3.2, 1)]], mat('brass', '#a8752c', .3, metal=1), .006); point((loc[0], loc[1] - .16, loc[2]), power)
+def rug(loc, w, d, a='#8c2f2b', b='#d9a441', c='#28536b'):
+    box('rug', (w, d, .02), mat('rug' + a, a, .95), None, (loc[0], loc[1], .01))
+    for i, (q, k) in enumerate(((.86, b), (.80, c), (.55, a), (.50, b), (.44, a))): box('rugi', (w * q, d * q, .02), mat('rug' + k, k, .95), None, (loc[0], loc[1], .012 + .0025 * i), bev=.002)
+def dark(h, k=.86): return '#' + ''.join('%02x' % int(int(h[i:i + 2], 16) * k) for i in (1, 3, 5))
+def room(wall='#c98d5b', wall2='#b57a4b', floor='#8a5a38', night=False, win=True):
+    m = mat('wall' + wall, wall, .9, col2=wall2, scale=1.3); box('back', (7, .1, 3.4), m, None, (0, 1.75, 1.7), bev=0); box('floor', (7, 7, .1), mat('floor' + floor, floor, .6, col2=dark(floor), scale=2.2), None, (0, 0, -.05), bev=0)
+    for k in (-1, 1): box('side', (.1, 7, 3.4), m, None, (k * 2.6, 0, 1.7), bev=0)
+    box('skirt', (7, .03, .12), mat('wood', '#5d3820', .5), None, (0, 1.69, .06)); sky((.10, .09, .12) if night else (.55, .5, .45), .8 if night else .55)
+    if win:
+        arch((1.15, 1.685, 1.15), .72, 1.15, mat('frame2', '#5d3820', .5)); arch((1.15, 1.665, 1.20), .60, 1.03, mat('nightsky' if night else 'daysky', '#24365f' if night else '#bfe3f5', .5, emit=.9 if night else 2.2))
+        box('mull', (.03, .03, 1.0), mat('frame2', '#5d3820', .5), None, (1.15, 1.65, 1.68)); box('mull', (.6, .03, .03), mat('frame2', '#5d3820', .5), None, (1.15, 1.65, 1.6))
+        if night: ball('moon', .07, mat('moon', '#fff6d8', .5, emit=6), None, (1.28, 1.66, 1.95), seg=20)
+    area((-1.8, -2.6, 2.9), (0, .2, 1.1), 1.8, 85 if night else 130, (1, .80, .60) if night else (1, .93, .84)); area((2.3, -1.8, 2.0), (0, 0, 1.1), 1.4, 28 if night else 50, (.55, .68, 1)); area((.9, 1.4, 2.9), (0, 0, 1.3), .8, 60, (1, .82, .62))
+def table(loc=(0, -.42), w=1.15, d=.55, h=.52, cloth='#2f6f6a'):
+    W = mat('wood', '#5d3820', .5); box('top', (w, d, .05), W, None, (loc[0], loc[1], h)); box('tc', (w * .8, d + .02, .012), mat('tc' + cloth, cloth, .9), None, (loc[0], loc[1], h + .03), bev=.004)
+    for a in (-1, 1):
+        for b in (-1, 1): box('tl', (.06, .06, h), W, None, (loc[0] + a * (w / 2 - .06), loc[1] + b * (d / 2 - .06), h / 2))
+    return h + .037
+def _kitchen(night=True):
+    room('#7d9a86', '#6b8a76', night=night); W = mat('wood', '#5d3820', .5); C = mat('cab', '#c7733a', .55)
+    box('counter', (3.0, .5, .8), C, None, (-1.0, 1.42, .4)); box('ctop', (3.05, .55, .05), mat('stone', '#d8cdbb', .35), None, (-1.0, 1.41, .83))
+    for i in range(4): box('door', (.62, .02, .62), mat('cab2', '#d98a4e', .5), None, (-2.1 + i * .70, 1.155, .42)); ball('kn', .018, mat('brass', '#a8752c', .3, metal=1), None, (-1.88 + i * .70, 1.13, .5), seg=12)
+    box('shelf', (1.7, .22, .04), W, None, (-1.0, 1.58, 1.75))
+    for i, c in enumerate(('#b5402f', '#e0a63a', '#3f7f6b', '#d9d2c4', '#7a4a86')): lathe('pot', [(0, .05, .05), (.03, .075, .075), (.11, .07, .07), (.14, .045, .045), (.16, .05, .05)], mat('pot' + c, c, .35, coat=.4), None, (-1.65 + i * .32, 1.56, 1.77))
+    lathe('handi', [(0, .09, .09), (.05, .14, .14), (.13, .13, .13), (.17, .10, .10), (.19, .11, .11)], mat('steel', '#b9bcc2', .25, metal=1), None, (-.25, 1.36, .855)); lantern((-.55, .9, 2.35), 26 if night else 8)
+def _living(night=False):
+    room('#c98d5b', '#b87c4c', night=night); rug((0, -.1), 2.6, 1.8); W = mat('wood', '#5d3820', .5); S = mat('sofa', '#7a2f3a', .85, .4)
+    box('sofa', (1.7, .62, .34), S, None, (-.75, 1.22, .24), bev=.07); box('sofab', (1.7, .2, .62), S, None, (-.75, 1.52, .62), bev=.08)
+    for k in (-1, 1): box('arm', (.2, .62, .5), S, None, (-.75 + k * .85, 1.22, .32), bev=.08); box('cush', (.36, .14, .34), mat('cush', '#e0a63a', .9, .3), None, (-.75 + k * .45, 1.26, .56), (.25, 0, k * .15), bev=.06)
+    box('pf', (.62, .03, .44), mat('gold2', '#b98d3c', .35, metal=.6), None, (-.75, 1.685, 1.85)); box('pi', (.52, .035, .34), mat('pic', '#3f7f6b', .7, col2='#e6d3a8', scale=5), None, (-.75, 1.678, 1.85), bev=0); lantern((-1.75, 1.1, 2.2), 24 if night else 8)
+def _dorm(night=True):
+    room('#86a3ad', '#7894a0', floor='#8d8f92', night=night); B = mat('bunk', '#49626e', .4, metal=.3); Mx = mat('mattress', '#e4e0d6', .9)
+    for k in (-1, 1):
+        for z in (.45, 1.42):
+            box('bed', (.85, 1.7, .06), B, None, (k * 1.75, .75, z)); box('mt', (.80, 1.62, .13), Mx, None, (k * 1.75, .75, z + .09), bev=.04); box('bl', (.82, .95, .06), mat('blk' + str(k) + str(z), {(-1, .45): '#c0553d', (-1, 1.42): '#3f7f9b', (1, .45): '#d9a441', (1, 1.42): '#5b8a5a'}[(k, z)], .95, .3), None, (k * 1.75, .50, z + .16), bev=.03); box('pl', (.55, .3, .12), mat('pillow', '#f6f3ec', .9), None, (k * 1.75, 1.38, z + .2), bev=.05)
+        for y in (-.1, 1.6):
+            for x in (-.42, .42): cyl('post', .028, 2.0, B, None, (k * 1.75 + x, y, 1.0))
+    box('suit', (.5, .22, .38), mat('suitcase', '#8c2f2b', .5), None, (-.72, 1.45, .19), bev=.04); box('sh', (.2, .03, .03), mat('blackp', '#151517', .4), None, (-.72, 1.45, .41)); lantern((0, .9, 2.45), 24 if night else 6)
+def _street(night=False):
+    sky((.05, .07, .16) if night else (.50, .72, .95), 1. if night else .9); box('road', (9, 9, .1), mat('road', '#8f8478', .95, noise=.6, scale=60), None, (0, 0, -.05), bev=0); box('walk', (9, 1.2, .16), mat('pave', '#c9b9a2', .9), None, (0, 1.6, .03))
+    for i, (c, h, w) in enumerate((('#d9a066', 3.4, 1.6), ('#c7744f', 2.6, 1.5), ('#e3c9a0', 3.9, 1.7), ('#8fae9b', 3.0, 1.6))):
+        x = -2.5 + i * 1.65; box('house', (w, 1.4, h), mat('h' + c, c, .9, noise=.3, scale=20), None, (x, 3.0, h / 2), bev=.03); arch((x - .3, 2.27, .05), .52, 1.15, mat('door' + str(i), ('#2f6f6a', '#5d3820', '#8c2f2b', '#28536b')[i], .5)); box('aw', (1.1, .5, .04), mat('aw' + str(i), ('#c0553d', '#e0a63a', '#3f7f6b', '#b5402f')[i], .8), None, (x, 2.1, 1.55), (.35, 0, 0))
+        for z in np.arange(1.95, h - .4, .9): box('wf', (.5, .05, .55), mat('frame2', '#5d3820', .5), None, (x + .15, 2.29, z)); box('wg', (.42, .055, .47), mat('winlit' if night else 'windark', '#ffd48a' if night else '#5f8296', .3, emit=2.2 if night else 0), None, (x + .15, 2.285, z), bev=.003)
+    if night: sun((.7, .2, .4), .5, (.6, .7, 1)); ball('moon', .3, mat('moon', '#fff6d8', .5, emit=6), None, (1.4, 9, 6.4)); lantern((-1.1, 1.5, 2.3), 60); lantern((1.3, 1.5, 2.3), 60)
+    else: sun((.75, .25, .5), 3.4, (1, .92, .78))
+    area((-1.8, -2.8, 2.9), (0, 0, 1.1), 1.8, 75 if night else 60, (1, .82, .62) if night else (1, .95, .88))
+    P = mat('trunk', '#7a5233', .9, noise=.5, scale=40)
+    for x in (-2.2, 2.3):
+        cyl('tr', .09, 2.4, P, None, (x, 1.35, 1.2), r2=.06); tubes('palm', [[(x, 1.35, 2.35, 1.1), (x + .5 * math.cos(a), 1.35 + .5 * math.sin(a), 2.65, 1.5), (x + .95 * math.cos(a), 1.35 + .95 * math.sin(a), 2.15, .25)] for a in np.linspace(0, 6.0, 11)], mat('leafp', '#3f7a3f', .7), .045)
+def _masjid(night=False):
+    sky((.10, .12, .25) if night else (.60, .78, .95), .9); box('fl', (9, 9, .1), mat('marble', '#e9dfcd', .35, col2='#dccfb8', scale=2), None, (0, 0, -.05), bev=0); w = mat('mwall', '#e8d3ac', .85, noise=.2, scale=20); T = mat('teal', '#2f8f83', .45, coat=.3); G = mat('gold2', '#b98d3c', .35, metal=.6)
+    box('bw', (7, .3, 2.6), w, None, (0, 2.6, 1.3), bev=.02); box('tr', (7, .34, .12), T, None, (0, 2.6, 2.35))
+    for i in range(5): x = -2.4 + i * 1.2; arch((x, 2.42, 0), .86, 1.95, T); arch((x, 2.40, 0), .70, 1.78, mat('arin', '#c99a5c', .8, col2='#b98a4e', scale=3)); cyl('col', .07, 2.1, w, None, (x + .6, 2.3, 1.05))
+    lathe('dome', [(0, .95, .95), (.35, 1.05, 1.05), (.8, .9, .9), (1.2, .5, .5), (1.42, .12, .12), (1.5, .02, .02)], T, None, (0, 3.6, 2.55), sub=2); ball('fin', .06, G, None, (0, 3.6, 4.12))
+    for k in (-1, 1): cyl('min', .22, 4.2, w, None, (k * 2.15, 3.8, 2.1)); lathe('mc', [(0, .26, .26), (.12, .28, .28), (.45, .16, .16), (.7, .02, .02)], T, None, (k * 2.15, 3.8, 4.2), sub=2)
+    rug((0, -.05), 2.3, 1.5, '#1f6f63', '#d9b45a', '#17463f')
+    if night: lantern((-1.0, 1.3, 2.2), 45); lantern((1.0, 1.3, 2.2), 45)
+    else: sun((.75, .3, .45), 2.5, (1, .90, .74))
+    area((-1.8, -2.8, 2.9), (0, 0, 1.1), 1.8, 80 if night else 60, (1, .85, .66))
+def _courtyard(night=False):
+    sky((.10, .10, .2) if night else (.62, .78, .92), .9); box('gr', (9, 9, .1), mat('mud', '#b98d62', .95, col2='#a87c52', scale=2, ), None, (0, 0, -.05), bev=0); w = mat('mudw', '#c99a6a', .95, noise=.6, scale=8); W = mat('wood', '#5d3820', .5)
+    box('wall', (7, .3, 1.5), w, None, (0, 2.5, .75), bev=.08); box('hut', (2.0, 1.6, 2.1), w, None, (-1.7, 2.9, 1.05), bev=.08); arch((-1.5, 2.08, 0), .62, 1.35, mat('door0', '#2f6f6a', .5)); box('roof', (2.3, 1.9, .14), W, None, (-1.7, 2.9, 2.15))
+    cyl('tr', .15, 2.2, mat('trunk', '#7a5233', .9, noise=.5, scale=40), None, (1.6, 1.8, 1.1), r2=.1); rg = random.Random(4)
+    for i in range(26): ball('leaf', rg.uniform(.26, .42), mat('leaf' + str(i % 3), ('#4f8a3c', '#5f9c46', '#437a35')[i % 3], .9, noise=1., scale=9), None, (1.6 + rg.uniform(-.85, .85), 1.8 + rg.uniform(-.5, .5), 2.6 + rg.uniform(-.35, .7)), seg=16)
+    for a in (-.55, .55):
+        for b in (-.28, .28): cyl('cl', .03, .42, W, None, (a - .55, 1.3 + b, .21))
+    box('charpai', (1.25, .68, .07), W, None, (-.55, 1.3, .43), bev=.03); box('weave', (1.12, .55, .02), mat('weave', '#e3cf9d', .95, col2='#b98f4e', scale=30, wave='X'), None, (-.55, 1.3, .475)); lathe('matka', [(0, .10, .10), (.10, .19, .19), (.24, .17, .17), (.31, .08, .08), (.35, .10, .10)], mat('clay', '#b5633a', .8), None, (.55, 1.75, 0))
+    if night: lantern((-.4, 1.3, 2.2), 55)
+    else: sun((.75, .3, .45), 3.3, (1, .90, .74))
+    area((-1.8, -2.8, 2.9), (0, 0, 1.1), 1.8, 80 if night else 60, (1, .85, .66))
+def _market(night=False):
+    _street(night); W = mat('wood', '#5d3820', .5); box('stall', (1.9, .5, .62), W, None, (.0, 1.05, .31))
+    for i, c in enumerate(('#c0392b', '#e08e2b', '#6fa03a', '#e6c84a')):
+        rg = random.Random(i); box('crate', (.42, .42, .10), mat('crate', '#a87c4a', .8), None, (-.69 + i * .46, 1.02, .67))
+        for j in range(11): ball('fr', .062, mat('fr' + c, c, .35, coat=.3), None, (-.69 + i * .46 + rg.uniform(-.14, .14), 1.0 + rg.uniform(-.13, .13), .75 + .05 * (j % 3)), seg=14)
+    box('aw2', (2.2, .9, .04), mat('aw0', '#c0553d', .8), None, (0, .95, 2.15), (.25, 0, 0)); [cyl('ap', .025, 2.1, W, None, (k * 1.02, .75, 1.05)) for k in (-1, 1)]
+def _office(night=False):
+    room('#b9c4c9', '#a9b6bd', floor='#6f7378', night=night); t = table((0, 1.05), 1.7, .6, .72, '#454b52'); box('mon', (.55, .04, .34), mat('blackp', '#151517', .4), None, (.3, 1.1, t + .28)); box('scr', (.51, .042, .30), mat('scr', '#7fb6d9', .3, emit=.8), None, (.3, 1.097, t + .28), bev=0); box('stand', (.08, .08, .14), mat('blackp', '#151517', .4), None, (.3, 1.12, t + .06))
+    for i, c in enumerate(('#b5402f', '#28536b', '#e0a63a', '#3f7f6b')): box('file', (.07, .24, .32), mat('file' + c, c, .6), None, (-.62 + i * .085, 1.15, t + .16))
+SETS = dict(kitchen=_kitchen, living=_living, dorm=_dorm, street=_street, masjid=_masjid, courtyard=_courtyard, market=_market, office=_office)
+
+# ================================================== PROPS (built at the origin, moved by the episode) ==========================
+def prop(kind, **k):
+    o = empty('prop_' + kind)
+    if kind == 'jar':
+        gl = mat('pickle', '#c9861f', .25, col2='#7f9a2a', scale=22, coat=1.); lathe('jar', [(0, .075, .075), (.012, .092, .092), (.15, .092, .092), (.18, .070, .070)], gl, o, sub=1); cyl('lid', .078, .040, mat('lid', '#c0392b', .4), o, (0, 0, .198)); box('lab', (.10, .012, .07), mat('label', '#f4ead2', .8), o, (0, -.090, .085))
+    elif kind == 'phone': box('ph', (.085, .014, .165), mat('blackp', '#151517', .3), o); box('ps', (.074, .016, .145), mat('phscr', '#8fd3ff', .3, emit=1.6), o, (0, -.002, 0), bev=0)
+    elif kind == 'money':
+        for i in range(6): box('note', (.16, .075, .004), mat('note', '#5f9c6a', .8, col2='#8fc49a', scale=30), o, (.004 * i, .003 * i, .006 * i), (0, 0, .07 * i), bev=0)
+    elif kind == 'purse': lathe('purse', [(0, .06, .05), (.05, .095, .08), (.11, .08, .065), (.135, .035, .03), (.165, .06, .05)], mat('leather', '#8a4f2a', .6, noise=.3, scale=60), o); tubes('tie', [[(.036 * math.cos(a), .031 * math.sin(a), .135, 1) for a in np.linspace(0, 6.6, 14)]], mat('gold', '#e8b23a', .25, metal=1), .006, o)
+    elif kind == 'coins': [cyl('coin', .028, .008, mat('gold', '#e8b23a', .25, metal=1), o, (.03 * math.cos(i * 2.4), .03 * math.sin(i * 2.4), .006 + .006 * i)) for i in range(7)]
+    elif kind == 'roti': cyl('plate', .15, .014, mat('steel', '#b9bcc2', .25, metal=1), o, (0, 0, .007)); [cyl('roti', .115, .010, mat('roti', '#e3bd80', .9, col2='#a8743c', scale=16), o, (.008 * i, 0, .022 + .011 * i)) for i in range(3)]
+    elif kind == 'cup': lathe('cup', [(0, .03, .03), (.01, .038, .038), (.075, .045, .045)], mat('cupm', '#f4f0e6', .3, coat=.5), o); cyl('tea', .038, .004, mat('tea', '#9a5a2c', .2), o, (0, 0, .068))
+    elif kind == 'wrap': cyl('wrap', .036, .17, mat('roti', '#e3bd80', .9, col2='#a8743c', scale=16), o, (0, 0, .04)); cyl('paper', .039, .09, mat('paper', '#f4f0e6', .8), o, (0, 0, 0))
+    elif kind == 'suitcase': box('sc', (.42, .18, .32), mat('suitcase', '#8c2f2b', .5), o, (0, 0, .17), bev=.04); box('sh', (.16, .03, .03), mat('blackp', '#151517', .4), o, (0, 0, .36))
+    elif kind == 'gift': box('gf', (.22, .18, .16), mat('gift', '#3f7f9b', .6), o, (0, 0, .08)); box('rb', (.035, .185, .165), mat('ribbon', '#e0a63a', .5), o, (0, 0, .08)); box('rb', (.225, .035, .165), mat('ribbon', '#e0a63a', .5), o, (0, 0, .08))
+    elif kind == 'book': box('bk', (.20, .035, .27), mat('book', '#1f6f63', .5), o, (0, 0, .135)); box('bp', (.185, .038, .25), mat('paper', '#f4f0e6', .8), o, (.012, 0, .135), bev=0)
+    elif kind == 'basket': lathe('bas', [(0, .10, .10), (.10, .15, .15), (.13, .16, .16)], mat('weave', '#e3cf9d', .95, col2='#b98f4e', scale=30, wave='X'), o); [ball('fr', .05, mat('frb', '#c0392b', .35, coat=.3), o, (.07 * math.cos(i * 1.3), .07 * math.sin(i * 1.3), .13 + .02 * (i % 2)), seg=14) for i in range(6)]
+    elif kind == 'wall':  box('pw', (.10, 2.4, 3.0), mat('mudw', '#c99a6a', .95, noise=.6, scale=8), o, (0, .2, 1.5), bev=.01)
+    elif kind == 'table': table((0, 0), **k); [setattr(x, 'parent', o) for x in bpy.data.objects if x.parent is None and x.name.split('.')[0] in ('top', 'tc', 'tl')]
+    else: raise SystemExit('unknown prop ' + kind)
+    return o
