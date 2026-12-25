@@ -79,5 +79,6 @@ islamic: #islamic #islamicstory #islamicreminder #muslim #urdustory #moralstory 
 - 2026-12-26 ex01 Manager Sahab (expat): 16 shots, 14 lines, 71.3 s, 30 MB, speech mean .88. Voices 14 min, film 2 h, whole run 2 h 40.
   A cup in one hand (`hold` "cup:l") now stands upright when the pose is `raise` (left-screen hand); with the arm down it hangs upside down, so show it only raised.
   ammi and begum share one voice: use baba ("Abba Ji") beside begum instead. pardesi and manager look alike in a two-shot apart from glasses and shirt.
-- 2026-12-25 is01 Parosi ka Chulha (islamic): run by hand in the evening, so scheduled for 2026-12-26 10:09. 17 shots, 15 lines, 82.8 s, 31 MB, speech mean .93. Film 2 h 10.
+- 2026-12-25 is01 Parosi ka Chulha (islamic): run by hand in the evening, so scheduled for 2026-12-26 11:09 (new window; Buffer post 6b2eac78b153ef714d42277d).
+  **The islamic slot of 2026-12-26 is therefore FULL: the islamic run of 2026-12-26 (03:23) makes nothing.** Always check Buffer for the window in the table above, not the one in an old prompt. 17 shots, 15 lines, 82.8 s, 31 MB, speech mean .93. Film 2 h 10.
   In a scene of three, close shots cut the others in half: use `show` [speaker] and `look` {speaker: [x,y,z]} (fixed in film3d.py). Run the `sleep` waits one per message: several in one message run at the same time.
