@@ -1,7 +1,7 @@
 {
  "next": {
   "expat": 2,
-  "islamic": 1,
+  "islamic": 2,
   "comedy": 2
  },
  "waiting": [],
@@ -21,6 +21,15 @@
    "date": "2026-12-26",
    "seconds": 71.3,
    "posted": "02:25"
+  },
+  {
+   "series": "islamic",
+   "slug": "is01-parosi-ka-chulha",
+   "title": "Parosi ka Thanda Chulha (The Neighbour's Cold Stove)",
+   "date": "2026-12-26",
+   "seconds": 82.8,
+   "posted": "10:09",
+   "source": "Sahih Muslim 2625"
   }
  ]
 }

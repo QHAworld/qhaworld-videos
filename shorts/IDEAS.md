@@ -13,7 +13,6 @@
 11. AC remote war at midnight
 12. Eid far from home: the room becomes a family
 ## islamic (stories, a quotation only if checked in the run)
-1. Good to the neighbour: the smell of food and the quiet house next door
 2. The boy who was sharp with his mother, and the glass of water
 3. The shopkeeper who told the customer about the fault in his goods
 4. The angry man who sat down and stayed silent
@@ -41,3 +40,4 @@
 ## Used
 - comedy: the pickle jar that would not open (neighbour listens at the wall), dm01, 2026-12-25
 - expat: "I am the manager" on the phone, he is the tea man, and home already knew and is proud, ex01, 2026-12-26
+- islamic: the neighbour's cold stove, water added to the curry (Sahih Muslim 2625), is01, 2026-12-26
