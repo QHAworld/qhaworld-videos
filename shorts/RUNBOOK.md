@@ -1,4 +1,9 @@
 # QHA World daily TikTok shorts (owner request 2026-12-25)
+
+**NEW TIMES (owner, 2026-12-25 20:43): "move one hour ahead every video": expat 03:00-03:30, islamic 11:00-11:30, comedy 19:00-19:30 Asia/Riyadh, every day.**
+**These times replace the earlier ones everywhere, also if your task prompt still says 02:00-02:30, 10:00-10:30 or 18:00-18:30 (the expat run that started on
+2026-12-25 at 20:41 still has the old prompt: post at 03:02-03:26 on 2026-12-26).** The quotation just below is the first request, with the old times.
+
 Owner (Zakir): "One expat video between 2am to 2:30am and Islamic video 10am to 10:30am and third double meaning video 6pm to 6:30pm, each video
 should be more than 1 minute but less than 1:30 and quality should be good like these recent videos, these should be automatically upload to TikTok only."
 Then: "today you create the characters in Imandari ka Inam and speaking is good, also please create the characters like in other videos as well."
@@ -6,9 +11,9 @@ So: ALL three series use the 3D cast in this folder. Never go back to flat portr
 
 | series | slug | goes out (Asia/Riyadh) | language |
 |---|---|---|---|
-| `expat` Gulf expat comedy | exNN-... | 02:00-02:30 | Punjabi voice, Shahmukhi + Roman subtitles |
-| `islamic` Islamic story with a lesson | isNN-... | 10:00-10:30 | Urdu voice, Urdu + English subtitles |
-| `comedy` Punjabi double-meaning comedy | dmNN-... | 18:00-18:30 | Punjabi voice, Shahmukhi + Roman subtitles |
+| `expat` Gulf expat comedy | exNN-... | 03:00-03:30 | Punjabi voice, Shahmukhi + Roman subtitles |
+| `islamic` Islamic story with a lesson | isNN-... | 11:00-11:30 | Urdu voice, Urdu + English subtitles |
+| `comedy` Punjabi double-meaning comedy | dmNN-... | 19:00-19:30 | Punjabi voice, Shahmukhi + Roman subtitles |
 
 TikTok only (@qhaworld1), through Buffer. Nothing to YouTube, Instagram or anywhere else.
 The older hold on Green Valley Tales (gv04, gv05, ...) is still in force: never post those.
