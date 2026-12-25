@@ -49,7 +49,7 @@ def shot(sh, sc, S, cam, chars, i):
         for o in c.objs: o.hide_render = w not in vis
     for w, spec in sh.get('hold', {}).items():                       # {"mian": "jar"} both hands, {"mian": "phone:r"} right hand
         kind, _, side = spec.partition(':'); o = K.prop(kind); held += [o] + list(o.children_recursive)
-        if side: h = chars[w].arm[1 if side == 'r' else 0][2]; o.parent = h; o.location = (0, -.045, -.05); o.rotation_euler = (math.radians(180 if kind == 'phone' else 0), 0, 0)
+        if side: h = chars[w].arm[1 if side == 'r' else 0][2]; o.parent = h; o.location = (0, -.045, -.05); o.rotation_euler = (math.radians(180 if kind in ('phone', 'cup') else 0), 0, 0)
         else: o.parent = chars[w].torso; o.location = (0, -.36, .30)
     p, t, d = framing(sh, sc, {k: v for k, v in chars.items() if k in vis}); cam.location = p; cam.rotation_euler = (t - p).to_track_quat('-Z', 'Y').to_euler(); cam.data.shift_y = -.12 if ':' in sh.get('cam', 'two') and not sh['cam'].startswith('at:') else (-.12 if not sh.get('cam', 'two').startswith('at:') else 0)
     cam.data.dof.use_dof = sh.get('cam', '').startswith(('close', 'med')); cam.data.dof.focus_distance = d - .2; cam.data.dof.aperture_fstop = 1.6

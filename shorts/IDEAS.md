@@ -3,7 +3,7 @@
 1. The one-minute call home that costs the whole evening (everybody at home wants a word)
 2. First day cooking in the dorm: one pot, five head chefs
 3. The suitcase scale at the airport: 30 kg allowed, the family's list weighs 60
-4. "I am the manager here": what he tells home, and what he really does (warm ending: they already knew, and are proud)
+4. The one good pair of shoes that goes to every interview in the room
 5. The room-mate's alarm rings for everybody except the room-mate
 6. Vacation leave approved: he packs four months early
 7. Sending a photo home: borrowing one good jacket for the whole room
@@ -40,3 +40,4 @@
 12. The old bed that squeaks (it is the cat)
 ## Used
 - comedy: the pickle jar that would not open (neighbour listens at the wall), dm01, 2026-12-25
+- expat: "I am the manager" on the phone, he is the tea man, and home already knew and is proud, ex01, 2026-12-26

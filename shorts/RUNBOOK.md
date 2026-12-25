@@ -76,3 +76,6 @@ islamic: #islamic #islamicstory #islamicreminder #muslim #urdustory #moralstory 
 - 2026-12-25: 3D cast, sets and tools built. The original project files of "Imandari ka Inam" were not in the repo, so the look was rebuilt from the published video.
   Whisper needs max_tokens_per_second 40, or it cuts Hindi lines off and good voices look weak.
 - 2026-12-25 dm01 Zor Naal Ji (comedy): 15 shots, 13 lines, 67.8 s, 27 MB, speech mean .88. Voices 15 min, preview 2 min, film about 2 h of drawing, render + check 2 min.
+- 2026-12-26 ex01 Manager Sahab (expat): 16 shots, 14 lines, 71.3 s, 30 MB, speech mean .88. Voices 14 min, film 2 h, whole run 2 h 40.
+  A cup in one hand (`hold` "cup:l") now stands upright when the pose is `raise` (left-screen hand); with the arm down it hangs upside down, so show it only raised.
+  ammi and begum share one voice: use baba ("Abba Ji") beside begum instead. pardesi and manager look alike in a two-shot apart from glasses and shirt.

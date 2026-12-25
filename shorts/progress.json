@@ -1,6 +1,6 @@
 {
  "next": {
-  "expat": 1,
+  "expat": 2,
   "islamic": 1,
   "comedy": 2
  },
@@ -13,6 +13,14 @@
    "date": "2026-12-25",
    "seconds": 67.8,
    "posted": "18:17"
+  },
+  {
+   "series": "expat",
+   "slug": "ex01-manager-sahab",
+   "title": "Main Manager Ban Gaya!",
+   "date": "2026-12-26",
+   "seconds": 71.3,
+   "posted": "02:25"
   }
  ]
 }

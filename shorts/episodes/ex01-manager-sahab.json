@@ -1,0 +1,368 @@
+{
+ "series": "expat",
+ "slug": "ex01-manager-sahab",
+ "title": {
+  "ur": "میں مینیجر بن گیا!",
+  "sub": "Main Manager Ban Gaya!"
+ },
+ "caption": "Begum, main manager ban gaya! 😂 Par eh chai kaun mang reha ae? Aakhir tak dekho ❤️\nپردیسی دا سچ، تے گھر والیاں دا پیار ❤️\n\n#pardesi #gulflife #saudiarabia #expatlife #overseaspakistani #punjabicomedy #desicomedy #funnyvideos #fyp #foryou #viral",
+ "shots": [
+  {
+   "id": "s01",
+   "scene": "solo",
+   "cam": "wide",
+   "mood": "party",
+   "n": 54,
+   "hold": {
+    "pardesi": "phone:r"
+   },
+   "pose": {
+    "pardesi": "phone"
+   }
+  },
+  {
+   "id": "s02",
+   "scene": "solo",
+   "cam": "med:pardesi",
+   "mood": "punch",
+   "who": "pardesi",
+   "hi": "बेगम, तेरा मियां हुण दफ़्तर दा मैनेजर बण गया है!",
+   "ur": "بیگم، تیرا میاں ہن دفتر دا مینیجر بن گیا اے!",
+   "sub": "Begum, tera mian hun daftar da manager ban gaya ae!",
+   "hold": {
+    "pardesi": "phone:r"
+   },
+   "pose": {
+    "pardesi": "phone"
+   }
+  },
+  {
+   "id": "s03",
+   "scene": "home",
+   "cam": "two",
+   "mood": "party",
+   "who": "begum",
+   "hi": "हाए अल्लाह! अब्बा जी, सुणो, एह मैनेजर बण गए ने!",
+   "ur": "ہائے اللہ! ابا جی، سنو، ایہہ مینیجر بن گئے نیں!",
+   "sub": "Haye Allah! Abba ji, suno, eh manager ban gaye ne!",
+   "moods": {
+    "baba": "happy"
+   },
+   "look": {
+    "begum": "baba"
+   },
+   "hold": {
+    "begum": "phone:r"
+   },
+   "pose": {
+    "begum": "phone"
+   }
+  },
+  {
+   "id": "s04",
+   "scene": "solo",
+   "cam": "close:pardesi",
+   "mood": "happy",
+   "who": "pardesi",
+   "hi": "मेरे आउंदे ही सारा दफ़्तर खुश हो जांदा है!",
+   "ur": "میرے آؤندے ای سارا دفتر خوش ہو جاندا اے!",
+   "sub": "Mere aunde hi saara daftar khush ho janda ae!",
+   "hold": {
+    "pardesi": "phone:r"
+   },
+   "pose": {
+    "pardesi": "phone"
+   }
+  },
+  {
+   "id": "s05",
+   "scene": "home",
+   "cam": "close:baba",
+   "mood": "happy",
+   "who": "baba",
+   "hi": "माशाअल्लाह पुत्तर! ते वड्डे साहब वी तेरी गल सुणदे ने?",
+   "ur": "ماشاءاللہ پتر! تے وڈے صاحب وی تیری گل سندے نیں؟",
+   "sub": "Mashallah puttar! Te vadde sahab vi teri gall sunde ne?",
+   "pose": {
+    "baba": "open"
+   },
+   "label": "Abba Ji"
+  },
+  {
+   "id": "s06",
+   "scene": "solo",
+   "cam": "close:pardesi",
+   "mood": "sneaky",
+   "who": "pardesi",
+   "hi": "अब्बा जी, वड्डे साहब तां मेरे बिना मीटिंग ही शुरू नहीं करदे!",
+   "ur": "ابا جی، وڈے صاحب تے میرے بنا میٹنگ ای شروع نئیں کردے!",
+   "sub": "Abba ji, vadde sahab taan mere bina meeting hi shuru nahi karde!",
+   "hold": {
+    "pardesi": "phone:r"
+   },
+   "pose": {
+    "pardesi": "phone"
+   }
+  },
+  {
+   "id": "s07",
+   "scene": "off",
+   "cam": "two",
+   "mood": "build",
+   "who": "manager",
+   "hi": "ओ भाई, चाय कित्थे है? मीटिंग शुरू होण वाली है!",
+   "ur": "او بھائی، چائے کتھے اے؟ میٹنگ شروع ہون والی اے!",
+   "sub": "O bhai, chai kitthe ae? Meeting shuru hon wali ae!",
+   "moods": {
+    "pardesi": "shock"
+   },
+   "pose": {
+    "pardesi": "phone",
+    "manager": "open"
+   },
+   "hold": {
+    "pardesi": "phone:r"
+   },
+   "look": {
+    "pardesi": "cam"
+   }
+  },
+  {
+   "id": "s08",
+   "scene": "tea",
+   "cam": "at:0,-.42,.62,.62",
+   "mood": "build",
+   "n": 44,
+   "high": 0.14
+  },
+  {
+   "id": "s09",
+   "scene": "home",
+   "cam": "close:begum",
+   "mood": "stare",
+   "who": "begum",
+   "hi": "मैनेजर साहब, एह चाय कौण मंग रिहा है?",
+   "ur": "مینیجر صاحب، ایہہ چائے کون منگ رہیا اے؟",
+   "sub": "Manager sahab, eh chai kaun mang reha ae?",
+   "look": {
+    "begum": "cam"
+   },
+   "hold": {
+    "begum": "phone:r"
+   },
+   "pose": {
+    "begum": "phone"
+   }
+  },
+  {
+   "id": "s10",
+   "scene": "solo",
+   "cam": "close:pardesi",
+   "mood": "innocent",
+   "who": "pardesi",
+   "hi": "बेगम, मैं तां सब नूं चाय पीण दा हुकम दिंदा हां!",
+   "ur": "بیگم، میں تے سب نوں چائے پین دا حکم دیندا ہاں!",
+   "sub": "Begum, main taan sab nu chai peen da hukam dinda haan!",
+   "hold": {
+    "pardesi": "phone:r"
+   },
+   "pose": {
+    "pardesi": "phone"
+   }
+  },
+  {
+   "id": "s11",
+   "scene": "home",
+   "cam": "close:baba",
+   "mood": "punch",
+   "who": "baba",
+   "hi": "पुत्तर, सानूं पहले दिन तों पता है, तूं चाय बणाउंदा हैं!",
+   "ur": "پتر، سانوں پہلے دن توں پتا اے، توں چائے بناؤندا ایں!",
+   "sub": "Puttar, saanu pehle din ton pata ae, tu chai banaunda ain!",
+   "pose": {
+    "baba": "point"
+   },
+   "label": "Abba Ji"
+  },
+  {
+   "id": "s12",
+   "scene": "solo",
+   "cam": "med:pardesi",
+   "mood": "sad",
+   "who": "pardesi",
+   "hi": "अब्बा जी, मैनूं डर सी, तुसीं सुण के उदास हो जाओगे!",
+   "ur": "ابا جی، مینوں ڈر سی، تسیں سن کے اداس ہو جاؤ گے!",
+   "sub": "Abba ji, mainu darr si, tusi sun ke udaas ho jaoge!",
+   "hold": {
+    "pardesi": "phone:r"
+   },
+   "pose": {
+    "pardesi": "phone"
+   }
+  },
+  {
+   "id": "s13",
+   "scene": "home",
+   "cam": "close:begum",
+   "mood": "happy",
+   "who": "begum",
+   "hi": "उदास क्यों? तुहाडी मेहनत नाल ही साडा घर चलदा है!",
+   "ur": "اداس کیوں؟ تہاڈی محنت نال ای ساڈا گھر چلدا اے!",
+   "sub": "Udaas kyun? Tuhadi mehnat naal hi saada ghar chalda ae!",
+   "hold": {
+    "begum": "phone:r"
+   },
+   "pose": {
+    "begum": "phone"
+   }
+  },
+  {
+   "id": "s14",
+   "scene": "home",
+   "cam": "two",
+   "mood": "happy",
+   "who": "baba",
+   "hi": "हलाल दी रोटी कमाण वाला पुत्तर, मैनेजर तों वी वड्डा हुंदा है!",
+   "ur": "حلال دی روٹی کمان والا پتر، مینیجر توں وی وڈا ہوندا اے!",
+   "sub": "Halal di roti kamaan wala puttar, manager ton vi vadda hunda ae!",
+   "moods": {
+    "begum": "happy"
+   },
+   "pose": {
+    "baba": "heart",
+    "begum": "phone"
+   },
+   "hold": {
+    "begum": "phone:r"
+   },
+   "look": {
+    "baba": "cam"
+   },
+   "label": "Abba Ji"
+  },
+  {
+   "id": "s15",
+   "scene": "off",
+   "cam": "close:manager",
+   "mood": "happy",
+   "who": "manager",
+   "hi": "ते सच्ची गल है, एहदी चाय बिना दफ़्तर नहीं चलदा!",
+   "ur": "تے سچی گل اے، ایہدی چائے بنا دفتر نئیں چلدا!",
+   "sub": "Te sacchi gall ae, ehdi chai bina daftar nahi chalda!",
+   "pose": {
+    "manager": "raise"
+   },
+   "hold": {
+    "manager": "cup:l"
+   }
+  },
+  {
+   "id": "s16",
+   "scene": "off",
+   "cam": "two",
+   "mood": "party",
+   "who": "pardesi",
+   "hi": "सुण लिया बेगम? फेर असली मैनेजर तां मैं ही होया!",
+   "ur": "سن لیا بیگم؟ فیر اصلی مینیجر تے میں ای ہویا!",
+   "sub": "Sun leya begum? Pher asli manager taan main hi hoya!",
+   "laugh": true,
+   "moods": {
+    "manager": "happy"
+   },
+   "look": {
+    "pardesi": "cam"
+   },
+   "pose": {
+    "pardesi": "phone",
+    "manager": "hips"
+   },
+   "hold": {
+    "pardesi": "phone:r"
+   }
+  }
+ ],
+ "scenes": {
+  "solo": {
+   "set": "office",
+   "night": false,
+   "chars": {
+    "pardesi": [
+     0,
+     0,
+     8
+    ]
+   }
+  },
+  "off": {
+   "set": "office",
+   "night": false,
+   "chars": {
+    "pardesi": [
+     -0.42,
+     -0.05,
+     22
+    ],
+    "manager": [
+     0.42,
+     -0.05,
+     -22
+    ]
+   }
+  },
+  "home": {
+   "set": "living",
+   "night": true,
+   "chars": {
+    "baba": [
+     -0.42,
+     -0.05,
+     22
+    ],
+    "begum": [
+     0.42,
+     -0.05,
+     -22
+    ]
+   }
+  },
+  "tea": {
+   "set": "office",
+   "night": false,
+   "chars": {},
+   "props": [
+    [
+     "table",
+     [
+      0,
+      -0.4,
+      0
+     ]
+    ],
+    [
+     "cup",
+     [
+      -0.13,
+      -0.46,
+      0.552
+     ]
+    ],
+    [
+     "cup",
+     [
+      0,
+      -0.4,
+      0.552
+     ]
+    ],
+    [
+     "cup",
+     [
+      0.13,
+      -0.46,
+      0.552
+     ]
+    ]
+   ]
+  }
+ }
+}
