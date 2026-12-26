@@ -39,11 +39,11 @@ repeated commands. Do not end the turn while a stage runs. Every stage resumes i
   Two people: x -.42 and .42, turn 22 and -22. Three: -.68 0 .68. Children stand the same way. The camera looks from -y. Table top height is .56 (table prop at [0,-.45,0]).
 - cast (`cast3d.json` = looks, `cast.json` = voice, name, colour): mian, begum, pardesi, dost, baba, beta, ammi, manager. A new person needs an entry in both.
   Change looks with the keys described in `Char` in kit3d.py. A caller who is only heard needs cast.json only.
-- props: jar handi (pot of curry) pour (jug + water, .15 above the pot) phone money purse coins roti cup wrap suitcase gift book basket table wall. New ones go into `prop()` in kit3d.py; draw a preview first.
+- props: bowl (deep steel bowl, dough hidden) dough (same bowl, dough heaped) naqsha (uneven roti held upright, with pose `lift`) jar handi (pot of curry) pour (jug + water, .15 above the pot) phone money purse coins roti cup wrap suitcase gift book basket table wall. New ones go into `prop()` in kit3d.py; draw a preview first.
 - shot: `scene`, `cam` (wide | two | close:who | med:who | at:x,y,z,width), `who`, `mood`, `hi`, `ur`, `sub`, optional `label` (name on the subtitle), `pose` {who: ...},
   `moods` {listener: ...}, `look` {who: "cam" | other | [x,y,z]}, `hold` {who: "jar" (both hands) | "phone:r" (right hand)}, `walk` {who: [x0,y0,x1,y1]}, `show` [who], `effort` who,
   `laugh` true (last shot), `source` (small line on top). A silent shot has `n` frames (24 = 1 s) and no `who`. The first shot is silent and shows the title.
-- moods: calm happy party sad angry shock sneaky innocent punch stare build. poses: down hips open raise cheer point phone hold think dua heart cheeks cross give ear push carry (two hands under a handi).
+- moods: calm happy party sad angry shock sneaky innocent punch stare build. poses: down hips open raise cheer point phone hold think dua heart cheeks cross give ear push carry (two hands under a handi) knead (both fists working in a bowl on the table) lift (hold something up at the chest).
 - Change the camera on almost every line (two, close, close, two...). Put the joke or the turn of the story on a close shot.
 - Voices: `hi` is the Devanagari spelling of the Punjabi/Urdu line. No line under 4 words, no stutters, no digits, no "...".
 
@@ -86,3 +86,6 @@ islamic: #islamic #islamicstory #islamicreminder #muslim #urdustory #moralstory 
   starting. It is in `waiting` in progress.json and already on `story-videos`: the next expat run only uploads and schedules it (no new film, no setup).
   Look at Buffer and `git fetch` progress.json AGAIN just before the film stage (another run may have filled the slot). Pose `phone` now holds the phone beside the cheek, where it is seen (before, the head hid it).
   Close shots: `show` [speaker] keeps the others out of the picture. The name tag sits higher, so it no longer covers long Urdu lines.
+- 2026-12-26 dm02 Dovein Hath Lao Ji (comedy): 17 shots, 15 lines, 79.5 s, 32 MB, speech mean .86, posted 19:04 (Buffer post 6b2fa0569150bd720aa5f72c). Voices 10 min, film 2 h 10, whole run 3 h.
+  Hands working in front of the body with nothing visible look wrong in a comedy: always put the bowl/jar on a table in the picture. For `knead`: person at y -.05, table at y -.62, bowl at y -.56 (closer, the belly cuts through the bowl).
+  Poses lift, knead, push and carry now start in place from the first frame (before, a held prop floated for 0.3 s).

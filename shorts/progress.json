@@ -2,7 +2,7 @@
  "next": {
   "expat": 3,
   "islamic": 2,
-  "comedy": 2
+  "comedy": 3
  },
  "waiting": [
   {
@@ -41,6 +41,14 @@
    "seconds": 82.8,
    "posted": "11:09",
    "source": "Sahih Muslim 2625"
+  },
+  {
+   "series": "comedy",
+   "slug": "dm02-dovein-hath",
+   "title": "Dovein Hath Lao Ji!",
+   "date": "2026-12-26",
+   "seconds": 79.5,
+   "posted": "19:04"
   }
  ]
 }

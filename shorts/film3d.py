@@ -90,8 +90,10 @@ def shot(sh, sc, S, cam, chars, i):
             sm, br, b1, ti, sq = [z * g for z in M]; c.face(min(1.05, a * 1.0) if talk else (.55 * g if mood == 'shock' else .5 if mood == 'party' else 0), float(wid[f]) if talk else 0, sm * (1 if not talk else .75), float(bl[w][f]), (gx, max(-.5, min(.5, -pit / 45))), br + .25 * (slow - .3) * (1 if talk else 0), b1, ti, sq)
             po = sh.get('pose', {}).get(w) or sc.get('pose', {}).get(w) or ('down' if not talk else {'shock': 'cheeks', 'party': 'cheer', 'sad': 'heart', 'angry': 'hips', 'innocent': 'open', 'punch': 'point'}.get(mood, 'open')); A = K.POSE[po]; D = K.POSE['down']
             for j in (0, 1):
-                tg = Vector(D[j]).lerp(Vector(A[j]), .35 + .65 * float(ss(T / .35))); m = (.055 if talk else .012) * (0 if w in sh.get('hold', {}) and ':' not in sh['hold'][w] else 1) * (1 if po != 'down' or not talk else .5)
-                tg += Vector((wob(sd + 9 + j, T, .9) * m, wob(sd + 11 + j, T, 1.1) * m, (wob(sd + 13 + j, T, .75) * .6 + (slow - .3) * 1.1) * m)) + Vector((eff, 0, eff * .6)); c.hand(j, tg)
+                tg = Vector(D[j]).lerp(Vector(A[j]), 1 if po in ('lift', 'knead', 'push', 'carry') else .35 + .65 * float(ss(T / .35))); m = (.055 if talk else .012) * (0 if w in sh.get('hold', {}) and ':' not in sh['hold'][w] else 1) * (1 if po != 'down' or not talk else .5)
+                tg += Vector((wob(sd + 9 + j, T, .9) * m, wob(sd + 11 + j, T, 1.1) * m, (wob(sd + 13 + j, T, .75) * .6 + (slow - .3) * 1.1) * m)) + Vector((eff, 0, eff * .6)); 
+                if po == 'knead': k = math.sin(T * 2 * math.pi * 1.25 + j * math.pi); tg += Vector((0, -.025 * k, .045 * k))      # two fists working in turn
+                c.hand(j, tg)
     def bbox():
         from bpy_extras.object_utils import world_to_camera_view as wc
         bpy.context.view_layer.update(); X = []; Y = []

@@ -1,0 +1,479 @@
+{
+ "series": "comedy",
+ "slug": "dm02-dovein-hath",
+ "title": {
+  "ur": "دوویں ہتھ لاؤ جی!",
+  "sub": "Dovein Hath Lao Ji!"
+ },
+ "caption": "Dovein hath lao ji! 😂 Yaar ne phone te ki sun leya? Aakhir tak dekho! 🤣\nدوویں ہتھ لاؤ جی، اک ہتھ نال کجھ نئیں ہونا 😂\n\n#punjabicomedy #desicomedy #punjabifunny #doublemeaning #mianbiwi #funnyvideos #comedy #husbandwife #fyp #foryou #viral",
+ "shots": [
+  {
+   "id": "s01",
+   "mood": "happy",
+   "n": 54,
+   "scene": "n",
+   "cam": "two",
+   "hold": {
+    "dost": "phone:r"
+   },
+   "pose": {
+    "dost": "phone"
+   },
+   "look": {
+    "dost": "cam"
+   }
+  },
+  {
+   "id": "s02",
+   "who": "dost",
+   "mood": "happy",
+   "hi": "चलो यार नूं फोन करदे हां, वेखिए की कर रिहा है!",
+   "ur": "چلو یار نوں فون کردے ہاں، ویکھیے کی کر رہیا اے!",
+   "sub": "Chalo yaar nu phone karde haan, vekhiye ki kar reha ae!",
+   "scene": "n",
+   "cam": "close:dost",
+   "pose": {
+    "dost": "phone"
+   },
+   "hold": {
+    "dost": "phone:r"
+   },
+   "look": {
+    "dost": "cam"
+   },
+   "label": "Yaar"
+  },
+  {
+   "id": "s03",
+   "who": "begum",
+   "mood": "angry",
+   "hi": "दोवें हथ लाओ जी, इक हथ नाल कुझ नहीं होणा!",
+   "ur": "دوویں ہتھ لاؤ جی، اک ہتھ نال کجھ نئیں ہونا!",
+   "sub": "Dovein hath lao ji, ikk hath naal kujh nahi hona!",
+   "scene": "k",
+   "cam": "two",
+   "pose": {
+    "begum": "hips",
+    "mian": "knead"
+   },
+   "moods": {
+    "mian": "sad"
+   },
+   "effort": "mian"
+  },
+  {
+   "id": "s04",
+   "who": "mian",
+   "mood": "sad",
+   "hi": "बेगम, दोवें हथ लाए ने, पर एह बड़ा सख़्त है!",
+   "ur": "بیگم، دوویں ہتھ لائے نیں، پر ایہہ بڑا سخت اے!",
+   "sub": "Begum, dovein hath laaye ne, par eh bada sakht ae!",
+   "scene": "k",
+   "cam": "close:mian",
+   "pose": {
+    "mian": "knead"
+   },
+   "effort": "mian",
+   "show": [
+    "mian"
+   ]
+  },
+  {
+   "id": "s05",
+   "who": "dost",
+   "mood": "shock",
+   "hi": "हाए ओए! फोन तां चुक लिआ, पर एह की गल्लां हो रहियां ने?",
+   "ur": "ہائے اوئے! فون تے چک لیا، پر ایہہ کی گلاں ہو رہیاں نیں؟",
+   "sub": "Haye oye! Phone taan chuk leya, par eh ki gallan ho rahiyan ne?",
+   "scene": "n",
+   "cam": "close:dost",
+   "pose": {
+    "dost": "phone"
+   },
+   "hold": {
+    "dost": "phone:r"
+   },
+   "look": {
+    "dost": "cam"
+   },
+   "label": "Yaar"
+  },
+  {
+   "id": "s06",
+   "who": "begum",
+   "mood": "sneaky",
+   "hi": "थोड़ा कोसा पाणी ला लओ, फेर आपे नरम हो जाएगा!",
+   "ur": "تھوڑا کوسا پانی لا لو، فیر آپے نرم ہو جائے گا!",
+   "sub": "Thoda kosa paani la lo, pher aape naram ho jayega!",
+   "scene": "k",
+   "cam": "close:begum",
+   "pose": {
+    "begum": "open"
+   },
+   "show": [
+    "begum"
+   ]
+  },
+  {
+   "id": "s07",
+   "who": "mian",
+   "mood": "sad",
+   "hi": "नरम तां हो गिआ, पर मेरियां बाहवां थक गइयां ने!",
+   "ur": "نرم تے ہو گیا، پر میریاں باہواں تھک گئیاں نیں!",
+   "sub": "Naram taan ho gaya, par meriyan baahvan thakk gayiyan ne!",
+   "scene": "k",
+   "cam": "two",
+   "pose": {
+    "mian": "heart",
+    "begum": "hips"
+   },
+   "moods": {
+    "begum": "stare"
+   }
+  },
+  {
+   "id": "s08",
+   "who": "dost",
+   "mood": "sneaky",
+   "hi": "तौबा तौबा! फोन बंद कर दिआं, के थोड़ा होर सुण लवां?",
+   "ur": "توبہ توبہ! فون بند کر دیاں، کہ تھوڑا ہور سن لواں؟",
+   "sub": "Tauba tauba! Phone band kar deyan, ke thoda hor sun lavan?",
+   "scene": "n",
+   "cam": "two",
+   "pose": {
+    "dost": "phone"
+   },
+   "hold": {
+    "dost": "phone:r"
+   },
+   "look": {
+    "dost": "cam"
+   },
+   "label": "Yaar"
+  },
+  {
+   "id": "s09",
+   "who": "begum",
+   "mood": "angry",
+   "hi": "रुको नहीं जी, दबाई जाओ! मुक्कियां मारो, मुक्कियां!",
+   "ur": "رکو نئیں جی، دبائی جاؤ! مکیاں مارو، مکیاں!",
+   "sub": "Ruko nahi ji, dabaayi jao! Mukkiyan maaro, mukkiyan!",
+   "scene": "k",
+   "cam": "close:begum",
+   "pose": {
+    "begum": "point"
+   },
+   "show": [
+    "begum"
+   ]
+  },
+  {
+   "id": "s10",
+   "who": "dost",
+   "mood": "shock",
+   "hi": "मुक्कियां? ओए यार, एह मालिश है के कुश्ती?",
+   "ur": "مکیاں؟ اوئے یار، ایہہ مالش اے کہ کشتی؟",
+   "sub": "Mukkiyan?! Oye yaar, eh maalish ae ke kushti?",
+   "scene": "n",
+   "cam": "close:dost",
+   "pose": {
+    "dost": "phone"
+   },
+   "hold": {
+    "dost": "phone:r"
+   },
+   "look": {
+    "dost": "cam"
+   },
+   "label": "Yaar"
+  },
+  {
+   "id": "s11",
+   "who": "mian",
+   "mood": "shock",
+   "hi": "एह फोन विच्चों कौण बोलिआ? ओए, तूं सब सुण रिहा सी?",
+   "ur": "ایہہ فون وچوں کون بولیا؟ اوئے، توں سب سن رہیا سی؟",
+   "sub": "Eh phone vichon kaun boleya? Oye, tu sab sun reha si?",
+   "scene": "k",
+   "cam": "close:mian",
+   "pose": {
+    "mian": "cheeks"
+   },
+   "show": [
+    "mian"
+   ]
+  },
+  {
+   "id": "s12",
+   "mood": "build",
+   "n": 48,
+   "scene": "t",
+   "cam": "at:0,-.30,.90,1.08",
+   "high": 0.55,
+   "pose": {
+    "mian": "knead"
+   },
+   "look": {
+    "mian": "cam"
+   }
+  },
+  {
+   "id": "s13",
+   "who": "mian",
+   "mood": "punch",
+   "hi": "पागला, मैं आटा गुन्न रिहा हां! अज रोटी मैं बणाणी है!",
+   "ur": "پاگلا، میں آٹا گنھ رہیا ہاں! اج روٹی میں بنانی اے!",
+   "sub": "Paagla, main aata gunn reha haan! Ajj roti main banani ae!",
+   "scene": "k2",
+   "cam": "two",
+   "pose": {
+    "mian": "point",
+    "begum": "cheeks"
+   },
+   "moods": {
+    "begum": "happy"
+   },
+   "look": {
+    "mian": "cam"
+   }
+  },
+  {
+   "id": "s14",
+   "who": "dost",
+   "mood": "stare",
+   "hi": "आटा? ते मैं ऐथे शरम नाल लाल हो गिआ सी!",
+   "ur": "آٹا؟ تے میں ایتھے شرم نال لال ہو گیا سی!",
+   "sub": "Aata?! Te main aithe sharam naal laal ho gaya si!",
+   "scene": "n",
+   "cam": "close:dost",
+   "pose": {
+    "dost": "phone"
+   },
+   "hold": {
+    "dost": "phone:r"
+   },
+   "look": {
+    "dost": "cam"
+   },
+   "label": "Yaar"
+  },
+  {
+   "id": "s15",
+   "who": "begum",
+   "mood": "punch",
+   "hi": "भाई जान, एह शर्त हार गए ने, हुण पूरा हफ़्ता आटा गुन्नणगे!",
+   "ur": "بھائی جان، ایہہ شرط ہار گئے نیں، ہن پورا ہفتہ آٹا گنھن گے!",
+   "sub": "Bhai jaan, eh shart haar gaye ne, hun poora hafta aata gunnange!",
+   "scene": "k2",
+   "cam": "close:begum",
+   "pose": {
+    "begum": "point"
+   },
+   "look": {
+    "begum": "cam"
+   },
+   "show": [
+    "begum"
+   ]
+  },
+  {
+   "id": "s16",
+   "who": "mian",
+   "mood": "party",
+   "hi": "वेखो वेखो, मेरी पैहली रोटी! बिलकुल गोल है ना?",
+   "ur": "ویکھو ویکھو، میری پہلی روٹی! بالکل گول اے نا؟",
+   "sub": "Vekho vekho, meri pehli roti! Bilkul gol ae na?",
+   "scene": "end",
+   "cam": "close:mian",
+   "pose": {
+    "mian": "lift"
+   },
+   "hold": {
+    "mian": "naqsha"
+   },
+   "moods": {},
+   "look": {
+    "mian": "cam"
+   },
+   "show": [
+    "mian"
+   ]
+  },
+  {
+   "id": "s17",
+   "who": "dost",
+   "mood": "party",
+   "hi": "यार, एह रोटी नहीं, एह तां पूरी दुनिया दा नक्शा है!",
+   "ur": "یار، ایہہ روٹی نئیں، ایہہ تے پوری دنیا دا نقشہ اے!",
+   "sub": "Yaar, eh roti nahi, eh taan poori duniya da naqsha ae!",
+   "scene": "end",
+   "cam": "two",
+   "label": "Yaar",
+   "laugh": true,
+   "pose": {
+    "dost": "cheeks",
+    "mian": "lift",
+    "begum": "hips"
+   },
+   "hold": {
+    "mian": "naqsha"
+   },
+   "moods": {
+    "mian": "innocent",
+    "begum": "happy"
+   },
+   "look": {
+    "dost": "cam"
+   }
+  }
+ ],
+ "scenes": {
+  "n": {
+   "set": "living",
+   "night": true,
+   "chars": {
+    "dost": [
+     0,
+     0,
+     -6
+    ]
+   }
+  },
+  "k": {
+   "set": "kitchen",
+   "night": true,
+   "chars": {
+    "mian": [
+     -0.42,
+     -0.05,
+     22
+    ],
+    "begum": [
+     0.42,
+     -0.05,
+     -22
+    ]
+   },
+   "props": [
+    [
+     "table",
+     [
+      0,
+      -0.62,
+      0
+     ]
+    ],
+    [
+     "bowl",
+     [
+      -0.22,
+      -0.56,
+      0.56
+     ]
+    ]
+   ]
+  },
+  "k2": {
+   "set": "kitchen",
+   "night": true,
+   "chars": {
+    "mian": [
+     -0.42,
+     -0.05,
+     22
+    ],
+    "begum": [
+     0.42,
+     -0.05,
+     -22
+    ]
+   },
+   "props": [
+    [
+     "table",
+     [
+      0,
+      -0.62,
+      0
+     ]
+    ],
+    [
+     "dough",
+     [
+      -0.22,
+      -0.56,
+      0.56
+     ]
+    ]
+   ]
+  },
+  "t": {
+   "set": "kitchen",
+   "night": true,
+   "chars": {
+    "mian": [
+     0,
+     0.05,
+     0
+    ]
+   },
+   "props": [
+    [
+     "table",
+     [
+      0,
+      -0.5,
+      0
+     ]
+    ],
+    [
+     "dough",
+     [
+      0,
+      -0.46,
+      0.56
+     ]
+    ]
+   ]
+  },
+  "end": {
+   "set": "kitchen",
+   "night": true,
+   "chars": {
+    "mian": [
+     -0.68,
+     0.12,
+     20
+    ],
+    "dost": [
+     0,
+     0.12,
+     0
+    ],
+    "begum": [
+     0.68,
+     0.12,
+     -20
+    ]
+   },
+   "props": [
+    [
+     "table",
+     [
+      0,
+      -0.45,
+      0
+     ]
+    ],
+    [
+     "roti",
+     [
+      0.28,
+      -0.48,
+      0.56
+     ]
+    ]
+   ]
+  }
+ }
+}

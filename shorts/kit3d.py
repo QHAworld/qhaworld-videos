@@ -231,7 +231,7 @@ POSE = {  # (left-screen hand, right-screen hand) in torso space (x, y, z); None
  'raise': ((-.40, -.10, .86), (.29, -.05, .20)), 'cheer': ((-.40, -.08, .90), (.40, -.08, .90)), 'point': ((-.18, -.42, .55), (.29, -.05, .20)),
  'phone': ((-.29, -.05, .20), (.31, -.27, .70)), 'hold': ((-.10, -.34, .36), (.10, -.34, .36)), 'carry': ((-.15, -.35, .37), (.15, -.35, .37)), 'think': ((-.29, -.05, .20), (.09, -.32, .66)),
  'dua': ((-.09, -.32, .52), (.09, -.32, .52)), 'heart': ((-.02, -.24, .47), (.29, -.05, .20)), 'cheeks': ((-.22, -.26, .74), (.22, -.26, .74)),
- 'cross': ((.10, -.25, .36), (-.10, -.27, .32)), 'give': ((-.12, -.46, .40), (.29, -.05, .20)), 'ear': ((-.33, -.10, .92), (.29, -.05, .20)), 'push': ((-.14, -.42, .50), (.14, -.42, .50))}
+ 'cross': ((.10, -.25, .36), (-.10, -.27, .32)), 'give': ((-.12, -.46, .40), (.29, -.05, .20)), 'knead': ((-.09, -.47, .235), (.09, -.47, .235)), 'lift': ((-.20, -.38, .56), (.20, -.38, .56)), 'ear': ((-.33, -.10, .92), (.29, -.05, .20)), 'push': ((-.14, -.42, .50), (.14, -.42, .50))}
 MOOD = {  # smile, brow, brow1, tilt, squint
  'calm': (.35, 0, 0, 0, 0), 'happy': (1, .35, 0, 0, .15), 'party': (1.1, .6, 0, 0, .25), 'sad': (-.8, .15, 0, -.9, .25), 'angry': (-.6, -.55, 0, .9, .25), 'shock': (-.1, 1.3, 0, -.3, 0),
  'sneaky': (.7, -.1, .8, .3, .5), 'innocent': (.4, .8, 0, -.5, 0), 'punch': (.8, .2, .9, .2, .25), 'stare': (-.2, -.25, .7, .2, .45), 'build': (.2, .4, 0, 0, 0)}
@@ -350,6 +350,17 @@ def prop(kind, **k):
     elif kind == 'pour':                                             # tilted jug with a stream of water: put it at the pot's place, .155 above its base
         j = empty('jug', o, (.20, 0, .235)); j.rotation_euler = (0, math.radians(-68), 0); m = mat('clay', '#b5633a', .8); lathe('jug', [(0, .04, .04), (.03, .066, .066), (.09, .060, .060), (.125, .036, .036), (.155, .046, .046)], m, j, (0, 0, -.06), solid=.004); tubes('jh', [[(0, .055, -.02, 1), (0, .10, .01, 1), (0, .095, .05, 1), (0, .035, .075, 1)]], m, .009, j)
         tubes('water', [[(.105, 0, .262, .9), (.075, 0, .258, 1.1), (.050, 0, .225, 1), (.036, 0, .14, .85), (.032, 0, .0, .8)]], mat('water', '#bfe6fa', .05, coat=1., emit=.35), .011, o)
+    elif kind in ('dough', 'bowl'):                                  # deep steel bowl; 'bowl' = the dough stays hidden behind the rim
+        k = .165
+        lathe('bowl', [(0, .10, .10), (.012, .13, .13), (.07, .17, .17), (.15, .195, .195)], mat('steel', '#b9bcc2', .25, metal=1), o, solid=.004, caps=False); cyl('bb', .11, .01, mat('steel', '#b9bcc2', .25, metal=1), o, (0, 0, .008)); D = mat('dough', '#efdcb4', .8)
+        if kind == 'bowl': cyl('fl', .155, .01, D, o, (0, 0, .08)); return o
+        ball('dg', (.150, .145, .075), D, o, (0, 0, k - .06)); ball('dg', (.07, .07, .045), D, o, (.055, -.03, k - .015)); ball('dg', (.06, .06, .04), D, o, (-.06, .01, k - .015))
+    elif kind == 'naqsha':                                           # a roti that did not come out round, held upright to be seen
+        rr = [.18, .165, .185, .15, .135, .15, .19, .175, .155, .14, .165, .19, .16, .145, .17, .155]; q = len(rr) * 4; P = []
+        for i in range(q): u = i / 4; a = int(u) % 16; w = u - int(u); w = w * w * (3 - 2 * w); r = rr[a] * (1 - w) + rr[(a + 1) % 16] * w; P.append((r * math.cos(6.2832 * i / q), .28 + r * math.sin(6.2832 * i / q)))
+        V = [(x, -.008, z) for x, z in P] + [(x, .008, z) for x, z in P]; F = [tuple(range(q))[::-1], tuple(range(q, 2 * q))] + [(i, (i + 1) % q, (i + 1) % q + q, i + q) for i in range(q)]
+        mesh('nq', V, F, mat('roti', '#e3bd80', .9, col2='#a8743c', scale=16), o, smooth=False)
+        for i in range(9): r = .035 + .012 * (i * 5 % 7); cyl('sp', .010 + .003 * (i % 4), .004, mat('burn', '#6e4420', .9), o, (r * math.cos(i * 2.4), -.010, .28 + r * math.sin(i * 2.4)), (math.pi / 2, 0, 0), bev=0)
     elif kind == 'suitcase': box('sc', (.42, .18, .32), mat('suitcase', '#8c2f2b', .5), o, (0, 0, .17), bev=.04); box('sh', (.16, .03, .03), mat('blackp', '#151517', .4), o, (0, 0, .36))
     elif kind == 'gift': box('gf', (.22, .18, .16), mat('gift', '#3f7f9b', .6), o, (0, 0, .08)); box('rb', (.035, .185, .165), mat('ribbon', '#e0a63a', .5), o, (0, 0, .08)); box('rb', (.225, .035, .165), mat('ribbon', '#e0a63a', .5), o, (0, 0, .08))
     elif kind == 'book': box('bk', (.20, .035, .27), mat('book', '#1f6f63', .5), o, (0, 0, .135)); box('bp', (.185, .038, .25), mat('paper', '#f4f0e6', .8), o, (.012, 0, .135), bev=0)
