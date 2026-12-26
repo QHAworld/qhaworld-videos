@@ -89,3 +89,5 @@ islamic: #islamic #islamicstory #islamicreminder #muslim #urdustory #moralstory 
 - 2026-12-26 dm02 Dovein Hath Lao Ji (comedy): 17 shots, 15 lines, 79.5 s, 32 MB, speech mean .86, posted 19:04 (Buffer post 6b2fa0569150bd720aa5f72c). Voices 10 min, film 2 h 10, whole run 3 h.
   Hands working in front of the body with nothing visible look wrong in a comedy: always put the bowl/jar on a table in the picture. For `knead`: person at y -.05, table at y -.62, bowl at y -.56 (closer, the belly cuts through the bowl).
   Poses lift, knead, push and carry now start in place from the first frame (before, a held prop floated for 0.3 s).
+- 2026-12-26 evening: the waiting ex02 was uploaded and scheduled for 2026-12-27 03:17 (Buffer post 6b2ffc6d08ffecf39e8f5e2b), no new film made. `waiting` is empty now:
+  the next expat run makes ex03. Never post ex02 again.
