@@ -8,13 +8,13 @@
 - Internal controls: segregation of duties in purchases and payments (2026-12-24)
 - IAS 2 Inventories: cost, NRV, cost formulas, write-downs (2026-12-25)
 - Accruals and prepayments: the matching concept at month-end (2026-12-26)
+- IAS 12 Income Taxes: current vs deferred tax, temporary differences (2026-12-27)
 
 ## Ideas
 - IAS 37 Provisions, contingent liabilities and contingent assets: recognition criteria
 - IAS 36 Impairment of Assets: indicators, recoverable amount, CGUs
 - IFRS 9 Expected credit losses on trade receivables: simplified approach, provision matrix
 - Month-end close checklist: the key steps
-- IAS 12 Income Taxes: current vs deferred tax, temporary differences
 - IAS 7 Statement of Cash Flows: indirect method, classification of cash flows
 - Working capital management: receivable days, payable days, inventory days, cash conversion cycle
 - IFRS 10 Consolidation: control, the three elements

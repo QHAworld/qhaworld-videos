@@ -44,3 +44,4 @@ Facts must be correct under the CURRENT standards (IFRS/IAS, ISA). If unsure abo
 - 2026-12-24 Internal Controls: Segregation of Duties in Purchases and Payments (auto, 19:45, Buffer 6b2d042ca67e7d5caa8c38aa, photo desk.png).
 - 2026-12-25 IAS 2 Inventories: Cost and Net Realisable Value (auto, 19:30, Buffer 6b2e55b02b0a871074c9947d, photo topdown.png).
 - 2026-12-26 Accruals and Prepayments (auto, 19:45, Buffer 6b2fa7381190b2fe8400d677, photo coins.png).
+- 2026-12-27 IAS 12 Income Taxes: Current and Deferred (auto, 19:45, Buffer 6b30f8aee1a66c0620b99cb3, photo meeting.png).
