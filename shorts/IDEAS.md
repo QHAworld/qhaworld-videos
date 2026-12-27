@@ -27,7 +27,6 @@
 2. The flat tyre and the air pump
 3. The wedding ring stuck on the finger, soap and all
 4. The garden pipe with no pressure
-5. Learning to drive: "slowly, slowly, now press"
 6. The tight new shoes in the shop
 7. Threading the needle in the dark
 8. The gas cylinder that must be changed at night
@@ -41,3 +40,4 @@
 - expat: the one-minute call home that lasts three hours, then the room is too quiet, ex02, 2026-12-27
 - comedy: kneading dough "with both hands", a friend listens on the phone, first roti looks like a world map, dm02, 2026-12-26
 - islamic: the boy who was sharp with his mother, then stood until midnight with the glass of water (Sahih al-Bukhari 5971), is02, 2026-12-27
+- comedy: the wife teaches her nervous husband to drive at night, the neighbour listens at the wall, his flower pot was "the brake", dm03, 2026-12-27

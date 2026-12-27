@@ -230,7 +230,7 @@ POSE = {  # (left-screen hand, right-screen hand) in torso space (x, y, z); None
  'down': ((-.29, -.05, .20), (.29, -.05, .20)), 'hips': ((-.27, -.04, .16), (.27, -.04, .16)), 'open': ((-.36, -.25, .38), (.36, -.25, .38)),
  'raise': ((-.40, -.10, .86), (.29, -.05, .20)), 'cheer': ((-.40, -.08, .90), (.40, -.08, .90)), 'point': ((-.18, -.42, .55), (.29, -.05, .20)),
  'phone': ((-.29, -.05, .20), (.31, -.27, .70)), 'hold': ((-.10, -.34, .36), (.10, -.34, .36)), 'carry': ((-.15, -.35, .37), (.15, -.35, .37)), 'think': ((-.29, -.05, .20), (.09, -.32, .66)),
- 'glass': ((-.085, -.35, .50), (.085, -.35, .50)), 'dua': ((-.09, -.32, .52), (.09, -.32, .52)), 'heart': ((-.02, -.24, .47), (.29, -.05, .20)), 'cheeks': ((-.22, -.26, .74), (.22, -.26, .74)),
+ 'drive': ((-.145, -.345, .52), (.145, -.345, .52)), 'glass': ((-.085, -.35, .50), (.085, -.35, .50)), 'dua': ((-.09, -.32, .52), (.09, -.32, .52)), 'heart': ((-.02, -.24, .47), (.29, -.05, .20)), 'cheeks': ((-.22, -.26, .74), (.22, -.26, .74)),
  'cross': ((.10, -.25, .36), (-.10, -.27, .32)), 'give': ((-.12, -.46, .40), (.29, -.05, .20)), 'knead': ((-.09, -.47, .235), (.09, -.47, .235)), 'lift': ((-.20, -.38, .56), (.20, -.38, .56)), 'ear': ((-.33, -.10, .92), (.29, -.05, .20)), 'push': ((-.14, -.42, .50), (.14, -.42, .50))}
 MOOD = {  # smile, brow, brow1, tilt, squint
  'calm': (.35, 0, 0, 0, 0), 'happy': (1, .35, 0, 0, .15), 'party': (1.1, .6, 0, 0, .25), 'sad': (-.8, .15, 0, -.9, .25), 'angry': (-.6, -.55, 0, .9, .25), 'shock': (-.1, 1.3, 0, -.3, 0),
@@ -363,6 +363,27 @@ def prop(kind, **k):
         V = [(x, -.008, z) for x, z in P] + [(x, .008, z) for x, z in P]; F = [tuple(range(q))[::-1], tuple(range(q, 2 * q))] + [(i, (i + 1) % q, (i + 1) % q + q, i + q) for i in range(q)]
         mesh('nq', V, F, mat('roti', '#e3bd80', .9, col2='#a8743c', scale=16), o, smooth=False)
         for i in range(9): r = .035 + .012 * (i * 5 % 7); cyl('sp', .010 + .003 * (i % 4), .004, mat('burn', '#6e4420', .9), o, (r * math.cos(i * 2.4), -.010, .28 + r * math.sin(i * 2.4)), (math.pi / 2, 0, 0), bev=0)
+    elif kind == 'car':                                              # small open car facing the camera; people stand in it at y 0, x -.34 (driver) and .34; the seats, body and bonnet hide their legs
+        R = mat('carp', '#c8392f', .25, coat=1.); D2 = mat('carp2', '#8f2620', .35, coat=.6); Q = mat('chrome', '#d5d8dd', .18, metal=1); B = mat('tyre', '#1c1c1e', .85); L = mat('seatl', '#e6d3a8', .6)
+        for k in (-1, 1): box('cside', (.14, 1.35, .40), R, o, (k * .69, .12, .47), bev=.05)
+        box('ctub', (1.36, .10, .42), D2, o, (0, -.37, .46), bev=.03); box('cback', (1.40, .14, .40), R, o, (0, .74, .47), bev=.05); box('cdash', (1.34, .13, .07), L, o, (0, -.40, .70), bev=.03)
+        box('chood', (1.26, .70, .30), R, o, (0, -.74, .53), bev=.09); box('cstripe', (.26, .62, .02), mat('cream', '#f4ead2', .4, coat=.5), o, (0, -.74, .678), bev=.008); box('cgrill', (.56, .03, .17), mat('blackp', '#151517', .4), o, (0, -1.09, .52), bev=.02)
+        for i in range(5): box('cg', (.022, .02, .15), Q, o, (-.20 + i * .10, -1.108, .52), bev=.006)
+        box('cbump', (1.46, .09, .085), Q, o, (0, -1.13, .335), bev=.035); box('cplate', (.32, .02, .085), mat('plate', '#f2c230', .5), o, (0, -1.185, .335), bev=.008)
+        for k in (-1, 1):
+            cyl('clr', .108, .06, Q, o, (k * .46, -1.09, .55), (math.pi / 2, 0, 0)); ball('cl', (.09, .04, .09), mat('headl', '#fff2c4', .2, emit=2.4), o, (k * .46, -1.12, .55), seg=20); ball('cind', (.035, .02, .025), mat('amber', '#ff9a2e', .3, emit=1.), o, (k * .66, -1.10, .44), seg=12)
+            tubes('cmir', [[(k * .70, -.36, .66, 1), (k * .80, -.38, .72, 1), (k * .84, -.38, .78, 1)]], Q, .012, o); ball('cmr', (.07, .025, .05), R, o, (k * .86, -.38, .81), seg=16)
+            for y in (-.74, .52): cyl('cw', .235, .17, B, o, (k * .70, y, .235), (0, math.pi / 2, 0), bev=.04); cyl('chub', .12, .18, Q, o, (k * .705, y, .235), (0, math.pi / 2, 0)); box('cfen', (.22, .56, .07), R, o, (k * .69, y, .50), bev=.03)
+            box('cseat', (.52, .13, .74), L, o, (k * .34, .34, .80), bev=.06)
+    elif kind == 'wheel':                                            # steering wheel for both hands (pose 'drive')
+        g = empty('wg', o); g.rotation_euler = (math.radians(24), 0, 0); K1 = mat('blackp', '#151517', .4); tubes('wr', [[(.150 * math.cos(a), 0, .150 * math.sin(a), 1) for a in np.linspace(0, 6.6, 36)]], K1, .017, g); ball('wh', (.045, .022, .045), mat('chrome', '#d5d8dd', .18, metal=1), g, seg=16)
+        tubes('ws', [[(0, 0, 0, 1), (.148 * math.cos(a), 0, .148 * math.sin(a), 1)] for a in (0, math.pi, -math.pi / 2)], K1, .012, g); tubes('wc', [[(0, 0, 0, 1), (0, -.04, -.26, 1)]], K1, .018, o)
+    elif kind == 'gamla':                                            # broken flower pot with a sad flower
+        o.scale = (1.35,) * 3
+        y = -.09; n = 36; T = mat('clay', '#b5633a', .8); zz = [.150 + .035 * (((i * 7) % 5) / 4 - .5) - (.075 if 24 <= i <= 30 else 0) for i in range(n)]
+        Rr = [[(r * math.cos(6.2832 * i / n), y + r * math.sin(6.2832 * i / n), z if z < .14 else zz[i]) for i in range(n)] for z, r in ((0, .075), (.05, .095), (.10, .108), (.15, .118))]; V, F = grid(Rr, True, False); mesh('gm', V, F, T, o, sub=0, solid=.012); cyl('gb', .078, .012, T, o, (0, y, .006)); cyl('gs', .104, .03, mat('soil', '#4a3020', .95), o, (0, y, .088))
+        G = mat('stem', '#4f8a3c', .7); tubes('st', [[(0, y, .10, 1), (.01, y, .20, 1), (.05, y - .01, .29, 1), (.12, y - .02, .29, .9), (.15, y - .03, .23, .8)]], G, .010, o); [ball('lf', (.050, .012, .022), G, o, (.02 + .03 * k, y - .01, .19 + .02 * k), (0, .5 * k, 0), seg=12) for k in (-1, 1)]
+        [ball('pt', .024, mat('petal', '#e0457a', .6), o, (.155 + .032 * math.cos(a), y - .035, .215 + .032 * math.sin(a)), seg=12) for a in np.linspace(0, 5.03, 5)]; ball('pc', .02, mat('gold', '#e8b23a', .25, metal=1), o, (.155, y - .052, .215), seg=12)
     elif kind == 'suitcase': box('sc', (.42, .18, .32), mat('suitcase', '#8c2f2b', .5), o, (0, 0, .17), bev=.04); box('sh', (.16, .03, .03), mat('blackp', '#151517', .4), o, (0, 0, .36))
     elif kind == 'gift': box('gf', (.22, .18, .16), mat('gift', '#3f7f9b', .6), o, (0, 0, .08)); box('rb', (.035, .185, .165), mat('ribbon', '#e0a63a', .5), o, (0, 0, .08)); box('rb', (.225, .035, .165), mat('ribbon', '#e0a63a', .5), o, (0, 0, .08))
     elif kind == 'book': box('bk', (.20, .035, .27), mat('book', '#1f6f63', .5), o, (0, 0, .135)); box('bp', (.185, .038, .25), mat('paper', '#f4f0e6', .8), o, (.012, 0, .135), bev=0)

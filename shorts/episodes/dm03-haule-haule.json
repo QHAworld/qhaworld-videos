@@ -1,0 +1,439 @@
+{
+ "series": "comedy",
+ "slug": "dm03-haule-haule",
+ "title": {
+  "ur": "ہولے ہولے جی!",
+  "sub": "Haule Haule Ji!"
+ },
+ "caption": "Haule haule ji, haule haule! 😂 Gwandhi ne addhi raat nu ki suneya? Aakhir tak dekho! 🤣\nہولے ہولے جی، سامنے ویکھو 😂\n\n#punjabicomedy #desicomedy #punjabifunny #doublemeaning #mianbiwi #funnyvideos #comedy #husbandwife #fyp #foryou #viral",
+ "shots": [
+  {
+   "id": "s01",
+   "mood": "sneaky",
+   "n": 54,
+   "scene": "out",
+   "cam": "at:.2,2.3,1.75,3.6",
+   "high": -0.2
+  },
+  {
+   "id": "s02",
+   "who": "begum",
+   "mood": "happy",
+   "hi": "डरो ना जी, मैं तुहानूं सब कुझ सिखा दिआंगी!",
+   "ur": "ڈرو نہ جی، میں تہانوں سب کجھ سکھا دیاں گی!",
+   "sub": "Daro na ji, main tuhanu sab kujh sikha deyangi!",
+   "scene": "c0",
+   "cam": "close:begum",
+   "pose": {
+    "begum": "open"
+   },
+   "show": [
+    "begum"
+   ]
+  },
+  {
+   "id": "s03",
+   "who": "mian",
+   "mood": "sad",
+   "hi": "बेगम, मेरियां लत्तां कंब रहियां ने, हौले हौले करना!",
+   "ur": "بیگم، میریاں لتاں کمب رہیاں نیں، ہولے ہولے کرنا!",
+   "sub": "Begum, meriyan lattan kamb rahiyan ne, haule haule karna!",
+   "scene": "c0",
+   "cam": "close:mian",
+   "pose": {
+    "mian": "dua"
+   },
+   "effort": "mian",
+   "show": [
+    "mian"
+   ]
+  },
+  {
+   "id": "s04",
+   "who": "dost",
+   "mood": "shock",
+   "hi": "हाए ओए! अद्धी रात नूं बाहर एह किहड़ी सिखलाई हो रही है?",
+   "ur": "ہائے اوئے! ادھی رات نوں باہر ایہہ کیہڑی سکھلائی ہو رہی اے؟",
+   "sub": "Haye oye! Addhi raat nu bahar eh kehdi sikhlaai ho rahi ae?",
+   "scene": "n",
+   "cam": "two",
+   "pose": {
+    "dost": "ear"
+   },
+   "label": "Gwandhi",
+   "look": {
+    "dost": "cam"
+   }
+  },
+  {
+   "id": "s05",
+   "who": "begum",
+   "mood": "sneaky",
+   "hi": "अक्खां बंद ना करो जी, ते हौले हौले दबाओ!",
+   "ur": "اکھاں بند نہ کرو جی، تے ہولے ہولے دباؤ!",
+   "sub": "Akkhan band na karo ji, te haule haule dabao!",
+   "scene": "c0",
+   "cam": "close:begum",
+   "pose": {
+    "begum": "point"
+   },
+   "show": [
+    "begum"
+   ]
+  },
+  {
+   "id": "s06",
+   "who": "mian",
+   "mood": "sad",
+   "hi": "दबा तां रिहा हां बेगम, पर एह हिलदी ही नहीं!",
+   "ur": "دبا تے رہیا ہاں بیگم، پر ایہہ ہلدی ای نئیں!",
+   "sub": "Daba taan reha haan Begum, par eh hildi hi nahi!",
+   "scene": "c0",
+   "cam": "close:mian",
+   "pose": {
+    "mian": "open"
+   },
+   "effort": "mian",
+   "show": [
+    "mian"
+   ]
+  },
+  {
+   "id": "s07",
+   "who": "dost",
+   "mood": "shock",
+   "hi": "तौबा तौबा! दोहां नूं थोड़ी वी शरम नहीं आउंदी?",
+   "ur": "توبہ توبہ! دوہاں نوں تھوڑی وی شرم نئیں آؤندی؟",
+   "sub": "Tauba tauba! Dohan nu thodi vi sharam nahi aundi?",
+   "scene": "n",
+   "cam": "close:dost",
+   "pose": {
+    "dost": "cheeks"
+   },
+   "label": "Gwandhi",
+   "look": {
+    "dost": "cam"
+   }
+  },
+  {
+   "id": "s08",
+   "who": "begum",
+   "mood": "angry",
+   "hi": "ऐना ज़ोर ना लाओ जी, पैर हल्का रखो ते सामणे वेखो!",
+   "ur": "ایناں زور نہ لاؤ جی، پیر ہلکا رکھو تے سامنے ویکھو!",
+   "sub": "Aina zor na lao ji, pair halka rakho te saamne vekho!",
+   "scene": "c0",
+   "cam": "close:begum",
+   "pose": {
+    "begum": "hips"
+   },
+   "show": [
+    "begum"
+   ]
+  },
+  {
+   "id": "s09",
+   "who": "mian",
+   "mood": "shock",
+   "hi": "ओह चल पई! बेगम, चल पई! हुण रोकां किवें?",
+   "ur": "اوہ چل پئی! بیگم، چل پئی! ہن روکاں کیویں؟",
+   "sub": "Oh chal payi! Begum, chal payi! Hun rokan kiven?",
+   "scene": "c0",
+   "cam": "close:mian",
+   "pose": {
+    "mian": "cheeks"
+   },
+   "effort": "mian",
+   "show": [
+    "mian"
+   ]
+  },
+  {
+   "id": "s10",
+   "who": "dost",
+   "mood": "stare",
+   "hi": "बस! हुण तां मैनूं आप बाहर जा के वेखणा पैणा है!",
+   "ur": "بس! ہن تے مینوں آپ باہر جا کے ویکھنا پینا اے!",
+   "sub": "Bas! Hun taan mainu aap bahar ja ke vekhna paina ae!",
+   "scene": "n",
+   "cam": "two",
+   "pose": {
+    "dost": "point"
+   },
+   "label": "Gwandhi",
+   "look": {
+    "dost": "cam"
+   }
+  },
+  {
+   "id": "s11",
+   "mood": "build",
+   "n": 52,
+   "scene": "c",
+   "cam": "at:0,-.3,.92,2.15",
+   "high": 0.5,
+   "hold": {
+    "mian": "wheel"
+   },
+   "pose": {
+    "mian": "drive",
+    "begum": "cheeks"
+   },
+   "moods": {
+    "mian": "shock",
+    "begum": "happy"
+   },
+   "effort": "mian",
+   "look": {
+    "mian": "cam",
+    "begum": "cam"
+   }
+  },
+  {
+   "id": "s12",
+   "who": "begum",
+   "mood": "punch",
+   "hi": "भाई जान, मैं इहनां नूं गड्डी चलाणी सिखा रही हां!",
+   "ur": "بھائی جان، میں ایہناں نوں گڈی چلانی سکھا رہی ہاں!",
+   "sub": "Bhai jaan, main ehnan nu gaddi chalani sikha rahi haan!",
+   "scene": "c",
+   "cam": "two",
+   "hold": {
+    "mian": "wheel"
+   },
+   "pose": {
+    "mian": "drive",
+    "begum": "point"
+   },
+   "moods": {
+    "mian": "innocent"
+   },
+   "look": {
+    "begum": "cam"
+   }
+  },
+  {
+   "id": "s13",
+   "who": "dost",
+   "mood": "stare",
+   "hi": "गड्डी? ते मैं कंध नाल लग के शरम नाल मर रिहा सी!",
+   "ur": "گڈی؟ تے میں کندھ نال لگ کے شرم نال مر رہیا سی!",
+   "sub": "Gaddi?! Te main kandh naal lagg ke sharam naal mar reha si!",
+   "scene": "n",
+   "cam": "close:dost",
+   "pose": {
+    "dost": "open"
+   },
+   "label": "Gwandhi",
+   "look": {
+    "dost": "cam"
+   }
+  },
+  {
+   "id": "s14",
+   "who": "mian",
+   "mood": "party",
+   "hi": "वेखो भाई जान, मैं पूरे दस कदम गड्डी चलाई है!",
+   "ur": "ویکھو بھائی جان، میں پورے دس قدم گڈی چلائی اے!",
+   "sub": "Vekho bhai jaan, main poore das kadam gaddi chalayi ae!",
+   "scene": "end",
+   "cam": "close:mian",
+   "hold": {
+    "mian": "wheel"
+   },
+   "pose": {
+    "mian": "drive"
+   },
+   "look": {
+    "mian": "cam"
+   },
+   "show": [
+    "mian"
+   ]
+  },
+  {
+   "id": "s15",
+   "who": "dost",
+   "mood": "angry",
+   "hi": "दस कदम? ते मेरा नवां गमला किसने तोड़िआ है?",
+   "ur": "دس قدم؟ تے میرا نواں گملا کس نے توڑیا اے؟",
+   "sub": "Das kadam?! Te mera navan gamla kisne todeya ae?",
+   "scene": "end",
+   "cam": "close:dost",
+   "label": "Gwandhi",
+   "hold": {
+    "dost": "gamla"
+   },
+   "pose": {
+    "dost": "carry"
+   },
+   "moods": {},
+   "show": [
+    "dost"
+   ],
+   "look": {
+    "dost": [
+     -0.76,
+     -0.5,
+     1.35
+    ]
+   }
+  },
+  {
+   "id": "s16",
+   "who": "mian",
+   "mood": "innocent",
+   "hi": "गमला? भाई जान, मैं तां समझिआ ओह ब्रेक सी!",
+   "ur": "گملا؟ بھائی جان، میں تے سمجھیا اوہ بریک سی!",
+   "sub": "Gamla? Bhai jaan, main taan samjheya oh brake si!",
+   "scene": "end",
+   "cam": "close:mian",
+   "hold": {
+    "mian": "wheel"
+   },
+   "pose": {
+    "mian": "drive"
+   },
+   "show": [
+    "mian"
+   ],
+   "look": {
+    "mian": [
+     0.78,
+     -0.6,
+     1.4
+    ]
+   }
+  },
+  {
+   "id": "s17",
+   "who": "dost",
+   "mood": "party",
+   "hi": "कल तों मैं घर दे अंदर वी हेलमेट पा के सोवांगा!",
+   "ur": "کل توں میں گھر دے اندر وی ہیلمٹ پا کے سوواں گا!",
+   "sub": "Kal ton main ghar de andar vi helmet paa ke sovanga!",
+   "scene": "end",
+   "cam": "two",
+   "label": "Gwandhi",
+   "laugh": true,
+   "hold": {
+    "dost": "gamla",
+    "mian": "wheel"
+   },
+   "pose": {
+    "dost": "carry",
+    "mian": "drive",
+    "begum": "cheeks"
+   },
+   "moods": {
+    "mian": "happy",
+    "begum": "happy"
+   },
+   "look": {
+    "dost": "cam"
+   }
+  }
+ ],
+ "scenes": {
+  "out": {
+   "set": "street",
+   "night": true,
+   "chars": {}
+  },
+  "c": {
+   "set": "street",
+   "night": true,
+   "chars": {
+    "mian": [
+     -0.34,
+     0,
+     14
+    ],
+    "begum": [
+     0.34,
+     0,
+     -14
+    ]
+   },
+   "props": [
+    [
+     "car",
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   ]
+  },
+  "n": {
+   "set": "living",
+   "night": true,
+   "chars": {
+    "dost": [
+     0.12,
+     0.1,
+     -14
+    ]
+   },
+   "props": [
+    [
+     "wall",
+     [
+      -0.62,
+      -0.3,
+      0
+     ]
+    ]
+   ]
+  },
+  "end": {
+   "set": "street",
+   "night": true,
+   "chars": {
+    "mian": [
+     -0.76,
+     0.1,
+     14
+    ],
+    "begum": [
+     -0.08,
+     0.1,
+     -8
+    ],
+    "dost": [
+     0.76,
+     -0.2,
+     -22
+    ]
+   },
+   "props": [
+    [
+     "car",
+     [
+      -0.42,
+      0.1,
+      0
+     ]
+    ]
+   ]
+  },
+  "c0": {
+   "set": "street",
+   "night": true,
+   "chars": {
+    "mian": [
+     -0.34,
+     0,
+     14
+    ],
+    "begum": [
+     0.34,
+     0,
+     -14
+    ]
+   },
+   "props": []
+  }
+ }
+}

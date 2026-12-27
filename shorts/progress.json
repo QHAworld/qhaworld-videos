@@ -2,7 +2,7 @@
  "next": {
   "expat": 3,
   "islamic": 3,
-  "comedy": 3
+  "comedy": 4
  },
  "waiting": [],
  "done": [
@@ -55,6 +55,14 @@
    "seconds": 82.4,
    "posted": "11:24",
    "source": "Sahih al-Bukhari 5971"
+  },
+  {
+   "series": "comedy",
+   "slug": "dm03-haule-haule",
+   "title": "Haule Haule Ji!",
+   "date": "2026-12-27",
+   "seconds": 79.7,
+   "posted": "19:22"
   }
  ]
 }
