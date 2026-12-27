@@ -18,12 +18,23 @@ So: ALL three series use the 3D cast in this folder. Never go back to flat portr
 TikTok only (@qhaworld1), through Buffer. Nothing to YouTube, Instagram or anywhere else.
 The older hold on Green Valley Tales (gv04, gv05, ...) is still in force: never post those.
 
+## Follow ending (owner request 2026-12-27) - every film, never skip it
+Owner: "on every video on tiktok that you are sending automatically, the last few seconds should be something to attract the followers."
+`render` adds it by itself (`end.py`): 4.4 s expat, 4.5 s islamic, 5.8 s comedy. The people of the LAST shot keep moving behind a speech bubble with a comment question and a card
+with a Follow button that gets tapped, while a character says "follow". `check` refuses a film without it.
+- Do not write your own "follow us" line in the story: the ending says it. End the story on its joke or lesson, with the last shot on faces that look at us (happy, or warm in islamic).
+- Better than the standard question: one that fits THIS story, in the episode file: `"ask": {"ur": "...", "sub": "..."}` (under 7 words each, ends with Comment!). It must be easy and kind to answer;
+  never "share or you will be punished", never a promise of money or prizes, nothing private.
+- The lengths printed by `voices` and `check` include the ending. LOOK at the last picture of film.jpg.
+- Words are in `ends.json`; the sounds in `ends/<series>.wav` are ready made (character voice, islamic without instruments). If a voice line in ends.json changes, its wav must be made again.
+- A `waiting` film made before 2026-12-27 has no ending: run `render` on it if its work files still exist, otherwise post it as it is.
+
 ## Make an episode
 Work from the repo root of branch `daily-shorts`. A foreground command may last at most 10 minutes: run long stages with nohup and wait with short
 repeated commands. Do not end the turn while a stage runs. Every stage resumes if it stopped.
 0. `nohup bash shorts/setup.sh > /tmp/setup.log 2>&1 &` until `SHORTS SETUP OK` (about 10 min).
 1. Write `shorts/episodes/<slug>.json` (copy the shape of `episodes/dm01.json`), a NEW story from IDEAS.md that is not in progress.json.
-   15-17 shots, 13-15 spoken lines of 6-13 words. 13 lines gave 68 s. Target 66-84 s; the stages refuse anything outside 62-88 s.
+   15-17 shots, 13-15 spoken lines of 6-13 words. 13 lines gave 68 s of story. Target 62-82 s of story (the follow ending adds 4-6 s); the stages refuse a total outside 62-88 s.
 2. `python3 shorts/make.py shorts/episodes/<slug>.json voices` (~15 min). Reword any line scoring under .70 and run it again (only changed lines are redone).
 3. `... preview` (~2 min): one frame per shot. LOOK at preview.jpg: right people, right props, nobody cut off, faces visible, nobody inside furniture. Fix and repeat
    (`... preview s04 s07` draws only those).
@@ -97,3 +108,4 @@ islamic: #islamic #islamicstory #islamicreminder #muslim #urdustory #moralstory 
   Read what whisper HEARD, not only the score: s10 scored .84 with nonsense sounds at its end; a line heard longer than written must be reworded.
 - 2026-12-27 dm03 Haule Haule Ji (comedy): 17 shots, 15 lines, 79.7 s, 31 MB, speech mean .87, scheduled 19:22 (Buffer post 6b30ed5cd0309689437647de). Voices 10 min, film 2 h 05, whole run 2 h 40.
   New props car, wheel, gamla and pose `drive`. The subtitles hide the bonnet in a two-shot: show the whole car in a silent `at:0,-.3,.92,2.15` shot. To keep the car secret before that, the early close shots use the same scene without it (c0).
+- 2026-12-27 evening: follow ending added to make.py (`end.py`, `ends.json`, `ends/`), tested on is02, ex02 and dm03. No published film was changed.

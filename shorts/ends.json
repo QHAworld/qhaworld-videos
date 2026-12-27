@@ -1,0 +1,8 @@
+{
+ "expat":   {"who": "pardesi", "hi": "रोज़ नवीं वीडियो वास्ते, सानूं फॉलो करो जी!", "ur": "روز نویں ویڈیو واسطے، سانوں فالو کرو جی!", "sub": "Roz navi video vaaste, sanu follow karo ji!",
+             "ask": {"ur": "تسی وی پردیسی او؟ کمنٹ کرو!", "sub": "Are you an expat too? Comment!"}},
+ "comedy":  {"who": "begum", "hi": "हस्सी आई? ते फिर फॉलो करो जी, कल नवीं गल्ल सुणावांगे!", "ur": "ہسی آئی؟ تے فیر فالو کرو جی، کل نویں گل سناواں گے!", "sub": "Hassi aayi? Te fer follow karo ji, kal navi gal sunavange!",
+             "ask": {"ur": "تسی پہلے کی سمجھے سی؟ کمنٹ کرو!", "sub": "What did YOU think it was? Comment!"}},
+ "islamic": {"who": "baba", "hi": "रोज़ एक नई सबक़ वाली कहानी के लिए, हमें फॉलो कीजिए।", "ur": "روز ایک نئی سبق آموز کہانی کے لیے، ہمیں فالو کیجیے۔", "sub": "Follow us for a new story and lesson every day.",
+             "ask": {"ur": "آپ نے آج کیا سیکھا؟ کمنٹ کریں", "sub": "What did you learn today? Comment!"}}
+}

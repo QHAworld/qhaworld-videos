@@ -5,6 +5,7 @@ import sys, os, json, math, subprocess, difflib, base64
 H = os.path.dirname(os.path.abspath(__file__)); LION = os.path.join(os.path.dirname(H), 'lion')
 EP = os.path.abspath(sys.argv[1]); STAGE = sys.argv[2]; E = json.load(open(EP)); S = E['shots']; SLUG = E['slug']
 CAST = json.load(open(H + '/cast.json')); SER = json.load(open(H + '/series.json'))[E['series']]
+sys.path.insert(0, H); import end                               # the follow ending (end.py): every film gets it
 MD = os.environ.get('LION_MODELS', '/home/claude/models'); VENV = os.environ.get('LION_VENV', '/home/claude/lionvenv')
 W = '/home/claude/work/' + SLUG; SR = 44100; FPS = 24; OFF = .12; MIN, MAX = 62, 88
 for d in ('raw', 'vo', 'ov', 'sh'): os.makedirs(f'{W}/{d}', exist_ok=True)
@@ -52,7 +53,7 @@ def voices():
 def hash_(t):
     import zlib; return zlib.crc32(t.encode())
 def length():
-    T = cues()[1]; ok = MIN <= T <= MAX; print(f"LENGTH {T:.1f} s", 'OK' if ok else f'NOT OK: must be {MIN}-{MAX} s, add or cut lines and run voices again', flush=True); return ok
+    T = cues()[1] + end.seconds(E['series']); ok = MIN <= T <= MAX; print(f"LENGTH {T:.1f} s (with the {end.seconds(E['series']):.1f} s follow ending)", 'OK' if ok else f'NOT OK: must be {MIN}-{MAX} s, add or cut lines and run voices again', flush=True); return ok
 def dur(f):
     import soundfile as sf; i = sf.info(f); return i.frames / i.samplerate
 def trim(a, b):
@@ -144,8 +145,12 @@ def render():
     for i, s in enumerate(S):
         n = C[s['id']]['n']; o = f"sh/{s['id']}.mp4"
         run(['ffmpeg', '-y', '-v', 'error', '-i', f"sh3/{s['id']}.mp4", '-i', f"ov/{s['id']}.png", '-filter_complex', '[0:v][1:v]overlay=0:0', '-frames:v', str(n), *X, '-an', o])
-    open('list.txt', 'w').write(''.join(f"file 'sh/{s['id']}.mp4'\n" for s in S))
-    run(['ffmpeg', '-y', '-v', 'error', '-f', 'concat', '-safe', '0', '-i', 'list.txt', '-i', 'mix.wav', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', SLUG + '.mp4'])
+    end.make(E['series'], f"sh3/{S[-1]['id']}.mp4", 'sh/_end.mp4', X, E.get('ask'))
+    import numpy as np, soundfile as sf
+    a, r1 = sf.read('mix.wav'); b, r2 = sf.read(end.wav(E['series'])); assert r1 == r2 == SR; fit = lambda y, n: np.pad(y.mean(1) if y.ndim > 1 else y, (0, max(0, n - len(y))))[:n]
+    n1 = round(END * SR); n2 = round(end.seconds(E['series']) * SR); sf.write('full.wav', np.concatenate([fit(a, n1), fit(b, n2)]).astype(np.float32), SR); END += end.seconds(E['series'])
+    open('list.txt', 'w').write(''.join(f"file 'sh/{i}.mp4'\n" for i in [s['id'] for s in S] + ['_end']))
+    run(['ffmpeg', '-y', '-v', 'error', '-f', 'concat', '-safe', '0', '-i', 'list.txt', '-i', 'full.wav', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', SLUG + '.mp4'])
     run(['ffmpeg', '-y', '-v', 'error', '-i', SLUG + '.mp4', '-vf', f'fps=12/{END},scale=300:-1,tile=6x2', '-frames:v', '1', 'film.jpg']); print('FILM', f'{W}/{SLUG}.mp4', 'LOOK AT', W + '/film.jpg')
 
 def check():
@@ -155,7 +160,8 @@ def check():
     if not 61 <= D <= 89: bad.append(f'length {D:.1f}')
     if (v['width'], v['height']) != (1080, 1920): bad.append('picture size')
     if not any(x['codec_type'] == 'audio' for x in I['streams']): bad.append('no sound')
-    C, _ = cues(); L = [s for s in S if s.get('who')]
+    C, film_end = cues(); L = [s for s in S if s.get('who')]
+    if abs(D - film_end - end.seconds(E['series'])) > .3: bad.append('the follow ending is missing: run render again')
     for s in L: subprocess.run(['ffmpeg', '-y', '-v', 'error', '-ss', str(C[s['id']]['t']), '-t', str(C[s['id']]['n'] / FPS), '-i', f, '-ac', '1', '-ar', '16000', f"raw/chk_{s['id']}.wav"], check=True)
     sc = []
     for s, t in zip(L, recog([f"raw/chk_{s['id']}.wav" for s in L])): sc.append(sim(s['hi'], t)); print(s['id'], round(sc[-1], 2), t, flush=True)
