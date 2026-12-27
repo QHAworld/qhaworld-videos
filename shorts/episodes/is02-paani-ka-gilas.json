@@ -1,0 +1,415 @@
+{
+ "series": "islamic",
+ "slug": "is02-paani-ka-gilas",
+ "title": {
+  "ur": "پانی کا ایک گلاس",
+  "sub": "One Glass of Water"
+ },
+ "caption": "She only asked for one glass of water... and he said \"Get it yourself!\" 💔 Watch what he did at midnight.\nآج اپنی امی سے پوچھیے، آپ کو کچھ چاہیے تو نہیں؟ 🤲\n\n#islamic #islamicstory #islamicreminder #muslim #urdustory #moralstory #maa #sabaq #fyp #foryou #viral",
+ "shots": [
+  {
+   "id": "s01",
+   "mood": "calm",
+   "n": 54,
+   "scene": "l",
+   "cam": "wide",
+   "pose": {
+    "beta": "phone",
+    "ammi": "down"
+   },
+   "hold": {
+    "beta": "phone:r"
+   },
+   "moods": {
+    "beta": "happy",
+    "ammi": "sad"
+   },
+   "look": {
+    "beta": [
+     0.2,
+     -0.7,
+     1.0
+    ],
+    "ammi": "beta"
+   }
+  },
+  {
+   "id": "s02",
+   "who": "ammi",
+   "mood": "sad",
+   "hi": "बेटा, गला सूख रहा है, एक गिलास पानी ला दो।",
+   "ur": "بیٹا، گلا سوکھ رہا ہے، ایک گلاس پانی لا دو۔",
+   "sub": "Son, my throat is dry. Please bring me a glass of water.",
+   "scene": "l",
+   "cam": "close:ammi",
+   "pose": {
+    "ammi": "dua"
+   },
+   "show": [
+    "ammi"
+   ]
+  },
+  {
+   "id": "s03",
+   "who": "beta",
+   "mood": "angry",
+   "hi": "अम्मी, हर वक़्त मैं ही क्यों? आप ख़ुद ले लें ना!",
+   "ur": "امی، ہر وقت میں ہی کیوں؟ آپ خود لے لیں نا!",
+   "sub": "Ammi, why is it always me? Get it yourself!",
+   "scene": "l",
+   "cam": "two",
+   "pose": {
+    "beta": "hips",
+    "ammi": "down"
+   },
+   "moods": {
+    "ammi": "sad"
+   }
+  },
+  {
+   "id": "s04",
+   "who": "ammi",
+   "mood": "sad",
+   "hi": "अच्छा बेटा, कोई बात नहीं, मैं ख़ुद ले लेती हूं।",
+   "ur": "اچھا بیٹا، کوئی بات نہیں، میں خود لے لیتی ہوں۔",
+   "sub": "All right, son. Never mind, I will get it myself.",
+   "scene": "l",
+   "cam": "close:ammi",
+   "pose": {
+    "ammi": "open"
+   },
+   "show": [
+    "ammi"
+   ]
+  },
+  {
+   "id": "s05",
+   "who": "baba",
+   "mood": "calm",
+   "hi": "बेटा, जब तुम बहुत छोटे थे, तो सख़्त बीमार हो गए थे।",
+   "ur": "بیٹا، جب تم بہت چھوٹے تھے، تو سخت بیمار ہو گئے تھے۔",
+   "sub": "Son, when you were very small, you fell badly ill.",
+   "scene": "b",
+   "cam": "two",
+   "pose": {
+    "baba": "open"
+   },
+   "moods": {
+    "beta": "innocent"
+   }
+  },
+  {
+   "id": "s06",
+   "who": "beta",
+   "mood": "innocent",
+   "hi": "मुझे तो याद नहीं बाबा, फिर क्या हुआ था?",
+   "ur": "مجھے تو یاد نہیں بابا، پھر کیا ہوا تھا؟",
+   "sub": "I do not remember, Baba. What happened then?",
+   "scene": "b",
+   "cam": "close:beta",
+   "pose": {
+    "beta": "open"
+   },
+   "show": [
+    "beta"
+   ]
+  },
+  {
+   "id": "s07",
+   "who": "baba",
+   "mood": "sad",
+   "hi": "तुम्हारी अम्मी तीन रातें तुम्हें गोद में लेकर जागती रहीं।",
+   "ur": "تمہاری امی تین راتیں تمہیں گود میں لے کر جاگتی رہیں۔",
+   "sub": "For three nights your mother stayed awake, holding you in her arms.",
+   "scene": "b",
+   "cam": "close:baba",
+   "pose": {
+    "baba": "heart"
+   },
+   "show": [
+    "baba"
+   ]
+  },
+  {
+   "id": "s08",
+   "who": "beta",
+   "mood": "sad",
+   "hi": "तीन रातें? और मैं उन्हें एक गिलास पानी ना दे सका!",
+   "ur": "تین راتیں؟ اور میں انہیں ایک گلاس پانی نہ دے سکا!",
+   "sub": "Three nights? And I could not give her one glass of water!",
+   "scene": "b",
+   "cam": "two",
+   "pose": {
+    "beta": "cheeks"
+   },
+   "moods": {
+    "baba": "calm"
+   }
+  },
+  {
+   "id": "s09",
+   "who": "baba",
+   "mood": "calm",
+   "hi": "हदीस में है, अच्छे सुलूक का सबसे ज़्यादा हक़ तुम्हारी मां का है।",
+   "ur": "حدیث میں ہے، اچھے سلوک کا سب سے زیادہ حق تمہاری ماں کا ہے۔",
+   "sub": "A hadith teaches: the one who most deserves your good company is your mother.",
+   "scene": "b",
+   "cam": "close:baba",
+   "pose": {
+    "baba": "open"
+   },
+   "show": [
+    "baba"
+   ],
+   "source": "Meaning of the hadith: Sahih al-Bukhari 5971"
+  },
+  {
+   "id": "s10",
+   "who": "beta",
+   "mood": "punch",
+   "hi": "बाबा, मैं अभी अम्मी को पानी देकर आता हूं!",
+   "ur": "بابا، میں ابھی امی کو پانی دے کر آتا ہوں!",
+   "sub": "Baba, I will take Ammi some water right now!",
+   "scene": "b",
+   "cam": "close:beta",
+   "pose": {
+    "beta": "point"
+   },
+   "show": [
+    "beta"
+   ]
+  },
+  {
+   "id": "s11",
+   "mood": "build",
+   "n": 48,
+   "scene": "t",
+   "cam": "at:0,-.42,.74,.72",
+   "high": 0.3
+  },
+  {
+   "id": "s12",
+   "who": "baba",
+   "mood": "calm",
+   "hi": "बेटा, आधी रात हो गई, तुम अब तक यहां खड़े हो?",
+   "ur": "بیٹا، آدھی رات ہو گئی، تم اب تک یہاں کھڑے ہو؟",
+   "sub": "Son, it is midnight. Are you still standing here?",
+   "scene": "n",
+   "cam": "two",
+   "pose": {
+    "baba": "open",
+    "beta": "glass"
+   },
+   "hold": {
+    "beta": "glass"
+   },
+   "moods": {
+    "beta": "calm"
+   }
+  },
+  {
+   "id": "s13",
+   "who": "beta",
+   "mood": "sad",
+   "hi": "अम्मी सो गई हैं बाबा, उन्हें जगाने को दिल नहीं चाहा।",
+   "ur": "امی سو گئی ہیں بابا، انہیں جگانے کو دل نہیں چاہا۔",
+   "sub": "Ammi has fallen asleep, Baba. I did not have the heart to wake her.",
+   "scene": "n",
+   "cam": "med:beta",
+   "pose": {
+    "beta": "glass"
+   },
+   "hold": {
+    "beta": "glass"
+   },
+   "show": [
+    "beta"
+   ]
+  },
+  {
+   "id": "s14",
+   "who": "ammi",
+   "mood": "sad",
+   "hi": "मेरे बच्चे, तुम मेरे लिए पानी लेकर जाग रहे हो?",
+   "ur": "میرے بچے، تم میرے لیے پانی لے کر جاگ رہے ہو؟",
+   "sub": "My child, you stayed awake holding water for me?",
+   "scene": "e",
+   "cam": "two",
+   "pose": {
+    "ammi": "open",
+    "beta": "glass",
+    "baba": "down"
+   },
+   "hold": {
+    "beta": "glass"
+   },
+   "moods": {
+    "beta": "sad",
+    "baba": "happy"
+   }
+  },
+  {
+   "id": "s15",
+   "who": "beta",
+   "mood": "sad",
+   "hi": "मुझे माफ़ कर दें अम्मी, आप तो तीन रातें जागी थीं।",
+   "ur": "مجھے معاف کر دیں امی، آپ تو تین راتیں جاگی تھیں۔",
+   "sub": "Forgive me, Ammi. You stayed awake three nights for me.",
+   "scene": "e",
+   "cam": "med:beta",
+   "pose": {
+    "beta": "glass"
+   },
+   "hold": {
+    "beta": "glass"
+   },
+   "show": [
+    "beta"
+   ]
+  },
+  {
+   "id": "s16",
+   "who": "ammi",
+   "mood": "happy",
+   "hi": "अल्लाह तुम्हें दुनिया और आख़िरत में ख़ुश रखे, मेरे बेटे!",
+   "ur": "اللہ تمہیں دنیا اور آخرت میں خوش رکھے، میرے بیٹے!",
+   "sub": "May Allah keep you happy in this world and the next, my son!",
+   "scene": "e",
+   "cam": "two",
+   "pose": {
+    "ammi": "dua",
+    "beta": "glass",
+    "baba": "heart"
+   },
+   "hold": {
+    "beta": "glass"
+   },
+   "moods": {
+    "beta": "happy",
+    "baba": "happy"
+   }
+  },
+  {
+   "id": "s17",
+   "who": "baba",
+   "mood": "calm",
+   "hi": "आज अपनी मां से पूछिए, अम्मी, आपको कुछ चाहिए तो नहीं?",
+   "ur": "آج اپنی ماں سے پوچھیے، امی، آپ کو کچھ چاہیے تو نہیں؟",
+   "sub": "Ask your mother today: Ammi, do you need anything?",
+   "scene": "e",
+   "cam": "med:baba",
+   "pose": {
+    "baba": "heart"
+   },
+   "look": {
+    "baba": "cam"
+   },
+   "show": [
+    "baba"
+   ],
+   "tail": 0.9
+  }
+ ],
+ "scenes": {
+  "l": {
+   "set": "living",
+   "night": true,
+   "chars": {
+    "ammi": [
+     -0.42,
+     -0.05,
+     22
+    ],
+    "beta": [
+     0.42,
+     -0.05,
+     -22
+    ]
+   }
+  },
+  "b": {
+   "set": "living",
+   "night": true,
+   "chars": {
+    "baba": [
+     -0.42,
+     -0.05,
+     22
+    ],
+    "beta": [
+     0.42,
+     -0.05,
+     -22
+    ]
+   }
+  },
+  "n": {
+   "set": "living",
+   "night": true,
+   "chars": {
+    "beta": [
+     -0.4,
+     -0.05,
+     20
+    ],
+    "baba": [
+     0.42,
+     -0.05,
+     -22
+    ]
+   }
+  },
+  "e": {
+   "set": "living",
+   "night": true,
+   "chars": {
+    "ammi": [
+     -0.68,
+     0.12,
+     20
+    ],
+    "beta": [
+     0,
+     -0.02,
+     -8
+    ],
+    "baba": [
+     0.68,
+     0.12,
+     -20
+    ]
+   }
+  },
+  "t": {
+   "set": "kitchen",
+   "night": true,
+   "chars": {},
+   "props": [
+    [
+     "table",
+     [
+      0,
+      -0.4,
+      0
+     ]
+    ],
+    [
+     "glass",
+     [
+      -0.02,
+      -0.42,
+      0.56
+     ]
+    ],
+    [
+     "pour",
+     [
+      -0.02,
+      -0.42,
+      0.65
+     ]
+    ]
+   ]
+  }
+ }
+}

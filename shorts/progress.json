@@ -1,7 +1,7 @@
 {
  "next": {
   "expat": 3,
-  "islamic": 2,
+  "islamic": 3,
   "comedy": 3
  },
  "waiting": [],
@@ -46,6 +46,15 @@
    "date": "2026-12-27",
    "seconds": 74.6,
    "posted": "03:17"
+  },
+  {
+   "series": "islamic",
+   "slug": "is02-paani-ka-gilas",
+   "title": "Paani ka Ek Gilas (One Glass of Water)",
+   "date": "2026-12-27",
+   "seconds": 82.4,
+   "posted": "11:24",
+   "source": "Sahih al-Bukhari 5971"
   }
  ]
 }

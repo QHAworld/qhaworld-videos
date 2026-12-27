@@ -91,3 +91,7 @@ islamic: #islamic #islamicstory #islamicreminder #muslim #urdustory #moralstory 
   Poses lift, knead, push and carry now start in place from the first frame (before, a held prop floated for 0.3 s).
 - 2026-12-26 evening: the waiting ex02 was uploaded and scheduled for 2026-12-27 03:17 (Buffer post 6b2ffc6d08ffecf39e8f5e2b), no new film made. `waiting` is empty now:
   the next expat run makes ex03. Never post ex02 again.
+- 2026-12-27 is02 Paani ka Gilas (islamic): 17 shots, 15 lines, 82.4 s, 31 MB, speech mean .94, scheduled 11:24 (Buffer post 6b307e2bb240e18b87391bf3). Voices 11 min, film 2 h, whole run 2 h 35.
+  Kit fixes: the brows of `sad` and `angry` were tilted the wrong way round (sad people looked angry), now right. New prop `glass` (water tumbler) with pose `glass`: `hold` {who: "glass"} keeps it above the subtitles.
+  The subtitle font left a hole inside words like adhi and rakhe (Urdu): make.py closes it now. ammi: not pose `heart` (her sleeve pokes through the scarf), use `dua` or `open`. baba: not mood `shock` (the brows cut into his cap).
+  Read what whisper HEARD, not only the score: s10 scored .84 with nonsense sounds at its end; a line heard longer than written must be reworded.

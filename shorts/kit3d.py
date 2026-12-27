@@ -224,13 +224,13 @@ class Char:
         c = max(blink, squint * .45)
         for l in s.lids: l.rotation_euler.x = math.radians(-44 + 50 * c)            # upper lid: back over the eye -> down in front
         for l in s.low: l.rotation_euler = (math.radians(180 + 50 - 24 * max(blink * .6, squint)), 0, 0)
-        for i, b in enumerate(s.brows): k = -1 if i == 0 else 1; b.location.z = .165 + .030 * brow + (.030 * brow1 if i == 0 else -.010 * brow1); b.rotation_euler.y = k * tilt * .35; b.location.y = -.004 * abs(brow)
+        for i, b in enumerate(s.brows): k = -1 if i == 0 else 1; b.location.z = .165 + .030 * brow + (.030 * brow1 if i == 0 else -.010 * brow1); b.rotation_euler.y = -k * tilt * .35; b.location.y = -.004 * abs(brow)
 
 POSE = {  # (left-screen hand, right-screen hand) in torso space (x, y, z); None = relaxed
  'down': ((-.29, -.05, .20), (.29, -.05, .20)), 'hips': ((-.27, -.04, .16), (.27, -.04, .16)), 'open': ((-.36, -.25, .38), (.36, -.25, .38)),
  'raise': ((-.40, -.10, .86), (.29, -.05, .20)), 'cheer': ((-.40, -.08, .90), (.40, -.08, .90)), 'point': ((-.18, -.42, .55), (.29, -.05, .20)),
  'phone': ((-.29, -.05, .20), (.31, -.27, .70)), 'hold': ((-.10, -.34, .36), (.10, -.34, .36)), 'carry': ((-.15, -.35, .37), (.15, -.35, .37)), 'think': ((-.29, -.05, .20), (.09, -.32, .66)),
- 'dua': ((-.09, -.32, .52), (.09, -.32, .52)), 'heart': ((-.02, -.24, .47), (.29, -.05, .20)), 'cheeks': ((-.22, -.26, .74), (.22, -.26, .74)),
+ 'glass': ((-.085, -.35, .50), (.085, -.35, .50)), 'dua': ((-.09, -.32, .52), (.09, -.32, .52)), 'heart': ((-.02, -.24, .47), (.29, -.05, .20)), 'cheeks': ((-.22, -.26, .74), (.22, -.26, .74)),
  'cross': ((.10, -.25, .36), (-.10, -.27, .32)), 'give': ((-.12, -.46, .40), (.29, -.05, .20)), 'knead': ((-.09, -.47, .235), (.09, -.47, .235)), 'lift': ((-.20, -.38, .56), (.20, -.38, .56)), 'ear': ((-.33, -.10, .92), (.29, -.05, .20)), 'push': ((-.14, -.42, .50), (.14, -.42, .50))}
 MOOD = {  # smile, brow, brow1, tilt, squint
  'calm': (.35, 0, 0, 0, 0), 'happy': (1, .35, 0, 0, .15), 'party': (1.1, .6, 0, 0, .25), 'sad': (-.8, .15, 0, -.9, .25), 'angry': (-.6, -.55, 0, .9, .25), 'shock': (-.1, 1.3, 0, -.3, 0),
@@ -343,6 +343,8 @@ def prop(kind, **k):
     elif kind == 'coins': [cyl('coin', .028, .008, mat('gold', '#e8b23a', .25, metal=1), o, (.03 * math.cos(i * 2.4), .03 * math.sin(i * 2.4), .006 + .006 * i)) for i in range(7)]
     elif kind == 'roti': cyl('plate', .15, .014, mat('steel', '#b9bcc2', .25, metal=1), o, (0, 0, .007)); [cyl('roti', .115, .010, mat('roti', '#e3bd80', .9, col2='#a8743c', scale=16), o, (.008 * i, 0, .022 + .011 * i)) for i in range(3)]
     elif kind == 'cup': lathe('cup', [(0, .03, .03), (.01, .038, .038), (.075, .045, .045)], mat('cupm', '#f4f0e6', .3, coat=.5), o); cyl('tea', .038, .004, mat('tea', '#9a5a2c', .2), o, (0, 0, .068))
+    elif kind == 'glass':                                            # tumbler of water; both hands: pose 'hold'
+        lathe('glass', [(0, .036, .036), (.008, .042, .042), (.125, .054, .054), (.150, .056, .056)], mat('glassm', '#a9d6ea', .08, coat=1., emit=.12), o, solid=.004, caps=False); cyl('gb', .038, .008, mat('glassm', '#a9d6ea', .08, coat=1., emit=.12), o, (0, 0, .006)); cyl('gw', .051, .005, mat('water', '#bfe6fa', .05, coat=1., emit=.35), o, (0, 0, .128), bev=0); tubes('gr', [[(.055 * math.cos(a), .055 * math.sin(a), .150, 1) for a in np.linspace(0, 6.6, 24)]], mat('glassr', '#eaf7fd', .1, coat=1., emit=.3), .0035, o)
     elif kind == 'wrap': cyl('wrap', .036, .17, mat('roti', '#e3bd80', .9, col2='#a8743c', scale=16), o, (0, 0, .04)); cyl('paper', .039, .09, mat('paper', '#f4f0e6', .8), o, (0, 0, 0))
     elif kind == 'handi':
         lathe('handi', [(0, .08, .08), (.04, .125, .125), (.11, .12, .12), (.145, .10, .10), (.16, .112, .112)], mat('steel', '#b9bcc2', .25, metal=1), o); cyl('curry', .100, .006, mat('curry', '#b5481f', .3, col2='#d9862c', scale=24, coat=.6), o, (0, 0, .156), bev=0)

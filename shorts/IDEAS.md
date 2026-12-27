@@ -12,7 +12,6 @@
 11. AC remote war at midnight
 12. Eid far from home: the room becomes a family
 ## islamic (stories, a quotation only if checked in the run)
-2. The boy who was sharp with his mother, and the glass of water
 3. The shopkeeper who told the customer about the fault in his goods
 4. The angry man who sat down and stayed silent
 5. A small charity in secret
@@ -41,3 +40,4 @@
 - islamic: the neighbour's cold stove, water added to the curry (Sahih Muslim 2625), is01, 2026-12-26
 - expat: the one-minute call home that lasts three hours, then the room is too quiet, ex02, 2026-12-27
 - comedy: kneading dough "with both hands", a friend listens on the phone, first roti looks like a world map, dm02, 2026-12-26
+- islamic: the boy who was sharp with his mother, then stood until midnight with the glass of water (Sahih al-Bukhari 5971), is02, 2026-12-27
