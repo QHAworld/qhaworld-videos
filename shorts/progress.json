@@ -1,6 +1,6 @@
 {
  "next": {
-  "expat": 3,
+  "expat": 4,
   "islamic": 3,
   "comedy": 4
  },
@@ -63,6 +63,14 @@
    "date": "2026-12-27",
    "seconds": 79.7,
    "posted": "19:22"
+  },
+  {
+   "series": "expat",
+   "slug": "ex03-ikk-haandi",
+   "title": "Ikk Haandi, Tinn Chef!",
+   "date": "2026-12-28",
+   "seconds": 75.5,
+   "posted": "03:24"
   }
  ]
 }

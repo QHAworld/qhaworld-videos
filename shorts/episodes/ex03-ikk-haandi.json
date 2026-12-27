@@ -1,0 +1,595 @@
+{
+ "series": "expat",
+ "slug": "ex03-ikk-haandi",
+ "title": {
+  "ur": "اک ہانڈی، تن شیف!",
+  "sub": "Ikk Haandi, Tinn Chef!"
+ },
+ "ask": {
+  "ur": "تہاڈا پہلا سالن کیویں دا سی؟ کمنٹ کرو!",
+  "sub": "How was YOUR first curry? Comment!"
+ },
+ "caption": "Ikk haandi, tinn chef... te namak kinne paya? 😂🍲 Pardes vich pehla saalan yaad ae? Aakhir tak dekho ❤️\nاک ہانڈی، تن شیف، تے نمک ای نمک 😂\n\n#pardesi #gulflife #saudiarabia #expatlife #overseaspakistani #punjabicomedy #desicomedy #funnyvideos #fyp #foryou #viral",
+ "shots": [
+  {
+   "id": "s01",
+   "mood": "happy",
+   "scene": "k",
+   "cam": "two",
+   "n": 56,
+   "pose": {
+    "pardesi": "phone",
+    "dost": "hips",
+    "mian": "cross"
+   },
+   "hold": {
+    "pardesi": "spoon:r"
+   },
+   "moods": {
+    "pardesi": "happy",
+    "dost": "sneaky",
+    "mian": "stare"
+   },
+   "look": {
+    "pardesi": "cam"
+   }
+  },
+  {
+   "id": "s02",
+   "who": "pardesi",
+   "mood": "happy",
+   "scene": "k",
+   "cam": "two",
+   "hi": "यारो, अज पहली वार सालन मैं आप पकावांगा!",
+   "ur": "یارو، اج پہلی وار سالن میں آپ پکاواں گا!",
+   "sub": "Yaaro, ajj pehli vaar saalan main aap pakavanga!",
+   "pose": {
+    "pardesi": "phone",
+    "dost": "hips",
+    "mian": "cross"
+   },
+   "hold": {
+    "pardesi": "spoon:r"
+   },
+   "moods": {
+    "dost": "sneaky",
+    "mian": "stare"
+   }
+  },
+  {
+   "id": "s03",
+   "who": "dost",
+   "mood": "punch",
+   "scene": "k",
+   "cam": "close:dost",
+   "hi": "मेरी इक गल मन्न, नमक थोड़ा होर पा दे!",
+   "ur": "میری اک گل من، نمک تھوڑا ہور پا دے!",
+   "sub": "Meri ikk gal mann, namak thoda hor pa de!",
+   "pose": {
+    "dost": "point"
+   },
+   "show": [
+    "dost"
+   ],
+   "look": {
+    "dost": "cam"
+   }
+  },
+  {
+   "id": "s04",
+   "who": "mian",
+   "mood": "angry",
+   "scene": "k",
+   "cam": "close:mian",
+   "hi": "नहीं नहीं! नमक मैं पावांगा, मैं पुराना उस्ताद हां!",
+   "ur": "نئیں نئیں! نمک میں پاواں گا، میں پرانا استاد ہاں!",
+   "sub": "Nahi nahi! Namak main pavanga, main purana ustaad haan!",
+   "label": "Ustaad",
+   "pose": {
+    "mian": "open"
+   },
+   "show": [
+    "mian"
+   ],
+   "look": {
+    "mian": "cam"
+   }
+  },
+  {
+   "id": "s05",
+   "who": "pardesi",
+   "mood": "angry",
+   "scene": "k",
+   "cam": "two",
+   "hi": "ओए, हांडी इक है, ते शेफ तिन खड़े ने!",
+   "ur": "اوئے، ہانڈی اک اے، تے شیف تن کھڑے نیں!",
+   "sub": "Oye, haandi ikk ae, te chef tinn khade ne!",
+   "pose": {
+    "pardesi": "hips",
+    "dost": "open",
+    "mian": "point"
+   },
+   "moods": {
+    "dost": "innocent",
+    "mian": "angry"
+   }
+  },
+  {
+   "id": "s06",
+   "who": "dost",
+   "mood": "sneaky",
+   "scene": "n1",
+   "cam": "close:dost",
+   "hi": "चुप करके दो चमचे नमक मैं पा दित्ता!",
+   "ur": "چپ کر کے دو چمچے نمک میں پا دتا!",
+   "sub": "Chup karke do chamche namak main pa ditta!",
+   "pose": {
+    "dost": "think"
+   },
+   "look": {
+    "dost": "cam"
+   }
+  },
+  {
+   "id": "s07",
+   "mood": "sneaky",
+   "n": 44,
+   "scene": "t",
+   "cam": "at:.02,-.42,.76,.62",
+   "high": 0.16
+  },
+  {
+   "id": "s08",
+   "who": "mian",
+   "mood": "sneaky",
+   "scene": "n2",
+   "cam": "close:mian",
+   "hi": "किसे नूं दस्सणा नहीं, मैं वी नमक पा दित्ता है!",
+   "ur": "کسے نوں دسنا نئیں، میں وی نمک پا دتا اے!",
+   "sub": "Kise nu dassna nahi, main vi namak pa ditta ae!",
+   "label": "Ustaad",
+   "pose": {
+    "mian": "think"
+   },
+   "look": {
+    "mian": "cam"
+   }
+  },
+  {
+   "id": "s09",
+   "who": "pardesi",
+   "mood": "innocent",
+   "scene": "p",
+   "cam": "close:pardesi",
+   "hi": "अम्मी जी, सालन विच नमक किन्ना पाणा है?",
+   "ur": "امی جی، سالن وچ نمک کنا پانا اے؟",
+   "sub": "Ammi ji, saalan vich namak kinna paana ae?",
+   "pose": {
+    "pardesi": "phone"
+   },
+   "hold": {
+    "pardesi": "phone:r"
+   },
+   "look": {
+    "pardesi": "cam"
+   }
+  },
+  {
+   "id": "s10",
+   "who": "ammi",
+   "mood": "happy",
+   "scene": "h",
+   "cam": "close:ammi",
+   "hi": "पुत्तर, नमक बस इक चुटकी, ते प्यार दिल भर के!",
+   "ur": "پتر، نمک بس اک چٹکی، تے پیار دل بھر کے!",
+   "sub": "Puttar, namak bas ikk chutki, te pyaar dil bhar ke!",
+   "pose": {
+    "ammi": "phone"
+   },
+   "hold": {
+    "ammi": "phone:r"
+   },
+   "look": {
+    "ammi": "cam"
+   }
+  },
+  {
+   "id": "s11",
+   "who": "pardesi",
+   "mood": "shock",
+   "scene": "p",
+   "cam": "close:pardesi",
+   "hi": "हाए ओए! एह सालन है कि समंदर दा पाणी?",
+   "ur": "ہائے اوئے! ایہہ سالن اے کہ سمندر دا پانی؟",
+   "sub": "Haye oye! Eh saalan ae ke samandar da paani?",
+   "pose": {
+    "pardesi": "think"
+   },
+   "hold": {
+    "pardesi": "spoon:r"
+   },
+   "look": {
+    "pardesi": "cam"
+   }
+  },
+  {
+   "id": "s12",
+   "who": "mian",
+   "mood": "innocent",
+   "scene": "k",
+   "cam": "two",
+   "hi": "मैं तां बस इक वार पाया सी, इसने दो वार पाया!",
+   "ur": "میں تے بس اک وار پایا سی، ایہنے دو وار پایا!",
+   "sub": "Main taan bas ikk vaar paya si, isne do vaar paya!",
+   "label": "Ustaad",
+   "pose": {
+    "mian": "point",
+    "dost": "cheeks",
+    "pardesi": "hips"
+   },
+   "moods": {
+    "dost": "shock",
+    "pardesi": "angry"
+   }
+  },
+  {
+   "id": "s13",
+   "mood": "build",
+   "n": 40,
+   "scene": "w",
+   "cam": "at:.05,-.42,.79,.70",
+   "high": 0.16
+  },
+  {
+   "id": "s14",
+   "who": "pardesi",
+   "mood": "sad",
+   "scene": "k",
+   "cam": "close:pardesi",
+   "hi": "पाणी पा पा के, हांडी पूरे डेरे जोगी हो गई है!",
+   "ur": "پانی پا پا کے، ہانڈی پورے ڈیرے جوگی ہو گئی اے!",
+   "sub": "Paani pa pa ke, haandi poore dere jogi ho gayi ae!",
+   "pose": {
+    "pardesi": "open"
+   },
+   "show": [
+    "pardesi"
+   ],
+   "look": {
+    "pardesi": "cam"
+   }
+  },
+  {
+   "id": "s15",
+   "who": "dost",
+   "mood": "party",
+   "scene": "k",
+   "cam": "two",
+   "hi": "ते फिर बुलाओ सारेआं नूं, अज सब इकट्ठे खावांगे!",
+   "ur": "تے فیر بلاؤ ساریاں نوں، اج سب اکٹھے کھاواں گے!",
+   "sub": "Te fer bulao saareyan nu, ajj sab ikatthe khavange!",
+   "pose": {
+    "dost": "cheer",
+    "pardesi": "heart",
+    "mian": "open"
+   },
+   "moods": {
+    "pardesi": "happy",
+    "mian": "happy"
+   }
+  },
+  {
+   "id": "s16",
+   "who": "mian",
+   "mood": "sad",
+   "scene": "e",
+   "cam": "close:mian",
+   "hi": "यार, नमक ज़्यादा है, पर सवाद बिल्कुल घर वरगा है!",
+   "ur": "یار، نمک زیادہ اے، پر سواد بالکل گھر ورگا اے!",
+   "sub": "Yaar, namak zyada ae, par savaad bilkul ghar varga ae!",
+   "label": "Ustaad",
+   "pose": {
+    "mian": "heart"
+   },
+   "show": [
+    "mian"
+   ],
+   "look": {
+    "mian": "cam"
+   }
+  },
+  {
+   "id": "s17",
+   "who": "pardesi",
+   "mood": "party",
+   "scene": "e",
+   "cam": "two",
+   "hi": "अम्मी जी, सालन पास हो गिआ! पर नमक हुण मैं लुका के रखांगा!",
+   "ur": "امی جی، سالن پاس ہو گیا! پر نمک ہن میں لکا کے رکھاں گا!",
+   "sub": "Ammi ji, saalan paas ho gaya! Par namak hun main luka ke rakhanga!",
+   "laugh": true,
+   "pose": {
+    "pardesi": "phone",
+    "dost": "hips",
+    "mian": "open",
+    "manager": "down"
+   },
+   "hold": {
+    "pardesi": "phone:r"
+   },
+   "moods": {
+    "dost": "party",
+    "mian": "happy",
+    "manager": "happy"
+   },
+   "look": {
+    "pardesi": "cam",
+    "dost": "cam",
+    "mian": "cam",
+    "manager": "cam"
+   }
+  }
+ ],
+ "scenes": {
+  "k": {
+   "set": "kitchen",
+   "night": true,
+   "chars": {
+    "dost": [
+     -0.68,
+     0.05,
+     20
+    ],
+    "pardesi": [
+     0,
+     0,
+     0
+    ],
+    "mian": [
+     0.68,
+     0.05,
+     -20
+    ]
+   },
+   "props": [
+    [
+     "table",
+     [
+      0,
+      -0.62,
+      0
+     ]
+    ],
+    [
+     "handi",
+     [
+      0,
+      -0.6,
+      0.56
+     ]
+    ]
+   ]
+  },
+  "n1": {
+   "set": "kitchen",
+   "night": true,
+   "chars": {
+    "dost": [
+     0,
+     0,
+     -6
+    ]
+   },
+   "props": [
+    [
+     "table",
+     [
+      0,
+      -0.62,
+      0
+     ]
+    ],
+    [
+     "handi",
+     [
+      0,
+      -0.6,
+      0.56
+     ]
+    ]
+   ]
+  },
+  "n2": {
+   "set": "kitchen",
+   "night": true,
+   "chars": {
+    "mian": [
+     0,
+     0,
+     6
+    ]
+   },
+   "props": [
+    [
+     "table",
+     [
+      0,
+      -0.62,
+      0
+     ]
+    ],
+    [
+     "handi",
+     [
+      0,
+      -0.6,
+      0.56
+     ]
+    ]
+   ]
+  },
+  "p": {
+   "set": "kitchen",
+   "night": true,
+   "chars": {
+    "pardesi": [
+     0,
+     0,
+     4
+    ]
+   },
+   "props": [
+    [
+     "table",
+     [
+      0,
+      -0.62,
+      0
+     ]
+    ],
+    [
+     "handi",
+     [
+      0,
+      -0.6,
+      0.56
+     ]
+    ]
+   ]
+  },
+  "h": {
+   "set": "living",
+   "night": true,
+   "chars": {
+    "ammi": [
+     0,
+     0,
+     6
+    ]
+   },
+   "props": []
+  },
+  "t": {
+   "set": "kitchen",
+   "night": true,
+   "chars": {},
+   "props": [
+    [
+     "table",
+     [
+      0,
+      -0.4,
+      0
+     ]
+    ],
+    [
+     "handi",
+     [
+      0,
+      -0.42,
+      0.56
+     ]
+    ],
+    [
+     "salt",
+     [
+      0,
+      -0.42,
+      0.722
+     ]
+    ]
+   ]
+  },
+  "w": {
+   "set": "kitchen",
+   "night": true,
+   "chars": {},
+   "props": [
+    [
+     "table",
+     [
+      0,
+      -0.4,
+      0
+     ]
+    ],
+    [
+     "handi",
+     [
+      0,
+      -0.42,
+      0.56
+     ]
+    ],
+    [
+     "pour",
+     [
+      0,
+      -0.42,
+      0.71
+     ]
+    ]
+   ]
+  },
+  "e": {
+   "set": "dorm",
+   "night": true,
+   "chars": {
+    "dost": [
+     -0.8,
+     0.14,
+     16
+    ],
+    "pardesi": [
+     -0.27,
+     -0.08,
+     5
+    ],
+    "mian": [
+     0.31,
+     -0.08,
+     -6
+    ],
+    "manager": [
+     0.82,
+     0.16,
+     -16
+    ]
+   },
+   "props": [
+    [
+     "table",
+     [
+      0,
+      -0.68,
+      0
+     ]
+    ],
+    [
+     "handi",
+     [
+      0,
+      -0.64,
+      0.56
+     ]
+    ],
+    [
+     "roti",
+     [
+      -0.32,
+      -0.66,
+      0.56
+     ]
+    ],
+    [
+     "roti",
+     [
+      0.32,
+      -0.66,
+      0.56
+     ]
+    ]
+   ]
+  }
+ }
+}

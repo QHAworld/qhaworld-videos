@@ -109,3 +109,6 @@ islamic: #islamic #islamicstory #islamicreminder #muslim #urdustory #moralstory 
 - 2026-12-27 dm03 Haule Haule Ji (comedy): 17 shots, 15 lines, 79.7 s, 31 MB, speech mean .87, scheduled 19:22 (Buffer post 6b30ed5cd0309689437647de). Voices 10 min, film 2 h 05, whole run 2 h 40.
   New props car, wheel, gamla and pose `drive`. The subtitles hide the bonnet in a two-shot: show the whole car in a silent `at:0,-.3,.92,2.15` shot. To keep the car secret before that, the early close shots use the same scene without it (c0).
 - 2026-12-27 evening: follow ending added to make.py (`end.py`, `ends.json`, `ends/`), tested on is02, ex02 and dm03. No published film was changed.
+- 2026-12-27 ex03 Ikk Haandi, Tinn Chef (expat): 17 shots, 14 lines, 75.5 s, 30 MB, speech mean .90, scheduled for 2026-12-28 03:24 (Buffer post 6b316301becfa98201977f62). Voices 11 min, film 1 h, whole run 1 h 35.
+  New props `salt` (tilted shaker with falling salt, place it like `pour`, .162 above the pot) and `spoon` (`hold` "spoon:r" with pose think or phone; "spoon:l" with raise hits the person standing on the left).
+  Three people at a table: `cam` two, not wide (wide shows the edge of the floor). Four people: x -.80 -.27 .31 .82 (wider than that shows the edge of the ceiling).

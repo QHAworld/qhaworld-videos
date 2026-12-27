@@ -1,6 +1,5 @@
 # Story ideas (move a used one to "Used" with its date; add new ones when a list gets under 8)
 ## expat
-2. First day cooking in the dorm: one pot, five head chefs
 3. The suitcase scale at the airport: 30 kg allowed, the family's list weighs 60
 4. The one good pair of shoes that goes to every interview in the room
 5. The room-mate's alarm rings for everybody except the room-mate
@@ -41,3 +40,4 @@
 - comedy: kneading dough "with both hands", a friend listens on the phone, first roti looks like a world map, dm02, 2026-12-26
 - islamic: the boy who was sharp with his mother, then stood until midnight with the glass of water (Sahih al-Bukhari 5971), is02, 2026-12-27
 - comedy: the wife teaches her nervous husband to drive at night, the neighbour listens at the wall, his flower pot was "the brake", dm03, 2026-12-27
+- expat: first saalan in the dorm, three men secretly salt one pot, water added until it feeds everybody, "ghar varga", ex03, 2026-12-28

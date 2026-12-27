@@ -352,6 +352,12 @@ def prop(kind, **k):
     elif kind == 'pour':                                             # tilted jug with a stream of water: put it at the pot's place, .155 above its base
         j = empty('jug', o, (.20, 0, .235)); j.rotation_euler = (0, math.radians(-68), 0); m = mat('clay', '#b5633a', .8); lathe('jug', [(0, .04, .04), (.03, .066, .066), (.09, .060, .060), (.125, .036, .036), (.155, .046, .046)], m, j, (0, 0, -.06), solid=.004); tubes('jh', [[(0, .055, -.02, 1), (0, .10, .01, 1), (0, .095, .05, 1), (0, .035, .075, 1)]], m, .009, j)
         tubes('water', [[(.105, 0, .262, .9), (.075, 0, .258, 1.1), (.050, 0, .225, 1), (.036, 0, .14, .85), (.032, 0, .0, .8)]], mat('water', '#bfe6fa', .05, coat=1., emit=.35), .011, o)
+    elif kind == 'salt':                                             # tilted salt shaker with falling salt: put it at the pot's place, .155 above its base
+        j = empty('shk', o, (.13, 0, .20)); j.rotation_euler = (0, math.radians(-122), 0); lathe('sk', [(0, .040, .040), (.01, .046, .046), (.10, .040, .040)], mat('saltb', '#f4f2ee', .25, coat=.6), j, (0, 0, -.05)); lathe('skl', [(.10, .043, .043), (.125, .040, .040), (.140, .024, .024)], mat('lid', '#c0392b', .4), j, (0, 0, -.05)); box('skb', (.05, .094, .045), mat('label', '#3f7f9b', .8), j, (0, 0, -.005))
+        rg = random.Random(4); [ball('gr', rg.uniform(.0035, .0065), mat('saltg', '#ffffff', .4, emit=.7), o, (.045 - .03 * (1 - q) + rg.uniform(-.022, .022) * (1.2 - q * .8), rg.uniform(-.022, .022) * (1.2 - q * .8), .004 + .135 * q), seg=8) for q in [i / 59 for i in range(60)]]
+        ball('hp', (.055, .055, .022), mat('saltg', '#ffffff', .4, emit=.7), o, (.02, 0, .0), seg=20)
+    elif kind == 'spoon':                                            # cooking spoon for one hand, "spoon:r" with pose think / phone, "spoon:l" with raise
+        m = mat('steel', '#b9bcc2', .25, metal=1); tubes('sph', [[(0, 0, -.06, 1), (0, 0, .13, .8)]], m, .009, o); ball('spb', (.040, .014, .052), m, o, (0, 0, .17), seg=20); ball('spc', (.030, .010, .040), mat('curry', '#b5481f', .3, col2='#d9862c', scale=24, coat=.6), o, (0, -.008, .17), seg=16)
     elif kind in ('dough', 'bowl'):                                  # deep steel bowl; 'bowl' = the dough stays hidden behind the rim
         k = .165
         lathe('bowl', [(0, .10, .10), (.012, .13, .13), (.07, .17, .17), (.15, .195, .195)], mat('steel', '#b9bcc2', .25, metal=1), o, solid=.004, caps=False); cyl('bb', .11, .01, mat('steel', '#b9bcc2', .25, metal=1), o, (0, 0, .008)); D = mat('dough', '#efdcb4', .8)
