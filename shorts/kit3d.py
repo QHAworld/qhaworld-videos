@@ -157,7 +157,7 @@ class Char:
             V, F = grid(Rr, True, False); mesh(P + 'scarfh', V, F, sm, H, sub=1, solid=.014)
             lathe(P + 'drape', [(.97, .16, .15, .01), (.905, .225, .195, .003), (.83, .262, .222), (.74, .282, .240), (.60, .30, .25), (.46, .315, .265), (.34, .325, .275)], sm, s.torso, n=64, sub=1, caps=False, solid=.012, fold=.07, k=11).location.z = -.28
         if sp.get('cap'):
-            cm = mat(P + 'cap', sp['cap'], .8, .3, noise=.5, scale=120); o = lathe(P + 'capm', [(.105, .283, .268), (.15, .285, .270), (.24, .262, .248), (.285, .235, .222), (.305, .16, .15), (.310, .01, .01)], cm, H, (0, .012, 0), sub=2); o.rotation_euler.x = -.10
+            cm = mat(P + 'cap', sp['cap'], .8, .3, noise=.5, scale=120); o = lathe(P + 'capm', [(.105, .283, .268), (.15, .285, .270), (.24, .262, .248), (.285, .235, .222), (.305, .16, .15), (.310, .01, .01)], cm, H, (0, .012, sp.get('capz', 0)), sub=2); o.rotation_euler.x = -sp.get('captilt', .10)
         if sp.get('earrings'):
             for k in (-1, 1): ball(P + 'er', (.016, .016, .030), mat('gold', '#e8b23a', .25, metal=1), H, (k * .285, -.02, -.10), seg=16)
         if sp.get('glasses'):
@@ -397,6 +397,22 @@ def prop(kind, **k):
         if kind == 'matka':
             C = [(.030, .222), (.012, .200), (.034, .176), (.004, .150), (.022, .124), (-.012, .098), (.006, .070), (-.016, .045)]; Q = lambda x, z: (x, -math.sqrt(max(1e-5, rad(z) ** 2 - x * x)) - .001, z, 1)
             K1 = mat('crack', '#1d0f08', .9); tubes('mkc', [[Q(x, z) for x, z in C], [Q(.012, .200), Q(-.016, .193), Q(-.030, .180)], [Q(.022, .124), Q(.046, .120), Q(.058, .106)]], K1, .0042, o)
+    elif kind == 'candle':                                           # burning candle in a small brass holder
+        G = mat('brass', '#c99a3a', .3, metal=1); cyl('cdp', .075, .014, G, o, (0, 0, .007)); cyl('cdc', .036, .035, G, o, (0, 0, .028)); cyl('cd', .026, .16, mat('wax', '#f6ead0', .5, emit=.25), o, (0, 0, .115)); tubes('cdw', [[(0, 0, .19, 1), (.003, 0, .212, .8)]], mat('blackp', '#151517', .4), .004, o)
+        ball('cdf', (.017, .017, .040), mat('flame', '#ffb23a', .5, emit=6.), o, (.002, 0, .245), seg=16); ball('cdf2', (.009, .010, .022), mat('flame2', '#fff3c0', .5, emit=10.), o, (.002, -.010, .234), seg=12)
+        l = bpy.data.lights.new('cdl', 'POINT'); l.energy = 9; l.color = (1, .62, .28); l.shadow_soft_size = .08; q = bpy.data.objects.new('cdl', l); q.location = (0, -.06, .32); link(q, o)
+    elif kind == 'sui':                                              # big needle standing in a pin cushion, red thread through its eye and round a reel
+        S = mat('steel2', '#dfe3ea', .18, metal=1, emit=.15); T = mat('thread', '#e0262e', .6); lathe('cu', [(0, .07, .07), (.02, .105, .105), (.06, .110, .110), (.09, .07, .07), (.098, .01, .01)], mat('pincush', '#7a3fa0', .8, .4), o, (-.09, 0, 0), sub=2)
+        tubes('nd', [[(-.09, 0, .07, .5), (-.09, 0, .16, 1), (-.09, 0, .27, 1.1)]], S, .0055, o); tubes('ne', [[(-.09 + .011 * math.cos(a), 0, .298 + .030 * math.sin(a), 1) for a in np.linspace(0, 6.6, 24)]], S, .0042, o)
+        tubes('th', [[(-.20, -.03, .22, 1), (-.15, -.02, .27, 1), (-.09, 0, .300, 1), (-.02, .01, .31, 1), (.05, 0, .25, 1), (.07, -.02, .17, 1), (.10, -.05, .12, 1)]], T, .0048, o)
+        W2 = mat('reel', '#d9b27a', .6); [cyl('re', .055, .014, W2, o, (.13, 0, z)) for z in (.007, .133)]; cyl('rt', .046, .11, T, o, (.13, 0, .07)); tubes('rl', [[(.13 + .047 * math.cos(a), .047 * math.sin(a), .02 + .1 * a / 56, 1) for a in np.linspace(0, 56, 230)]], T, .004, o)
+        [ball('pn', .012, mat('pin' + str(i), q, .3), o, (-.09 + .07 * math.cos(a), .07 * math.sin(a) - .01, .10), seg=12) for i, (a, q) in enumerate(((3.6, '#ffd23f'), (5.4, '#7ed0ff'), (4.5, '#ffffff')))]
+    elif kind == 'joda':                                             # a green shirt sewn to a checked table cloth with big red stitches, held up at the chest (pose 'lift')
+        C1 = mat('jshirt', '#3f8fc0', .85, .3); C2 = mat('jcream', '#f4ead2', .85); C3 = mat('jred', '#c8452f', .85); T = mat('thread', '#e0262e', .6); Y = -.01
+        P = [(-.02, .10), (-.02, .43), (-.10, .455), (-.14, .425), (-.18, .455), (-.26, .43), (-.36, .33), (-.31, .275), (-.25, .325), (-.25, .10)]; q = len(P); mesh('js', [(x, Y - .008, z) for x, z in P] + [(x, Y + .008, z) for x, z in P], [tuple(range(q)), tuple(range(q, 2 * q))[::-1]] + [(i, i + q, (i + 1) % q + q, (i + 1) % q) for i in range(q)], C1, o, smooth=False)
+        [ball('jb', (.010, .006, .010), C2, o, (-.14, Y - .012, z), seg=12) for z in (.37, .31, .25, .19)]
+        [box('jc', (.056, .012, .056), C2 if (i + j) % 2 else C3, o, (.01 + i * .056, Y, .13 + j * .056), bev=0) for i in range(6) for j in range(6)]
+        [tubes('jt', [[(-.045, Y - .011, z - .015 * k, 1), (.010, Y - .011, z + .015 * k, 1)]], T, .0050, o) for z in np.linspace(.125, .425, 7) for k in (-1, 1)]
     elif kind == 'suitcase': box('sc', (.42, .18, .32), mat('suitcase', '#8c2f2b', .5), o, (0, 0, .17), bev=.04); box('sh', (.16, .03, .03), mat('blackp', '#151517', .4), o, (0, 0, .36))
     elif kind == 'gift': box('gf', (.22, .18, .16), mat('gift', '#3f7f9b', .6), o, (0, 0, .08)); box('rb', (.035, .185, .165), mat('ribbon', '#e0a63a', .5), o, (0, 0, .08)); box('rb', (.225, .035, .165), mat('ribbon', '#e0a63a', .5), o, (0, 0, .08))
     elif kind == 'book': box('bk', (.20, .035, .27), mat('book', '#1f6f63', .5), o, (0, 0, .135)); box('bp', (.185, .038, .25), mat('paper', '#f4f0e6', .8), o, (.012, 0, .135), bev=0)

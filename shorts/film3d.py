@@ -134,6 +134,11 @@ for name, sc in E['scenes'].items():
     L = [(i, s) for i, s in enumerate(E['shots']) if s['scene'] == name and (not ONLY or s['id'] in ONLY)]
     if not L: continue
     S, cam = reset(); K.SETS[sc['set']](sc.get('night', False))
+    if sc.get('dim'):                                            # power cut: "dim": .45 lowers all lamps of the set (props such as the candle keep their light)
+        for l in bpy.data.lights: l.energy *= sc['dim']
+        for w in bpy.data.worlds:
+            for q in (w.node_tree.nodes if w.node_tree else []):
+                if q.type == 'BACKGROUND': q.inputs['Strength'].default_value *= sc['dim']
     for l in bpy.data.objects:
         if l.type == 'LIGHT': l.visible_camera = False
     for q in sc.get('props', []): o = K.prop(q[0]); o.location = q[1]; o.rotation_euler.z = math.radians(q[2] if len(q) > 2 else 0)

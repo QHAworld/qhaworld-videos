@@ -114,3 +114,7 @@ islamic: #islamic #islamicstory #islamicreminder #muslim #urdustory #moralstory 
   Three people at a table: `cam` two, not wide (wide shows the edge of the floor). Four people: x -.80 -.27 .31 .82 (wider than that shows the edge of the ceiling).
 - 2026-12-28 is03 Gharay ki Daraar (islamic): 16 shots, 14 lines, 75.4 s, 30 MB, speech mean .92, scheduled 11:25 (Buffer post 6b31c72b31208f43e1cdf96d). Voices 9 min, film 1 h 30, whole run 2 h.
   New props `matka` (clay water pot, crack on its front: turn 180 hides it) and `matkas` (no crack). The word "aib" is heard as "aap": say "kharabi". Five people in `market`: x -1.02 -.54 .04 .56 1.08; people in a second row are hidden.
+- 2026-12-28 dm04 Hilo Na Ji (comedy): 17 shots, 15 lines, 84.9 s, 35 MB, speech mean .88, scheduled 19:21 (Buffer post 6b323e275e47106afe631cfe). Voices 15 min, film 2 h 05, whole run 2 h 35.
+  New person `chowkidar` (night watchman, voice of pardesi, so never put the two in one film). `capz` and `captilt` in cast3d.json lift a cap off the brows; a cap needs style bald or none (short hair hangs over the eyes).
+  New props `candle` (with its own light), `sui` (needle, thread, pin cushion, reel), `joda` (shirt sewn to a checked cloth, pose `lift`). New scene key `dim` (.42 = power cut: the lamps of the set go down, the candle does not).
+  A listener outside: set street, `wall` at [-.62, 1.0, 0]; at y -.3 the wall takes the light away and his face is dark. An `ask` of 6 Urdu words fits one line, 7 long ones do not.

@@ -26,7 +26,6 @@
 3. The wedding ring stuck on the finger, soap and all
 4. The garden pipe with no pressure
 6. The tight new shoes in the shop
-7. Threading the needle in the dark
 8. The gas cylinder that must be changed at night
 9. The tandoor and the first roti
 10. The stuck window on a hot night
@@ -41,3 +40,4 @@
 - comedy: the wife teaches her nervous husband to drive at night, the neighbour listens at the wall, his flower pot was "the brake", dm03, 2026-12-27
 - expat: first saalan in the dorm, three men secretly salt one pot, water added until it feeds everybody, "ghar varga", ex03, 2026-12-28
 - islamic: the old potter-seller tells a customer about the crack she did not see, next morning she brings the neighbourhood, and his grandson does the same (Sunan Ibn Majah 2246), is03, 2026-12-28
+- comedy: threading a needle by candle light in a power cut, the night watchman listens outside, he sews the shirt to the table cloth, dm04, 2026-12-28

@@ -1,0 +1,490 @@
+{
+ "series": "comedy",
+ "slug": "dm04-hilo-na",
+ "title": {
+  "ur": "ہلو نہ جی!",
+  "sub": "Hilo Na Ji!"
+ },
+ "caption": "Hilo na ji, bilkul siddha rakho! 😂 Chowkidar ne addhi raat nu ki suneya? Aakhir tak dekho! 🤣\nہلو نہ جی، ہنیرے وچ کجھ نئیں دسدا 😂\n\n#punjabicomedy #desicomedy #punjabifunny #doublemeaning #mianbiwi #funnyvideos #comedy #husbandwife #fyp #foryou #viral",
+ "ask": {
+  "ur": "گھر سلائی کون کردا اے؟ کمنٹ کرو!",
+  "sub": "Who sews at your home? Comment!"
+ },
+ "shots": [
+  {
+   "id": "s01",
+   "mood": "calm",
+   "n": 54,
+   "scene": "st",
+   "cam": "two",
+   "pose": {
+    "chowkidar": "hips"
+   },
+   "look": {
+    "chowkidar": "cam"
+   }
+  },
+  {
+   "id": "s02",
+   "who": "chowkidar",
+   "mood": "happy",
+   "hi": "रात दा इक वज गिआ, जागदे रहो भराओ, सब ठीक है!",
+   "ur": "رات دا اک وج گیا، جاگدے رہو بھراؤ، سب ٹھیک اے!",
+   "sub": "Raat da ikk vaj gaya, jaagde raho bhrao, sab theek ae!",
+   "scene": "st",
+   "cam": "close:chowkidar",
+   "pose": {
+    "chowkidar": "open"
+   },
+   "look": {
+    "chowkidar": "cam"
+   }
+  },
+  {
+   "id": "s03",
+   "who": "begum",
+   "mood": "angry",
+   "hi": "हिलो ना जी! हनेरे विच मैनूं कुझ नहीं दिसदा!",
+   "ur": "ہلو نہ جی! ہنیرے وچ مینوں کجھ نئیں دسدا!",
+   "sub": "Hilo na ji! Hanere vich mainu kujh nahi disda!",
+   "scene": "k",
+   "cam": "two",
+   "pose": {
+    "begum": "hips",
+    "mian": "heart"
+   },
+   "moods": {
+    "mian": "sad"
+   }
+  },
+  {
+   "id": "s04",
+   "who": "mian",
+   "mood": "sad",
+   "hi": "बेगम, मैं तां नहीं हिलदा, मेरे हथ कंब रहे ने!",
+   "ur": "بیگم، میں تے نئیں ہلدا، میرے ہتھ کمب رہے نیں!",
+   "sub": "Begum, main taan nahi hilda, mere hath kamb rahe ne!",
+   "scene": "k",
+   "cam": "close:mian",
+   "pose": {
+    "mian": "dua"
+   },
+   "show": [
+    "mian"
+   ],
+   "effort": "mian"
+  },
+  {
+   "id": "s05",
+   "who": "chowkidar",
+   "mood": "shock",
+   "hi": "हाए ओए! बत्ती बंद है, ते अंदर एह की हो रिहा है?",
+   "ur": "ہائے اوئے! بتی بند اے، تے اندر ایہہ کی ہو رہیا اے؟",
+   "sub": "Haye oye! Batti band ae, te andar eh ki ho reha ae?",
+   "scene": "w",
+   "cam": "two",
+   "pose": {
+    "chowkidar": "ear"
+   },
+   "look": {
+    "chowkidar": "cam"
+   }
+  },
+  {
+   "id": "s06",
+   "who": "begum",
+   "mood": "sneaky",
+   "hi": "थोड़ा नेड़े आओ जी, बिलकुल सिद्धा रखो, जल्दी ना करो!",
+   "ur": "تھوڑا نیڑے آؤ جی، بالکل سدھا رکھو، جلدی نہ کرو!",
+   "sub": "Thoda nede aao ji, bilkul siddha rakho, jaldi na karo!",
+   "scene": "k",
+   "cam": "close:begum",
+   "pose": {
+    "begum": "open"
+   },
+   "show": [
+    "begum"
+   ]
+  },
+  {
+   "id": "s07",
+   "who": "mian",
+   "mood": "sad",
+   "hi": "दस वारी कोशिश कीती है, हर वारी निशाना खुंझ जांदा है!",
+   "ur": "دس واری کوشش کیتی اے، ہر واری نشانہ کھنجھ جاندا اے!",
+   "sub": "Das vaari koshish kiti ae, har vaari nishana khunjh janda ae!",
+   "scene": "k",
+   "cam": "close:mian",
+   "pose": {
+    "mian": "open"
+   },
+   "show": [
+    "mian"
+   ]
+  },
+  {
+   "id": "s08",
+   "who": "chowkidar",
+   "mood": "sneaky",
+   "hi": "तौबा तौबा! सीटी वजावां, के चुप कर के सुणदा रहवां?",
+   "ur": "توبہ توبہ! سیٹی وجاواں، کہ چپ کر کے سندا رہواں؟",
+   "sub": "Tauba tauba! Seeti vajavan, ke chup kar ke sunda ravan?",
+   "scene": "w",
+   "cam": "close:chowkidar",
+   "pose": {
+    "chowkidar": "ear"
+   },
+   "look": {
+    "chowkidar": "cam"
+   }
+  },
+  {
+   "id": "s09",
+   "who": "begum",
+   "mood": "angry",
+   "hi": "हिम्मत ना हारो जी, सवेरे तों पैहलां एह कम्म मुकाणा है!",
+   "ur": "ہمت نہ ہارو جی، سویرے توں پہلاں ایہہ کم مکانا اے!",
+   "sub": "Himmat na haaro ji, savere ton pehlan eh kamm mukana ae!",
+   "scene": "k",
+   "cam": "close:begum",
+   "pose": {
+    "begum": "point"
+   },
+   "show": [
+    "begum"
+   ]
+  },
+  {
+   "id": "s10",
+   "who": "mian",
+   "mood": "party",
+   "hi": "हो गिआ! बेगम, हो गिआ! आख़िर मैं कर ही लिआ!",
+   "ur": "ہو گیا! بیگم، ہو گیا! آخر میں کر ای لیا!",
+   "sub": "Ho gaya! Begum, ho gaya! Aakhir main kar hi leya!",
+   "scene": "k",
+   "cam": "two",
+   "pose": {
+    "mian": "cheer",
+    "begum": "cheeks"
+   },
+   "moods": {
+    "begum": "happy"
+   }
+  },
+  {
+   "id": "s11",
+   "mood": "build",
+   "n": 50,
+   "scene": "t",
+   "cam": "at:0,-.42,.70,.62",
+   "high": 0.12
+  },
+  {
+   "id": "s12",
+   "who": "begum",
+   "mood": "punch",
+   "hi": "चौकीदार जी, असीं सूई विच धागा पा रहे सी!",
+   "ur": "چوکیدار جی، اسیں سوئی وچ دھاگہ پا رہے سی!",
+   "sub": "Chowkidar ji, asi sui vich dhaaga paa rahe si!",
+   "scene": "k2",
+   "cam": "close:begum",
+   "pose": {
+    "begum": "point"
+   },
+   "show": [
+    "begum"
+   ],
+   "look": {
+    "begum": "cam"
+   }
+  },
+  {
+   "id": "s13",
+   "who": "chowkidar",
+   "mood": "stare",
+   "hi": "सूई धागा? ते मैं शरम नाल सीटी ही निगल चलिआ सी!",
+   "ur": "سوئی دھاگہ؟ تے میں شرم نال سیٹی ای نگل چلیا سی!",
+   "sub": "Sui dhaaga?! Te main sharam naal seeti hi nigal chaleya si!",
+   "scene": "w",
+   "cam": "close:chowkidar",
+   "pose": {
+    "chowkidar": "cheeks"
+   },
+   "look": {
+    "chowkidar": "cam"
+   }
+  },
+  {
+   "id": "s14",
+   "who": "mian",
+   "mood": "party",
+   "hi": "वेखो जी, अज मैं आप कमीज़ दा बटन लाइआ है!",
+   "ur": "ویکھو جی، اج میں آپ قمیض دا بٹن لایا اے!",
+   "sub": "Vekho ji, ajj main aap kameez da button laya ae!",
+   "scene": "end",
+   "cam": "close:mian",
+   "hold": {
+    "mian": "joda"
+   },
+   "pose": {
+    "mian": "lift"
+   },
+   "show": [
+    "mian"
+   ],
+   "look": {
+    "mian": "cam"
+   }
+  },
+  {
+   "id": "s15",
+   "who": "begum",
+   "mood": "shock",
+   "hi": "हाए! एह तां तुसीं कमीज़ नाल मेज़ दा कपड़ा वी सी दित्ता!",
+   "ur": "ہائے! ایہہ تے تسیں قمیض نال میز دا کپڑا وی سی دتا!",
+   "sub": "Haye! Eh taan tusi kameez naal mez da kapda vi see ditta!",
+   "scene": "end",
+   "cam": "close:begum",
+   "pose": {
+    "begum": "cheeks"
+   },
+   "show": [
+    "begum"
+   ],
+   "look": {
+    "begum": [
+     -0.1,
+     -1.3,
+     1.35
+    ]
+   }
+  },
+  {
+   "id": "s16",
+   "who": "mian",
+   "mood": "innocent",
+   "hi": "धागा लम्मा सी बेगम, मैं सोचिआ ज़ाया क्यों करां!",
+   "ur": "دھاگہ لما سی بیگم، میں سوچیا ضائع کیوں کراں!",
+   "sub": "Dhaaga lamma si Begum, main socheya zaaya kyun karan!",
+   "scene": "end",
+   "cam": "close:mian",
+   "hold": {
+    "mian": "joda"
+   },
+   "pose": {
+    "mian": "lift"
+   },
+   "show": [
+    "mian"
+   ],
+   "look": {
+    "mian": [
+     0.68,
+     -0.6,
+     1.4
+    ]
+   }
+  },
+  {
+   "id": "s17",
+   "who": "chowkidar",
+   "mood": "party",
+   "hi": "उस्ताद जी, मेरी वरदी नूं कदे हथ ना लाइओ!",
+   "ur": "استاد جی، میری وردی نوں کدے ہتھ نہ لایو!",
+   "sub": "Ustaad ji, meri vardi nu kade hath na laayo!",
+   "scene": "end",
+   "cam": "two",
+   "laugh": true,
+   "hold": {
+    "mian": "joda"
+   },
+   "pose": {
+    "chowkidar": "cross",
+    "mian": "lift",
+    "begum": "cheeks"
+   },
+   "moods": {
+    "mian": "innocent",
+    "begum": "happy"
+   },
+   "look": {
+    "chowkidar": "cam"
+   }
+  }
+ ],
+ "scenes": {
+  "st": {
+   "set": "street",
+   "night": true,
+   "chars": {
+    "chowkidar": [
+     0,
+     0,
+     -6
+    ]
+   }
+  },
+  "w": {
+   "set": "street",
+   "night": true,
+   "chars": {
+    "chowkidar": [
+     0.12,
+     0.1,
+     -14
+    ]
+   },
+   "props": [
+    [
+     "wall",
+     [
+      -0.62,
+      1.0,
+      0
+     ]
+    ]
+   ]
+  },
+  "k": {
+   "dim": 0.42,
+   "set": "living",
+   "night": true,
+   "chars": {
+    "mian": [
+     -0.42,
+     -0.05,
+     22
+    ],
+    "begum": [
+     0.42,
+     -0.05,
+     -22
+    ]
+   },
+   "props": [
+    [
+     "table",
+     [
+      0,
+      -0.62,
+      0
+     ]
+    ],
+    [
+     "candle",
+     [
+      0,
+      -0.56,
+      0.56
+     ]
+    ]
+   ]
+  },
+  "k2": {
+   "dim": 0.42,
+   "set": "living",
+   "night": true,
+   "chars": {
+    "mian": [
+     -0.42,
+     -0.05,
+     22
+    ],
+    "begum": [
+     0.42,
+     -0.05,
+     -22
+    ]
+   },
+   "props": [
+    [
+     "table",
+     [
+      0,
+      -0.62,
+      0
+     ]
+    ],
+    [
+     "candle",
+     [
+      -0.12,
+      -0.56,
+      0.56
+     ]
+    ],
+    [
+     "sui",
+     [
+      0.24,
+      -0.6,
+      0.56
+     ]
+    ]
+   ]
+  },
+  "t": {
+   "dim": 0.42,
+   "set": "living",
+   "night": true,
+   "chars": {},
+   "props": [
+    [
+     "table",
+     [
+      0,
+      -0.4,
+      0
+     ]
+    ],
+    [
+     "sui",
+     [
+      -0.04,
+      -0.44,
+      0.56
+     ]
+    ],
+    [
+     "candle",
+     [
+      0.24,
+      -0.34,
+      0.56
+     ]
+    ]
+   ]
+  },
+  "end": {
+   "set": "living",
+   "night": true,
+   "chars": {
+    "mian": [
+     -0.68,
+     0.12,
+     20
+    ],
+    "chowkidar": [
+     0,
+     0.12,
+     0
+    ],
+    "begum": [
+     0.68,
+     0.12,
+     -20
+    ]
+   },
+   "props": [
+    [
+     "table",
+     [
+      0,
+      -0.45,
+      0
+     ]
+    ]
+   ]
+  }
+ }
+}

@@ -38,5 +38,10 @@
   "name": "Manager",
   "color": "#b9d3ea",
   "ref": "mian"
+ },
+ "chowkidar": {
+  "name": "Chowkidar",
+  "color": "#e6c98a",
+  "ref": "pardesi"
  }
 }

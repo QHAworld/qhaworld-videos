@@ -99,5 +99,21 @@
   "belly": 0.5,
   "browr": 0.013,
   "blush": "#d58c6c"
+ },
+ "chowkidar": {
+  "skin": "#b97c52",
+  "cloth": "#a8935e",
+  "cloth2": "#7d6b3c",
+  "uniform": true,
+  "trouser": "#4a4632",
+  "style": "bald",
+  "hair": "grey",
+  "cap": "#3d4a2c",
+  "capz": 0.035,
+  "captilt": 0.25,
+  "moustache": 2,
+  "belly": 0.45,
+  "browr": 0.015,
+  "blush": "#c4755a"
  }
 }
