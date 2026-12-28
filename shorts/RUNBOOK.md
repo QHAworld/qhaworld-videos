@@ -112,3 +112,5 @@ islamic: #islamic #islamicstory #islamicreminder #muslim #urdustory #moralstory 
 - 2026-12-27 ex03 Ikk Haandi, Tinn Chef (expat): 17 shots, 14 lines, 75.5 s, 30 MB, speech mean .90, scheduled for 2026-12-28 03:24 (Buffer post 6b316301becfa98201977f62). Voices 11 min, film 1 h, whole run 1 h 35.
   New props `salt` (tilted shaker with falling salt, place it like `pour`, .162 above the pot) and `spoon` (`hold` "spoon:r" with pose think or phone; "spoon:l" with raise hits the person standing on the left).
   Three people at a table: `cam` two, not wide (wide shows the edge of the floor). Four people: x -.80 -.27 .31 .82 (wider than that shows the edge of the ceiling).
+- 2026-12-28 is03 Gharay ki Daraar (islamic): 16 shots, 14 lines, 75.4 s, 30 MB, speech mean .92, scheduled 11:25 (Buffer post 6b31c72b31208f43e1cdf96d). Voices 9 min, film 1 h 30, whole run 2 h.
+  New props `matka` (clay water pot, crack on its front: turn 180 hides it) and `matkas` (no crack). The word "aib" is heard as "aap": say "kharabi". Five people in `market`: x -1.02 -.54 .04 .56 1.08; people in a second row are hidden.

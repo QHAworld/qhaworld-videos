@@ -1,0 +1,478 @@
+{
+ "series": "islamic",
+ "slug": "is03-gharay-ki-daraar",
+ "title": {
+  "ur": "گھڑے کی دراڑ",
+  "sub": "The Crack in the Pot"
+ },
+ "ask": {
+  "ur": "آپ ہوتے تو سچ بتاتے؟ کمنٹ کریں",
+  "sub": "Would you have told her? Comment!"
+ },
+ "caption": "Nothing sold all day... and he still told her about the crack she had not seen. 🏺 Watch what happened the next morning.\nسچ بولنے سے سودا جا سکتا ہے، بھروسا نہیں 🤲\n\n#islamic #islamicstory #islamicreminder #muslim #urdustory #moralstory #honesty #sabaq #fyp #foryou #viral",
+ "shots": [
+  {
+   "id": "s01",
+   "mood": "calm",
+   "n": 54,
+   "scene": "m",
+   "cam": "wide",
+   "moods": {
+    "beta": "sad",
+    "baba": "calm",
+    "ammi": "calm"
+   },
+   "look": {
+    "ammi": [
+     0.34,
+     -0.45,
+     0.8
+    ],
+    "beta": "baba",
+    "baba": "beta"
+   }
+  },
+  {
+   "id": "s02",
+   "who": "beta",
+   "mood": "sad",
+   "hi": "बाबा, शाम हो गई, आज एक भी चीज़ नहीं बिकी।",
+   "ur": "بابا، شام ہو گئی، آج ایک بھی چیز نہیں بکی۔",
+   "sub": "Baba, it is evening, and we have not sold one thing today.",
+   "scene": "w",
+   "cam": "two",
+   "pose": {
+    "beta": "open"
+   }
+  },
+  {
+   "id": "s03",
+   "who": "ammi",
+   "mood": "happy",
+   "hi": "भाई साहब, यह घड़ा बहुत ख़ूबसूरत है, कितने का है?",
+   "ur": "بھائی صاحب، یہ گھڑا بہت خوبصورت ہے، کتنے کا ہے؟",
+   "sub": "Brother, this water pot is beautiful. How much is it?",
+   "scene": "m",
+   "cam": "two",
+   "label": "Gahak",
+   "pose": {
+    "ammi": "open"
+   },
+   "moods": {
+    "baba": "happy",
+    "beta": "happy"
+   }
+  },
+  {
+   "id": "s04",
+   "who": "beta",
+   "mood": "sneaky",
+   "hi": "बाबा, इसके पीछे दरार है, मगर उन्होंने देखी नहीं!",
+   "ur": "بابا، اس کے پیچھے دراڑ ہے، مگر انہوں نے دیکھی نہیں!",
+   "sub": "Baba, it has a crack at the back, but she did not see it!",
+   "scene": "w",
+   "cam": "close:beta",
+   "pose": {
+    "beta": "think"
+   },
+   "show": [
+    "beta"
+   ]
+  },
+  {
+   "id": "s05",
+   "mood": "build",
+   "n": 48,
+   "scene": "t",
+   "cam": "at:0,-.42,.70,.72",
+   "high": 0.15
+  },
+  {
+   "id": "s06",
+   "who": "baba",
+   "mood": "calm",
+   "hi": "बहन जी, यह घड़ा मत लीजिए, इसके पीछे दरार है।",
+   "ur": "بہن جی، یہ گھڑا مت لیجیے، اس کے پیچھے دراڑ ہے۔",
+   "sub": "Sister, please do not take this pot. It has a crack at the back.",
+   "scene": "m",
+   "cam": "two",
+   "pose": {
+    "baba": "open"
+   },
+   "moods": {
+    "beta": "sad",
+    "ammi": "shock"
+   }
+  },
+  {
+   "id": "s07",
+   "who": "ammi",
+   "mood": "innocent",
+   "hi": "आप ख़ुद अपनी चीज़ की ख़राबी बता रहे हैं?",
+   "ur": "آپ خود اپنی چیز کی خرابی بتا رہے ہیں؟",
+   "sub": "You are telling me the fault in your own goods?",
+   "scene": "m",
+   "cam": "close:ammi",
+   "label": "Gahak",
+   "pose": {
+    "ammi": "open"
+   },
+   "show": [
+    "ammi"
+   ],
+   "look": {
+    "ammi": [
+     0,
+     -0.6,
+     1.4
+    ]
+   }
+  },
+  {
+   "id": "s08",
+   "who": "beta",
+   "mood": "sad",
+   "hi": "बाबा, आप चुप रहते तो आज कुछ पैसे आ जाते!",
+   "ur": "بابا، آپ چپ رہتے تو آج کچھ پیسے آ جاتے!",
+   "sub": "Baba, if you had stayed quiet, we would have earned something today!",
+   "scene": "w",
+   "cam": "two",
+   "pose": {
+    "beta": "open"
+   }
+  },
+  {
+   "id": "s09",
+   "who": "baba",
+   "mood": "calm",
+   "hi": "हदीस में है, ख़राबी बताए बग़ैर अपने भाई को चीज़ बेचना जायज़ नहीं।",
+   "ur": "حدیث میں ہے، خرابی بتائے بغیر اپنے بھائی کو چیز بیچنا جائز نہیں۔",
+   "sub": "A hadith teaches: it is not allowed to sell your brother faulty goods without telling him.",
+   "scene": "w",
+   "cam": "close:baba",
+   "pose": {
+    "baba": "open"
+   },
+   "show": [
+    "baba"
+   ],
+   "source": "Meaning of the hadith: Sunan Ibn Majah 2246 (Sahih)"
+  },
+  {
+   "id": "s10",
+   "who": "baba",
+   "mood": "calm",
+   "hi": "पैसे तो आ जाते बेटा, मगर बरकत चली जाती।",
+   "ur": "پیسے تو آ جاتے بیٹا، مگر برکت چلی جاتی۔",
+   "sub": "The money would have come, son, but the blessing would have gone.",
+   "scene": "w",
+   "cam": "two",
+   "pose": {
+    "baba": "heart"
+   },
+   "moods": {
+    "beta": "sad"
+   }
+  },
+  {
+   "id": "s11",
+   "who": "beta",
+   "mood": "shock",
+   "hi": "बाबा, देखिए! सुबह सुबह दुकान पर इतने सारे लोग?",
+   "ur": "بابا، دیکھیے! صبح صبح دکان پر اتنے سارے لوگ؟",
+   "sub": "Baba, look! So many people at the shop, so early?",
+   "scene": "q",
+   "cam": "two",
+   "pose": {
+    "beta": "cheeks"
+   },
+   "moods": {
+    "baba": "happy",
+    "ammi": "happy",
+    "pardesi": "happy",
+    "dost": "happy"
+   }
+  },
+  {
+   "id": "s12",
+   "who": "ammi",
+   "mood": "happy",
+   "hi": "मैंने पूरे मोहल्ले को बताया, यह दुकानदार सच बोलता है!",
+   "ur": "میں نے پورے محلے کو بتایا، یہ دکاندار سچ بولتا ہے!",
+   "sub": "I told the whole neighbourhood: this shopkeeper tells the truth!",
+   "scene": "n",
+   "cam": "close:ammi",
+   "label": "Gahak",
+   "pose": {
+    "ammi": "open"
+   },
+   "show": [
+    "ammi"
+   ],
+   "look": {
+    "ammi": [
+     0,
+     -0.6,
+     1.4
+    ]
+   }
+  },
+  {
+   "id": "s13",
+   "who": "pardesi",
+   "mood": "happy",
+   "hi": "बेटा, यह वाला घड़ा मुझे दे दो, बहुत अच्छा है।",
+   "ur": "بیٹا، یہ والا گھڑا مجھے دے دو، بہت اچھا ہے۔",
+   "sub": "Son, give me this pot. It is very nice.",
+   "scene": "p",
+   "cam": "two",
+   "label": "Naya Gahak",
+   "pose": {
+    "pardesi": "heart"
+   },
+   "moods": {
+    "beta": "innocent"
+   }
+  },
+  {
+   "id": "s14",
+   "who": "beta",
+   "mood": "punch",
+   "hi": "चाचा जी, पहले पीछे से देख लीजिए, इसमें दरार है!",
+   "ur": "چاچا جی، پہلے پیچھے سے دیکھ لیجیے، اس میں دراڑ ہے!",
+   "sub": "Uncle, first look at the back. It has a crack!",
+   "scene": "p",
+   "cam": "close:beta",
+   "pose": {
+    "beta": "point"
+   },
+   "show": [
+    "beta"
+   ]
+  },
+  {
+   "id": "s15",
+   "who": "baba",
+   "mood": "happy",
+   "hi": "शाबाश मेरे बेटे! आज तुमने असली कमाई की है।",
+   "ur": "شاباش میرے بیٹے! آج تم نے اصلی کمائی کی ہے۔",
+   "sub": "Well done, my son! Today you have truly earned something.",
+   "scene": "n",
+   "cam": "close:baba",
+   "pose": {
+    "baba": "heart"
+   },
+   "show": [
+    "baba"
+   ]
+  },
+  {
+   "id": "s16",
+   "who": "baba",
+   "mood": "happy",
+   "hi": "सच बोलने से सौदा जा सकता है, मगर भरोसा कभी नहीं जाता।",
+   "ur": "سچ بولنے سے سودا جا سکتا ہے، مگر بھروسا کبھی نہیں جاتا۔",
+   "sub": "Truth may cost you a sale, but it never costs you trust.",
+   "scene": "n",
+   "cam": "two",
+   "pose": {
+    "baba": "open"
+   },
+   "moods": {
+    "beta": "happy",
+    "ammi": "happy"
+   },
+   "look": {
+    "baba": "cam",
+    "beta": "cam",
+    "ammi": "cam"
+   },
+   "tail": 0.9
+  }
+ ],
+ "scenes": {
+  "m": {
+   "set": "market",
+   "night": true,
+   "chars": {
+    "beta": [
+     -0.68,
+     0.0,
+     20
+    ],
+    "baba": [
+     0,
+     0.12,
+     0
+    ],
+    "ammi": [
+     0.68,
+     0.12,
+     -20
+    ]
+   },
+   "props": [
+    [
+     "table",
+     [
+      0,
+      -0.45,
+      0
+     ]
+    ],
+    [
+     "matka",
+     [
+      0.33,
+      -0.45,
+      0.56
+     ],
+     180
+    ]
+   ]
+  },
+  "w": {
+   "set": "market",
+   "night": true,
+   "chars": {
+    "beta": [
+     -0.42,
+     -0.05,
+     22
+    ],
+    "baba": [
+     0.42,
+     -0.05,
+     -22
+    ]
+   }
+  },
+  "t": {
+   "set": "market",
+   "night": true,
+   "chars": {},
+   "props": [
+    [
+     "table",
+     [
+      0,
+      -0.45,
+      0
+     ]
+    ],
+    [
+     "matka",
+     [
+      0,
+      -0.42,
+      0.56
+     ],
+     0
+    ]
+   ]
+  },
+  "q": {
+   "set": "market",
+   "chars": {
+    "beta": [
+     -1.02,
+     0,
+     20
+    ],
+    "baba": [
+     -0.54,
+     0.12,
+     14
+    ],
+    "ammi": [
+     0.04,
+     0.12,
+     -10
+    ],
+    "pardesi": [
+     0.56,
+     0.12,
+     -16
+    ],
+    "dost": [
+     1.08,
+     0.12,
+     -22
+    ]
+   }
+  },
+  "n": {
+   "set": "market",
+   "chars": {
+    "beta": [
+     -0.68,
+     0.0,
+     20
+    ],
+    "baba": [
+     0,
+     0.12,
+     0
+    ],
+    "ammi": [
+     0.68,
+     0.12,
+     -20
+    ]
+   },
+   "props": [
+    [
+     "table",
+     [
+      0,
+      -0.45,
+      0
+     ]
+    ],
+    [
+     "matkas",
+     [
+      0.33,
+      -0.45,
+      0.56
+     ],
+     20
+    ]
+   ]
+  },
+  "p": {
+   "set": "market",
+   "chars": {
+    "beta": [
+     -0.42,
+     -0.05,
+     22
+    ],
+    "pardesi": [
+     0.42,
+     0.05,
+     -22
+    ]
+   },
+   "props": [
+    [
+     "table",
+     [
+      0,
+      -0.45,
+      0
+     ]
+    ],
+    [
+     "matka",
+     [
+      -0.04,
+      -0.45,
+      0.56
+     ],
+     180
+    ]
+   ]
+  }
+ }
+}

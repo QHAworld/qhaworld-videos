@@ -11,7 +11,6 @@
 11. AC remote war at midnight
 12. Eid far from home: the room becomes a family
 ## islamic (stories, a quotation only if checked in the run)
-3. The shopkeeper who told the customer about the fault in his goods
 4. The angry man who sat down and stayed silent
 5. A small charity in secret
 6. Removing a stone from the road
@@ -41,3 +40,4 @@
 - islamic: the boy who was sharp with his mother, then stood until midnight with the glass of water (Sahih al-Bukhari 5971), is02, 2026-12-27
 - comedy: the wife teaches her nervous husband to drive at night, the neighbour listens at the wall, his flower pot was "the brake", dm03, 2026-12-27
 - expat: first saalan in the dorm, three men secretly salt one pot, water added until it feeds everybody, "ghar varga", ex03, 2026-12-28
+- islamic: the old potter-seller tells a customer about the crack she did not see, next morning she brings the neighbourhood, and his grandson does the same (Sunan Ibn Majah 2246), is03, 2026-12-28
