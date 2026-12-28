@@ -413,6 +413,22 @@ def prop(kind, **k):
         [ball('jb', (.010, .006, .010), C2, o, (-.14, Y - .012, z), seg=12) for z in (.37, .31, .25, .19)]
         [box('jc', (.056, .012, .056), C2 if (i + j) % 2 else C3, o, (.01 + i * .056, Y, .13 + j * .056), bev=0) for i in range(6) for j in range(6)]
         [tubes('jt', [[(-.045, Y - .011, z - .015 * k, 1), (.010, Y - .011, z + .015 * k, 1)]], T, .0050, o) for z in np.linspace(.125, .425, 7) for k in (-1, 1)]
+    elif kind in ('remote', 'remotek'):                              # AC remote for one hand ("remote:r" with pose phone / think), same face on both sides. 'remotek' = lying on a table, back open, no cells in it
+        top = o; o = empty('rmk', top, (0, 0, -.06) if kind == 'remote' else (0, 0, 0)); o.rotation_euler = (0 if kind == 'remote' else -1.3, 0, 0)
+        W = mat('acw', '#eef1f3', .35, coat=.4); D = mat('blackp', '#151517', .3); box('rm', (.068, .026, .20), W, o, (0, 0, .02), bev=.012)
+        if kind == 'remote':
+            box('rs', (.050, .030, .052), mat('rmscr', '#a9e0c0', .3, emit=.8), o, (0, 0, -.035), bev=0)
+            for i in range(6): cyl('rb', .0095, .032, mat('rmb' + str(i == 0), '#d8402f' if i == 0 else '#5b6b78', .4), o, ((-.015, .015)[i % 2], 0, .015 + .030 * (i // 2)), (math.pi / 2, 0, 0), bev=.002, n=16)
+        else:
+            box('rh', (.052, .004, .112), D, o, (0, -.0125, .01), bev=0); G = mat('spring', '#d9c27a', .25, metal=1)
+            for k in (-1, 1): box('rw', (.021, .005, .104), mat('rmin', '#3a4148', .6), o, (k * .0125, -.0135, .01), bev=.002); tubes('rsp', [[(k * .0125 + .007 * math.cos(q), -.018 + .003 * math.sin(q), .040 + .0026 * q / 2, 1) for q in np.linspace(0, 19, 60)]], G, .0014, o); box('rc', (.012, .003, .006), G, o, (k * .0125, -.017, -.037), bev=0)
+            box('rl', (.056, .008, .115), W, o, (.095, .008, .0), (0, .35, 0), bev=.004)
+        o = top
+    elif kind == 'ac':                                               # split AC for the back wall (dorm: [-.42, 1.62, 2.12]); its display ALWAYS shows 24
+        W = mat('acw', '#eef1f3', .35, coat=.4); box('acb', (.98, .22, .31), W, o, bev=.045); box('acv', (.86, .03, .055), mat('acd', '#2a3036', .5), o, (0, -.10, -.105), bev=.004); box('acf', (.86, .07, .012), W, o, (0, -.135, -.125), (.5, 0, 0), bev=.004); box('acl', (.90, .006, .006), mat('acg', '#b9c2c8', .5), o, (0, -.111, -.045), bev=0)
+        box('acs', (.24, .006, .125), mat('acd', '#2a3036', .5), o, (.32, -.1095, .055), bev=.002)
+        c = bpy.data.curves.new('act', 'FONT'); c.body = '24'; c.size = .115; c.extrude = .002; c.align_x = 'CENTER'; c.materials.append(mat('led', '#2fe07a', .4, emit=1.6)); q = bpy.data.objects.new('act', c); q.location = (.30, -.113, .015); q.rotation_euler = (math.pi / 2, 0, 0); link(q, o); ball('acp', .010, mat('led', '#2fe07a', .4, emit=1.6), o, (.41, -.113, .055), seg=12)
+        for x, h in ((-.26, '#d8402f'), (-.10, '#e8b23a'), (.08, '#d8402f')): mesh('acr', [(x + d, -.13 - .055 * i - .01 * math.sin(i * 1.7), -.13 - .034 * i + .014 * math.sin(i * 1.9 + x * 9)) for i in range(7) for d in (-.012, .012)], [(2 * i, 2 * i + 1, 2 * i + 3, 2 * i + 2) for i in range(6)], mat('rib' + h, h, .6), o, solid=.002)
     elif kind == 'suitcase': box('sc', (.42, .18, .32), mat('suitcase', '#8c2f2b', .5), o, (0, 0, .17), bev=.04); box('sh', (.16, .03, .03), mat('blackp', '#151517', .4), o, (0, 0, .36))
     elif kind == 'gift': box('gf', (.22, .18, .16), mat('gift', '#3f7f9b', .6), o, (0, 0, .08)); box('rb', (.035, .185, .165), mat('ribbon', '#e0a63a', .5), o, (0, 0, .08)); box('rb', (.225, .035, .165), mat('ribbon', '#e0a63a', .5), o, (0, 0, .08))
     elif kind == 'book': box('bk', (.20, .035, .27), mat('book', '#1f6f63', .5), o, (0, 0, .135)); box('bp', (.185, .038, .25), mat('paper', '#f4f0e6', .8), o, (.012, 0, .135), bev=0)

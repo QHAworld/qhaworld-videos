@@ -8,7 +8,6 @@
 8. The laundry day mix-up: the whole dorm in pink
 9. Counting days on the wall calendar, and the calendar is last year's
 10. The mango parcel from home that must be hidden from ten friends
-11. AC remote war at midnight
 12. Eid far from home: the room becomes a family
 ## islamic (stories, a quotation only if checked in the run)
 4. The angry man who sat down and stayed silent
@@ -41,3 +40,4 @@
 - expat: first saalan in the dorm, three men secretly salt one pot, water added until it feeds everybody, "ghar varga", ex03, 2026-12-28
 - islamic: the old potter-seller tells a customer about the crack she did not see, next morning she brings the neighbourhood, and his grandson does the same (Sunan Ibn Majah 2246), is03, 2026-12-28
 - comedy: threading a needle by candle light in a power cut, the night watchman listens outside, he sews the shirt to the table cloth, dm04, 2026-12-28
+- expat: AC remote war at midnight, one feels frozen and one feels baked, but the remote had no cells all night and the AC always stood on 24, ex04, 2026-12-29

@@ -118,3 +118,6 @@ islamic: #islamic #islamicstory #islamicreminder #muslim #urdustory #moralstory 
   New person `chowkidar` (night watchman, voice of pardesi, so never put the two in one film). `capz` and `captilt` in cast3d.json lift a cap off the brows; a cap needs style bald or none (short hair hangs over the eyes).
   New props `candle` (with its own light), `sui` (needle, thread, pin cushion, reel), `joda` (shirt sewn to a checked cloth, pose `lift`). New scene key `dim` (.42 = power cut: the lamps of the set go down, the candle does not).
   A listener outside: set street, `wall` at [-.62, 1.0, 0]; at y -.3 the wall takes the light away and his face is dark. An `ask` of 6 Urdu words fits one line, 7 long ones do not.
+- 2026-12-29 ex04 AC Da Remote (expat): 18 shots, 15 lines, 83.2 s, 32 MB, speech mean .87, scheduled 03:24 (Buffer post 6b32d038308dc3a0c648129d). Voices 16 min, film 2 h 45 (slow machine, 10-13 s a frame), whole run 3 h 30.
+  New props `remote` (`hold` "remote:r" with pose phone), `remotek` (on a table, back open, no cells: [0,-.46,.60], show it from above with `high` .8) and `ac` (split AC on the back wall of the dorm: [-.42,1.62,2.12], display always 24).
+  In close shots the top bar covers most of the AC display: use `two`, `med` or an `at:` shot when the number matters. Avoid spoken numbers: whisper may write digits and the score falls.

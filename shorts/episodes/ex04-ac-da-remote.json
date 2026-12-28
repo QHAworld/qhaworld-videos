@@ -1,0 +1,471 @@
+{
+ "series": "expat",
+ "slug": "ex04-ac-da-remote",
+ "title": {
+  "ur": "اے سی دا ریموٹ!",
+  "sub": "AC Da Remote!"
+ },
+ "ask": {
+  "ur": "اے سی 16 یا 26؟ کمنٹ کرو!",
+  "sub": "AC on 16 or 26? Comment!"
+ },
+ "caption": "AC 16 te ya 26 te? Raat di sab ton vaddi jang... te remote da raaz akhir vich! 😂❄️🔥\nاے سی دا ریموٹ، تے ساری رات دی لڑائی 😂\n\n#pardesi #gulflife #saudiarabia #expatlife #overseaspakistani #punjabicomedy #desicomedy #funnyvideos #fyp #foryou #viral",
+ "shots": [
+  {
+   "id": "s01",
+   "mood": "happy",
+   "scene": "d",
+   "cam": "two",
+   "n": 58,
+   "pose": {
+    "pardesi": "cross",
+    "dost": "phone",
+    "mian": "down"
+   },
+   "hold": {
+    "dost": "remote:r"
+   },
+   "moods": {
+    "pardesi": "sad",
+    "dost": "sneaky",
+    "mian": "stare"
+   },
+   "look": {
+    "dost": "cam"
+   }
+  },
+  {
+   "id": "s02",
+   "who": "pardesi",
+   "mood": "sad",
+   "scene": "d",
+   "cam": "close:pardesi",
+   "hi": "ओए, एसी हौली कर, मैं तां बर्फ़ बण गया हां!",
+   "ur": "اوئے، اے سی ہولی کر، میں تے برف بن گیا ہاں!",
+   "sub": "Oye, AC hauli kar, main taan baraf ban gaya haan!",
+   "pose": {
+    "pardesi": "cross"
+   },
+   "show": [
+    "pardesi"
+   ],
+   "look": {
+    "pardesi": "cam"
+   }
+  },
+  {
+   "id": "s03",
+   "who": "dost",
+   "mood": "punch",
+   "scene": "d",
+   "cam": "close:dost",
+   "hi": "बर्फ़? मैनूं तां लगदा है, मैं तंदूर विच सुत्ता हां!",
+   "ur": "برف؟ مینوں تے لگدا اے، میں تندور وچ ستا ہاں!",
+   "sub": "Baraf? Mainu taan lagda ae, main tandoor vich sutta haan!",
+   "pose": {
+    "dost": "phone"
+   },
+   "hold": {
+    "dost": "remote:r"
+   },
+   "show": [
+    "dost"
+   ],
+   "look": {
+    "dost": "cam"
+   }
+  },
+  {
+   "id": "s04",
+   "who": "pardesi",
+   "mood": "sneaky",
+   "scene": "p",
+   "cam": "close:pardesi",
+   "hi": "यार सौं गया, हुण मैं चुप करके एसी गरम कर दित्ता!",
+   "ur": "یار سوں گیا، ہن میں چپ کر کے اے سی گرم کر دتا!",
+   "sub": "Yaar saun gaya, hun main chup karke AC garam kar ditta!",
+   "pose": {
+    "pardesi": "phone"
+   },
+   "hold": {
+    "pardesi": "remote:r"
+   },
+   "look": {
+    "pardesi": "cam"
+   }
+  },
+  {
+   "id": "s05",
+   "mood": "sneaky",
+   "scene": "a",
+   "cam": "at:-.36,1.6,2.02,1.15",
+   "high": -0.15,
+   "n": 38
+  },
+  {
+   "id": "s06",
+   "who": "pardesi",
+   "mood": "party",
+   "scene": "p",
+   "cam": "med:pardesi",
+   "hi": "वाह जी, किन्नी सोहणी गरमी है, हुण नींद आवेगी!",
+   "ur": "واہ جی، کنی سوہنی گرمی اے، ہن نیند آوے گی!",
+   "sub": "Wah ji, kinni sohni garmi ae, hun neend aavegi!",
+   "pose": {
+    "pardesi": "heart"
+   },
+   "look": {
+    "pardesi": "cam"
+   }
+  },
+  {
+   "id": "s07",
+   "who": "dost",
+   "mood": "sneaky",
+   "scene": "o",
+   "cam": "close:dost",
+   "hi": "परदेसी सौं गया, हुण मैं एसी पूरा ठंडा कर दित्ता!",
+   "ur": "پردیسی سوں گیا، ہن میں اے سی پورا ٹھنڈا کر دتا!",
+   "sub": "Pardesi saun gaya, hun main AC poora thanda kar ditta!",
+   "pose": {
+    "dost": "phone"
+   },
+   "hold": {
+    "dost": "remote:r"
+   },
+   "look": {
+    "dost": "cam"
+   }
+  },
+  {
+   "id": "s08",
+   "who": "dost",
+   "mood": "party",
+   "scene": "o",
+   "cam": "med:dost",
+   "hi": "वाह जी वाह, लगदा है मैं पहाड़ां ते पहुंच गया हां!",
+   "ur": "واہ جی واہ، لگدا اے میں پہاڑاں تے پہنچ گیا ہاں!",
+   "sub": "Wah ji wah, lagda ae main pahaadan te pahunch gaya haan!",
+   "pose": {
+    "dost": "cheer"
+   },
+   "look": {
+    "dost": "cam"
+   }
+  },
+  {
+   "id": "s09",
+   "who": "mian",
+   "mood": "angry",
+   "scene": "d",
+   "cam": "close:mian",
+   "hi": "ओए! सारी रात टिक टिक, मैं सवेरे ड्यूटी ते जाणा है!",
+   "ur": "اوئے! ساری رات ٹک ٹک، میں سویرے ڈیوٹی تے جانا اے!",
+   "sub": "Oye! Saari raat tik tik, main savere duty te jaana ae!",
+   "label": "Ustaad",
+   "pose": {
+    "mian": "hips"
+   },
+   "show": [
+    "mian"
+   ],
+   "look": {
+    "mian": "cam"
+   }
+  },
+  {
+   "id": "s10",
+   "who": "pardesi",
+   "mood": "angry",
+   "scene": "d",
+   "cam": "two",
+   "hi": "उस्ताद जी, एह सारी रात मैनूं ठंड नाल जमांदा है!",
+   "ur": "استاد جی، ایہہ ساری رات مینوں ٹھنڈ نال جماندا اے!",
+   "sub": "Ustaad ji, eh saari raat mainu thand naal jamaanda ae!",
+   "pose": {
+    "pardesi": "point",
+    "dost": "open",
+    "mian": "hips"
+   },
+   "moods": {
+    "dost": "innocent",
+    "mian": "stare"
+   },
+   "look": {
+    "pardesi": "mian"
+   }
+  },
+  {
+   "id": "s11",
+   "who": "dost",
+   "mood": "angry",
+   "scene": "d",
+   "cam": "close:dost",
+   "hi": "ते एह मैनूं पकांदा है! उस्ताद जी, तुसीं फ़ैसला करो!",
+   "ur": "تے ایہہ مینوں پکاندا اے! استاد جی، تسی فیصلہ کرو!",
+   "sub": "Te eh mainu pakaanda ae! Ustaad ji, tusi faisla karo!",
+   "pose": {
+    "dost": "open"
+   },
+   "show": [
+    "dost"
+   ],
+   "look": {
+    "dost": "cam"
+   }
+  },
+  {
+   "id": "s12",
+   "who": "mian",
+   "mood": "stare",
+   "scene": "d",
+   "cam": "close:mian",
+   "hi": "फ़ैसला? ओए, इस रिमोट विच तां सैल ही कोई नहीं!",
+   "ur": "فیصلہ؟ اوئے، ایس ریموٹ وچ تے سیل ای کوئی نئیں!",
+   "sub": "Faisla? Oye, is remote vich taan cell hi koi nahi!",
+   "label": "Ustaad",
+   "pose": {
+    "mian": "phone"
+   },
+   "hold": {
+    "mian": "remote:r"
+   },
+   "show": [
+    "mian"
+   ],
+   "look": {
+    "mian": "cam"
+   }
+  },
+  {
+   "id": "s13",
+   "mood": "build",
+   "scene": "r",
+   "cam": "at:.04,-.46,.58,.32",
+   "high": 0.8,
+   "n": 44
+  },
+  {
+   "id": "s14",
+   "who": "pardesi",
+   "mood": "shock",
+   "scene": "d",
+   "cam": "close:pardesi",
+   "hi": "की? ते फिर मैनूं गरमी कित्थों आ रही सी?",
+   "ur": "کی؟ تے فیر مینوں گرمی کتھوں آ رہی سی؟",
+   "sub": "Ki? Te fer mainu garmi kitthon aa rahi si?",
+   "pose": {
+    "pardesi": "cheeks"
+   },
+   "show": [
+    "pardesi"
+   ],
+   "look": {
+    "pardesi": "cam"
+   }
+  },
+  {
+   "id": "s15",
+   "who": "dost",
+   "mood": "innocent",
+   "scene": "d",
+   "cam": "close:dost",
+   "hi": "ते मैनूं पहाड़ां दी ठंडी हवा किवें लग रही सी?",
+   "ur": "تے مینوں پہاڑاں دی ٹھنڈی ہوا کیویں لگ رہی سی؟",
+   "sub": "Te mainu pahaadan di thandi hawa kiven lag rahi si?",
+   "pose": {
+    "dost": "think"
+   },
+   "show": [
+    "dost"
+   ],
+   "look": {
+    "dost": "cam"
+   }
+  },
+  {
+   "id": "s16",
+   "who": "mian",
+   "mood": "punch",
+   "scene": "d",
+   "cam": "two",
+   "hi": "एसी इक्को जिहा चलदा रिहा, लड़ाई तुहाडे दिमाग विच सी!",
+   "ur": "اے سی اکو جیہا چلدا رہیا، لڑائی تہاڈے دماغ وچ سی!",
+   "sub": "AC ikko jeha chalda reha, ladaai tuhade dimaag vich si!",
+   "label": "Ustaad",
+   "pose": {
+    "mian": "point",
+    "pardesi": "cheeks",
+    "dost": "cheeks"
+   },
+   "moods": {
+    "pardesi": "shock",
+    "dost": "shock"
+   }
+  },
+  {
+   "id": "s17",
+   "who": "mian",
+   "mood": "sneaky",
+   "scene": "d",
+   "cam": "close:mian",
+   "hi": "ते सैल? ओह तां मैं कल अपणी घड़ी विच पा लए सी!",
+   "ur": "تے سیل؟ اوہ تے میں کل اپنی گھڑی وچ پا لئے سی!",
+   "sub": "Te cell? Oh taan main kal apni ghadi vich pa laye si!",
+   "label": "Ustaad",
+   "pose": {
+    "mian": "think"
+   },
+   "show": [
+    "mian"
+   ],
+   "look": {
+    "mian": "cam"
+   }
+  },
+  {
+   "id": "s18",
+   "who": "pardesi",
+   "mood": "party",
+   "scene": "d",
+   "cam": "two",
+   "hi": "चलो यारो, कल नवें सैल लियावांगे, ते फिर लड़ांगे!",
+   "ur": "چلو یارو، کل نویں سیل لیاواں گے، تے فیر لڑاں گے!",
+   "sub": "Chalo yaaro, kal naven cell liyavange, te fer ladange!",
+   "laugh": true,
+   "pose": {
+    "pardesi": "phone",
+    "dost": "open",
+    "mian": "hips"
+   },
+   "moods": {
+    "dost": "party",
+    "mian": "happy"
+   },
+   "look": {
+    "pardesi": "cam",
+    "dost": "cam",
+    "mian": "cam"
+   },
+   "hold": {
+    "pardesi": "remote:r"
+   }
+  }
+ ],
+ "scenes": {
+  "d": {
+   "set": "dorm",
+   "night": true,
+   "chars": {
+    "dost": [
+     -0.68,
+     0.05,
+     20
+    ],
+    "mian": [
+     0,
+     0,
+     0
+    ],
+    "pardesi": [
+     0.68,
+     0.05,
+     -20
+    ]
+   },
+   "props": [
+    [
+     "ac",
+     [
+      -0.42,
+      1.62,
+      2.12
+     ]
+    ]
+   ]
+  },
+  "p": {
+   "set": "dorm",
+   "night": true,
+   "dim": 0.5,
+   "chars": {
+    "pardesi": [
+     0,
+     0,
+     4
+    ]
+   },
+   "props": [
+    [
+     "ac",
+     [
+      -0.42,
+      1.62,
+      2.12
+     ]
+    ]
+   ]
+  },
+  "o": {
+   "set": "dorm",
+   "night": true,
+   "dim": 0.5,
+   "chars": {
+    "dost": [
+     0,
+     0,
+     -4
+    ]
+   },
+   "props": [
+    [
+     "ac",
+     [
+      -0.42,
+      1.62,
+      2.12
+     ]
+    ]
+   ]
+  },
+  "a": {
+   "set": "dorm",
+   "night": true,
+   "dim": 0.6,
+   "chars": {},
+   "props": [
+    [
+     "ac",
+     [
+      -0.42,
+      1.62,
+      2.12
+     ]
+    ]
+   ]
+  },
+  "r": {
+   "set": "dorm",
+   "night": true,
+   "chars": {},
+   "props": [
+    [
+     "table",
+     [
+      0,
+      -0.4,
+      0
+     ]
+    ],
+    [
+     "remotek",
+     [
+      0,
+      -0.46,
+      0.6
+     ]
+    ]
+   ]
+  }
+ }
+}

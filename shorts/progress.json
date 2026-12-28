@@ -1,6 +1,6 @@
 {
  "next": {
-  "expat": 4,
+  "expat": 5,
   "islamic": 4,
   "comedy": 5
  },
@@ -88,6 +88,14 @@
    "date": "2026-12-28",
    "seconds": 84.9,
    "posted": "19:21"
+  },
+  {
+   "series": "expat",
+   "slug": "ex04-ac-da-remote",
+   "title": "AC Da Remote!",
+   "date": "2026-12-29",
+   "seconds": 83.2,
+   "posted": "03:24"
   }
  ]
 }
