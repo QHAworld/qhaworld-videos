@@ -46,3 +46,4 @@ Facts must be correct under the CURRENT standards (IFRS/IAS, ISA). If unsure abo
 - 2026-12-26 Accruals and Prepayments (auto, 19:45, Buffer 6b2fa7381190b2fe8400d677, photo coins.png).
 - 2026-12-27 IAS 12 Income Taxes: Current and Deferred (auto, 19:45, Buffer 6b30f8aee1a66c0620b99cb3, photo meeting.png).
 - 2026-12-28 IAS 37 Provisions, Contingent Liabilities and Contingent Assets (auto, 19:45, Buffer 6b324a27db0813d082cb7bc0, photo desk2.png).
+- 2026-12-29 Month-End Close: The Key Steps (auto, 19:45, Buffer 6b339ba90b119a85eac61dde, photo office.png).
