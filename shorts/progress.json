@@ -1,7 +1,7 @@
 {
  "next": {
   "expat": 5,
-  "islamic": 4,
+  "islamic": 5,
   "comedy": 5
  },
  "waiting": [],
@@ -96,6 +96,15 @@
    "date": "2026-12-29",
    "seconds": 83.2,
    "posted": "03:24"
+  },
+  {
+   "series": "islamic",
+   "slug": "is04-raaste-ka-pathar",
+   "title": "Raaste ka Pathar (The Stone in the Road)",
+   "date": "2026-12-29",
+   "seconds": 72.9,
+   "posted": "11:08",
+   "source": "Sahih al-Bukhari 2989"
   }
  ]
 }

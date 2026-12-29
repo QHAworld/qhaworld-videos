@@ -397,6 +397,10 @@ def prop(kind, **k):
         if kind == 'matka':
             C = [(.030, .222), (.012, .200), (.034, .176), (.004, .150), (.022, .124), (-.012, .098), (.006, .070), (-.016, .045)]; Q = lambda x, z: (x, -math.sqrt(max(1e-5, rad(z) ** 2 - x * x)) - .001, z, 1)
             K1 = mat('crack', '#1d0f08', .9); tubes('mkc', [[Q(x, z) for x, z in C], [Q(.012, .200), Q(-.016, .193), Q(-.030, .180)], [Q(.022, .124), Q(.046, .120), Q(.058, .106)]], K1, .0042, o)
+    elif kind == 'stone':                                            # big rough stone, base at the origin: on the road, or held in two hands ("stone" with pose carry)
+        from mathutils import noise as mn
+        q = ball('stone', (.165, .135, .115), mat('stonep', '#8d8a84', .95, noise=.9, scale=28, col2='#6f6a63'), o, (0, 0, .10), seg=40)
+        for v in q.data.vertices: n = v.co.normalized(); v.co *= 1 + .20 * mn.noise(n * 1.7 + Vector((3.1, .4, 1.2))) + .07 * mn.noise(n * 5) - .10 * max(0, n.z - .75)
     elif kind == 'candle':                                           # burning candle in a small brass holder
         G = mat('brass', '#c99a3a', .3, metal=1); cyl('cdp', .075, .014, G, o, (0, 0, .007)); cyl('cdc', .036, .035, G, o, (0, 0, .028)); cyl('cd', .026, .16, mat('wax', '#f6ead0', .5, emit=.25), o, (0, 0, .115)); tubes('cdw', [[(0, 0, .19, 1), (.003, 0, .212, .8)]], mat('blackp', '#151517', .4), .004, o)
         ball('cdf', (.017, .017, .040), mat('flame', '#ffb23a', .5, emit=6.), o, (.002, 0, .245), seg=16); ball('cdf2', (.009, .010, .022), mat('flame2', '#fff3c0', .5, emit=10.), o, (.002, -.010, .234), seg=12)

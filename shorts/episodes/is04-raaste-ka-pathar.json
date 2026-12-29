@@ -1,0 +1,421 @@
+{
+ "series": "islamic",
+ "slug": "is04-raaste-ka-pathar",
+ "title": {
+  "ur": "راستے کا پتھر",
+  "sub": "The Stone in the Road"
+ },
+ "ask": {
+  "ur": "آپ ہوتے تو پتھر ہٹاتے؟ کمنٹ کریں",
+  "sub": "Would you have moved it? Comment!"
+ },
+ "caption": "Three people tripped on it, and he only laughed... then Baba told him one thing. 🪨 Wait for what Ammi says at night.\nراستے سے تکلیف دینے والی چیز ہٹانا بھی صدقہ ہے 🤲\n\n#islamic #islamicstory #islamicreminder #muslim #urdustory #moralstory #sadqah #sabaq #fyp #foryou #viral",
+ "shots": [
+  {
+   "id": "s01",
+   "mood": "calm",
+   "n": 54,
+   "scene": "a",
+   "cam": "wide",
+   "walk": {
+    "pardesi": [
+     -1.1,
+     -0.05,
+     -0.4,
+     -0.05
+    ]
+   },
+   "moods": {
+    "pardesi": "happy",
+    "beta": "sneaky"
+   },
+   "look": {
+    "beta": "pardesi"
+   }
+  },
+  {
+   "id": "s02",
+   "who": "pardesi",
+   "mood": "angry",
+   "hi": "उफ़! यह पत्थर फिर रास्ते में पड़ा है, कोई हटाता क्यों नहीं?",
+   "ur": "اف! یہ پتھر پھر راستے میں پڑا ہے، کوئی ہٹاتا کیوں نہیں؟",
+   "sub": "Ouch! This stone is still in the road. Why does nobody move it?",
+   "scene": "a",
+   "cam": "two",
+   "label": "Rashid Chacha",
+   "pose": {
+    "pardesi": "open"
+   },
+   "moods": {
+    "beta": "sneaky"
+   }
+  },
+  {
+   "id": "s03",
+   "who": "beta",
+   "mood": "happy",
+   "hi": "बाबा, आज तीसरा आदमी इस पत्थर से टकराया है!",
+   "ur": "بابا، آج تیسرا آدمی اس پتھر سے ٹکرایا ہے!",
+   "sub": "Baba, he is the third man to trip on this stone today!",
+   "scene": "r",
+   "cam": "two",
+   "pose": {
+    "beta": "point"
+   },
+   "moods": {
+    "baba": "calm"
+   }
+  },
+  {
+   "id": "s04",
+   "who": "baba",
+   "mood": "calm",
+   "hi": "बेटा, तुमने तीनों को देखा, मगर पत्थर नहीं हटाया?",
+   "ur": "بیٹا، تم نے تینوں کو دیکھا، مگر پتھر نہیں ہٹایا؟",
+   "sub": "Son, you saw all three of them, and you did not move the stone?",
+   "scene": "r",
+   "cam": "close:baba",
+   "pose": {
+    "baba": "open"
+   },
+   "show": [
+    "baba"
+   ]
+  },
+  {
+   "id": "s05",
+   "who": "beta",
+   "mood": "innocent",
+   "hi": "बाबा, यह पत्थर मैंने तो नहीं रखा, मैं क्यों हटाऊं?",
+   "ur": "بابا، یہ پتھر میں نے تو نہیں رکھا، میں کیوں ہٹاؤں؟",
+   "sub": "Baba, I did not put it there. Why should I move it?",
+   "scene": "r",
+   "cam": "close:beta",
+   "pose": {
+    "beta": "open"
+   },
+   "show": [
+    "beta"
+   ]
+  },
+  {
+   "id": "s06",
+   "mood": "build",
+   "n": 48,
+   "scene": "t",
+   "cam": "at:0,-.3,.13,.85",
+   "high": 0.45
+  },
+  {
+   "id": "s07",
+   "who": "baba",
+   "mood": "calm",
+   "hi": "हदीस में है, रास्ते से तकलीफ़ देने वाली चीज़ हटाना भी सदक़ा है।",
+   "ur": "حدیث میں ہے، راستے سے تکلیف دینے والی چیز ہٹانا بھی صدقہ ہے۔",
+   "sub": "A hadith teaches: removing a harmful thing from the road is also charity.",
+   "scene": "r",
+   "cam": "close:baba",
+   "pose": {
+    "baba": "open"
+   },
+   "show": [
+    "baba"
+   ],
+   "source": "Meaning of the hadith: Sahih al-Bukhari 2989"
+  },
+  {
+   "id": "s08",
+   "who": "beta",
+   "mood": "shock",
+   "hi": "सदक़ा? मगर बाबा, मेरे पास तो एक पैसा भी नहीं!",
+   "ur": "صدقہ؟ مگر بابا، میرے پاس تو ایک پیسہ بھی نہیں!",
+   "sub": "Charity? But Baba, I do not have a single coin!",
+   "scene": "r",
+   "cam": "two",
+   "pose": {
+    "beta": "open"
+   },
+   "moods": {
+    "baba": "happy"
+   }
+  },
+  {
+   "id": "s09",
+   "who": "baba",
+   "mood": "happy",
+   "hi": "इस सदक़े में पैसे नहीं लगते बेटा, बस थोड़ी सी मेहनत लगती है।",
+   "ur": "اس صدقے میں پیسے نہیں لگتے بیٹا، بس تھوڑی سی محنت لگتی ہے۔",
+   "sub": "This charity costs no money, son, only a little effort.",
+   "scene": "r",
+   "cam": "close:baba",
+   "pose": {
+    "baba": "heart"
+   },
+   "show": [
+    "baba"
+   ]
+  },
+  {
+   "id": "s10",
+   "who": "beta",
+   "mood": "punch",
+   "hi": "बाबा, पत्थर बहुत भारी है, मगर मैं इसे हटा कर रहूंगा!",
+   "ur": "بابا، پتھر بہت بھاری ہے، مگر میں اسے ہٹا کر رہوں گا!",
+   "sub": "Baba, it is very heavy, but I will move it!",
+   "scene": "c",
+   "cam": "two",
+   "pose": {
+    "beta": "carry"
+   },
+   "hold": {
+    "beta": "stone"
+   },
+   "moods": {
+    "baba": "happy"
+   },
+   "effort": "beta"
+  },
+  {
+   "id": "s11",
+   "who": "beta",
+   "mood": "sad",
+   "hi": "मगर बाबा, किसी ने देखा नहीं, किसी ने शाबाश भी नहीं दी।",
+   "ur": "مگر بابا، کسی نے دیکھا نہیں، کسی نے شاباش بھی نہیں دی۔",
+   "sub": "But Baba, nobody saw it. Nobody even said well done.",
+   "scene": "d",
+   "cam": "close:beta",
+   "pose": {
+    "beta": "open"
+   },
+   "show": [
+    "beta"
+   ]
+  },
+  {
+   "id": "s12",
+   "who": "baba",
+   "mood": "happy",
+   "hi": "जिसके लिए हटाया है बेटा, उसने देख लिया है।",
+   "ur": "جس کے لیے ہٹایا ہے بیٹا، اس نے دیکھ لیا ہے۔",
+   "sub": "The One you did it for, son, has seen it.",
+   "scene": "d",
+   "cam": "two",
+   "pose": {
+    "baba": "heart"
+   },
+   "moods": {
+    "beta": "innocent"
+   }
+  },
+  {
+   "id": "s13",
+   "who": "ammi",
+   "mood": "happy",
+   "hi": "रोज़ अंधेरे में यहां ठोकर लगती थी, आज नहीं लगी!",
+   "ur": "روز اندھیرے میں یہاں ٹھوکر لگتی تھی، آج نہیں لگی!",
+   "sub": "Every night I tripped here in the dark. Today I did not!",
+   "scene": "n",
+   "cam": "two",
+   "pose": {
+    "ammi": "open"
+   },
+   "moods": {
+    "beta": "shock",
+    "baba": "happy"
+   }
+  },
+  {
+   "id": "s14",
+   "who": "ammi",
+   "mood": "calm",
+   "hi": "जिसने भी वह पत्थर हटाया, अल्लाह उसे हमेशा ख़ुश रखे।",
+   "ur": "جس نے بھی وہ پتھر ہٹایا، اللہ اسے ہمیشہ خوش رکھے۔",
+   "sub": "Whoever moved that stone, may Allah always keep him happy.",
+   "scene": "n",
+   "cam": "close:ammi",
+   "pose": {
+    "ammi": "dua"
+   },
+   "show": [
+    "ammi"
+   ],
+   "look": {
+    "ammi": [
+     0,
+     -0.6,
+     1.4
+    ]
+   }
+  },
+  {
+   "id": "s15",
+   "who": "beta",
+   "mood": "happy",
+   "hi": "बाबा, यह दुआ तो पैसों से भी ज़्यादा क़ीमती है!",
+   "ur": "بابا، یہ دعا تو پیسوں سے بھی زیادہ قیمتی ہے!",
+   "sub": "Baba, this prayer is worth more than money!",
+   "scene": "n",
+   "cam": "close:beta",
+   "pose": {
+    "beta": "cheeks"
+   },
+   "show": [
+    "beta"
+   ]
+  },
+  {
+   "id": "s16",
+   "who": "baba",
+   "mood": "happy",
+   "hi": "रास्ते में पत्थर देखें तो रुक जाएं, और उसे हटा दें।",
+   "ur": "راستے میں پتھر دیکھیں تو رک جائیں، اور اسے ہٹا دیں۔",
+   "sub": "When you see a stone in the road, stop, and move it away.",
+   "scene": "n",
+   "cam": "two",
+   "pose": {
+    "baba": "open"
+   },
+   "moods": {
+    "beta": "happy",
+    "ammi": "happy"
+   },
+   "look": {
+    "baba": "cam",
+    "beta": "cam",
+    "ammi": "cam"
+   },
+   "tail": 0.9
+  }
+ ],
+ "scenes": {
+  "a": {
+   "set": "street",
+   "chars": {
+    "pardesi": [
+     -0.42,
+     -0.05,
+     22
+    ],
+    "beta": [
+     0.46,
+     -0.05,
+     -22
+    ]
+   },
+   "props": [
+    [
+     "stone",
+     [
+      0.02,
+      -0.45,
+      0
+     ],
+     0
+    ]
+   ]
+  },
+  "r": {
+   "set": "street",
+   "chars": {
+    "beta": [
+     -0.42,
+     -0.05,
+     22
+    ],
+    "baba": [
+     0.42,
+     -0.05,
+     -22
+    ]
+   },
+   "props": [
+    [
+     "stone",
+     [
+      0,
+      -0.5,
+      0
+     ],
+     0
+    ]
+   ]
+  },
+  "t": {
+   "set": "street",
+   "chars": {},
+   "props": [
+    [
+     "stone",
+     [
+      0,
+      -0.3,
+      0
+     ],
+     15
+    ]
+   ]
+  },
+  "c": {
+   "set": "street",
+   "chars": {
+    "beta": [
+     -0.42,
+     -0.05,
+     22
+    ],
+    "baba": [
+     0.42,
+     -0.05,
+     -22
+    ]
+   }
+  },
+  "d": {
+   "set": "street",
+   "chars": {
+    "beta": [
+     -0.42,
+     -0.05,
+     22
+    ],
+    "baba": [
+     0.42,
+     -0.05,
+     -22
+    ]
+   },
+   "props": [
+    [
+     "stone",
+     [
+      -0.02,
+      1.25,
+      0.11
+     ],
+     0
+    ]
+   ]
+  },
+  "n": {
+   "set": "street",
+   "night": true,
+   "chars": {
+    "ammi": [
+     -0.68,
+     0.12,
+     20
+    ],
+    "beta": [
+     0,
+     -0.02,
+     0
+    ],
+    "baba": [
+     0.68,
+     0.12,
+     -20
+    ]
+   }
+  }
+ }
+}

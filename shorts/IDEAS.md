@@ -12,13 +12,14 @@
 ## islamic (stories, a quotation only if checked in the run)
 4. The angry man who sat down and stayed silent
 5. A small charity in secret
-6. Removing a stone from the road
 7. The borrowed thing that came back late
 8. Two friends who stopped talking, and who said salam first
 9. Thankful with a little: the farmer and the broken cart
 10. Waste at the wedding table
 11. The promise made to a child
 12. Backbiting stopped with one sentence
+13. The wallet found on the bench, and the long wait for its owner
+14. The sick neighbour nobody visited
 ## comedy
 1. The new mattress: too hard, too soft (neighbour listens)
 2. The flat tyre and the air pump
@@ -41,3 +42,4 @@
 - islamic: the old potter-seller tells a customer about the crack she did not see, next morning she brings the neighbourhood, and his grandson does the same (Sunan Ibn Majah 2246), is03, 2026-12-28
 - comedy: threading a needle by candle light in a power cut, the night watchman listens outside, he sews the shirt to the table cloth, dm04, 2026-12-28
 - expat: AC remote war at midnight, one feels frozen and one feels baked, but the remote had no cells all night and the AC always stood on 24, ex04, 2026-12-29
+- islamic: the stone in the road, three men trip and the boy only laughs, he moves it, at night his own mother prays for whoever moved it (Sahih al-Bukhari 2989), is04, 2026-12-29

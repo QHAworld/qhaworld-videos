@@ -121,3 +121,7 @@ islamic: #islamic #islamicstory #islamicreminder #muslim #urdustory #moralstory 
 - 2026-12-29 ex04 AC Da Remote (expat): 18 shots, 15 lines, 83.2 s, 32 MB, speech mean .87, scheduled 03:24 (Buffer post 6b32d038308dc3a0c648129d). Voices 16 min, film 2 h 45 (slow machine, 10-13 s a frame), whole run 3 h 30.
   New props `remote` (`hold` "remote:r" with pose phone), `remotek` (on a table, back open, no cells: [0,-.46,.60], show it from above with `high` .8) and `ac` (split AC on the back wall of the dorm: [-.42,1.62,2.12], display always 24).
   In close shots the top bar covers most of the AC display: use `two`, `med` or an `at:` shot when the number matters. Avoid spoken numbers: whisper may write digits and the score falls.
+- 2026-12-29 is04 Raaste ka Pathar (islamic): 16 shots, 14 lines, 72.9 s, 29 MB, speech mean .93, scheduled 11:08 (Buffer post 6b331b0928d8733306d83fe2). Voices 13 min, film 1 h 35, whole run 2 h 10.
+  New prop `stone` (on the road at [0,-.5,0], or `hold` "stone" with pose `carry`; on the pavement of the street set: z .11). In a talking shot the subtitles hide a stone on the road: show it in a silent `at:0,-.3,.13,.85` shot.
+  Subtitle fix in make.py: the hole-closing for "adhi" now works only at the end of a word (it squeezed "andhere"). Look at every Urdu subtitle of film.jpg closely.
+  sunnah.com: the page reader opens a page only if a WebSearch (allowed_domains sunnah.com) returned its address in the same run: search first, then open it. Opening it directly waits 5 minutes and fails.
