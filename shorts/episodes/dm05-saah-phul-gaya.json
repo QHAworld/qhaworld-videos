@@ -1,0 +1,476 @@
+{
+ "series": "comedy",
+ "slug": "dm05-saah-phul-gaya",
+ "title": {
+  "ur": "ساہ پھل گیا جی!",
+  "sub": "Saah Phul Gaya Ji!"
+ },
+ "caption": "Begum, mera saah phul gaya! 😂 Kandh de peechhe do bande ki samajh baithe? Aakhir tak dekho! 🤣\nبیگم، میرا ساہ پھل گیا 😂\n\n#punjabicomedy #desicomedy #punjabifunny #doublemeaning #mianbiwi #funnyvideos #comedy #husbandwife #fyp #foryou #viral",
+ "ask": {
+  "ur": "سائیکل چلانی آندی اے؟ کمنٹ کرو!",
+  "sub": "Can you ride a bicycle? Comment!"
+ },
+ "shots": [
+  {
+   "id": "s01",
+   "mood": "sneaky",
+   "n": 54,
+   "scene": "st",
+   "cam": "two",
+   "pose": {
+    "dost": "hips"
+   },
+   "walk": {
+    "dost": [
+     0.25,
+     0.1,
+     -0.12,
+     0.1
+    ]
+   }
+  },
+  {
+   "id": "s02",
+   "who": "begum",
+   "mood": "angry",
+   "hi": "रुको ना जी, अजे तां अद्धा कम्म वी नहीं होइआ!",
+   "ur": "رکو نہ جی، اجے تے ادھا کم وی نئیں ہویا!",
+   "sub": "Ruko na ji, aje taan addha kamm vi nahi hoya!",
+   "scene": "k",
+   "cam": "two",
+   "pose": {
+    "begum": "hips",
+    "mian": "heart"
+   },
+   "moods": {
+    "mian": "sad"
+   }
+  },
+  {
+   "id": "s03",
+   "who": "mian",
+   "mood": "sad",
+   "hi": "बेगम, मेरा साह फुल गिआ है, लक्क वी दुखदा है!",
+   "ur": "بیگم، میرا ساہ پھل گیا اے، لک وی دکھدا اے!",
+   "sub": "Begum, mera saah phul gaya ae, lakk vi dukhda ae!",
+   "scene": "k",
+   "cam": "close:mian",
+   "pose": {
+    "mian": "heart"
+   },
+   "show": [
+    "mian"
+   ]
+  },
+  {
+   "id": "s04",
+   "who": "dost",
+   "mood": "shock",
+   "label": "Gwandhi",
+   "hi": "हाए ओए! गुआंढी अद्धी रात नूं केहड़ी कसरत कर रहे ने?",
+   "ur": "ہائے اوئے! گوانڈی ادھی رات نوں کیہڑی کسرت کر رہے نیں؟",
+   "sub": "Haye oye! Gwandhi addhi raat nu kehdi kasrat kar rahe ne?",
+   "scene": "w1",
+   "cam": "two",
+   "pose": {
+    "dost": "ear"
+   },
+   "look": {
+    "dost": "cam"
+   }
+  },
+  {
+   "id": "s05",
+   "who": "chowkidar",
+   "mood": "angry",
+   "hi": "ओए! कंध नाल कन्न ला के की सुण रिहा हैं?",
+   "ur": "اوئے! کندھ نال کن لا کے کی سن رہیا ایں؟",
+   "sub": "Oye! Kandh naal kann la ke ki sun reha ain?",
+   "scene": "w",
+   "cam": "two",
+   "pose": {
+    "dost": "ear",
+    "chowkidar": "hips"
+   },
+   "moods": {
+    "dost": "shock"
+   }
+  },
+  {
+   "id": "s06",
+   "who": "dost",
+   "mood": "sneaky",
+   "label": "Gwandhi",
+   "hi": "चुप कर यार, हौली बोल, तूं वी आ के सुण लै!",
+   "ur": "چپ کر یار، ہولی بول، توں وی آ کے سن لے!",
+   "sub": "Chup kar yaar, hauli bol, tu vi aa ke sun lai!",
+   "scene": "w",
+   "cam": "close:dost",
+   "pose": {
+    "dost": "ear"
+   },
+   "show": [
+    "dost"
+   ]
+  },
+  {
+   "id": "s07",
+   "who": "begum",
+   "mood": "angry",
+   "hi": "पिछली वारी वी तुसीं अद्ध विच थक के बैह गए सी!",
+   "ur": "پچھلی واری وی تسیں ادھ وچ تھک کے بہہ گئے سی!",
+   "sub": "Pichhli vaari vi tusi addh vich thak ke beh gaye si!",
+   "scene": "k",
+   "cam": "close:begum",
+   "pose": {
+    "begum": "point"
+   },
+   "show": [
+    "begum"
+   ]
+  },
+  {
+   "id": "s08",
+   "who": "mian",
+   "mood": "punch",
+   "hi": "इस वारी नहीं थकदा, सवेरे तक वी लग्गा रहवांगा!",
+   "ur": "ایس واری نئیں تھکدا، سویرے تک وی لگا رہواں گا!",
+   "sub": "Is vaari nahi thakda, savere tak vi lagga ravanga!",
+   "scene": "k",
+   "cam": "close:mian",
+   "pose": {
+    "mian": "raise"
+   },
+   "show": [
+    "mian"
+   ]
+  },
+  {
+   "id": "s09",
+   "who": "chowkidar",
+   "mood": "shock",
+   "hi": "तौबा तौबा! मेरे तां कन्न वी लाल हो गए ने!",
+   "ur": "توبہ توبہ! میرے تے کن وی لال ہو گئے نیں!",
+   "sub": "Tauba tauba! Mere taan kann vi laal ho gaye ne!",
+   "scene": "w",
+   "cam": "two",
+   "pose": {
+    "dost": "ear",
+    "chowkidar": "cheeks"
+   },
+   "moods": {
+    "dost": "sneaky"
+   },
+   "look": {
+    "chowkidar": "cam"
+   }
+  },
+  {
+   "id": "s10",
+   "who": "begum",
+   "mood": "angry",
+   "hi": "बस जी बस! हुण रुक जाओ, नहीं तां एह फट जाएगा!",
+   "ur": "بس جی بس! ہن رک جاؤ، نئیں تے ایہہ پھٹ جائے گا!",
+   "sub": "Bas ji bas! Hun ruk jao, nahi taan eh phatt jayega!",
+   "scene": "k",
+   "cam": "close:begum",
+   "pose": {
+    "begum": "open"
+   },
+   "show": [
+    "begum"
+   ]
+  },
+  {
+   "id": "s11",
+   "mood": "build",
+   "n": 54,
+   "scene": "t",
+   "cam": "at:-.05,-.45,.40,1.95",
+   "high": 0.3
+  },
+  {
+   "id": "s12",
+   "who": "mian",
+   "mood": "party",
+   "hi": "हो गिआ बेगम! साइकल दे टायर विच पूरी हवा भर गई!",
+   "ur": "ہو گیا بیگم! سائیکل دے ٹائر وچ پوری ہوا بھر گئی!",
+   "sub": "Ho gaya Begum! Cycle de tyre vich poori hava bhar gayi!",
+   "scene": "k2",
+   "cam": "two",
+   "pose": {
+    "mian": "cheer",
+    "begum": "cheeks"
+   },
+   "moods": {
+    "begum": "happy"
+   }
+  },
+  {
+   "id": "s13",
+   "who": "dost",
+   "mood": "stare",
+   "label": "Gwandhi",
+   "hi": "साइकल दा टायर? ते असीं दोवें की समझ बैठे सी!",
+   "ur": "سائیکل دا ٹائر؟ تے اسیں دوویں کی سمجھ بیٹھے سی!",
+   "sub": "Cycle da tyre?! Te assi dovein ki samajh baithe si!",
+   "scene": "w",
+   "cam": "close:dost",
+   "pose": {
+    "dost": "open"
+   },
+   "show": [
+    "dost"
+   ],
+   "look": {
+    "dost": "cam"
+   }
+  },
+  {
+   "id": "s14",
+   "who": "begum",
+   "mood": "stare",
+   "hi": "पर जी, पंचर तां पिछला टायर सी, तुसीं अगला भर दित्ता!",
+   "ur": "پر جی، پنکچر تے پچھلا ٹائر سی، تسیں اگلا بھر دتا!",
+   "sub": "Par ji, puncture taan pichhla tyre si, tusi agla bhar ditta!",
+   "scene": "k2",
+   "cam": "close:begum",
+   "pose": {
+    "begum": "hips"
+   },
+   "show": [
+    "begum"
+   ]
+  },
+  {
+   "id": "s15",
+   "mood": "sad",
+   "n": 46,
+   "scene": "t",
+   "cam": "at:.46,-.45,.24,.80",
+   "high": 0.18
+  },
+  {
+   "id": "s16",
+   "who": "mian",
+   "mood": "punch",
+   "hi": "गुआंढी जी, सुणना बंद करो, आओ हुण तुहाडी वारी है!",
+   "ur": "گوانڈی جی، سننا بند کرو، آؤ ہن تہاڈی واری اے!",
+   "sub": "Gwandhi ji, sunna band karo, aao hun tuhadi vaari ae!",
+   "scene": "k2",
+   "cam": "close:mian",
+   "pose": {
+    "mian": "point"
+   },
+   "show": [
+    "mian"
+   ],
+   "look": {
+    "mian": "cam"
+   }
+  },
+  {
+   "id": "s17",
+   "who": "dost",
+   "mood": "sad",
+   "label": "Gwandhi",
+   "hi": "हाए मेरा साह! हुण समझ आई, रौला काहदा सी!",
+   "ur": "ہائے میرا ساہ! ہن سمجھ آئی، رولا کاہدا سی!",
+   "sub": "Haye mera saah! Hun samajh aayi, raula kaahda si!",
+   "scene": "end",
+   "cam": "two",
+   "laugh": true,
+   "hold": {
+    "dost": "pump"
+   },
+   "pose": {
+    "dost": "pump",
+    "mian": "hips",
+    "begum": "cheeks",
+    "chowkidar": "hips"
+   },
+   "moods": {
+    "mian": "happy",
+    "begum": "happy",
+    "chowkidar": "party"
+   },
+   "look": {
+    "dost": "cam"
+   }
+  }
+ ],
+ "scenes": {
+  "st": {
+   "set": "street",
+   "night": true,
+   "chars": {
+    "dost": [
+     0,
+     0.1,
+     -6
+    ]
+   },
+   "props": [
+    [
+     "wall",
+     [
+      -0.62,
+      1.0,
+      0
+     ]
+    ]
+   ]
+  },
+  "w1": {
+   "set": "street",
+   "night": true,
+   "chars": {
+    "dost": [
+     0.05,
+     0.1,
+     -14
+    ]
+   },
+   "props": [
+    [
+     "wall",
+     [
+      -0.62,
+      1.0,
+      0
+     ]
+    ]
+   ]
+  },
+  "w": {
+   "set": "street",
+   "night": true,
+   "chars": {
+    "dost": [
+     -0.05,
+     0.1,
+     -10
+    ],
+    "chowkidar": [
+     0.74,
+     0.1,
+     -24
+    ]
+   },
+   "props": [
+    [
+     "wall",
+     [
+      -0.62,
+      1.0,
+      0
+     ]
+    ]
+   ]
+  },
+  "k": {
+   "set": "courtyard",
+   "night": true,
+   "chars": {
+    "mian": [
+     -0.42,
+     -0.05,
+     22
+    ],
+    "begum": [
+     0.42,
+     -0.05,
+     -22
+    ]
+   }
+  },
+  "k2": {
+   "set": "courtyard",
+   "night": true,
+   "chars": {
+    "mian": [
+     -0.42,
+     -0.05,
+     22
+    ],
+    "begum": [
+     0.42,
+     -0.05,
+     -22
+    ]
+   },
+   "props": [
+    [
+     "cycle",
+     [
+      0,
+      -0.52,
+      0
+     ],
+     180
+    ]
+   ]
+  },
+  "t": {
+   "set": "courtyard",
+   "night": true,
+   "chars": {},
+   "props": [
+    [
+     "cycle",
+     [
+      0,
+      -0.45,
+      0
+     ],
+     180
+    ],
+    [
+     "pump",
+     [
+      -0.7,
+      -0.62,
+      0
+     ],
+     20
+    ]
+   ]
+  },
+  "end": {
+   "set": "courtyard",
+   "night": true,
+   "chars": {
+    "dost": [
+     -0.8,
+     0.0,
+     16
+    ],
+    "mian": [
+     -0.2,
+     0.12,
+     8
+    ],
+    "begum": [
+     0.36,
+     0.12,
+     -10
+    ],
+    "chowkidar": [
+     0.88,
+     0.12,
+     -22
+    ]
+   },
+   "props": [
+    [
+     "cycle",
+     [
+      0.36,
+      -0.5,
+      0
+     ]
+    ]
+   ]
+  }
+ }
+}

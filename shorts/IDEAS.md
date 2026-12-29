@@ -22,7 +22,6 @@
 14. The sick neighbour nobody visited
 ## comedy
 1. The new mattress: too hard, too soft (neighbour listens)
-2. The flat tyre and the air pump
 3. The wedding ring stuck on the finger, soap and all
 4. The garden pipe with no pressure
 6. The tight new shoes in the shop
@@ -43,3 +42,4 @@
 - comedy: threading a needle by candle light in a power cut, the night watchman listens outside, he sews the shirt to the table cloth, dm04, 2026-12-28
 - expat: AC remote war at midnight, one feels frozen and one feels baked, but the remote had no cells all night and the AC always stood on 24, ex04, 2026-12-29
 - islamic: the stone in the road, three men trip and the boy only laughs, he moves it, at night his own mother prays for whoever moved it (Sahih al-Bukhari 2989), is04, 2026-12-29
+- comedy: pumping the bicycle tyre at night, the neighbour and the watchman listen at the wall, he pumped the good tyre and the flat one is the other, then the neighbour must pump, dm05, 2026-12-29

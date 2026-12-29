@@ -50,6 +50,7 @@ def shot(sh, sc, S, cam, chars, i):
     for w, spec in sh.get('hold', {}).items():                       # {"mian": "jar"} both hands, {"mian": "phone:r"} right hand
         kind, _, side = spec.partition(':'); o = K.prop(kind); held += [o] + list(o.children_recursive)
         if side: h = chars[w].arm[1 if side == 'r' else 0][2]; o.parent = h; o.location = (0, -.045, -.05); o.rotation_euler = (math.radians(180 if kind in ('phone', 'cup', 'spoon') else 0), 0, 0)
+        elif kind == 'pump': o.parent = chars[w].torso; o.location = (0, -.37, -.385)
         else: o.parent = chars[w].torso; o.location = (0, -.36, {'glass': .44, 'wheel': .50, 'gamla': .36}.get(kind, .30))
     p, t, d = framing(sh, sc, {k: v for k, v in chars.items() if k in vis}); cam.location = p; cam.rotation_euler = (t - p).to_track_quat('-Z', 'Y').to_euler(); cam.data.shift_y = -.12 if ':' in sh.get('cam', 'two') and not sh['cam'].startswith('at:') else (-.12 if not sh.get('cam', 'two').startswith('at:') else 0)
     cam.data.dof.use_dof = sh.get('cam', '').startswith(('close', 'med')); cam.data.dof.focus_distance = d - .2; cam.data.dof.aperture_fstop = 1.6
@@ -90,9 +91,13 @@ def shot(sh, sc, S, cam, chars, i):
             sm, br, b1, ti, sq = [z * g for z in M]; c.face(min(1.05, a * 1.0) if talk else (.55 * g if mood == 'shock' else .5 if mood == 'party' else 0), float(wid[f]) if talk else 0, sm * (1 if not talk else .75), float(bl[w][f]), (gx, max(-.5, min(.5, -pit / 45))), br + .25 * (slow - .3) * (1 if talk else 0), b1, ti, sq)
             po = sh.get('pose', {}).get(w) or sc.get('pose', {}).get(w) or ('down' if not talk else {'shock': 'cheeks', 'party': 'cheer', 'sad': 'heart', 'angry': 'hips', 'innocent': 'open', 'punch': 'point'}.get(mood, 'open')); A = K.POSE[po]; D = K.POSE['down']
             for j in (0, 1):
-                tg = Vector(D[j]).lerp(Vector(A[j]), 1 if po in ('lift', 'knead', 'push', 'carry', 'hold', 'glass', 'drive') else .35 + .65 * float(ss(T / .35))); m = (.055 if talk else .012) * (0 if w in sh.get('hold', {}) and ':' not in sh['hold'][w] else 1) * (1 if po != 'down' or not talk else .5)
+                tg = Vector(D[j]).lerp(Vector(A[j]), 1 if po in ('lift', 'knead', 'push', 'carry', 'hold', 'glass', 'drive', 'pump') else .35 + .65 * float(ss(T / .35))); m = (.055 if talk else .012) * (0 if w in sh.get('hold', {}) and ':' not in sh['hold'][w] else 1) * (1 if po != 'down' or not talk else .5)
                 tg += Vector((wob(sd + 9 + j, T, .9) * m, wob(sd + 11 + j, T, 1.1) * m, (wob(sd + 13 + j, T, .75) * .6 + (slow - .3) * 1.1) * m)) + Vector((eff, 0, eff * .6)); 
                 if po == 'knead': k = math.sin(T * 2 * math.pi * 1.25 + j * math.pi); tg += Vector((0, -.025 * k, .045 * k))      # two fists working in turn
+                if po == 'pump':                                     # both hands go up and down together with the handle of the held pump
+                    tg.z = .425 + .075 * math.sin(T * 2 * math.pi * 1.15)
+                    for q2 in held:
+                        if q2.name.startswith('pumph') and q2.parent and q2.parent.parent == c.torso: q2.location.z = tg.z + .385 - .025
                 c.hand(j, tg)
     def bbox():
         from bpy_extras.object_utils import world_to_camera_view as wc

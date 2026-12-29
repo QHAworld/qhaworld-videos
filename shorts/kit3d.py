@@ -231,7 +231,7 @@ POSE = {  # (left-screen hand, right-screen hand) in torso space (x, y, z); None
  'raise': ((-.40, -.10, .86), (.29, -.05, .20)), 'cheer': ((-.40, -.08, .90), (.40, -.08, .90)), 'point': ((-.18, -.42, .55), (.29, -.05, .20)),
  'phone': ((-.29, -.05, .20), (.31, -.27, .70)), 'hold': ((-.10, -.34, .36), (.10, -.34, .36)), 'carry': ((-.15, -.35, .37), (.15, -.35, .37)), 'think': ((-.29, -.05, .20), (.09, -.32, .66)),
  'drive': ((-.145, -.345, .52), (.145, -.345, .52)), 'glass': ((-.085, -.35, .50), (.085, -.35, .50)), 'dua': ((-.09, -.32, .52), (.09, -.32, .52)), 'heart': ((-.02, -.24, .47), (.29, -.05, .20)), 'cheeks': ((-.22, -.26, .74), (.22, -.26, .74)),
- 'cross': ((.10, -.25, .36), (-.10, -.27, .32)), 'give': ((-.12, -.46, .40), (.29, -.05, .20)), 'knead': ((-.09, -.47, .235), (.09, -.47, .235)), 'lift': ((-.20, -.38, .56), (.20, -.38, .56)), 'ear': ((-.33, -.10, .92), (.29, -.05, .20)), 'push': ((-.14, -.42, .50), (.14, -.42, .50))}
+ 'cross': ((.10, -.25, .36), (-.10, -.27, .32)), 'give': ((-.12, -.46, .40), (.29, -.05, .20)), 'knead': ((-.09, -.47, .235), (.09, -.47, .235)), 'pump': ((-.09, -.345, .42), (.09, -.345, .42)), 'lift': ((-.20, -.38, .56), (.20, -.38, .56)), 'ear': ((-.33, -.10, .92), (.29, -.05, .20)), 'push': ((-.14, -.42, .50), (.14, -.42, .50))}
 MOOD = {  # smile, brow, brow1, tilt, squint
  'calm': (.35, 0, 0, 0, 0), 'happy': (1, .35, 0, 0, .15), 'party': (1.1, .6, 0, 0, .25), 'sad': (-.8, .15, 0, -.9, .25), 'angry': (-.6, -.55, 0, .9, .25), 'shock': (-.1, 1.3, 0, -.3, 0),
  'sneaky': (.7, -.1, .8, .3, .5), 'innocent': (.4, .8, 0, -.5, 0), 'punch': (.8, .2, .9, .2, .25), 'stare': (-.2, -.25, .7, .2, .45), 'build': (.2, .4, 0, 0, 0)}
@@ -433,6 +433,33 @@ def prop(kind, **k):
         box('acs', (.24, .006, .125), mat('acd', '#2a3036', .5), o, (.32, -.1095, .055), bev=.002)
         c = bpy.data.curves.new('act', 'FONT'); c.body = '24'; c.size = .115; c.extrude = .002; c.align_x = 'CENTER'; c.materials.append(mat('led', '#2fe07a', .4, emit=1.6)); q = bpy.data.objects.new('act', c); q.location = (.30, -.113, .015); q.rotation_euler = (math.pi / 2, 0, 0); link(q, o); ball('acp', .010, mat('led', '#2fe07a', .4, emit=1.6), o, (.41, -.113, .055), seg=12)
         for x, h in ((-.26, '#d8402f'), (-.10, '#e8b23a'), (.08, '#d8402f')): mesh('acr', [(x + d, -.13 - .055 * i - .01 * math.sin(i * 1.7), -.13 - .034 * i + .014 * math.sin(i * 1.9 + x * 9)) for i in range(7) for d in (-.012, .012)], [(2 * i, 2 * i + 1, 2 * i + 3, 2 * i + 2) for i in range(6)], mat('rib' + h, h, .6), o, solid=.002)
+    elif kind == 'cycle':                                            # bicycle side on, front wheel at +x (turn 180: front at -x). Front tyre pumped fat, REAR TYRE FLAT; 'show the wheels' only in silent at: shots
+        R = mat('cyf', '#1f6fb0', .25, coat=1.); Q = mat('chrome', '#d5d8dd', .18, metal=1); B = mat('tyre2', '#26262a', .8); L = mat('leather', '#8a4f2a', .6, noise=.3, scale=60)
+        def ty(x, zc, rr, mn, flat):
+            Rr = []
+            for i in range(64):
+                a = 2 * math.pi * i / 64; ring = []
+                for j in range(12):
+                    b = 2 * math.pi * j / 12; r = rr + mn * math.cos(b); X, Y, Z = r * math.cos(a), mn * math.sin(b), zc + r * math.sin(a)
+                    if flat and Z < .12: k = (.12 - Z) / .12; Y *= 1 + .9 * min(1, k); X *= 1 + .30 * min(1, k); Z = max(Z, .006 + .012 * (1 + math.cos(b)) * .5)
+                    ring.append((x + X, Y, Z))
+                Rr.append(ring)
+            V, F = grid(Rr + [Rr[0]], True, False); mesh('cyt', V, F, B, o)
+            tubes('cyr', [[(x + (rr - mn * .75) * math.cos(a), 0, zc + (rr - mn * .75) * math.sin(a), 1) for a in np.linspace(0, 6.5, 50)]], Q, .012, o); cyl('cyh', .026, .09, Q, o, (x, 0, zc), (math.pi / 2, 0, 0))
+            tubes('cys', [[(x, (-1) ** i * .02, zc, 1), (x + (rr - mn) * math.cos(a), 0, zc + (rr - mn) * math.sin(a), 1)] for i, a in enumerate(np.linspace(0, 2 * math.pi, 19)[:-1])], Q, .0028, o)
+        zf, zr = .305, .222; ty(.46, zf, .262, .043, False); ty(-.46, zr, .235, .042, True)
+        S1, C1, H1, H0 = (-.17, 0, .62), (-.06, 0, .25), (.30, 0, .66), (.325, 0, .57); T = lambda *q: [(*v, 1) for v in q]
+        tubes('cyfr', [T(S1, C1), T((-.165, 0, .60), H1), T(C1, H0), T(H1, H0)], R, .019, o); tubes('cyfs', [T((-.17, k * .03, .60), (-.46, k * .045, zr)) for k in (-1, 1)] + [T((-.06, k * .03, .25), (-.46, k * .045, zr)) for k in (-1, 1)] + [T((.33, k * .045, .555), (.46, k * .055, zf)) for k in (-1, 1)], R, .012, o)
+        tubes('cyst', [T((-.17, 0, .60), (-.19, 0, .70)), T((.30, 0, .65), (.285, 0, .80))], Q, .014, o); ball('cysd', (.13, .07, .035), L, o, (-.19, 0, .725), seg=24); tubes('cyhb', [T((.285, 0, .80), (.30, -.10, .81), (.27, -.22, .80), (.20, -.25, .78)), T((.285, 0, .80), (.30, .10, .81), (.27, .22, .80), (.20, .25, .78))], Q, .012, o)
+        for k in (-1, 1): tubes('cyg', [T((.255, k * .236, .795), (.185, k * .252, .775))], mat('blackp', '#151517', .4), .019, o)
+        cyl('cyc', .075, .012, Q, o, (-.06, -.045, .25), (math.pi / 2, 0, 0)); tubes('cycr', [T((-.06, -.06, .25), (.03, -.07, .13))], Q, .010, o); box('cyp', (.09, .07, .02), mat('blackp', '#151517', .4), o, (.035, -.11, .13), bev=.005); tubes('cych', [T((-.06, -.05, .322), (-.46, -.05, zr + .03)), T((-.06, -.05, .178), (-.46, -.05, zr - .03))], mat('blackp', '#151517', .4), .005, o)
+        for x, z, r in ((.46, zf, .335), (-.46, zr, .305)): m = 26; V, F = grid([[(x + r * math.cos(a), y, z + r * math.sin(a)) for a in np.linspace(.75 if x > 0 else .35, 2.45 if x > 0 else 2.9, m)] for y in (-.042, 0, .042)], False, False); mesh('cymg', V, F, Q, o, solid=.005)
+        lathe('cylm', [(0, .035, .035), (.03, .045, .045), (.05, .02, .02)], mat('headl', '#fff2c4', .2, emit=2.4), o, (.36, 0, .70)); tubes('cysk', [T((-.40, .05, zr), (-.36, .17, .01))], Q, .010, o)
+    elif kind == 'pump':                                             # floor air pump, base on the ground at the origin; hold "pump" + pose "pump" = really pumping (the handle follows the hands)
+        R = mat('pumpr', '#d8402f', .3, coat=.8); Q = mat('chrome', '#d5d8dd', .18, metal=1); K1 = mat('blackp', '#151517', .4); box('pb', (.26, .10, .025), K1, o, (0, 0, .013)); cyl('pc', .036, .58, R, o, (0, 0, .31)); cyl('pt', .042, .04, Q, o, (0, 0, .60))
+        cyl('pgg', .05, .03, mat('cream', '#f4ead2', .4, coat=.5), o, (0, -.045, .50), (math.pi / 2, 0, 0)); box('pgn', (.006, .004, .05), R, o, (.01, -.064, .51), (0, .5, 0), bev=0)
+        tubes('phs', [[(0, .03, .06, 1), (.12, .05, .03, 1), (.26, .04, .10, 1), (.34, .02, .05, 1)]], K1, .010, o)
+        h = empty('pumph', o, (0, 0, .80)); tubes('pr', [[(0, 0, 0, 1), (0, 0, -.26, 1)]], Q, .010, h); tubes('ph', [[(-.15, 0, 0, 1), (.15, 0, 0, 1)]], K1, .021, h)
     elif kind == 'suitcase': box('sc', (.42, .18, .32), mat('suitcase', '#8c2f2b', .5), o, (0, 0, .17), bev=.04); box('sh', (.16, .03, .03), mat('blackp', '#151517', .4), o, (0, 0, .36))
     elif kind == 'gift': box('gf', (.22, .18, .16), mat('gift', '#3f7f9b', .6), o, (0, 0, .08)); box('rb', (.035, .185, .165), mat('ribbon', '#e0a63a', .5), o, (0, 0, .08)); box('rb', (.225, .035, .165), mat('ribbon', '#e0a63a', .5), o, (0, 0, .08))
     elif kind == 'book': box('bk', (.20, .035, .27), mat('book', '#1f6f63', .5), o, (0, 0, .135)); box('bp', (.185, .038, .25), mat('paper', '#f4f0e6', .8), o, (.012, 0, .135), bev=0)

@@ -125,3 +125,6 @@ islamic: #islamic #islamicstory #islamicreminder #muslim #urdustory #moralstory 
   New prop `stone` (on the road at [0,-.5,0], or `hold` "stone" with pose `carry`; on the pavement of the street set: z .11). In a talking shot the subtitles hide a stone on the road: show it in a silent `at:0,-.3,.13,.85` shot.
   Subtitle fix in make.py: the hole-closing for "adhi" now works only at the end of a word (it squeezed "andhere"). Look at every Urdu subtitle of film.jpg closely.
   sunnah.com: the page reader opens a page only if a WebSearch (allowed_domains sunnah.com) returned its address in the same run: search first, then open it. Opening it directly waits 5 minutes and fails.
+- 2026-12-29 dm05 Saah Phul Gaya Ji (comedy): 17 shots, 14 lines, 82.8 s, 31 MB, speech mean .85, scheduled 19:16 (Buffer post 6b338c44f01cea63a0f2ae83). Voices 12 min, film 1 h 50, whole run 2 h 20.
+  New props `cycle` (bicycle side on, front wheel at +x, turn 180: front on the left; front tyre full, REAR TYRE FLAT) and `pump` (floor air pump; `hold` "pump" + pose `pump` = really pumping, the handle follows the hands).
+  Whole bicycle: silent `at:-.05,-.45,.40,1.95`; flat tyre: `at:.46,-.45,.24,.80` (cycle at [0,-.45,0] turned 180). Two listeners at the street wall: x -.05 and .74. begum: not mood `shock` (the brows cut into her scarf), use `angry` or `stare`.
