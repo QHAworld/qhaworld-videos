@@ -460,6 +460,23 @@ def prop(kind, **k):
         cyl('pgg', .05, .03, mat('cream', '#f4ead2', .4, coat=.5), o, (0, -.045, .50), (math.pi / 2, 0, 0)); box('pgn', (.006, .004, .05), R, o, (.01, -.064, .51), (0, .5, 0), bev=0)
         tubes('phs', [[(0, .03, .06, 1), (.12, .05, .03, 1), (.26, .04, .10, 1), (.34, .02, .05, 1)]], K1, .010, o)
         h = empty('pumph', o, (0, 0, .80)); tubes('pr', [[(0, 0, 0, 1), (0, 0, -.26, 1)]], Q, .010, h); tubes('ph', [[(-.15, 0, 0, 1), (.15, 0, 0, 1)]], K1, .021, h)
+    elif kind in ('dabba', 'dabbao', 'dabbae'):                      # round sweet tin from home: closed / open and full of pinnian / open and empty (crumbs). Hold "dabba" with pose 'drive'
+        R = mat('tinred', '#b3262e', .35, coat=.5); G = mat('gold', '#e8b23a', .25, metal=1); Z = mat('steel', '#b9bcc2', .25, metal=1)
+        lathe('tin', [(0, .118, .118), (.006, .125, .125), (.124, .125, .125), (.130, .125, .125)], R, o, solid=.004, caps=False, n=48); cyl('tb', .121, .008, Z, o, (0, 0, .006), n=48)
+        for z in (.016, .114): lathe('tg', [(z - .006, .127, .127), (z + .006, .127, .127)], G, o, solid=.003, caps=False, n=48)
+        for i in range(12): a = i * math.pi / 6; ball('td', (.013, .013, .017), G, o, (.124 * math.cos(a), .124 * math.sin(a), .065), seg=12)
+        if kind == 'dabba': cyl('tl', .131, .030, R, o, (0, 0, .137), n=48); cyl('tlg', .085, .006, G, o, (0, 0, .154), n=48); cyl('tlr', .070, .007, R, o, (0, 0, .155), n=48)
+        else:
+            cyl('ti', .119, .004, Z, o, (0, 0, .013), n=48); rg = random.Random(5); P = mat('pinni', '#c98a3a', .75, col2='#8a5422', scale=38, noise=.5); N = mat('nut', '#f0dcb0', .6)
+            if kind == 'dabbao':
+                cyl('tf', .116, .07, P, o, (0, 0, .055), n=40)
+                for i in range(12):
+                    r, a, z = ((.082, i * 2 * math.pi / 8, .112) if i < 8 else (.036, i * 2 * math.pi / 4 + .4, .145)); x, y = r * math.cos(a), r * math.sin(a)
+                    ball('pn', .036, P, o, (x, y, z), seg=20); ball('nt', (.011, .007, .006), N, o, (x, y - .006, z + .034), (0, 0, a), seg=10)
+            else:
+                for i in range(34): r, a = .105 * math.sqrt(rg.random()), rg.uniform(0, 6.28); ball('cr', rg.uniform(.003, .009), P, o, (r * math.cos(a), r * math.sin(a), .019), seg=8)
+    elif kind == 'pinni':                                            # one pinni for one hand ("pinni:r" with pose phone / think)
+        ball('pn', .042, mat('pinni', '#c98a3a', .75, col2='#8a5422', scale=38, noise=.5), o, (0, -.01, -.02), seg=24); ball('nt', (.012, .007, .010), mat('nut', '#f0dcb0', .6), o, (.0, -.050, -.012), seg=10)
     elif kind == 'suitcase': box('sc', (.42, .18, .32), mat('suitcase', '#8c2f2b', .5), o, (0, 0, .17), bev=.04); box('sh', (.16, .03, .03), mat('blackp', '#151517', .4), o, (0, 0, .36))
     elif kind == 'gift': box('gf', (.22, .18, .16), mat('gift', '#3f7f9b', .6), o, (0, 0, .08)); box('rb', (.035, .185, .165), mat('ribbon', '#e0a63a', .5), o, (0, 0, .08)); box('rb', (.225, .035, .165), mat('ribbon', '#e0a63a', .5), o, (0, 0, .08))
     elif kind == 'book': box('bk', (.20, .035, .27), mat('book', '#1f6f63', .5), o, (0, 0, .135)); box('bp', (.185, .038, .25), mat('paper', '#f4f0e6', .8), o, (.012, 0, .135), bev=0)

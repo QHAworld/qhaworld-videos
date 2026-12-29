@@ -128,3 +128,6 @@ islamic: #islamic #islamicstory #islamicreminder #muslim #urdustory #moralstory 
 - 2026-12-29 dm05 Saah Phul Gaya Ji (comedy): 17 shots, 14 lines, 82.8 s, 31 MB, speech mean .85, scheduled 19:16 (Buffer post 6b338c44f01cea63a0f2ae83). Voices 12 min, film 1 h 50, whole run 2 h 20.
   New props `cycle` (bicycle side on, front wheel at +x, turn 180: front on the left; front tyre full, REAR TYRE FLAT) and `pump` (floor air pump; `hold` "pump" + pose `pump` = really pumping, the handle follows the hands).
   Whole bicycle: silent `at:-.05,-.45,.40,1.95`; flat tyre: `at:.46,-.45,.24,.80` (cycle at [0,-.45,0] turned 180). Two listeners at the street wall: x -.05 and .74. begum: not mood `shock` (the brows cut into her scarf), use `angry` or `stare`.
+- 2026-12-29 ex05 Kaudi Dawai (expat): 17 shots, 14 lines, 84.2 s, 32 MB, speech mean .89, scheduled for 2026-12-30 03:10 (Buffer post 6b34131d83506ddadde6f56d). Voices 11 min, film 2 h, whole run 2 h 30.
+  New props `dabba` (red sweet tin, closed; `hold` "dabba" with pose `drive`), `dabbao` (open, full of pinnian) and `dabbae` (open, only crumbs), both on a table at [0,-.46,.56]; `pinni` (`hold` "pinni:r" with pose phone).
+  No "hello" in a line: whisper then writes the whole line in Latin letters and the score is 0 although the voice is good.

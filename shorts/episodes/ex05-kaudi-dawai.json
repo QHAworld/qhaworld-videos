@@ -1,0 +1,432 @@
+{
+ "series": "expat",
+ "slug": "ex05-kaudi-dawai",
+ "title": {
+  "ur": "کوڑی دوائی!",
+  "sub": "Kaudi Dawai!"
+ },
+ "ask": {
+  "ur": "گھر دا کی یاد اے؟ کمنٹ کرو!",
+  "sub": "What do you miss from home? Comment!"
+ },
+ "caption": "Ammi ne pinniyan bhejiyan... te os ne keha: eh taan kaudi dawai ae! 😂 Fer saara kamra beemar ho gaya 🤒🤣\nماں دے ہتھ دیاں پنیاں، تے یاراں دی \"بیماری\" 😂❤️\n\n#pardesi #gulflife #saudiarabia #expatlife #overseaspakistani #punjabicomedy #desicomedy #funnyvideos #fyp #foryou #viral",
+ "shots": [
+  {
+   "id": "s01",
+   "mood": "sneaky",
+   "scene": "p",
+   "cam": "two",
+   "n": 58,
+   "pose": {
+    "pardesi": "drive"
+   },
+   "hold": {
+    "pardesi": "dabba"
+   }
+  },
+  {
+   "id": "s02",
+   "who": "pardesi",
+   "mood": "party",
+   "scene": "p",
+   "cam": "med:pardesi",
+   "hi": "वाह जी वाह! अम्मी ने घर दियां पिन्नियां भेजियां ने!",
+   "ur": "واہ جی واہ! امی نے گھر دیاں پنیاں بھیجیاں نیں!",
+   "sub": "Wah ji wah! Ammi ne ghar diyan pinniyan bhejiyan ne!",
+   "pose": {
+    "pardesi": "drive"
+   },
+   "hold": {
+    "pardesi": "dabba"
+   },
+   "look": {
+    "pardesi": "cam"
+   }
+  },
+  {
+   "id": "s03",
+   "mood": "build",
+   "scene": "t",
+   "cam": "at:0,-.46,.64,.62",
+   "high": 0.42,
+   "n": 46
+  },
+  {
+   "id": "s04",
+   "who": "pardesi",
+   "mood": "sneaky",
+   "scene": "p",
+   "cam": "close:pardesi",
+   "hi": "यारां नूं पता लग गया, तां मेरे लई इक वी नहीं बचणी!",
+   "ur": "یاراں نوں پتہ لگ گیا، تے میرے لئی اک وی نئیں بچنی!",
+   "sub": "Yaaran nu pata lag gaya, taan mere layi ikk vi nahi bachni!",
+   "pose": {
+    "pardesi": "think"
+   },
+   "look": {
+    "pardesi": "cam"
+   }
+  },
+  {
+   "id": "s05",
+   "who": "dost",
+   "mood": "stare",
+   "scene": "d",
+   "cam": "close:dost",
+   "hi": "ओए परदेसी, एह देसी घी दी ख़ुशबू कित्थों आ रही है?",
+   "ur": "اوئے پردیسی، ایہہ دیسی گھی دی خوشبو کتھوں آ رہی اے؟",
+   "sub": "Oye Pardesi, eh desi ghee di khushbu kitthon aa rahi ae?",
+   "pose": {
+    "dost": "think"
+   },
+   "show": [
+    "dost"
+   ],
+   "look": {
+    "dost": "cam"
+   }
+  },
+  {
+   "id": "s06",
+   "who": "pardesi",
+   "mood": "innocent",
+   "scene": "d",
+   "cam": "two",
+   "hi": "ख़ुशबू? नहीं यार, एह तां मेरी कौड़ी दवाई है!",
+   "ur": "خوشبو؟ نئیں یار، ایہہ تے میری کوڑی دوائی اے!",
+   "sub": "Khushbu? Nahi yaar, eh taan meri kaudi dawai ae!",
+   "pose": {
+    "pardesi": "drive",
+    "dost": "hips",
+    "mian": "cross"
+   },
+   "hold": {
+    "pardesi": "dabba"
+   },
+   "moods": {
+    "dost": "stare",
+    "mian": "stare"
+   }
+  },
+  {
+   "id": "s07",
+   "who": "dost",
+   "mood": "sad",
+   "scene": "d",
+   "cam": "close:dost",
+   "hi": "दवाई? हाए, मेरे सिर विच बड़ी पीड़ है, मैनूं वी दे!",
+   "ur": "دوائی؟ ہائے، میرے سر وچ بڑی پیڑ اے، مینوں وی دے!",
+   "sub": "Dawai? Haye, mere sir vich badi peed ae, mainu vi de!",
+   "pose": {
+    "dost": "cheeks"
+   },
+   "show": [
+    "dost"
+   ],
+   "look": {
+    "dost": "cam"
+   }
+  },
+  {
+   "id": "s08",
+   "who": "mian",
+   "mood": "innocent",
+   "scene": "d",
+   "cam": "close:mian",
+   "hi": "पुत्तर, मेरा वी गला ख़राब है, मैनूं दो ख़ुराकां दे!",
+   "ur": "پتر، میرا وی گلا خراب اے، مینوں دو خوراکاں دے!",
+   "sub": "Puttar, mera vi gala kharab ae, mainu do khuraakan de!",
+   "label": "Ustaad",
+   "pose": {
+    "mian": "think"
+   },
+   "show": [
+    "mian"
+   ],
+   "look": {
+    "mian": "cam"
+   }
+  },
+  {
+   "id": "s09",
+   "who": "pardesi",
+   "mood": "shock",
+   "scene": "d",
+   "cam": "close:pardesi",
+   "hi": "नहीं नहीं! एह दवाई सिर्फ़ मेरे वास्ते लिखी है!",
+   "ur": "نئیں نئیں! ایہہ دوائی صرف میرے واسطے لکھی اے!",
+   "sub": "Nahi nahi! Eh dawai sirf mere vaaste likhi ae!",
+   "pose": {
+    "pardesi": "drive"
+   },
+   "hold": {
+    "pardesi": "dabba"
+   },
+   "show": [
+    "pardesi"
+   ],
+   "look": {
+    "pardesi": "cam"
+   }
+  },
+  {
+   "id": "s10",
+   "who": "ammi",
+   "mood": "happy",
+   "scene": "m",
+   "cam": "med:ammi",
+   "hi": "मेरे सोहणे पुत्तर! पिन्नियां मिल गईयां? सारे यारां नूं खवाईयां?",
+   "ur": "میرے سوہنے پتر! پنیاں مل گئیاں؟ سارے یاراں نوں کھوائیاں؟",
+   "sub": "Mere sohne puttar! Pinniyan mil gaiyan? Saare yaaran nu khavaiyan?",
+   "pose": {
+    "ammi": "phone"
+   },
+   "hold": {
+    "ammi": "phone:r"
+   },
+   "look": {
+    "ammi": "cam"
+   }
+  },
+  {
+   "id": "s11",
+   "who": "dost",
+   "mood": "punch",
+   "scene": "d",
+   "cam": "two",
+   "hi": "पिन्नियां? वाह ओए, बड़ी मिट्ठी दवाई है तेरी!",
+   "ur": "پنیاں؟ واہ اوئے، بڑی مٹھی دوائی اے تیری!",
+   "sub": "Pinniyan? Wah oye, badi mitthi dawai ae teri!",
+   "pose": {
+    "dost": "point",
+    "mian": "hips",
+    "pardesi": "phone"
+   },
+   "hold": {
+    "pardesi": "phone:r"
+   },
+   "moods": {
+    "mian": "angry",
+    "pardesi": "shock"
+   },
+   "look": {
+    "dost": "pardesi",
+    "pardesi": "cam"
+   }
+  },
+  {
+   "id": "s12",
+   "who": "pardesi",
+   "mood": "sad",
+   "scene": "d",
+   "cam": "close:pardesi",
+   "hi": "अम्मी जी, मैं तां सारियां अपणे लई लुका लईयां सी!",
+   "ur": "امی جی، میں تے ساریاں اپنے لئی لکا لئیاں سی!",
+   "sub": "Ammi ji, main taan saariyan apne layi luka laiyan si!",
+   "pose": {
+    "pardesi": "phone"
+   },
+   "hold": {
+    "pardesi": "phone:r"
+   },
+   "show": [
+    "pardesi"
+   ],
+   "look": {
+    "pardesi": "cam"
+   }
+  },
+  {
+   "id": "s13",
+   "who": "ammi",
+   "mood": "calm",
+   "scene": "m",
+   "cam": "close:ammi",
+   "hi": "पुत्तर, मैं सारियां लई बणाईयां ने, ओह वी मेरे पुत्तर ने!",
+   "ur": "پتر، میں ساریاں لئی بنائیاں نیں، اوہ وی میرے پتر نیں!",
+   "sub": "Puttar, main saareyan layi banaiyan ne, oh vi mere puttar ne!",
+   "pose": {
+    "ammi": "phone"
+   },
+   "hold": {
+    "ammi": "phone:r"
+   },
+   "look": {
+    "ammi": "cam"
+   }
+  },
+  {
+   "id": "s14",
+   "who": "mian",
+   "mood": "calm",
+   "scene": "d",
+   "cam": "close:mian",
+   "hi": "अज कई सालां बाद, मां दे हथ दा स्वाद आया है!",
+   "ur": "اج کئی سالاں بعد، ماں دے ہتھ دا سواد آیا اے!",
+   "sub": "Ajj kai saalan baad, maa de hath da svaad aaya ae!",
+   "label": "Ustaad",
+   "pose": {
+    "mian": "phone"
+   },
+   "hold": {
+    "mian": "pinni:r"
+   },
+   "show": [
+    "mian"
+   ],
+   "look": {
+    "mian": "cam"
+   }
+  },
+  {
+   "id": "s15",
+   "mood": "build",
+   "scene": "e",
+   "cam": "at:0,-.46,.62,.52",
+   "high": 0.75,
+   "n": 40
+  },
+  {
+   "id": "s16",
+   "who": "pardesi",
+   "mood": "shock",
+   "scene": "d",
+   "cam": "two",
+   "hi": "ओए! सारा डब्बा ख़ाली? मेरे लई इक वी नहीं छड्डी?",
+   "ur": "اوئے! سارا ڈبہ خالی؟ میرے لئی اک وی نئیں چھڈی؟",
+   "sub": "Oye! Saara dabba khaali? Mere layi ikk vi nahi chhaddi?",
+   "pose": {
+    "pardesi": "cheeks",
+    "dost": "phone",
+    "mian": "phone"
+   },
+   "hold": {
+    "dost": "pinni:r",
+    "mian": "pinni:r"
+   },
+   "moods": {
+    "dost": "sneaky",
+    "mian": "innocent"
+   },
+   "look": {
+    "pardesi": "dost"
+   }
+  },
+  {
+   "id": "s17",
+   "who": "dost",
+   "mood": "party",
+   "scene": "d",
+   "cam": "two",
+   "hi": "यार, दवाई कमाल दी है, कल असीं फिर बीमार होवांगे!",
+   "ur": "یار، دوائی کمال دی اے، کل اسی فیر بیمار ہوواں گے!",
+   "sub": "Yaar, dawai kamaal di ae, kal assi fer beemar hovange!",
+   "laugh": true,
+   "pose": {
+    "dost": "cheer",
+    "mian": "open",
+    "pardesi": "hips"
+   },
+   "moods": {
+    "mian": "party",
+    "pardesi": "happy"
+   },
+   "look": {
+    "dost": "cam",
+    "mian": "cam",
+    "pardesi": "cam"
+   }
+  }
+ ],
+ "scenes": {
+  "p": {
+   "set": "dorm",
+   "night": true,
+   "chars": {
+    "pardesi": [
+     0,
+     0,
+     4
+    ]
+   }
+  },
+  "d": {
+   "set": "dorm",
+   "night": true,
+   "chars": {
+    "dost": [
+     -0.68,
+     0.05,
+     20
+    ],
+    "mian": [
+     0,
+     0,
+     0
+    ],
+    "pardesi": [
+     0.68,
+     0.05,
+     -20
+    ]
+   }
+  },
+  "t": {
+   "set": "dorm",
+   "night": true,
+   "chars": {},
+   "props": [
+    [
+     "table",
+     [
+      0,
+      -0.4,
+      0
+     ]
+    ],
+    [
+     "dabbao",
+     [
+      0,
+      -0.46,
+      0.56
+     ]
+    ]
+   ]
+  },
+  "e": {
+   "set": "dorm",
+   "night": true,
+   "chars": {},
+   "props": [
+    [
+     "table",
+     [
+      0,
+      -0.4,
+      0
+     ]
+    ],
+    [
+     "dabbae",
+     [
+      0,
+      -0.46,
+      0.56
+     ]
+    ]
+   ]
+  },
+  "m": {
+   "set": "living",
+   "night": true,
+   "chars": {
+    "ammi": [
+     0,
+     0,
+     -4
+    ]
+   }
+  }
+ }
+}

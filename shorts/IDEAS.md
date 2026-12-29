@@ -7,8 +7,9 @@
 7. Sending a photo home: borrowing one good jacket for the whole room
 8. The laundry day mix-up: the whole dorm in pink
 9. Counting days on the wall calendar, and the calendar is last year's
-10. The mango parcel from home that must be hidden from ten friends
 12. Eid far from home: the room becomes a family
+13. The room's tea turn: everybody remembers it was somebody else's
+14. He tells home he eats like a king, then the video call shows the pot
 ## islamic (stories, a quotation only if checked in the run)
 4. The angry man who sat down and stayed silent
 5. A small charity in secret
@@ -43,3 +44,4 @@
 - expat: AC remote war at midnight, one feels frozen and one feels baked, but the remote had no cells all night and the AC always stood on 24, ex04, 2026-12-29
 - islamic: the stone in the road, three men trip and the boy only laughs, he moves it, at night his own mother prays for whoever moved it (Sahih al-Bukhari 2989), is04, 2026-12-29
 - comedy: pumping the bicycle tyre at night, the neighbour and the watchman listen at the wall, he pumped the good tyre and the flat one is the other, then the neighbour must pump, dm05, 2026-12-29
+- expat: the tin of pinnian from Ammi is hidden as "bitter medicine", so every room-mate falls ill, then Ammi says she made them for all her sons, ex05, 2026-12-30
