@@ -1,0 +1,534 @@
+{
+ "series": "islamic",
+ "slug": "is05-pehla-salam",
+ "title": {
+  "ur": "پہلا سلام",
+  "sub": "The First Salam"
+ },
+ "ask": {
+  "ur": "آپ پہلے سلام کریں گے؟ کمنٹ کریں",
+  "sub": "Will you say salam first? Comment!"
+ },
+ "caption": "Six months of silence, and neither of them remembered why... then his grandson reminded him of one hadith. ☕ Who says salam first?\nدونوں میں بہتر وہ ہے جو پہلے سلام کرے 🤲 (مفہومِ حدیث، صحیح بخاری 6077)\n\n#islamic #islamicstory #islamicreminder #muslim #urdustory #moralstory #salam #sabaq #fyp #foryou #viral",
+ "shots": [
+  {
+   "id": "s01",
+   "mood": "calm",
+   "scene": "m",
+   "cam": "two",
+   "n": 54,
+   "moods": {
+    "baba": "angry",
+    "karim": "angry",
+    "beta": "sad"
+   },
+   "pose": {
+    "baba": "hips",
+    "karim": "hips"
+   },
+   "look": {
+    "baba": [
+     -2.2,
+     -2.2,
+     1.35
+    ],
+    "karim": [
+     2.2,
+     -2.2,
+     1.35
+    ],
+    "beta": "cam"
+   }
+  },
+  {
+   "id": "s02",
+   "who": "beta",
+   "mood": "innocent",
+   "hi": "बाबा, करीम चाचा तो यहीं हैं, आपने उन्हें सलाम नहीं किया?",
+   "ur": "بابا، کریم چاچا تو یہیں ہیں، آپ نے انہیں سلام نہیں کیا؟",
+   "sub": "Baba, Uncle Karim is right here. You did not greet him?",
+   "scene": "m",
+   "cam": "two",
+   "pose": {
+    "beta": "open",
+    "baba": "hips",
+    "karim": "hips"
+   },
+   "moods": {
+    "baba": "calm",
+    "karim": "calm"
+   },
+   "look": {
+    "baba": [
+     -2.2,
+     -2.2,
+     1.35
+    ],
+    "karim": [
+     2.2,
+     -2.2,
+     1.35
+    ],
+    "beta": "baba"
+   }
+  },
+  {
+   "id": "s03",
+   "who": "baba",
+   "mood": "angry",
+   "hi": "छह महीने से हमारी बात बंद है बेटा, पहले वह सलाम करे!",
+   "ur": "چھ مہینے سے ہماری بات بند ہے بیٹا، پہلے وہ سلام کرے!",
+   "sub": "We have not spoken for six months, son. Let him greet me first!",
+   "scene": "m",
+   "cam": "close:baba",
+   "pose": {
+    "baba": "hips"
+   },
+   "show": [
+    "baba"
+   ],
+   "look": {
+    "baba": [
+     -0.1,
+     -0.8,
+     1.2
+    ]
+   }
+  },
+  {
+   "id": "s04",
+   "who": "karim",
+   "mood": "angry",
+   "hi": "ग़लती उनकी थी, तो पहले सलाम मैं क्यों करूं?",
+   "ur": "غلطی ان کی تھی، تو پہلے سلام میں کیوں کروں؟",
+   "sub": "The mistake was his, so why should I greet him first?",
+   "scene": "m",
+   "cam": "close:karim",
+   "pose": {
+    "karim": "open"
+   },
+   "show": [
+    "karim"
+   ],
+   "look": {
+    "karim": "cam"
+   },
+   "label": "Karim Chacha"
+  },
+  {
+   "id": "s05",
+   "who": "beta",
+   "mood": "calm",
+   "hi": "बाबा, आख़िर आप दोनों का झगड़ा किस बात पर हुआ था?",
+   "ur": "بابا، آخر آپ دونوں کا جھگڑا کس بات پر ہوا تھا؟",
+   "sub": "Baba, what did the two of you quarrel about?",
+   "scene": "h",
+   "cam": "two",
+   "pose": {
+    "beta": "open"
+   },
+   "moods": {
+    "baba": "sad"
+   }
+  },
+  {
+   "id": "s06",
+   "who": "baba",
+   "mood": "stare",
+   "hi": "सच कहूं बेटा, अब तो मुझे याद भी नहीं।",
+   "ur": "سچ کہوں بیٹا، اب تو مجھے یاد بھی نہیں۔",
+   "sub": "To tell the truth, son, I do not even remember now.",
+   "scene": "h",
+   "cam": "close:baba",
+   "pose": {
+    "baba": "think"
+   },
+   "show": [
+    "baba"
+   ]
+  },
+  {
+   "id": "s07",
+   "who": "beta",
+   "mood": "innocent",
+   "hi": "जो बात याद ही नहीं, उसके लिए इतनी लंबी ख़ामोशी?",
+   "ur": "جو بات یاد ہی نہیں، اس کے لیے اتنی لمبی خاموشی؟",
+   "sub": "Such a long silence, for something you cannot even remember?",
+   "scene": "h",
+   "cam": "close:beta",
+   "pose": {
+    "beta": "open"
+   },
+   "show": [
+    "beta"
+   ]
+  },
+  {
+   "id": "s08",
+   "mood": "build",
+   "scene": "t1",
+   "cam": "at:0,-.42,.60,.48",
+   "n": 42,
+   "high": 0.4
+  },
+  {
+   "id": "s09",
+   "who": "baba",
+   "mood": "sad",
+   "hi": "पहले यहां रोज़ दो प्याली चाय बनती थी, अब एक ही बनती है।",
+   "ur": "پہلے یہاں روز دو پیالی چائے بنتی تھی، اب ایک ہی بنتی ہے۔",
+   "sub": "We used to make two cups of tea here every day. Now it is only one.",
+   "scene": "h",
+   "cam": "close:baba",
+   "pose": {
+    "baba": "heart"
+   },
+   "show": [
+    "baba"
+   ]
+  },
+  {
+   "id": "s10",
+   "who": "beta",
+   "mood": "calm",
+   "hi": "बाबा, हदीस में है कि दोनों में बेहतर वह है जो पहले सलाम करे।",
+   "ur": "بابا، حدیث میں ہے کہ دونوں میں بہتر وہ ہے جو پہلے سلام کرے۔",
+   "sub": "Baba, a hadith teaches: the better of the two is the one who greets first.",
+   "scene": "h",
+   "cam": "close:beta",
+   "pose": {
+    "beta": "heart"
+   },
+   "show": [
+    "beta"
+   ],
+   "source": "Meaning of the hadith: Sahih al-Bukhari 6077"
+  },
+  {
+   "id": "s11",
+   "mood": "calm",
+   "scene": "w",
+   "cam": "wide",
+   "n": 54,
+   "walk": {
+    "baba": [
+     -0.95,
+     -0.05,
+     -0.15,
+     -0.05
+    ],
+    "beta": [
+     -1.45,
+     0.1,
+     -0.65,
+     0.1
+    ]
+   },
+   "moods": {
+    "baba": "calm",
+    "beta": "happy"
+   }
+  },
+  {
+   "id": "s12",
+   "who": "baba",
+   "mood": "happy",
+   "hi": "अस्सलाम अलैकुम करीम भाई! मुझे माफ़ कर दीजिए।",
+   "ur": "السلام علیکم کریم بھائی! مجھے معاف کر دیجیے۔",
+   "sub": "Assalamu alaikum, brother Karim! Please forgive me.",
+   "scene": "d",
+   "cam": "two",
+   "pose": {
+    "baba": "open"
+   },
+   "moods": {
+    "karim": "innocent",
+    "beta": "happy"
+   }
+  },
+  {
+   "id": "s13",
+   "who": "karim",
+   "mood": "happy",
+   "hi": "वालेकुम अस्सलाम! मैं तो ख़ुद आपकी तरफ़ आ रहा था भाई!",
+   "ur": "وعلیکم السلام! میں تو خود آپ کی طرف آ رہا تھا بھائی!",
+   "sub": "Wa alaikum assalam! I was just coming to you myself, brother!",
+   "scene": "d",
+   "cam": "close:karim",
+   "pose": {
+    "karim": "heart"
+   },
+   "show": [
+    "karim"
+   ],
+   "look": {
+    "karim": [
+     -0.3,
+     -0.6,
+     1.38
+    ]
+   },
+   "label": "Karim Chacha"
+  },
+  {
+   "id": "s14",
+   "who": "baba",
+   "mood": "calm",
+   "hi": "करीम भाई, आपको याद है हम किस बात पर लड़े थे?",
+   "ur": "کریم بھائی، آپ کو یاد ہے ہم کس بات پر لڑے تھے؟",
+   "sub": "Brother Karim, do you remember what we fought about?",
+   "scene": "d",
+   "cam": "two",
+   "pose": {
+    "baba": "think"
+   },
+   "moods": {
+    "karim": "happy",
+    "beta": "happy"
+   }
+  },
+  {
+   "id": "s15",
+   "who": "karim",
+   "mood": "happy",
+   "hi": "बिल्कुल नहीं भाई! मुझे तो बस आपकी चाय याद आती थी!",
+   "ur": "بالکل نہیں بھائی! مجھے تو بس آپ کی چائے یاد آتی تھی!",
+   "sub": "Not at all, brother! I only remembered your tea!",
+   "scene": "d",
+   "cam": "close:karim",
+   "pose": {
+    "karim": "open"
+   },
+   "show": [
+    "karim"
+   ],
+   "look": {
+    "karim": [
+     -0.3,
+     -0.6,
+     1.38
+    ]
+   },
+   "label": "Karim Chacha"
+  },
+  {
+   "id": "s16",
+   "mood": "build",
+   "scene": "t2",
+   "cam": "at:0,-.42,.60,.48",
+   "n": 42,
+   "high": 0.4
+  },
+  {
+   "id": "s17",
+   "who": "beta",
+   "mood": "happy",
+   "hi": "आज फिर दो प्याली चाय बनी है, और दो दोस्त भी मिल गए!",
+   "ur": "آج پھر دو پیالی چائے بنی ہے، اور دو دوست بھی مل گئے!",
+   "sub": "Two cups of tea again today, and two friends are together again!",
+   "scene": "e",
+   "cam": "two",
+   "pose": {
+    "beta": "cheer",
+    "karim": "down"
+   },
+   "moods": {
+    "baba": "happy",
+    "karim": "happy"
+   }
+  },
+  {
+   "id": "s18",
+   "who": "baba",
+   "mood": "happy",
+   "hi": "जिससे आपकी बात बंद है, आज पहला सलाम आप कर दीजिए।",
+   "ur": "جس سے آپ کی بات بند ہے، آج پہلا سلام آپ کر دیجیے۔",
+   "sub": "Is there someone you stopped talking to? Say the first salam today.",
+   "scene": "e",
+   "cam": "two",
+   "pose": {
+    "baba": "open"
+   },
+   "moods": {
+    "beta": "happy",
+    "karim": "happy"
+   },
+   "look": {
+    "baba": "cam",
+    "beta": "cam",
+    "karim": "cam"
+   },
+   "tail": 0.9
+  }
+ ],
+ "scenes": {
+  "m": {
+   "set": "masjid",
+   "chars": {
+    "baba": [
+     -0.62,
+     0.1,
+     -26
+    ],
+    "beta": [
+     0,
+     -0.05,
+     0
+    ],
+    "karim": [
+     0.62,
+     0.1,
+     26
+    ]
+   }
+  },
+  "h": {
+   "set": "courtyard",
+   "chars": {
+    "baba": [
+     -0.42,
+     -0.05,
+     22
+    ],
+    "beta": [
+     0.42,
+     -0.05,
+     -22
+    ]
+   }
+  },
+  "t1": {
+   "set": "courtyard",
+   "chars": {},
+   "props": [
+    [
+     "table",
+     [
+      0,
+      -0.4,
+      0
+     ]
+    ],
+    [
+     "chai",
+     [
+      -0.02,
+      -0.42,
+      0.56
+     ]
+    ]
+   ]
+  },
+  "w": {
+   "set": "street",
+   "chars": {
+    "baba": [
+     -0.15,
+     -0.05,
+     20
+    ],
+    "beta": [
+     -0.65,
+     0.1,
+     20
+    ]
+   }
+  },
+  "d": {
+   "set": "street",
+   "chars": {
+    "beta": [
+     -0.68,
+     -0.02,
+     20
+    ],
+    "baba": [
+     -0.05,
+     0.12,
+     14
+    ],
+    "karim": [
+     0.68,
+     0.05,
+     -24
+    ]
+   }
+  },
+  "t2": {
+   "set": "courtyard",
+   "chars": {},
+   "props": [
+    [
+     "table",
+     [
+      0,
+      -0.4,
+      0
+     ]
+    ],
+    [
+     "chai",
+     [
+      -0.09,
+      -0.42,
+      0.56
+     ]
+    ],
+    [
+     "chai",
+     [
+      0.09,
+      -0.42,
+      0.56
+     ]
+    ]
+   ]
+  },
+  "e": {
+   "set": "courtyard",
+   "chars": {
+    "baba": [
+     -0.68,
+     0.12,
+     20
+    ],
+    "beta": [
+     0,
+     0.02,
+     0
+    ],
+    "karim": [
+     0.68,
+     0.12,
+     -20
+    ]
+   },
+   "props": [
+    [
+     "table",
+     [
+      0,
+      -0.45,
+      0
+     ]
+    ],
+    [
+     "chai",
+     [
+      -0.3,
+      -0.5,
+      0.56
+     ]
+    ],
+    [
+     "chai",
+     [
+      0.3,
+      -0.5,
+      0.56
+     ]
+    ]
+   ]
+  }
+ }
+}

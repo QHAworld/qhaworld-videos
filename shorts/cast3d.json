@@ -115,5 +115,22 @@
   "belly": 0.45,
   "browr": 0.015,
   "blush": "#c4755a"
+ },
+ "karim": {
+  "skin": "#c48a60",
+  "cloth": "#9db8c9",
+  "vest": "#34495e",
+  "trouser": "#dfe5ea",
+  "style": "none",
+  "cap": "#2f6f63",
+  "hair": "grey",
+  "beard": 1.05,
+  "moustache": 1,
+  "belly": 0.35,
+  "bignose": true,
+  "browr": 0.015,
+  "blush": "#cf7f5c",
+  "capz": 0.03,
+  "captilt": 0.12
  }
 }

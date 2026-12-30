@@ -14,13 +14,13 @@
 4. The angry man who sat down and stayed silent
 5. A small charity in secret
 7. The borrowed thing that came back late
-8. Two friends who stopped talking, and who said salam first
 9. Thankful with a little: the farmer and the broken cart
 10. Waste at the wedding table
 11. The promise made to a child
 12. Backbiting stopped with one sentence
 13. The wallet found on the bench, and the long wait for its owner
 14. The sick neighbour nobody visited
+15. The shopkeeper's scale: a little more in the customer's bag
 ## comedy
 1. The new mattress: too hard, too soft (neighbour listens)
 3. The wedding ring stuck on the finger, soap and all
@@ -45,3 +45,4 @@
 - islamic: the stone in the road, three men trip and the boy only laughs, he moves it, at night his own mother prays for whoever moved it (Sahih al-Bukhari 2989), is04, 2026-12-29
 - comedy: pumping the bicycle tyre at night, the neighbour and the watchman listen at the wall, he pumped the good tyre and the flat one is the other, then the neighbour must pump, dm05, 2026-12-29
 - expat: the tin of pinnian from Ammi is hidden as "bitter medicine", so every room-mate falls ill, then Ammi says she made them for all her sons, ex05, 2026-12-30
+- islamic: two old friends silent for six months and neither remembers why, one cup of tea instead of two, the grandson reminds Baba who greets first (Sahih al-Bukhari 6077), is05, 2026-12-30

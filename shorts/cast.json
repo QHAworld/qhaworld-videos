@@ -43,5 +43,10 @@
   "name": "Chowkidar",
   "color": "#e6c98a",
   "ref": "pardesi"
+ },
+ "karim": {
+  "name": "Karim Chacha",
+  "color": "#7ed0ff",
+  "ref": "dost"
  }
 }

@@ -131,3 +131,7 @@ islamic: #islamic #islamicstory #islamicreminder #muslim #urdustory #moralstory 
 - 2026-12-29 ex05 Kaudi Dawai (expat): 17 shots, 14 lines, 84.2 s, 32 MB, speech mean .89, scheduled for 2026-12-30 03:10 (Buffer post 6b34131d83506ddadde6f56d). Voices 11 min, film 2 h, whole run 2 h 30.
   New props `dabba` (red sweet tin, closed; `hold` "dabba" with pose `drive`), `dabbao` (open, full of pinnian) and `dabbae` (open, only crumbs), both on a table at [0,-.46,.56]; `pinni` (`hold` "pinni:r" with pose phone).
   No "hello" in a line: whisper then writes the whole line in Latin letters and the score is 0 although the voice is good.
+- 2026-12-30 is05 Pehla Salam (islamic): 18 shots, 14 lines, 77.0 s, 33 MB, speech mean .93, scheduled 11:11 (Buffer post 6b346d3583506ddadd0c020f). Voices 20 min, film 1 h 25, whole run 2 h 10.
+  New person `karim` (Karim Chacha, old friend of baba; voice of dost, so never put the two in one film). `vest` with a belly over about .4 lets the shirt poke through. New prop `chai` (open tea cup with handle and saucer, for a table;
+  the old `cup` looks like a lidded jar from above): show it with `at:0,-.42,.60,.48` and `high` .40. Pose `cross` does not look like crossed arms: use `hips`.
+  A line that starts with "Aap hi ne hadees sunai thi" ran away in all three takes (15 s of extra sounds): "hadees mein hai ki ..." is spoken well.

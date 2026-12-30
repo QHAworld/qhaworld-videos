@@ -1,7 +1,7 @@
 {
  "next": {
   "expat": 6,
-  "islamic": 5,
+  "islamic": 6,
   "comedy": 6
  },
  "waiting": [],
@@ -121,6 +121,15 @@
    "date": "2026-12-30",
    "seconds": 84.2,
    "posted": "03:10"
+  },
+  {
+   "series": "islamic",
+   "slug": "is05-pehla-salam",
+   "title": "Pehla Salam (The First Salam)",
+   "date": "2026-12-30",
+   "seconds": 77.0,
+   "posted": "11:11",
+   "source": "Sahih al-Bukhari 6077"
   }
  ]
 }
