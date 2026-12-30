@@ -1,0 +1,472 @@
+{
+ "series": "comedy",
+ "slug": "dm06-bada-tang",
+ "title": {
+  "ur": "بڑا تنگ اے جی!",
+  "sub": "Bada Tang Ae Ji!"
+ },
+ "caption": "Begum, bada tang ae! 😂 Dost bahar khalo ke ki samajh baitha? Aakhir tak dekho! 🤣\nبیگم، بڑا تنگ اے 😂\n\n#punjabicomedy #desicomedy #punjabifunny #doublemeaning #mianbiwi #funnyvideos #comedy #husbandwife #fyp #foryou #viral",
+ "ask": {
+  "ur": "نویں جتی کٹدی اے؟ کمنٹ کرو!",
+  "sub": "Do new shoes hurt you too? Comment!"
+ },
+ "shots": [
+  {
+   "id": "s01",
+   "mood": "happy",
+   "n": 54,
+   "scene": "st",
+   "cam": "two",
+   "pose": {
+    "dost": "hips"
+   },
+   "walk": {
+    "dost": [
+     0.25,
+     0.1,
+     -0.12,
+     0.1
+    ]
+   }
+  },
+  {
+   "id": "s02",
+   "who": "dost",
+   "mood": "angry",
+   "label": "Dost",
+   "hi": "विआह ते जाणा है, ते एह दोवें अजे तक तिआर नहीं होए!",
+   "ur": "ویاہ تے جانا اے، تے ایہہ دوویں اجے تک تیار نئیں ہوئے!",
+   "sub": "Viah te jaana ae, te eh dovein aje tak tayyar nahi hoye!",
+   "scene": "st",
+   "cam": "close:dost",
+   "pose": {
+    "dost": "open"
+   },
+   "look": {
+    "dost": "cam"
+   }
+  },
+  {
+   "id": "s03",
+   "who": "begum",
+   "mood": "angry",
+   "hi": "साह अंदर खिच्चो जी, ते पूरा ज़ोर लाओ!",
+   "ur": "ساہ اندر کھچو جی، تے پورا زور لاؤ!",
+   "sub": "Saah andar khichho ji, te poora zor lao!",
+   "scene": "k",
+   "cam": "two",
+   "pose": {
+    "begum": "hips",
+    "mian": "heart"
+   },
+   "moods": {
+    "mian": "sad"
+   }
+  },
+  {
+   "id": "s04",
+   "who": "mian",
+   "mood": "sad",
+   "hi": "हाए बेगम! बड़ा तंग है, मेरी तां जान निकल रही है!",
+   "ur": "ہائے بیگم! بڑا تنگ اے، میری تے جان نکل رہی اے!",
+   "sub": "Haye Begum! Bada tang ae, meri taan jaan nikal rahi ae!",
+   "scene": "k",
+   "cam": "close:mian",
+   "pose": {
+    "mian": "heart"
+   },
+   "show": [
+    "mian"
+   ]
+  },
+  {
+   "id": "s05",
+   "who": "dost",
+   "mood": "shock",
+   "label": "Dost",
+   "hi": "हाए ओए! एह विआह दी तिआरी है, के कोई होर चक्कर है?",
+   "ur": "ہائے اوئے! ایہہ ویاہ دی تیاری اے، کہ کوئی ہور چکر اے؟",
+   "sub": "Haye oye! Eh viah di tayyari ae, ke koi hor chakkar ae?",
+   "scene": "w",
+   "cam": "two",
+   "pose": {
+    "dost": "ear"
+   },
+   "look": {
+    "dost": "cam"
+   }
+  },
+  {
+   "id": "s06",
+   "who": "begum",
+   "mood": "sneaky",
+   "hi": "थोड़ा पाउडर ला लओ जी, आपे सरक जाएगा!",
+   "ur": "تھوڑا پاؤڈر لا لو جی، آپے سرک جائے گا!",
+   "sub": "Thoda powder la lo ji, aape sarak jayega!",
+   "scene": "k",
+   "cam": "close:begum",
+   "pose": {
+    "begum": "open"
+   },
+   "show": [
+    "begum"
+   ]
+  },
+  {
+   "id": "s07",
+   "who": "mian",
+   "mood": "sad",
+   "hi": "पाउडर वी ला लिआ, साबण वी, पर गल्ल नहीं बणी!",
+   "ur": "پاؤڈر وی لا لیا، صابن وی، پر گل نئیں بنی!",
+   "sub": "Powder vi la leya, saabun vi, par gal nahi bani!",
+   "scene": "k",
+   "cam": "two",
+   "pose": {
+    "mian": "open",
+    "begum": "hips"
+   },
+   "moods": {
+    "begum": "stare"
+   }
+  },
+  {
+   "id": "s08",
+   "who": "dost",
+   "mood": "sneaky",
+   "label": "Dost",
+   "hi": "पाउडर ते साबण? मैं तां सिरफ़ ख़ुशबू ला के आइआ हां!",
+   "ur": "پاؤڈر تے صابن؟ میں تے صرف خوشبو لا کے آیا ہاں!",
+   "sub": "Powder te saabun?! Main taan sirf khushboo la ke aaya haan!",
+   "scene": "w",
+   "cam": "close:dost",
+   "pose": {
+    "dost": "ear"
+   },
+   "look": {
+    "dost": "cam"
+   }
+  },
+  {
+   "id": "s09",
+   "who": "begum",
+   "mood": "innocent",
+   "hi": "नवीं चीज़ शुरू विच तंग करदी है, ज़रा सबर करो जी!",
+   "ur": "نویں چیز شروع وچ تنگ کردی اے، ذرا صبر کرو جی!",
+   "sub": "Navi cheez shuru vich tang kardi ae, zara sabar karo ji!",
+   "scene": "k",
+   "cam": "close:begum",
+   "pose": {
+    "begum": "open"
+   },
+   "show": [
+    "begum"
+   ]
+  },
+  {
+   "id": "s10",
+   "who": "mian",
+   "mood": "punch",
+   "hi": "ठीक है, मैं अक्खां बंद करदा हां, तूं धक्का मार!",
+   "ur": "ٹھیک اے، میں اکھاں بند کردا ہاں، توں دھکا مار!",
+   "sub": "Theek ae, main akkhan band karda haan, tu dhakka maar!",
+   "scene": "k",
+   "cam": "close:mian",
+   "pose": {
+    "mian": "raise"
+   },
+   "show": [
+    "mian"
+   ]
+  },
+  {
+   "id": "s11",
+   "who": "dost",
+   "mood": "angry",
+   "label": "Dost",
+   "hi": "बस भई बस! हुण मैं आप अंदर आ रिहा हां!",
+   "ur": "بس بھئی بس! ہن میں آپ اندر آ رہیا ہاں!",
+   "sub": "Bas bhai bas! Hun main aap andar aa reha haan!",
+   "scene": "w",
+   "cam": "two",
+   "pose": {
+    "dost": "point"
+   },
+   "look": {
+    "dost": "cam"
+   }
+  },
+  {
+   "id": "s12",
+   "mood": "build",
+   "n": 50,
+   "scene": "t",
+   "cam": "at:.01,-.42,.61,.50",
+   "high": 0.32
+  },
+  {
+   "id": "s13",
+   "who": "mian",
+   "mood": "party",
+   "hi": "यार, नवीं जुत्ती है! दो घंटे तों पैर नहीं वड़ रिहा!",
+   "ur": "یار، نویں جتی اے! دو گھنٹے توں پیر نئیں وڑ رہیا!",
+   "sub": "Yaar, navi jutti ae! Do ghante ton pair nahi vad reha!",
+   "scene": "e",
+   "cam": "two",
+   "hold": {
+    "mian": "khussa"
+   },
+   "pose": {
+    "mian": "lift",
+    "dost": "cheeks",
+    "begum": "hips"
+   },
+   "moods": {
+    "dost": "shock",
+    "begum": "happy"
+   }
+  },
+  {
+   "id": "s14",
+   "who": "dost",
+   "mood": "stare",
+   "label": "Dost",
+   "hi": "जुत्ती? ते मैं बाहर खलो के पसीने पसीने हो गिआ!",
+   "ur": "جتی؟ تے میں باہر کھلو کے پسینے پسینے ہو گیا!",
+   "sub": "Jutti?! Te main bahar khalo ke paseene paseene ho gaya!",
+   "scene": "e",
+   "cam": "close:dost",
+   "pose": {
+    "dost": "open"
+   },
+   "show": [
+    "dost"
+   ],
+   "look": {
+    "dost": "cam"
+   }
+  },
+  {
+   "id": "s15",
+   "who": "dost",
+   "mood": "shock",
+   "label": "Dost",
+   "hi": "पर भरावा, एहदे अंदर तां अख़बार तुन्निआ होइआ है!",
+   "ur": "پر بھراوا، ایہدے اندر تے اخبار تنیا ہویا اے!",
+   "sub": "Par bhrava, ehde andar taan akhbaar tunneya hoya ae!",
+   "scene": "e",
+   "cam": "med:dost",
+   "hold": {
+    "dost": "khussak"
+   },
+   "pose": {
+    "dost": "lift"
+   },
+   "show": [
+    "dost"
+   ],
+   "look": {
+    "dost": "cam"
+   }
+  },
+  {
+   "id": "s16",
+   "mood": "sad",
+   "n": 48,
+   "scene": "tp",
+   "cam": "at:.04,-.45,.61,.60",
+   "high": 0.34
+  },
+  {
+   "id": "s17",
+   "who": "begum",
+   "mood": "stare",
+   "hi": "दो घंटे दा रौला, ते काग़ज़ किसे ने कढिआ ही नहीं!",
+   "ur": "دو گھنٹے دا رولا، تے کاغذ کسے نے کڈھیا ای نئیں!",
+   "sub": "Do ghante da raula, te kaagaz kise ne kaddheya hi nahi!",
+   "scene": "e",
+   "cam": "close:begum",
+   "pose": {
+    "begum": "hips"
+   },
+   "show": [
+    "begum"
+   ],
+   "look": {
+    "begum": "cam"
+   }
+  },
+  {
+   "id": "s18",
+   "who": "dost",
+   "mood": "party",
+   "label": "Dost",
+   "hi": "हाए! मेरे बूट वी दो साल तों तंग ने, मैं वी वेखदा हां!",
+   "ur": "ہائے! میرے بوٹ وی دو سال توں تنگ نیں، میں وی ویکھدا ہاں!",
+   "sub": "Haye! Mere boot vi do saal ton tang ne, main vi vekhda haan!",
+   "scene": "e",
+   "cam": "two",
+   "laugh": true,
+   "hold": {
+    "mian": "khussa"
+   },
+   "pose": {
+    "dost": "open",
+    "mian": "lift",
+    "begum": "cheeks"
+   },
+   "moods": {
+    "mian": "innocent",
+    "begum": "happy"
+   },
+   "look": {
+    "dost": "cam"
+   }
+  }
+ ],
+ "scenes": {
+  "st": {
+   "set": "street",
+   "night": true,
+   "chars": {
+    "dost": [
+     0,
+     0.1,
+     -6
+    ]
+   },
+   "props": [
+    [
+     "wall",
+     [
+      -0.62,
+      1.0,
+      0
+     ]
+    ]
+   ]
+  },
+  "w": {
+   "set": "street",
+   "night": true,
+   "chars": {
+    "dost": [
+     0.05,
+     0.1,
+     -14
+    ]
+   },
+   "props": [
+    [
+     "wall",
+     [
+      -0.62,
+      1.0,
+      0
+     ]
+    ]
+   ]
+  },
+  "k": {
+   "set": "living",
+   "night": true,
+   "chars": {
+    "mian": [
+     -0.42,
+     -0.05,
+     22
+    ],
+    "begum": [
+     0.42,
+     -0.05,
+     -22
+    ]
+   }
+  },
+  "t": {
+   "set": "living",
+   "night": true,
+   "chars": {},
+   "props": [
+    [
+     "table",
+     [
+      0,
+      -0.4,
+      0
+     ]
+    ],
+    [
+     "khussa",
+     [
+      -0.02,
+      -0.47,
+      0.56
+     ],
+     -14
+    ],
+    [
+     "khussa",
+     [
+      0.03,
+      -0.3,
+      0.56
+     ],
+     -14
+    ]
+   ]
+  },
+  "tp": {
+   "set": "living",
+   "night": true,
+   "chars": {},
+   "props": [
+    [
+     "table",
+     [
+      0,
+      -0.4,
+      0
+     ]
+    ],
+    [
+     "khussak",
+     [
+      -0.05,
+      -0.44,
+      0.56
+     ],
+     -14
+    ],
+    [
+     "akhbar",
+     [
+      0.22,
+      -0.5,
+      0.56
+     ]
+    ]
+   ]
+  },
+  "e": {
+   "set": "living",
+   "night": true,
+   "chars": {
+    "mian": [
+     -0.68,
+     0.12,
+     20
+    ],
+    "dost": [
+     0,
+     0.12,
+     0
+    ],
+    "begum": [
+     0.68,
+     0.12,
+     -20
+    ]
+   }
+  }
+ }
+}

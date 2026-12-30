@@ -2,7 +2,7 @@
  "next": {
   "expat": 6,
   "islamic": 6,
-  "comedy": 6
+  "comedy": 7
  },
  "waiting": [],
  "done": [
@@ -130,6 +130,14 @@
    "seconds": 77.0,
    "posted": "11:11",
    "source": "Sahih al-Bukhari 6077"
+  },
+  {
+   "series": "comedy",
+   "slug": "dm06-bada-tang",
+   "title": "Bada Tang Ae Ji!",
+   "date": "2026-12-30",
+   "seconds": 82.8,
+   "posted": "19:16"
   }
  ]
 }

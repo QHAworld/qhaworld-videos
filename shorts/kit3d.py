@@ -332,6 +332,10 @@ def _office(night=False):
 SETS = dict(kitchen=_kitchen, living=_living, dorm=_dorm, street=_street, masjid=_masjid, courtyard=_courtyard, market=_market, office=_office)
 
 # ================================================== PROPS (built at the origin, moved by the episode) ==========================
+def crumple(o, loc, r, seed):                                      # crumpled ball of newspaper with lines of print
+    from mathutils import noise as mn
+    P = mat('news', '#efeadc', .9, col2='#8f8c86', scale=95, wave='Z'); q = ball('news', r, P, o, loc, (seed, seed * .7, seed * 1.3), seg=26); q.data.polygons.foreach_set('use_smooth', [False] * len(q.data.polygons))
+    for v in q.data.vertices: n = v.co.normalized(); s = Vector((seed * 1.7, seed * .3, 2.)); v.co *= 1 + .34 * mn.noise(n * 2.3 + s) + .26 * abs(mn.noise(n * 5. + s)) - .05
 def prop(kind, **k):
     o = empty('prop_' + kind)
     if kind == 'jar':
@@ -481,6 +485,22 @@ def prop(kind, **k):
                 for i in range(34): r, a = .105 * math.sqrt(rg.random()), rg.uniform(0, 6.28); ball('cr', rg.uniform(.003, .009), P, o, (r * math.cos(a), r * math.sin(a), .019), seg=8)
     elif kind == 'pinni':                                            # one pinni for one hand ("pinni:r" with pose phone / think)
         ball('pn', .042, mat('pinni', '#c98a3a', .75, col2='#8a5422', scale=38, noise=.5), o, (0, -.01, -.02), seg=24); ball('nt', (.012, .007, .010), mat('nut', '#f0dcb0', .6), o, (.0, -.050, -.012), seg=10)
+    elif kind in ('khussa', 'khussak'):                              # embroidered leather shoe side on, curled toe at +x, sole at the origin; 'khussak' = crumpled newspaper stuffed inside. Hold with pose 'lift'
+        L = mat('khl', '#a3232b', .42, coat=.4); G = mat('gold', '#e8b23a', .25, metal=1); B = mat('khs', '#c99a62', .7); I = mat('khi', '#5a2f1c', .9)
+        wd = lambda x: .062 * math.sqrt(max(0, 1 - ((x + .115) / .062) ** 2)) if x < -.115 else .062 - .012 * math.sin(math.pi * (x + .115) / .16) + .010 * max(0, x) / .05 if x < .05 else .072 * math.sqrt(max(0, 1 - ((x - .05) / .135) ** 1.7))
+        xs = [-.177 + .354 * (1 - math.cos(math.pi * i / 40)) / 2 + .003 for i in range(41)]; out = [(x, -wd(x)) for x in xs] + [(x, wd(x)) for x in xs[::-1]]
+        V, F = grid([[(x * 1.03, y * 1.10, z) for x, y in out] for z in (0, .016)]); mesh('khso', V, F, B, o, smooth=False); X0 = .005
+        V, F = grid([[(x, y * .96, z) for x, y in out] for z in (.016, .020)]); mesh('khin', V, F, I, o, smooth=False)
+        q = [(x, -wd(x)) for x in xs[::-1] if x < X0 + .02] + [(x, wd(x)) for x in xs if x < X0 + .02]; top = lambda x: .082 + .020 * max(0, (-x - .10) / .07) ** 2
+        R = [[(x, y * (1 - .10 * u), .014 + (top(x) - .014) * u) for x, y in q] for u in (0, .35, .7, 1)]; V, F = grid(R, False, False); mesh('khw', V, F, L, o, solid=.006); tubes('khr', [[(*v, 1) for v in R[-1]]], G, .0045, o); tubes('khr2', [[(x, y * 1.02 + (.004 if y > 0 else -.004), z - .014) for x, y, z in R[-1]]], G, .0020, o)
+        ht = lambda x: .100 - .066 * ((x - X0) / (.185 - X0)) ** 1.15; vx = [X0 + (.183 - X0) * i / 16 for i in range(17)]; arc = lambda x, m=1.: [(x - .018 * math.sin(a), wd(x) * m * math.cos(a), .014 + (ht(x) - .014) * m * math.sin(a) ** .8) for a in (math.pi * j / 18 for j in range(19))]
+        V, F = grid([arc(x) for x in vx], False, False); mesh('khv', V, F, L, o, solid=.006); tubes('khe', [[(*v, 1) for v in arc(X0, 1.03)]], G, .0050, o); tubes('khe2', [[(*v, 1) for v in arc(X0 + .018, 1.05)]], G, .0022, o)
+        for x, r in ((.052, .0075), (.082, .0075), (.110, .0065), (.134, .0055)):
+            for k in (3, 6, 9, 12, 15): v = arc(x, 1.03)[k]; ball('khd', r, G, o, v, seg=12)
+        [ball('khd', .0065, G, o, (x, s * (wd(x) * .97 + .003), .046), seg=12) for x in (-.03, -.06, -.09, -.12, -.15) for s in (-1, 1)]
+        tubes('kht', [[(.150, 0, .026, 1.5), (.178, 0, .030, 1.25), (.202, 0, .050, 1.), (.205, 0, .082, .8), (.182, 0, .098, .6), (.166, 0, .086, .45)]], L, .0150, o); ball('khp', .010, G, o, (.166, 0, .084), seg=12)
+        if kind == 'khussak': crumple(o, (-.045, 0, .088), .050, 3); crumple(o, (-.105, .004, .094), .047, 7)
+    elif kind == 'akhbar': crumple(o, (0, 0, .045), .050, 11); crumple(o, (.03, .13, .045), .052, 17); crumple(o, (-.10, -.10, .038), .042, 23)      # three crumpled newspaper balls for a table
     elif kind == 'suitcase': box('sc', (.42, .18, .32), mat('suitcase', '#8c2f2b', .5), o, (0, 0, .17), bev=.04); box('sh', (.16, .03, .03), mat('blackp', '#151517', .4), o, (0, 0, .36))
     elif kind == 'gift': box('gf', (.22, .18, .16), mat('gift', '#3f7f9b', .6), o, (0, 0, .08)); box('rb', (.035, .185, .165), mat('ribbon', '#e0a63a', .5), o, (0, 0, .08)); box('rb', (.225, .035, .165), mat('ribbon', '#e0a63a', .5), o, (0, 0, .08))
     elif kind == 'book': box('bk', (.20, .035, .27), mat('book', '#1f6f63', .5), o, (0, 0, .135)); box('bp', (.185, .038, .25), mat('paper', '#f4f0e6', .8), o, (.012, 0, .135), bev=0)

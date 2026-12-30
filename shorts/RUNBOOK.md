@@ -135,3 +135,6 @@ islamic: #islamic #islamicstory #islamicreminder #muslim #urdustory #moralstory 
   New person `karim` (Karim Chacha, old friend of baba; voice of dost, so never put the two in one film). `vest` with a belly over about .4 lets the shirt poke through. New prop `chai` (open tea cup with handle and saucer, for a table;
   the old `cup` looks like a lidded jar from above): show it with `at:0,-.42,.60,.48` and `high` .40. Pose `cross` does not look like crossed arms: use `hips`.
   A line that starts with "Aap hi ne hadees sunai thi" ran away in all three takes (15 s of extra sounds): "hadees mein hai ki ..." is spoken well.
+- 2026-12-30 dm06 Bada Tang (comedy): 18 shots, 15 lines, 82.8 s, 33 MB, speech mean .88, scheduled 19:16 (Buffer post 6b34d00fea7c68aecb0dab94). Voices 10 min, film 55 min (fast machine), whole run 1 h 25.
+  New props `khussa` (embroidered red shoe side on, curled toe) and `khussak` (the same with newspaper stuffed inside): on a table at .56, or `hold` with pose `lift` (drawn 1.25 times bigger in the hands); `akhbar` (three crumpled newspaper balls for a table).
+  Shoe on a table: `at:.01,-.42,.61,.50` and `high` .32. `med` shows a thing held with `lift` above the subtitles; `close` may hide it.

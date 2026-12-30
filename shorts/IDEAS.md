@@ -25,11 +25,13 @@
 1. The new mattress: too hard, too soft (neighbour listens)
 3. The wedding ring stuck on the finger, soap and all
 4. The garden pipe with no pressure
-6. The tight new shoes in the shop
 8. The gas cylinder that must be changed at night
 9. The tandoor and the first roti
 10. The stuck window on a hot night
 12. The old bed that squeaks (it is the cat)
+13. The carrom game at midnight: "aim slowly, now hit it" (neighbour listens)
+14. The new pressure cooker: "wait for the whistle, do not open it yet"
+15. The wedding turban: twice too long, he turns and turns while she holds the end
 ## Used
 - comedy: the pickle jar that would not open (neighbour listens at the wall), dm01, 2026-12-25
 - expat: "I am the manager" on the phone, he is the tea man, and home already knew and is proud, ex01, 2026-12-26
@@ -46,3 +48,4 @@
 - comedy: pumping the bicycle tyre at night, the neighbour and the watchman listen at the wall, he pumped the good tyre and the flat one is the other, then the neighbour must pump, dm05, 2026-12-29
 - expat: the tin of pinnian from Ammi is hidden as "bitter medicine", so every room-mate falls ill, then Ammi says she made them for all her sons, ex05, 2026-12-30
 - islamic: two old friends silent for six months and neither remembers why, one cup of tea instead of two, the grandson reminds Baba who greets first (Sahih al-Bukhari 6077), is05, 2026-12-30
+- comedy: the new wedding shoes that are too tight, a friend waits at the wall, newspaper was still stuffed inside, dm06, 2026-12-30
