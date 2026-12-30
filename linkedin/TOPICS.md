@@ -11,9 +11,9 @@
 - IAS 12 Income Taxes: current vs deferred tax, temporary differences (2026-12-27)
 - IAS 37 Provisions, contingent liabilities and contingent assets: recognition criteria (2026-12-28)
 - Month-end close checklist: the key steps (2026-12-29)
+- IAS 36 Impairment of Assets: indicators, recoverable amount, CGUs (2026-12-30)
 
 ## Ideas
-- IAS 36 Impairment of Assets: indicators, recoverable amount, CGUs
 - IFRS 9 Expected credit losses on trade receivables: simplified approach, provision matrix
 - IAS 7 Statement of Cash Flows: indirect method, classification of cash flows
 - Working capital management: receivable days, payable days, inventory days, cash conversion cycle
