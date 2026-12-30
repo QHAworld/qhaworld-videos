@@ -48,5 +48,10 @@
   "name": "Karim Chacha",
   "color": "#7ed0ff",
   "ref": "dost"
+ },
+ "motu": {
+  "name": "Pardesi",
+  "color": "#ffd23f",
+  "ref": "pardesi"
  }
 }

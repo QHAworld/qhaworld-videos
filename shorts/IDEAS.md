@@ -1,6 +1,5 @@
 # Story ideas (move a used one to "Used" with its date; add new ones when a list gets under 8)
 ## expat
-3. The suitcase scale at the airport: 30 kg allowed, the family's list weighs 60
 4. The one good pair of shoes that goes to every interview in the room
 5. The room-mate's alarm rings for everybody except the room-mate
 6. Vacation leave approved: he packs four months early
@@ -49,3 +48,4 @@
 - expat: the tin of pinnian from Ammi is hidden as "bitter medicine", so every room-mate falls ill, then Ammi says she made them for all her sons, ex05, 2026-12-30
 - islamic: two old friends silent for six months and neither remembers why, one cup of tea instead of two, the grandson reminds Baba who greets first (Sahih al-Bukhari 6077), is05, 2026-12-30
 - comedy: the new wedding shoes that are too tight, a friend waits at the wall, newspaper was still stuffed inside, dm06, 2026-12-30
+- expat: the suitcase is too heavy with presents, so he wears all his own clothes, Ammi thinks he got fat, "you are the present", "then unwrap me, I am melting", ex06, 2026-12-31

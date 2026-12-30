@@ -1,0 +1,441 @@
+{
+ "series": "expat",
+ "slug": "ex06-bag-bhaara",
+ "title": {
+  "ur": "بیگ بھارا اے جی!",
+  "sub": "Bag Bhaara Ae Ji!"
+ },
+ "ask": {
+  "ur": "بیگ وچ کی لے جاندے او؟ کمنٹ کرو!",
+  "sub": "What do you take home? Comment!"
+ },
+ "caption": "Bag bhaara si... te os ne saare kapde aap hi pa laye! 😂🧳 Ammi: \"Puttar, kinna mota ho gaya!\" 🤣\nگھر والیاں دے تحفے پورے، تے اپنے کپڑے سارے اپنے اتے! 😂❤️\n\n#pardesi #gulflife #saudiarabia #expatlife #overseaspakistani #punjabicomedy #desicomedy #funnyvideos #fyp #foryou #viral",
+ "shots": [
+  {
+   "id": "s01",
+   "mood": "party",
+   "scene": "p",
+   "cam": "two",
+   "n": 60,
+   "pose": {
+    "pardesi": "cheer"
+   },
+   "look": {
+    "pardesi": "cam"
+   }
+  },
+  {
+   "id": "s02",
+   "who": "pardesi",
+   "mood": "party",
+   "scene": "p",
+   "cam": "med:pardesi",
+   "hi": "यारो, तिन्न सालां बाद मैं अपणे घर जा रहा हां!",
+   "ur": "یارو، تن سالاں بعد میں اپنے گھر جا رہیا واں!",
+   "sub": "Yaaro, tinn saalan baad main apne ghar ja raha haan!",
+   "look": {
+    "pardesi": "cam"
+   }
+  },
+  {
+   "id": "s03",
+   "who": "dost",
+   "mood": "stare",
+   "scene": "d",
+   "cam": "two",
+   "hi": "पर यार, एह बैग है कि पूरी दुकान है?",
+   "ur": "پر یار، ایہہ بیگ اے کہ پوری دکان اے؟",
+   "sub": "Par yaar, eh bag ae ke poori dukaan ae?",
+   "pose": {
+    "dost": "point",
+    "mian": "hips",
+    "pardesi": "down"
+   },
+   "moods": {
+    "mian": "stare",
+    "pardesi": "innocent"
+   }
+  },
+  {
+   "id": "s04",
+   "who": "pardesi",
+   "mood": "happy",
+   "scene": "d",
+   "cam": "close:pardesi",
+   "hi": "अम्मी दी शाल, अब्बा दी घड़ी, ते बच्चियां दे खिडौणे!",
+   "ur": "امی دی شال، ابا دی گھڑی، تے بچیاں دے کھڈونے!",
+   "sub": "Ammi di shaal, Abba di ghadi, te bachiyan de khidone!",
+   "pose": {
+    "pardesi": "open"
+   },
+   "show": [
+    "pardesi"
+   ],
+   "look": {
+    "pardesi": "cam"
+   }
+  },
+  {
+   "id": "s05",
+   "mood": "shock",
+   "scene": "tr",
+   "cam": "at:.12,0,.42,1.16",
+   "high": 0.25,
+   "n": 50
+  },
+  {
+   "id": "s06",
+   "who": "mian",
+   "mood": "angry",
+   "scene": "d",
+   "cam": "close:mian",
+   "hi": "ओए! एह तां बहुत भारा है, जहाज़ वाले नहीं छड्डणगे!",
+   "ur": "اوئے! ایہہ تے بہت بھارا اے، جہاز والے نئیں چھڈن گے!",
+   "sub": "Oye! Eh taan bahut bhaara ae, jahaaz wale nahi chhadange!",
+   "label": "Ustaad",
+   "pose": {
+    "mian": "hips"
+   },
+   "show": [
+    "mian"
+   ],
+   "look": {
+    "mian": "cam"
+   }
+  },
+  {
+   "id": "s07",
+   "who": "pardesi",
+   "mood": "sad",
+   "scene": "d",
+   "cam": "two",
+   "hi": "हुण की कढां? सारियां चीज़ां तां घर वालियां दियां ने!",
+   "ur": "ہن کی کڈھاں؟ ساریاں چیزاں تے گھر والیاں دیاں نیں!",
+   "sub": "Hun ki kaddhan? Saariyan cheezan taan ghar waleyan diyan ne!",
+   "pose": {
+    "pardesi": "cheeks",
+    "dost": "think",
+    "mian": "hips"
+   },
+   "moods": {
+    "dost": "calm",
+    "mian": "calm"
+   }
+  },
+  {
+   "id": "s08",
+   "who": "dost",
+   "mood": "innocent",
+   "scene": "d",
+   "cam": "close:dost",
+   "hi": "फिर अपणे कपड़े बाहर कढ दे, तूं केहड़ा दुल्हा हैं!",
+   "ur": "فیر اپنے کپڑے باہر کڈھ دے، توں کیہڑا دولہا ایں!",
+   "sub": "Fer apne kapde baahar kadh de, tu kehda dulha ain!",
+   "pose": {
+    "dost": "open"
+   },
+   "show": [
+    "dost"
+   ],
+   "look": {
+    "dost": "cam"
+   }
+  },
+  {
+   "id": "s09",
+   "who": "pardesi",
+   "mood": "sneaky",
+   "scene": "d",
+   "cam": "close:pardesi",
+   "hi": "ठीक है! कपड़े बैग विच नहीं, मेरे उत्ते जाणगे!",
+   "ur": "ٹھیک اے! کپڑے بیگ وچ نئیں، میرے اتے جان گے!",
+   "sub": "Theek ae! Kapde bag vich nahi, mere utte jaange!",
+   "pose": {
+    "pardesi": "think"
+   },
+   "show": [
+    "pardesi"
+   ],
+   "look": {
+    "pardesi": "cam"
+   }
+  },
+  {
+   "id": "s10",
+   "mood": "build",
+   "scene": "tg",
+   "cam": "at:.12,0,.42,1.16",
+   "high": 0.25,
+   "n": 44
+  },
+  {
+   "id": "s11",
+   "who": "dost",
+   "mood": "shock",
+   "scene": "f",
+   "cam": "two",
+   "hi": "ओए! एह बंदा है कि कपड़ियां दी अलमारी है?",
+   "ur": "اوئے! ایہہ بندہ اے کہ کپڑیاں دی الماری اے؟",
+   "sub": "Oye! Eh banda ae ke kapdeyan di almaari ae?",
+   "pose": {
+    "dost": "cheeks",
+    "mian": "hips",
+    "motu": "open"
+   },
+   "moods": {
+    "mian": "stare",
+    "motu": "innocent"
+   }
+  },
+  {
+   "id": "s12",
+   "who": "motu",
+   "mood": "innocent",
+   "scene": "f",
+   "cam": "med:motu",
+   "hi": "गरमी बहुत है यार, पर बैग हुण बिल्कुल हल्का है!",
+   "ur": "گرمی بہت اے یار، پر بیگ ہن بالکل ہلکا اے!",
+   "sub": "Garmi bahut ae yaar, par bag hun bilkul halka ae!",
+   "show": [
+    "motu"
+   ],
+   "look": {
+    "motu": "cam"
+   }
+  },
+  {
+   "id": "s13",
+   "who": "ammi",
+   "mood": "party",
+   "scene": "h",
+   "cam": "two",
+   "hi": "हाए मेरा पुत्तर! परदेस ने तैनूं किन्ना मोटा कर दित्ता!",
+   "ur": "ہائے میرا پتر! پردیس نے تینوں کنا موٹا کر دتا!",
+   "sub": "Haye mera puttar! Pardes ne tainu kinna mota kar ditta!",
+   "pose": {
+    "ammi": "open",
+    "motu": "open"
+   },
+   "moods": {
+    "motu": "happy"
+   }
+  },
+  {
+   "id": "s14",
+   "who": "motu",
+   "mood": "innocent",
+   "scene": "h",
+   "cam": "close:motu",
+   "hi": "अम्मी जी, मैं मोटा नहीं, एह सारे मेरे कपड़े ने!",
+   "ur": "امی جی، میں موٹا نئیں، ایہہ سارے میرے کپڑے نیں!",
+   "sub": "Ammi ji, main mota nahi, eh saare mere kapde ne!",
+   "pose": {
+    "motu": "heart"
+   },
+   "show": [
+    "motu"
+   ],
+   "look": {
+    "motu": "cam"
+   }
+  },
+  {
+   "id": "s15",
+   "who": "ammi",
+   "mood": "calm",
+   "scene": "h",
+   "cam": "close:ammi",
+   "hi": "साडे लई ऐना कुझ, ते पुत्तर, अपणे लई की लियाया?",
+   "ur": "ساڈے لئی اینا کجھ، تے پتر، اپنے لئی کی لیایا؟",
+   "sub": "Saade layi aina kujh, te puttar, apne layi ki liyaya?",
+   "pose": {
+    "ammi": "dua"
+   },
+   "show": [
+    "ammi"
+   ],
+   "look": {
+    "ammi": "cam"
+   }
+  },
+  {
+   "id": "s16",
+   "who": "motu",
+   "mood": "calm",
+   "scene": "h",
+   "cam": "close:motu",
+   "hi": "अम्मी जी, अपणे लई तां मैं तुहाडे कोल आया हां!",
+   "ur": "امی جی، اپنے لئی تے میں تہاڈے کول آیا واں!",
+   "sub": "Ammi ji, apne layi taan main tuhade kol aaya haan!",
+   "pose": {
+    "motu": "dua"
+   },
+   "show": [
+    "motu"
+   ],
+   "look": {
+    "motu": "cam"
+   }
+  },
+  {
+   "id": "s17",
+   "who": "ammi",
+   "mood": "happy",
+   "scene": "h",
+   "cam": "close:ammi",
+   "hi": "झल्ला पुत्तर! साडा असली तोहफ़ा तां तूं आप हैं!",
+   "ur": "جھلا پتر! ساڈا اصلی تحفہ تے توں آپ ایں!",
+   "sub": "Jhalla puttar! Saada asli tohfa taan tu aap ain!",
+   "pose": {
+    "ammi": "open"
+   },
+   "show": [
+    "ammi"
+   ],
+   "look": {
+    "ammi": "cam"
+   }
+  },
+  {
+   "id": "s18",
+   "who": "motu",
+   "mood": "punch",
+   "scene": "h",
+   "cam": "two",
+   "hi": "तां फिर तोहफ़ा छेती खोलो, मैं गरमी नाल पिघल गया!",
+   "ur": "تے فیر تحفہ چھیتی کھولو، میں گرمی نال پگھل گیا!",
+   "sub": "Taan fer tohfa chheti kholo, main garmi naal pighal gaya!",
+   "laugh": true,
+   "pose": {
+    "motu": "open",
+    "ammi": "open"
+   },
+   "moods": {
+    "ammi": "party"
+   },
+   "look": {
+    "motu": "cam",
+    "ammi": "cam"
+   }
+  }
+ ],
+ "scenes": {
+  "p": {
+   "set": "dorm",
+   "night": true,
+   "chars": {
+    "pardesi": [
+     0,
+     0.05,
+     4
+    ]
+   },
+   "props": [
+    [
+     "table",
+     [
+      0,
+      -0.45,
+      0
+     ]
+    ],
+    [
+     "bagopen",
+     [
+      0,
+      -0.45,
+      0.56
+     ]
+    ]
+   ]
+  },
+  "d": {
+   "set": "dorm",
+   "night": true,
+   "chars": {
+    "dost": [
+     -0.7,
+     0.05,
+     20
+    ],
+    "mian": [
+     -0.02,
+     0,
+     0
+    ],
+    "pardesi": [
+     0.74,
+     0.05,
+     -20
+    ]
+   }
+  },
+  "f": {
+   "set": "dorm",
+   "night": true,
+   "chars": {
+    "dost": [
+     -0.7,
+     0.05,
+     20
+    ],
+    "mian": [
+     -0.02,
+     0,
+     0
+    ],
+    "motu": [
+     0.74,
+     0.05,
+     -20
+    ]
+   }
+  },
+  "tr": {
+   "set": "dorm",
+   "night": true,
+   "chars": {},
+   "props": [
+    [
+     "tolr",
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   ]
+  },
+  "tg": {
+   "set": "dorm",
+   "night": true,
+   "chars": {},
+   "props": [
+    [
+     "tolg",
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   ]
+  },
+  "h": {
+   "set": "living",
+   "night": false,
+   "chars": {
+    "ammi": [
+     -0.46,
+     0,
+     22
+    ],
+    "motu": [
+     0.46,
+     0,
+     -22
+    ]
+   }
+  }
+ }
+}

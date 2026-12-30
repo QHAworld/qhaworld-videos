@@ -1,6 +1,6 @@
 {
  "next": {
-  "expat": 6,
+  "expat": 7,
   "islamic": 6,
   "comedy": 7
  },
@@ -138,6 +138,14 @@
    "date": "2026-12-30",
    "seconds": 82.8,
    "posted": "19:16"
+  },
+  {
+   "series": "expat",
+   "slug": "ex06-bag-bhaara",
+   "title": "Bag Bhaara Ae Ji!",
+   "date": "2026-12-31",
+   "seconds": 81.8,
+   "posted": "03:09"
   }
  ]
 }

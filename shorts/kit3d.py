@@ -198,6 +198,17 @@ class Char:
         if sp.get('vest'):
             vm = mat(P + 'vest', sp['vest'], .7, .3, noise=.3, scale=200); n = 40; prof = [(.655, .14, .112), (.60, .200, .148), (.50, .228, .172), (.38, .24 + .02 * b, .185 + .06 * b), (.22, .25 + .05 * b, .19 + .11 * b), (.06, .26 + .04 * b, .195 + .08 * b)]
             Rr = [[(rx * math.cos(a), ry * math.sin(a), z) for a in (math.radians(-90 + g + (360 - 2 * g) * j / n) for j in range(n + 1))] for (z, rx, ry), g in zip(prof, (38, 26, 19, 14, 12, 14))]; V, F = grid(Rr, False, False); mesh(P + 'vestm', V, F, vm, T, sub=1, solid=.014)
+        if sp.get('layers'):                                       # a man who wears all his shirts: open shirts one over the other (list of colours, inner first), staggered hems and collars, muffler
+            pz = [(.665, .13, .10, 0), (.62, .185, .13, 0), (.54, .215, .15, 0), (.42, .225 + .02 * b, .16 + .05 * b, -.02 * b), (.27, .23 + .05 * b, .165 + .10 * b, -.05 * b), (.12, .235 + .045 * b, .17 + .07 * b, -.03 * b), (hem, .245 + .03 * b, .18 + .04 * b, 0)]; zs = [q[0] for q in pz][::-1]; ip = lambda z, j: float(np.interp(z, zs, [q[j] for q in pz][::-1])); m = 44
+            for i, col in enumerate(sp['layers']):
+                lm = mat(P + 'lay%d' % i, col, .85, .3, noise=.3, scale=220); e = .015 * (i + 1); lo = hem + .045 * (i + 1); Rr = []
+                for j in range(15):
+                    z = .655 + (lo - .655) * j / 14; g = 10 + 9 * i + 12 * max(0, (z - .5) / .15); Rr.append([((ip(z, 1) + e) * math.cos(a), ip(z, 3) + (ip(z, 2) + e) * math.sin(a), z) for a in (math.radians(-90 + g + (360 - 2 * g) * q / m) for q in range(m + 1))])
+                V, F = grid(Rr, False, False); mesh(P + 'laym', V, F, lm, T, sub=1, solid=.012)
+                lathe(P + 'layc', [(.640 - .012 * i, .122 + .014 * i, .112 + .014 * i), (.690 - .016 * i, .116 + .015 * i, .108 + .015 * i)], lm, T, n=32, sub=1, caps=False, solid=.013)
+        if sp.get('muffler'):
+            mm = mat(P + 'muf', sp['muffler'], .9, .5, noise=.4, scale=150); tubes(P + 'mufm', [[(.125 * math.cos(a), -.015 + .118 * math.sin(a), .735 + .012 * math.sin(2 * a + q), 1) for a in np.linspace(0, 6.9, 30)] for q in (0, 1.6)], mm, .040, T)
+            tubes(P + 'mufe', [[(.07, -.13, .72, 1), (.085, -.215, .62, 1.05), (.09, -.275 - .07 * b, .47, 1.1), (.09, -.285 - .13 * b, .34, 1.1)]], mm, .036, T)
         if uni: lathe(P + 'belt', [(.035, .243 + .03 * b, .178 + .05 * b), (-.005, .243 + .03 * b, .178 + .05 * b)], mat('belt', '#23170f', .4), T, n=40, sub=1, caps=False, solid=.012); box(P + 'buckle', (.05, .012, .036), mat('gold', '#e8b23a', .25, metal=1), T, (0, -.19 - .05 * b, .015), bev=.004)
         leg = mat(P + 'leg', sp.get('trouser', sp['cloth']), .85, .3, noise=.25, scale=260); s.legs = []
         lathe(P + 'hip', [(.06, .20, .15), (-.02, .215, .155), (-.12, .18, .13)], leg, T, n=32, sub=1)
@@ -206,14 +217,15 @@ class Char:
             lathe(P + 'legm', [(.03, .10, .11), (-.12, .098, .105), (-.25, .088, .09), (-.33, .072 if not uni else .078, .078), (-.345, .066 if not uni else .076, .072)], leg, g, n=28, sub=1); ball(P + 'shoe', (.062, .115, .048), shoe, g, (0, -.045, -.355))
         s.arm = []; s.L1, s.L2 = .225, .215
         for k in (-1, 1):
-            sh = empty(P + 'sh', T, (k * .185, 0, .575)); el = empty(P + 'el', T); u = capsule(P + 'up', s.L1, .073, .062, cloth, sh); capsule(P + 'fo', s.L2 - .035, .062, .056 if not uni else .05, cloth, el)
+            sh = empty(P + 'sh', T, (k * .185, 0, .575)); el = empty(P + 'el', T); pf = sp.get('puff', 0); ac = mat(P + 'lay%d' % (len(sp['layers']) - 1), '#ffffff') if sp.get('layers') else cloth; u = capsule(P + 'up', s.L1, .073 + pf, .062 + pf, ac, sh); capsule(P + 'fo', s.L2 - .035 - 2 * pf, .062 + pf, (.056 if not uni else .05) + pf, ac, el)
+            for i, col in enumerate(sp.get('layers', [])[:-1][::-1]): r = .060 + pf - .007 * i; lathe(P + 'slv', [(-.095 - .026 * i, r, r), (-.125 - .026 * i, r, r)], mat(P + 'lay%d' % (len(sp['layers']) - 2 - i), col), el, n=24, sub=1, caps=False, solid=.012)
             lathe(P + 'cuff', [(-.165, .060, .060), (-.20, .062, .062)], cl2 if sp.get('cloth2') else cloth, el, n=24, sub=1, caps=False, solid=.010)
             h = empty(P + 'hand', el, (0, 0, -s.L2 - .03)); ball(P + 'palm', (.042, .026, .048), skin, h, seg=24)
             for i in range(4): x = (i - 1.5) * .019; tubes(P + 'f', [[(x, 0, -.030, 1), (x * 1.08, -.004, -.060, 1), (x * 1.1, -.014, -.082 + .006 * abs(i - 1.3), .85)]], skin, .0112, h)
             tubes(P + 'th', [[(-k * .034, -.004, .008, 1.05), (-k * .055, -.012, -.014, 1.05), (-k * .058, -.020, -.040, .85)]], skin, .0125, h); s.arm.append((sh, el, h, k))
     # ---- posing -------------------------------------------------------------------------------------------------
     def hand(s, i, tgt):                                       # 2-bone reach, tgt in torso space
-        sh, el, h, k = s.arm[i]; A = Vector(sh.location); d = Vector(tgt) - A; L = min(max(d.length, .12), s.L1 + s.L2 - .004); d.normalize()
+        sh, el, h, k = s.arm[i]; A = Vector(sh.location); q = s.sp.get('fat', 0); d = Vector(tgt) + Vector((k * q * .5, -q if tgt[1] < -.15 else 0, 0)) - A; L = min(max(d.length, .12), s.L1 + s.L2 - .004); d.normalize()
         a = math.acos(max(-1, min(1, (s.L1 ** 2 + L * L - s.L2 ** 2) / (2 * s.L1 * L)))); pole = Vector((k * .75, .45, -.55)); pole = (pole - d * pole.dot(d)).normalized()
         E = A + (d * math.cos(a) + pole * math.sin(a)) * s.L1; T = A + d * L
         def aim(o, p, v): z = -v.normalized(); x = Vector((1, 0, 0)); y = z.cross(x); y = y.normalized() if y.length > .05 else Vector((0, 1, 0)); x = y.cross(z).normalized(); o.matrix_local = Matrix.Translation(p) @ Matrix((x, y, z)).transposed().to_4x4()
@@ -502,6 +514,27 @@ def prop(kind, **k):
         if kind == 'khussak': crumple(o, (-.045, 0, .088), .050, 3); crumple(o, (-.105, .004, .094), .047, 7)
     elif kind == 'akhbar': crumple(o, (0, 0, .045), .050, 11); crumple(o, (.03, .13, .045), .052, 17); crumple(o, (-.10, -.10, .038), .042, 23)      # three crumpled newspaper balls for a table
     elif kind == 'suitcase': box('sc', (.42, .18, .32), mat('suitcase', '#8c2f2b', .5), o, (0, 0, .17), bev=.04); box('sh', (.16, .03, .03), mat('blackp', '#151517', .4), o, (0, 0, .36))
+    elif kind == 'bagopen':                                          # open suitcase bursting with presents, for a table at .56
+        R = mat('suitcase', '#8c2f2b', .5); K1 = mat('blackp', '#151517', .4); box('bt', (.84, .42, .15), R, o, (0, 0, .078), bev=.035); box('bz', (.85, .43, .014), mat('gold', '#e8b23a', .25, metal=1), o, (0, 0, .140), bev=.004); box('bh', (.18, .03, .03), K1, o, (0, -.225, .08)); q = box('bl', (.84, .10, .36), R, o, (0, .25, .28), (-.30, 0, 0), bev=.035)
+        for i, (x, y, z, c) in enumerate(((-.29, -.06, .175, '#c0553d'), (-.28, -.05, .225, '#5b8a5a'), (-.30, -.07, .272, '#e6d9f2'), (.02, .06, .18, '#3f7f9b'), (.29, .07, .18, '#d9a441'), (.28, .06, .23, '#c0426a'))): box('bc', (.25, .28, .050), mat('bcl' + c, c, .9, .4, noise=.4, scale=120), o, (x, y, z), (.04 * (-1) ** i, .05 * (-1) ** i, .1 * (-1) ** i), bev=.022)
+        for x, y, z, s1, c, c2, a in ((.02, -.06, .235, .17, '#3f7f9b', '#e0a63a', .2), (.13, .08, .29, .13, '#c8392f', '#f4ead2', -.4)): g = empty('bg', o, (x, y, z)); g.rotation_euler = (0, 0, a); box('bgf', (s1, s1, s1 * .8), mat('gift' + c, c, .6), g); box('bgr', (s1 * .18, s1 * 1.03, s1 * .83), mat('rib' + c2, c2, .5), g, bev=.003); box('bgr', (s1 * 1.03, s1 * .18, s1 * .83), mat('rib' + c2, c2, .5), g, bev=.003)
+        B = mat('teddy', '#b9793f', .95, .6, noise=.5, scale=90); W = mat('teddy2', '#ecd0a0', .9); K2 = mat('pupil', '#050404', .1, coat=.8); t = empty('bte', o, (.30, -.08, .30)); t.rotation_euler = (.1, 0, -.15); ball('tb', (.085, .075, .09), B, t); ball('th', (.082, .078, .076), B, t, (0, -.01, .135)); ball('tm', (.036, .026, .028), W, t, (0, -.080, .118)); ball('tn', (.012, .010, .009), K2, t, (0, -.106, .128), seg=12)
+        for k in (-1, 1): ball('te', (.030, .018, .030), B, t, (k * .062, 0, .198)); ball('ti', (.018, .010, .018), W, t, (k * .062, -.014, .198), seg=12); ball('ty', .011, K2, t, (k * .030, -.080, .152), seg=12); ball('ta', (.030, .030, .058), B, t, (k * .088, -.045, .02), (.5, k * .5, 0))
+        c = lathe('bcu', [(0, .095, .095), (.03, .095, .095)], mat('cream', '#f4ead2', .7), o, (-.12, -.13, .285), sub=0); c.rotation_euler.x = 1.25; tubes('bcr', [[(.095 * math.cos(a), .095 * math.sin(a), .026, 1) for a in np.linspace(0, 6.6, 36)]], mat('gold', '#e8b23a', .25, metal=1), .010, c)
+        [box('bch', (.009, l, .005), K2, c, (l * .5 * math.sin(a), l * .5 * math.cos(a), .034), (0, 0, -a), bev=0) for l, a in ((.070, .9), (.050, -.8))]; [ball('bcd', .006, K2, c, (.075 * math.cos(a), .075 * math.sin(a), .032), seg=8) for a in np.linspace(0, 5.76, 12)]
+    elif kind in ('tolr', 'tolg'):                                   # luggage scale on the floor with a big dial: 'tolr' = far too heavy, fat bag, needle in the red; 'tolg' = slim bag, needle just in the green
+        fat = kind == 'tolr'; S = mat('steel', '#b9bcc2', .25, metal=1); K1 = mat('blackp', '#151517', .4); R = mat('suitcase', '#8c2f2b', .5); W = mat('dialw', '#f7f5ee', .5, emit=.15); w, d, h = (.50, .34, .46) if fat else (.48, .20, .42)
+        box('tb', (.98, .46, .06), K1, o, (.10, 0, .03), bev=.015); box('tp', (.62, .42, .02), S, o, (-.06, 0, .07), bev=.006); X = -.09
+        if fat: q = ball('bag', 1, R, o, (X, 0, .08 + h / 2), seg=48); q.data.vertices.foreach_set('co', [c for v in q.data.vertices for c in [math.copysign(abs(a) ** .42, a) * r for a, r in zip(v.co, (w / 2, d / 2, h / 2))]])
+        else: box('bag', (w, d, h), R, o, (X, 0, .08 + h / 2), bev=.045)
+        for k in (-1, 1): box('str', (.045, d + .016, h + .012), mat('leather', '#8a4f2a', .6, noise=.3, scale=60), o, (X + k * .13, 0, .08 + h / 2), bev=.02 if not fat else .05); box('bu', (.06, .012, .04), mat('gold', '#e8b23a', .25, metal=1), o, (X + k * .13, -d / 2 - .012, .08 + h * .55), bev=.004)
+        tubes('bh', [[(X - .08, 0, .08 + h - .01, 1), (X - .07, 0, .08 + h + .05, 1), (X + .07, 0, .08 + h + .05, 1), (X + .08, 0, .08 + h - .01, 1)]], K1, .014, o)
+        if fat: box('sl', (.10, .012, .16), mat('bcl#e0a63a', '#e0a63a', .9, .4), o, (X - .20, -d / 2 + .005, .08 + h * .30), (-.15, .15, 0), bev=.004); box('sl', (.09, .012, .13), mat('bcl#3f7f9b', '#3f7f9b', .9, .4), o, (X + .02, -d / 2 - .010, .08 + h * .24), (-.1, -.2, 0), bev=.004)
+        D = empty('dial', o, (.42, -.10, .50)); cyl('ps', .024, .40, S, o, (.42, -.04, .24)); cyl('dr', .185, .07, mat('dialr', '#28536b', .35, coat=.5), D, (0, .02, 0), (math.pi / 2, 0, 0)); cyl('df', .165, .012, W, D, (0, -.018, 0), (math.pi / 2, 0, 0), bev=.002)
+        an = lambda v: math.radians(-120 + 240 * v)                  # v 0..1 clockwise from the left, .5 = straight up = the limit
+        for a, b2, c in ((0, .5, '#2fa050'), (.5, 1, '#d8302a')): V, F = grid([[(r * math.sin(an(a + (b2 - a) * i / 30)), -.0265, r * math.cos(an(a + (b2 - a) * i / 30))) for i in range(31)] for r in (.118, .152)], False, False); mesh('arc', V, F, mat('arc' + c, c, .5, emit=.35), D, smooth=False, solid=.002)
+        for v, s0 in ((.06, '0'), (.5, '30'), (.94, '60')): c = bpy.data.curves.new('dt', 'FONT'); c.body = s0; c.size = .058; c.extrude = .001; c.align_x = 'CENTER'; c.align_y = 'CENTER'; c.materials.append(K1); q = bpy.data.objects.new('dt', c); q.location = (.088 * math.sin(an(v)), -.027, .088 * math.cos(an(v))); q.rotation_euler = (math.pi / 2, 0, 0); link(q, D)
+        a = an(.79 if fat else .40); tubes('nd', [[(-.03 * math.sin(a), -.034, -.03 * math.cos(a), 1.3), (.135 * math.sin(a), -.034, .135 * math.cos(a), .5)]], mat('needle', '#111114', .4), .010, D); ball('nc', (.020, .012, .020), K1, D, (0, -.034, 0), seg=16)
     elif kind == 'gift': box('gf', (.22, .18, .16), mat('gift', '#3f7f9b', .6), o, (0, 0, .08)); box('rb', (.035, .185, .165), mat('ribbon', '#e0a63a', .5), o, (0, 0, .08)); box('rb', (.225, .035, .165), mat('ribbon', '#e0a63a', .5), o, (0, 0, .08))
     elif kind == 'book': box('bk', (.20, .035, .27), mat('book', '#1f6f63', .5), o, (0, 0, .135)); box('bp', (.185, .038, .25), mat('paper', '#f4f0e6', .8), o, (.012, 0, .135), bev=0)
     elif kind == 'basket': lathe('bas', [(0, .10, .10), (.10, .15, .15), (.13, .16, .16)], mat('weave', '#e3cf9d', .95, col2='#b98f4e', scale=30, wave='X'), o); [ball('fr', .05, mat('frb', '#c0392b', .35, coat=.3), o, (.07 * math.cos(i * 1.3), .07 * math.sin(i * 1.3), .13 + .02 * (i % 2)), seg=14) for i in range(6)]

@@ -132,5 +132,25 @@
   "blush": "#cf7f5c",
   "capz": 0.03,
   "captilt": 0.12
+ },
+ "motu": {
+  "skin": "#bd7f55",
+  "cloth": "#f2eee4",
+  "cloth2": "#e0a63a",
+  "trouser": "#2c3f5c",
+  "style": "short",
+  "moustache": 1,
+  "belly": 0.8,
+  "browr": 0.013,
+  "blush": "#c4755a",
+  "layers": [
+   "#d8402f",
+   "#e8b23a",
+   "#3f8f5b",
+   "#3f6fb0"
+  ],
+  "muffler": "#c0426a",
+  "puff": 0.018,
+  "fat": 0.09
  }
 }

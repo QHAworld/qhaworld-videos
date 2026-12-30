@@ -138,3 +138,7 @@ islamic: #islamic #islamicstory #islamicreminder #muslim #urdustory #moralstory 
 - 2026-12-30 dm06 Bada Tang (comedy): 18 shots, 15 lines, 82.8 s, 33 MB, speech mean .88, scheduled 19:16 (Buffer post 6b34d00fea7c68aecb0dab94). Voices 10 min, film 55 min (fast machine), whole run 1 h 25.
   New props `khussa` (embroidered red shoe side on, curled toe) and `khussak` (the same with newspaper stuffed inside): on a table at .56, or `hold` with pose `lift` (drawn 1.25 times bigger in the hands); `akhbar` (three crumpled newspaper balls for a table).
   Shoe on a table: `at:.01,-.42,.61,.50` and `high` .32. `med` shows a thing held with `lift` above the subtitles; `close` may hide it.
+- 2026-12-30 ex06 Bag Bhaara (expat): 18 shots, 15 lines, 81.8 s, 33 MB, speech mean .87, scheduled for 2026-12-31 03:09 (Buffer post 6b35659ebb0f54f22d7cdc1b). Voices 12 min, film 2 h, whole run 2 h 35.
+  New person `motu` (pardesi wearing all his shirts, same voice and name: never both in one scene). New cast3d keys: `layers` (open shirts one over the other, inner first), `muffler`, `puff` (thicker arms), `fat` (hands kept outside the big body).
+  New props `bagopen` (open suitcase full of presents, table at [0,-.45,0], bag at [0,-.45,.56]) and `tolr` / `tolg` (luggage scale with a dial, needle in the red with a fat bag / in the green with a slim one): on the floor in a silent `at:.12,0,.42,1.16` shot, `high` .25.
+  ammi beside somebody: no `look` at him (full profile, the glasses stick out), the default look is good.
