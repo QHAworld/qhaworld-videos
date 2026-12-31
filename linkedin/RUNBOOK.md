@@ -48,3 +48,4 @@ Facts must be correct under the CURRENT standards (IFRS/IAS, ISA). If unsure abo
 - 2026-12-28 IAS 37 Provisions, Contingent Liabilities and Contingent Assets (auto, 19:45, Buffer 6b324a27db0813d082cb7bc0, photo desk2.png).
 - 2026-12-29 Month-End Close: The Key Steps (auto, 19:45, Buffer 6b339ba90b119a85eac61dde, photo office.png).
 - 2026-12-30 IAS 36 Impairment of Assets (auto, 19:45, Buffer 6b34ed34897ea29066763862, photo charts.png).
+- 2026-12-31 Working Capital: Managing the Cash Conversion Cycle (auto, 19:45, Buffer 6b363eb4897ea290660884c7, photo topdown.png).
