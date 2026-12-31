@@ -541,6 +541,20 @@ def prop(kind, **k):
     elif kind == 'gift': box('gf', (.22, .18, .16), mat('gift', '#3f7f9b', .6), o, (0, 0, .08)); box('rb', (.035, .185, .165), mat('ribbon', '#e0a63a', .5), o, (0, 0, .08)); box('rb', (.225, .035, .165), mat('ribbon', '#e0a63a', .5), o, (0, 0, .08))
     elif kind == 'book': box('bk', (.20, .035, .27), mat('book', '#1f6f63', .5), o, (0, 0, .135)); box('bp', (.185, .038, .25), mat('paper', '#f4f0e6', .8), o, (.012, 0, .135), bev=0)
     elif kind == 'basket': lathe('bas', [(0, .10, .10), (.10, .15, .15), (.13, .16, .16)], mat('weave', '#e3cf9d', .95, col2='#b98f4e', scale=30, wave='X'), o); [ball('fr', .05, mat('frb', '#c0392b', .35, coat=.3), o, (.07 * math.cos(i * 1.3), .07 * math.sin(i * 1.3), .13 + .02 * (i % 2)), seg=14) for i in range(6)]
+    elif kind == 'cooker':                                           # steel pressure cooker with a black handle and the whistle weight on its lid; on the chulha (z +.098), or hold "cooker" with pose lift
+        T = mat('steelc', '#c9ccd2', .22, metal=1); D = mat('blackp', '#151517', .4); lathe('ck', [(0, .100, .100), (.012, .122, .122), (.10, .128, .128), (.150, .124, .124), (.158, .134, .134), (.170, .134, .134)], T, o, n=48)
+        lathe('ckr', [(.170, .131, .131), (.182, .131, .131)], mat('gasket', '#a03a2c', .5), o, n=48); lathe('ckl', [(.180, .134, .134), (.192, .132, .132), (.215, .100, .100), (.228, .050, .050), (.232, .010, .010)], T, o, n=48)
+        box('ckh', (.17, .040, .030), D, o, (.205, 0, .192), bev=.012); box('ckh2', (.15, .036, .026), D, o, (.200, 0, .155), bev=.011); box('ckk', (.045, .040, .028), D, o, (-.150, 0, .160), bev=.011)
+        cyl('ckp', .012, .030, T, o, (0, 0, .240), n=20); lathe('ckw', [(.248, .022, .022), (.256, .030, .030), (.282, .030, .030), (.292, .020, .020), (.300, .016, .016)], D, o, n=24); cyl('ckv', .012, .012, mat('lid', '#c0392b', .4), o, (.062, -.045, .216), n=16)
+    elif kind in ('chulha', 'chulhaj'):                              # two-burner gas stove, COLD (both knobs off, no flame), base at the origin, burners at x -.15 and .15, grate top at z .098. 'chulhaj' = burning on the left burner
+        T = mat('steel', '#b9bcc2', .25, metal=1); D = mat('blackp', '#151517', .4); box('cht', (.62, .34, .060), T, o, (0, 0, .035), bev=.012)
+        for x in (-.15, .15):
+            cyl('chd', .100, .006, D, o, (x, .02, .068), n=40); cyl('chb', .046, .022, mat('brass', '#c99a3a', .3, metal=1), o, (x, .02, .080), n=32); cyl('chc', .030, .008, D, o, (x, .02, .094), n=24)
+            for a in range(4): q = box('chg', (.080, .010, .012), D, o, (x + .085 * math.cos(a * math.pi / 2 + .785), .02 + .085 * math.sin(a * math.pi / 2 + .785), .092), (0, 0, a * math.pi / 2 + .785), bev=.003)
+            cyl('chn', .024, .026, D, o, (x, -.180, .036), (math.pi / 2, 0, 0), n=24); box('chm', (.005, .006, .032), mat('dialw', '#f7f5ee', .5, emit=.15), o, (x, -.194, .036), bev=0)
+        if kind == 'chulhaj': [ball('chf', (.008, .008, .020), mat('flameb', '#4aa3ff', .5, emit=6.), o, (-.15 + .056 * math.cos(i * .524), .02 + .056 * math.sin(i * .524), .090), seg=10) for i in range(12)]
+    elif kind == 'maachis':                                          # closed, unused match box
+        box('mb', (.115, .070, .034), mat('gift', '#3f7f9b', .6), o, (0, 0, .018), bev=.003); box('mbl', (.085, .048, .003), mat('gold', '#e8b23a', .25, metal=1), o, (0, 0, .036), bev=0); box('mbs', (.112, .003, .026), mat('leather', '#8a4f2a', .6, noise=.3, scale=60), o, (0, -.036, .018), bev=0)
     elif kind == 'wall':  box('pw', (.10, 2.4, 3.0), mat('mudw', '#c99a6a', .95, noise=.6, scale=8), o, (0, .2, 1.5), bev=.01)
     elif kind == 'table': table((0, 0), **k); [setattr(x, 'parent', o) for x in bpy.data.objects if x.parent is None and x.name.split('.')[0] in ('top', 'tc', 'tl')]
     else: raise SystemExit('unknown prop ' + kind)

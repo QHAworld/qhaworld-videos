@@ -152,5 +152,16 @@
   "muffler": "#c0426a",
   "puff": 0.018,
   "fat": 0.09
+ },
+ "gwandhi": {
+  "skin": "#bd7f55",
+  "cloth": "#e6d3a6",
+  "vest": "#23466e",
+  "trouser": "#e9e2d2",
+  "style": "short",
+  "moustache": 1,
+  "belly": 0.25,
+  "browr": 0.013,
+  "blush": "#c4755a"
  }
 }

@@ -53,5 +53,10 @@
   "name": "Pardesi",
   "color": "#ffd23f",
   "ref": "pardesi"
+ },
+ "gwandhi": {
+  "name": "Gwandhi",
+  "color": "#7ed0ff",
+  "ref": "pardesi"
  }
 }

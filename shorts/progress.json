@@ -2,7 +2,7 @@
  "next": {
   "expat": 7,
   "islamic": 7,
-  "comedy": 7
+  "comedy": 8
  },
  "waiting": [],
  "done": [
@@ -155,6 +155,14 @@
    "seconds": 80.4,
    "posted": "11:10",
    "source": "Sahih al-Bukhari 660"
+  },
+  {
+   "series": "comedy",
+   "slug": "dm07-sabar-karo",
+   "title": "Sabar Karo Ji!",
+   "date": "2026-12-31",
+   "seconds": 85.4,
+   "posted": "19:16"
   }
  ]
 }

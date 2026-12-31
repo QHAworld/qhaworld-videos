@@ -145,3 +145,7 @@ islamic: #islamic #islamicstory #islamicreminder #muslim #urdustory #moralstory 
 - 2026-12-31 is06 Khamosh Neki (islamic): 17 shots, 14 lines, 80.4 s, 31 MB, speech mean .92, scheduled 11:10 (Buffer post 6b35c0f3bb0f54f22da26c4a). Voices 18 min, film 1 h 45, whole run 2 h 20.
   New prop `thaili` (green money bag, coins in front of it; the old `purse` looks like a clay pot). Red house door of the night street: things on its step at [.42, 1.80, .11], shots `at:.42,1.85,.42,1.15` (basket) and `at:.42,1.80,.24,.66` (bag).
   beta: mood `sad` in a protest looks bored (half closed eyes), use `innocent`. sunnah.com/bukhari/24/27 does not open, addresses like sunnah.com/bukhari:660 (from the search result) do.
+- 2026-12-31 dm07 Sabar Karo Ji (comedy): 17 shots, 14 lines, 85.4 s, 33 MB, speech mean .87, scheduled 19:16 (Buffer post 6b362f636fcef7f14c798c0c). Voices 12 min, film 1 h 48, whole run 2 h 20.
+  New person `gwandhi` (neighbour, cream shirt and blue vest; voice of pardesi, so never with pardesi, chowkidar or motu in one film). 15 lines came to 92.5 s: 14 lines are enough when each has 4-6 s.
+  New props `cooker` (pressure cooker; `hold` "cooker" with pose lift), `chulha` (cold two-burner stove, burners at x -.15 / .15, a pot stands .098 above its base), `chulhaj` (left burner burning, never drawn yet: preview it first), `maachis` (match box).
+  The word "samjho" in a second Urdu line climbed into the first one: make.py now spaces the lines wider when that happens.

@@ -1,0 +1,462 @@
+{
+ "series": "comedy",
+ "slug": "dm07-sabar-karo",
+ "title": {
+  "ur": "صبر کرو جی!",
+  "sub": "Sabar Karo Ji!"
+ },
+ "caption": "Sabar karo ji, hauli hauli hunda ae! 😂 Gwandhi ne bahar khalo ke ki samjheya? Aakhir tak dekho! 🤣\nصبر کرو جی، سیٹی وجن دیو 😂\n\n#punjabicomedy #desicomedy #punjabifunny #doublemeaning #mianbiwi #funnyvideos #comedy #husbandwife #fyp #foryou #viral",
+ "ask": {
+  "ur": "روٹی کون پکاندا اے؟ کمنٹ کرو!",
+  "sub": "Who cooks at your home? Comment!"
+ },
+ "shots": [
+  {
+   "id": "s01",
+   "mood": "happy",
+   "n": 48,
+   "scene": "st",
+   "cam": "two",
+   "pose": {
+    "gwandhi": "hips"
+   },
+   "walk": {
+    "gwandhi": [
+     0.25,
+     0.1,
+     -0.12,
+     0.1
+    ]
+   }
+  },
+  {
+   "id": "s02",
+   "who": "gwandhi",
+   "mood": "happy",
+   "hi": "भाबी ने रोटी ते बुलाइआ सी, पर दरवाज़ा कोई नहीं खोलदा!",
+   "ur": "بھابھی نے روٹی تے بلایا سی، پر دروازہ کوئی نئیں کھولدا!",
+   "sub": "Bhabhi ne roti te bulaya si, par darwaza koi nahi kholda!",
+   "scene": "st",
+   "cam": "close:gwandhi",
+   "pose": {
+    "gwandhi": "open"
+   },
+   "look": {
+    "gwandhi": "cam"
+   }
+  },
+  {
+   "id": "s03",
+   "who": "begum",
+   "mood": "angry",
+   "hi": "सबर करो जी! इन्नी जल्दी की है? हौली हौली हुंदा है!",
+   "ur": "صبر کرو جی! اینی جلدی کی اے؟ ہولی ہولی ہوندا اے!",
+   "sub": "Sabar karo ji! Inni jaldi ki ae? Hauli hauli hunda ae!",
+   "scene": "k",
+   "cam": "two",
+   "pose": {
+    "begum": "hips",
+    "mian": "heart"
+   },
+   "moods": {
+    "mian": "sad"
+   }
+  },
+  {
+   "id": "s04",
+   "who": "mian",
+   "mood": "sad",
+   "hi": "बेगम, इक घंटा हो गिआ, हुण मेरे कोलों सबर नहीं हुंदा!",
+   "ur": "بیگم، اک گھنٹہ ہو گیا، ہن میرے کولوں صبر نئیں ہوندا!",
+   "sub": "Begum, ikk ghanta ho gaya, hun mere kolon sabar nahi hunda!",
+   "scene": "k",
+   "cam": "close:mian",
+   "pose": {
+    "mian": "heart"
+   },
+   "show": [
+    "mian"
+   ]
+  },
+  {
+   "id": "s05",
+   "who": "gwandhi",
+   "mood": "shock",
+   "hi": "हाए ओए! मैनूं रोटी ते बुला के, अंदर एह की हो रिहा है?",
+   "ur": "ہائے اوئے! مینوں روٹی تے بلا کے، اندر ایہہ کی ہو رہیا اے؟",
+   "sub": "Haye oye! Mainu roti te bula ke, andar eh ki ho reha ae?",
+   "scene": "w",
+   "cam": "two",
+   "pose": {
+    "gwandhi": "ear"
+   },
+   "look": {
+    "gwandhi": "cam"
+   }
+  },
+  {
+   "id": "s06",
+   "who": "begum",
+   "mood": "sneaky",
+   "hi": "पैहलां चंगी तरहां गरम होण दिओ जी, फेर मज़ा आवेगा!",
+   "ur": "پہلاں چنگی طرحاں گرم ہون دیو جی، فیر مزہ آوے گا!",
+   "sub": "Pehlan changi tarah garam hon deyo ji, pher maza aavega!",
+   "scene": "k",
+   "cam": "close:begum",
+   "pose": {
+    "begum": "open"
+   },
+   "show": [
+    "begum"
+   ]
+  },
+  {
+   "id": "s08",
+   "who": "gwandhi",
+   "mood": "sneaky",
+   "hi": "तौबा तौबा! घंटी वजावां, के चुप कर के घर नस्स जावां?",
+   "ur": "توبہ توبہ! گھنٹی وجاواں، کہ چپ کر کے گھر نس جاواں؟",
+   "sub": "Tauba tauba! Ghanti vajavan, ke chup kar ke ghar nass javan?",
+   "scene": "w",
+   "cam": "close:gwandhi",
+   "pose": {
+    "gwandhi": "ear"
+   },
+   "look": {
+    "gwandhi": "cam"
+   }
+  },
+  {
+   "id": "s09",
+   "who": "begum",
+   "mood": "innocent",
+   "hi": "बस इक वारी सीटी वज जाए जी, फेर कम्म पूरा समझो!",
+   "ur": "بس اک واری سیٹی وج جائے جی، فیر کم پورا سمجھو!",
+   "sub": "Bas ikk vaari seeti vajj jaye ji, pher kamm poora samjho!",
+   "scene": "k",
+   "cam": "close:begum",
+   "pose": {
+    "begum": "open"
+   },
+   "show": [
+    "begum"
+   ]
+  },
+  {
+   "id": "s10",
+   "who": "mian",
+   "mood": "punch",
+   "hi": "सीटी मैं आप वजा दिंदा हां, पर हुण होर नहीं रुकणा!",
+   "ur": "سیٹی میں آپ وجا دیندا ہاں، پر ہن ہور نئیں رکنا!",
+   "sub": "Seeti main aap vaja dinda haan, par hun hor nahi rukna!",
+   "scene": "k",
+   "cam": "close:mian",
+   "pose": {
+    "mian": "raise"
+   },
+   "show": [
+    "mian"
+   ]
+  },
+  {
+   "id": "s11",
+   "who": "gwandhi",
+   "mood": "angry",
+   "hi": "बस भई बस! हुण मैं आप अंदर जा के वेखदा हां!",
+   "ur": "بس بھئی بس! ہن میں آپ اندر جا کے ویکھدا ہاں!",
+   "sub": "Bas bhai bas! Hun main aap andar ja ke vekhda haan!",
+   "scene": "w",
+   "cam": "two",
+   "pose": {
+    "gwandhi": "point"
+   },
+   "look": {
+    "gwandhi": "cam"
+   }
+  },
+  {
+   "id": "s12",
+   "mood": "build",
+   "n": 50,
+   "scene": "t",
+   "cam": "at:-.03,-.42,.78,.62",
+   "high": 0.16
+  },
+  {
+   "id": "s13",
+   "who": "mian",
+   "mood": "party",
+   "hi": "आ जा यार! कुक्कर विच गोश्त है, पर सीटी नहीं वजदी!",
+   "ur": "آ جا یار! ککر وچ گوشت اے، پر سیٹی نئیں وجدی!",
+   "sub": "Aa ja yaar! Cooker vich gosht ae, par seeti nahi vajdi!",
+   "scene": "e",
+   "cam": "two",
+   "hold": {
+    "mian": "cooker"
+   },
+   "pose": {
+    "mian": "lift",
+    "gwandhi": "cheeks",
+    "begum": "hips"
+   },
+   "moods": {
+    "gwandhi": "shock",
+    "begum": "happy"
+   }
+  },
+  {
+   "id": "s14",
+   "who": "gwandhi",
+   "mood": "stare",
+   "hi": "कुक्कर? ते मैं बाहर शरम नाल लाल टमाटर हो गिआ!",
+   "ur": "ککر؟ تے میں باہر شرم نال لال ٹماٹر ہو گیا!",
+   "sub": "Cooker?! Te main bahar sharam naal laal tamatar ho gaya!",
+   "scene": "e",
+   "cam": "close:gwandhi",
+   "pose": {
+    "gwandhi": "cheeks"
+   },
+   "show": [
+    "gwandhi"
+   ],
+   "look": {
+    "gwandhi": "cam"
+   }
+  },
+  {
+   "id": "s15",
+   "who": "gwandhi",
+   "mood": "shock",
+   "hi": "पर भरावा, थल्ले चुल्हा तां किसे ने बालिआ ही नहीं!",
+   "ur": "پر بھراوا، تھلے چولہا تے کسے نے بالیا ای نئیں!",
+   "sub": "Par bhrava, thalle chulha taan kise ne baaleya hi nahi!",
+   "scene": "e",
+   "cam": "med:gwandhi",
+   "pose": {
+    "gwandhi": "point"
+   },
+   "show": [
+    "gwandhi"
+   ],
+   "look": {
+    "gwandhi": "cam"
+   }
+  },
+  {
+   "id": "s16",
+   "mood": "sad",
+   "n": 50,
+   "scene": "tp",
+   "cam": "at:0,-.42,.61,.70",
+   "high": 0.55
+  },
+  {
+   "id": "s17",
+   "who": "begum",
+   "mood": "stare",
+   "hi": "इक घंटा मैं कुक्कर नूं घूरदी रही, ते कुक्कर मैनूं!",
+   "ur": "اک گھنٹہ میں ککر نوں گھوردی رہی، تے ککر مینوں!",
+   "sub": "Ikk ghanta main cooker nu ghoordi rahi, te cooker mainu!",
+   "scene": "e",
+   "cam": "close:begum",
+   "pose": {
+    "begum": "hips"
+   },
+   "show": [
+    "begum"
+   ],
+   "look": {
+    "begum": "cam"
+   }
+  },
+  {
+   "id": "s18",
+   "who": "gwandhi",
+   "mood": "party",
+   "hi": "मैं घरों रोटी खा के औंदा हां, सीटी वजे ते दस्स देणा!",
+   "ur": "میں گھروں روٹی کھا کے آؤندا ہاں، سیٹی وجے تے دس دینا!",
+   "sub": "Main gharon roti kha ke aunda haan, seeti vajje te dass dena!",
+   "scene": "e",
+   "cam": "two",
+   "laugh": true,
+   "hold": {
+    "mian": "cooker"
+   },
+   "pose": {
+    "gwandhi": "open",
+    "mian": "lift",
+    "begum": "cheeks"
+   },
+   "moods": {
+    "mian": "innocent",
+    "begum": "happy"
+   },
+   "look": {
+    "gwandhi": "cam"
+   }
+  }
+ ],
+ "scenes": {
+  "st": {
+   "set": "street",
+   "night": true,
+   "chars": {
+    "gwandhi": [
+     0,
+     0.1,
+     -6
+    ]
+   },
+   "props": [
+    [
+     "wall",
+     [
+      -0.62,
+      1.0,
+      0
+     ]
+    ]
+   ]
+  },
+  "w": {
+   "set": "street",
+   "night": true,
+   "chars": {
+    "gwandhi": [
+     0.05,
+     0.1,
+     -14
+    ]
+   },
+   "props": [
+    [
+     "wall",
+     [
+      -0.62,
+      1.0,
+      0
+     ]
+    ]
+   ]
+  },
+  "k": {
+   "set": "kitchen",
+   "night": true,
+   "chars": {
+    "mian": [
+     -0.42,
+     -0.05,
+     22
+    ],
+    "begum": [
+     0.42,
+     -0.05,
+     -22
+    ]
+   }
+  },
+  "t": {
+   "set": "kitchen",
+   "night": true,
+   "chars": {},
+   "props": [
+    [
+     "table",
+     [
+      0,
+      -0.4,
+      0
+     ]
+    ],
+    [
+     "chulha",
+     [
+      0.1,
+      -0.42,
+      0.56
+     ]
+    ],
+    [
+     "cooker",
+     [
+      -0.05,
+      -0.4,
+      0.658
+     ],
+     -25
+    ]
+   ]
+  },
+  "tp": {
+   "set": "kitchen",
+   "night": true,
+   "chars": {},
+   "props": [
+    [
+     "table",
+     [
+      0,
+      -0.4,
+      0
+     ]
+    ],
+    [
+     "chulha",
+     [
+      0,
+      -0.4,
+      0.56
+     ]
+    ],
+    [
+     "maachis",
+     [
+      0.0,
+      -0.638,
+      0.557
+     ],
+     6
+    ]
+   ]
+  },
+  "e": {
+   "set": "kitchen",
+   "night": true,
+   "chars": {
+    "mian": [
+     -0.68,
+     0.12,
+     20
+    ],
+    "gwandhi": [
+     0,
+     0.12,
+     0
+    ],
+    "begum": [
+     0.68,
+     0.12,
+     -20
+    ]
+   },
+   "props": [
+    [
+     "table",
+     [
+      0,
+      -0.45,
+      0
+     ]
+    ],
+    [
+     "chulha",
+     [
+      0,
+      -0.45,
+      0.56
+     ]
+    ]
+   ]
+  }
+ }
+}

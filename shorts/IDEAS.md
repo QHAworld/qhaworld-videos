@@ -28,8 +28,8 @@
 10. The stuck window on a hot night
 12. The old bed that squeaks (it is the cat)
 13. The carrom game at midnight: "aim slowly, now hit it" (neighbour listens)
-14. The new pressure cooker: "wait for the whistle, do not open it yet"
 15. The wedding turban: twice too long, he turns and turns while she holds the end
+16. The stiff new door lock: "turn it gently, a little to the left" (neighbour listens)
 ## Used
 - comedy: the pickle jar that would not open (neighbour listens at the wall), dm01, 2026-12-25
 - expat: "I am the manager" on the phone, he is the tea man, and home already knew and is proud, ex01, 2026-12-26
@@ -49,3 +49,4 @@
 - comedy: the new wedding shoes that are too tight, a friend waits at the wall, newspaper was still stuffed inside, dm06, 2026-12-30
 - expat: the suitcase is too heavy with presents, so he wears all his own clothes, Ammi thinks he got fat, "you are the present", "then unwrap me, I am melting", ex06, 2026-12-31
 - islamic: Baba leaves a food basket at a neighbour's door at night, stays silent when a friend blames him, next night the boy's own savings are already there, "even my left hand does not know" (Sahih al-Bukhari 660), is06, 2026-12-31
+- comedy: one hour waiting for the pressure cooker to whistle, the invited neighbour listens at the wall, nobody had lit the stove, dm07, 2026-12-31
