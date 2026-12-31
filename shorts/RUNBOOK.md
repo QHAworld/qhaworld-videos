@@ -142,3 +142,6 @@ islamic: #islamic #islamicstory #islamicreminder #muslim #urdustory #moralstory 
   New person `motu` (pardesi wearing all his shirts, same voice and name: never both in one scene). New cast3d keys: `layers` (open shirts one over the other, inner first), `muffler`, `puff` (thicker arms), `fat` (hands kept outside the big body).
   New props `bagopen` (open suitcase full of presents, table at [0,-.45,0], bag at [0,-.45,.56]) and `tolr` / `tolg` (luggage scale with a dial, needle in the red with a fat bag / in the green with a slim one): on the floor in a silent `at:.12,0,.42,1.16` shot, `high` .25.
   ammi beside somebody: no `look` at him (full profile, the glasses stick out), the default look is good.
+- 2026-12-31 is06 Khamosh Neki (islamic): 17 shots, 14 lines, 80.4 s, 31 MB, speech mean .92, scheduled 11:10 (Buffer post 6b35c0f3bb0f54f22da26c4a). Voices 18 min, film 1 h 45, whole run 2 h 20.
+  New prop `thaili` (green money bag, coins in front of it; the old `purse` looks like a clay pot). Red house door of the night street: things on its step at [.42, 1.80, .11], shots `at:.42,1.85,.42,1.15` (basket) and `at:.42,1.80,.24,.66` (bag).
+  beta: mood `sad` in a protest looks bored (half closed eyes), use `innocent`. sunnah.com/bukhari/24/27 does not open, addresses like sunnah.com/bukhari:660 (from the search result) do.

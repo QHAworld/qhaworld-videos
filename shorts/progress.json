@@ -1,7 +1,7 @@
 {
  "next": {
   "expat": 7,
-  "islamic": 6,
+  "islamic": 7,
   "comedy": 7
  },
  "waiting": [],
@@ -146,6 +146,15 @@
    "date": "2026-12-31",
    "seconds": 81.8,
    "posted": "03:09"
+  },
+  {
+   "series": "islamic",
+   "slug": "is06-khamosh-neki",
+   "title": "Khamosh Neki (The Secret Good Deed)",
+   "date": "2026-12-31",
+   "seconds": 80.4,
+   "posted": "11:10",
+   "source": "Sahih al-Bukhari 660"
   }
  ]
 }

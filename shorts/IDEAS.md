@@ -11,7 +11,6 @@
 14. He tells home he eats like a king, then the video call shows the pot
 ## islamic (stories, a quotation only if checked in the run)
 4. The angry man who sat down and stayed silent
-5. A small charity in secret
 7. The borrowed thing that came back late
 9. Thankful with a little: the farmer and the broken cart
 10. Waste at the wedding table
@@ -49,3 +48,4 @@
 - islamic: two old friends silent for six months and neither remembers why, one cup of tea instead of two, the grandson reminds Baba who greets first (Sahih al-Bukhari 6077), is05, 2026-12-30
 - comedy: the new wedding shoes that are too tight, a friend waits at the wall, newspaper was still stuffed inside, dm06, 2026-12-30
 - expat: the suitcase is too heavy with presents, so he wears all his own clothes, Ammi thinks he got fat, "you are the present", "then unwrap me, I am melting", ex06, 2026-12-31
+- islamic: Baba leaves a food basket at a neighbour's door at night, stays silent when a friend blames him, next night the boy's own savings are already there, "even my left hand does not know" (Sahih al-Bukhari 660), is06, 2026-12-31

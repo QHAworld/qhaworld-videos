@@ -1,0 +1,412 @@
+{
+ "series": "islamic",
+ "slug": "is06-khamosh-neki",
+ "title": {
+  "ur": "خاموش نیکی",
+  "sub": "The Secret Good Deed"
+ },
+ "ask": {
+  "ur": "بیٹے کا جواب کیسا لگا؟ کمنٹ کریں",
+  "sub": "Did you like the boy's answer? Comment!"
+ },
+ "caption": "A basket at her door in the night, and nobody knew who left it... then one night someone came before Baba. 🌙\nصدقہ اتنا چھپا کر کہ بائیں ہاتھ کو بھی خبر نہ ہو 🤲 (مفہومِ حدیث، صحیح بخاری 660)\n\n#islamic #islamicstory #islamicreminder #muslim #urdustory #moralstory #sadqa #sabaq #fyp #foryou #viral",
+ "shots": [
+  {
+   "id": "s01",
+   "mood": "calm",
+   "scene": "w",
+   "cam": "wide",
+   "n": 60,
+   "hold": {
+    "baba": "basket"
+   },
+   "pose": {
+    "baba": "carry"
+   },
+   "walk": {
+    "baba": [
+     -0.75,
+     -0.05,
+     0.05,
+     -0.05
+    ],
+    "beta": [
+     -1.35,
+     0.1,
+     -0.55,
+     0.1
+    ]
+   },
+   "moods": {
+    "baba": "calm",
+    "beta": "innocent"
+   }
+  },
+  {
+   "id": "s02",
+   "who": "beta",
+   "mood": "innocent",
+   "hi": "बाबा, यह टोकरी हम किसके लिए ले जा रहे हैं?",
+   "ur": "بابا، یہ ٹوکری ہم کس کے لیے لے جا رہے ہیں؟",
+   "sub": "Baba, who are we taking this basket to?",
+   "scene": "n",
+   "cam": "two",
+   "pose": {
+    "beta": "open",
+    "baba": "carry"
+   },
+   "hold": {
+    "baba": "basket"
+   }
+  },
+  {
+   "id": "s03",
+   "who": "baba",
+   "mood": "calm",
+   "hi": "आहिस्ता बोलो बेटा, कहीं नसीम ख़ाला जाग न जाएं।",
+   "ur": "آہستہ بولو بیٹا، کہیں نسیم خالہ جاگ نہ جائیں۔",
+   "sub": "Speak softly, son, or Aunt Naseem may wake up.",
+   "scene": "n",
+   "cam": "close:baba",
+   "pose": {
+    "baba": "carry"
+   },
+   "show": [
+    "baba"
+   ],
+   "hold": {
+    "baba": "basket"
+   }
+  },
+  {
+   "id": "s04",
+   "mood": "calm",
+   "scene": "d1",
+   "cam": "at:.42,1.85,.42,1.15",
+   "n": 48,
+   "high": 0.35
+  },
+  {
+   "id": "s05",
+   "who": "beta",
+   "mood": "innocent",
+   "hi": "बाबा, दरवाज़ा खटखटाइए, उन्हें पता तो चले किसने दिया!",
+   "ur": "بابا، دروازہ کھٹکھٹائیے، انہیں پتا تو چلے کس نے دیا!",
+   "sub": "Baba, knock on the door, let her know who gave it!",
+   "scene": "n",
+   "cam": "close:beta",
+   "pose": {
+    "beta": "open"
+   },
+   "show": [
+    "beta"
+   ]
+  },
+  {
+   "id": "s06",
+   "who": "baba",
+   "mood": "calm",
+   "hi": "नहीं बेटा, मैं नहीं चाहता कि वह मेरे सामने शर्मिंदा हों।",
+   "ur": "نہیں بیٹا، میں نہیں چاہتا کہ وہ میرے سامنے شرمندہ ہوں۔",
+   "sub": "No, son. I do not want her to feel ashamed in front of me.",
+   "scene": "n",
+   "cam": "two",
+   "pose": {
+    "baba": "heart"
+   },
+   "moods": {
+    "beta": "innocent"
+   }
+  },
+  {
+   "id": "s07",
+   "who": "karim",
+   "mood": "angry",
+   "hi": "बाबा जी, नसीम ख़ाला परेशान हैं, आप उनकी मदद क्यों नहीं करते?",
+   "ur": "بابا جی، نسیم خالہ پریشان ہیں، آپ ان کی مدد کیوں نہیں کرتے؟",
+   "sub": "Baba Ji, Aunt Naseem is in trouble. Why do you not help her?",
+   "scene": "m",
+   "cam": "two",
+   "pose": {
+    "karim": "open"
+   },
+   "label": "Karim Chacha",
+   "moods": {
+    "baba": "calm",
+    "beta": "stare"
+   }
+  },
+  {
+   "id": "s08",
+   "who": "beta",
+   "mood": "innocent",
+   "hi": "करीम चाचा, यह सच नहीं है! मैं आपको बताता हूं!",
+   "ur": "کریم چاچا، یہ سچ نہیں ہے! میں آپ کو بتاتا ہوں!",
+   "sub": "Uncle Karim, that is not true! Let me tell you!",
+   "scene": "m",
+   "cam": "close:beta",
+   "pose": {
+    "beta": "open"
+   },
+   "show": [
+    "beta"
+   ],
+   "look": {
+    "beta": [
+     0.6,
+     -0.7,
+     1.35
+    ]
+   }
+  },
+  {
+   "id": "s09",
+   "who": "baba",
+   "mood": "calm",
+   "hi": "रहने दो बेटा, अल्लाह जानता है, बस यही काफ़ी है।",
+   "ur": "رہنے دو بیٹا، اللہ جانتا ہے، بس یہی کافی ہے۔",
+   "sub": "Let it be, son. Allah knows, and that is enough.",
+   "scene": "m",
+   "cam": "close:baba",
+   "pose": {
+    "baba": "heart"
+   },
+   "show": [
+    "baba"
+   ],
+   "look": {
+    "baba": [
+     0.1,
+     -0.8,
+     1.15
+    ]
+   }
+  },
+  {
+   "id": "s10",
+   "who": "beta",
+   "mood": "innocent",
+   "hi": "बाबा, आपने करीम चाचा को सच क्यों नहीं बताया?",
+   "ur": "بابا، آپ نے کریم چاچا کو سچ کیوں نہیں بتایا؟",
+   "sub": "Baba, why did you not tell Uncle Karim the truth?",
+   "scene": "h",
+   "cam": "two",
+   "pose": {
+    "beta": "open"
+   }
+  },
+  {
+   "id": "s11",
+   "who": "baba",
+   "mood": "calm",
+   "hi": "हदीस में है, क़यामत के दिन अल्लाह उसे अपने साये में रखेगा,",
+   "ur": "حدیث میں ہے، قیامت کے دن اللہ اسے اپنے سائے میں رکھے گا،",
+   "sub": "A hadith teaches: on the Day of Judgement Allah will shade the one",
+   "scene": "h",
+   "cam": "close:baba",
+   "pose": {
+    "baba": "open"
+   },
+   "show": [
+    "baba"
+   ],
+   "source": "Meaning of the hadith: Sahih al-Bukhari 660"
+  },
+  {
+   "id": "s12",
+   "who": "baba",
+   "mood": "happy",
+   "hi": "जिसने सदक़ा इतना छुपाकर दिया कि बाएं हाथ को भी ख़बर न हुई।",
+   "ur": "جس نے صدقہ اتنا چھپا کر دیا کہ بائیں ہاتھ کو بھی خبر نہ ہوئی۔",
+   "sub": "who gave charity so secretly that even his left hand did not know.",
+   "scene": "h",
+   "cam": "two",
+   "pose": {
+    "baba": "heart"
+   },
+   "source": "Meaning of the hadith: Sahih al-Bukhari 660",
+   "moods": {
+    "beta": "happy"
+   }
+  },
+  {
+   "id": "s13",
+   "mood": "build",
+   "scene": "d2",
+   "cam": "at:.42,1.80,.24,.66",
+   "n": 48,
+   "high": 0.3
+  },
+  {
+   "id": "s14",
+   "who": "baba",
+   "mood": "innocent",
+   "hi": "यह थैली किसकी है बेटा? आज हमसे पहले कौन आया?",
+   "ur": "یہ تھیلی کس کی ہے بیٹا؟ آج ہم سے پہلے کون آیا؟",
+   "sub": "Whose purse is this, son? Who came here before us today?",
+   "scene": "n",
+   "cam": "two",
+   "pose": {
+    "baba": "carry"
+   },
+   "hold": {
+    "baba": "basket"
+   },
+   "moods": {
+    "beta": "sneaky"
+   }
+  },
+  {
+   "id": "s15",
+   "who": "beta",
+   "mood": "happy",
+   "hi": "मैं कैसे बताऊं बाबा? मेरे बाएं हाथ को भी ख़बर नहीं!",
+   "ur": "میں کیسے بتاؤں بابا؟ میرے بائیں ہاتھ کو بھی خبر نہیں!",
+   "sub": "How can I say, Baba? Even my left hand does not know!",
+   "scene": "n",
+   "cam": "close:beta",
+   "pose": {
+    "beta": "open"
+   },
+   "show": [
+    "beta"
+   ]
+  },
+  {
+   "id": "s16",
+   "who": "baba",
+   "mood": "happy",
+   "hi": "शाबाश मेरे बेटे! अल्लाह तुम्हारी यह नेकी क़बूल करे।",
+   "ur": "شاباش میرے بیٹے! اللہ تمہاری یہ نیکی قبول کرے۔",
+   "sub": "Well done, my son! May Allah accept this good deed of yours.",
+   "scene": "n",
+   "cam": "close:baba",
+   "pose": {
+    "baba": "dua"
+   },
+   "show": [
+    "baba"
+   ]
+  },
+  {
+   "id": "s17",
+   "who": "baba",
+   "mood": "happy",
+   "hi": "आज एक नेकी ऐसी कीजिए, जो सिर्फ़ अल्लाह को मालूम हो।",
+   "ur": "آج ایک نیکی ایسی کیجیے، جو صرف اللہ کو معلوم ہو۔",
+   "sub": "Do one good deed today that only Allah knows about.",
+   "scene": "h",
+   "cam": "two",
+   "pose": {
+    "baba": "open"
+   },
+   "moods": {
+    "beta": "happy"
+   },
+   "look": {
+    "baba": "cam",
+    "beta": "cam"
+   },
+   "tail": 0.9
+  }
+ ],
+ "scenes": {
+  "w": {
+   "set": "street",
+   "night": true,
+   "chars": {
+    "baba": [
+     0.05,
+     -0.05,
+     20
+    ],
+    "beta": [
+     -0.55,
+     0.1,
+     20
+    ]
+   }
+  },
+  "n": {
+   "set": "street",
+   "night": true,
+   "chars": {
+    "baba": [
+     -0.42,
+     -0.05,
+     22
+    ],
+    "beta": [
+     0.42,
+     -0.05,
+     -22
+    ]
+   }
+  },
+  "d1": {
+   "set": "street",
+   "night": true,
+   "chars": {},
+   "props": [
+    [
+     "basket",
+     [
+      0.42,
+      1.85,
+      0.11
+     ]
+    ]
+   ]
+  },
+  "d2": {
+   "set": "street",
+   "night": true,
+   "chars": {},
+   "props": [
+    [
+     "thaili",
+     [
+      0.42,
+      1.8,
+      0.11
+     ]
+    ]
+   ]
+  },
+  "m": {
+   "set": "market",
+   "chars": {
+    "baba": [
+     -0.68,
+     0.1,
+     20
+    ],
+    "beta": [
+     0,
+     -0.02,
+     0
+    ],
+    "karim": [
+     0.68,
+     0.1,
+     -22
+    ]
+   }
+  },
+  "h": {
+   "set": "courtyard",
+   "chars": {
+    "baba": [
+     -0.42,
+     -0.05,
+     22
+    ],
+    "beta": [
+     0.42,
+     -0.05,
+     -22
+    ]
+   }
+  }
+ }
+}

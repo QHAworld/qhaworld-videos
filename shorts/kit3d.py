@@ -356,6 +356,9 @@ def prop(kind, **k):
     elif kind == 'money':
         for i in range(6): box('note', (.16, .075, .004), mat('note', '#5f9c6a', .8, col2='#8fc49a', scale=30), o, (.004 * i, .003 * i, .006 * i), (0, 0, .07 * i), bev=0)
     elif kind == 'purse': lathe('purse', [(0, .06, .05), (.05, .095, .08), (.11, .08, .065), (.135, .035, .03), (.165, .06, .05)], mat('leather', '#8a4f2a', .6, noise=.3, scale=60), o); tubes('tie', [[(.036 * math.cos(a), .031 * math.sin(a), .135, 1) for a in np.linspace(0, 6.6, 14)]], mat('gold', '#e8b23a', .25, metal=1), .006, o)
+    elif kind == 'thaili':                                           # green cloth money bag with a gold cord, coins lying in front of it (-y)
+        lathe('thb', [(0, .05, .045), (.012, .085, .075), (.05, .105, .092), (.09, .088, .078), (.120, .040, .036), (.130, .030, .028), (.142, .040, .036), (.172, .068, .060), (.178, .060, .052)], mat('thcl', '#1f8a5a', .85, noise=.3, scale=60), o, fold=.05, k=9); lathe('thc', [(.122, .038, .034), (.130, .042, .038), (.138, .038, .034)], mat('gold', '#e8b23a', .25, metal=1), o)
+        G = mat('gold', '#e8b23a', .25, metal=1); [cyl('coin', .026, .007, G, o, (x, y, z)) for x, y, z in ((-.10, -.10, .004), (-.055, -.125, .004), (-.075, -.11, .011), (.03, -.13, .004), (.085, -.105, .004), (.125, -.07, .004))]
     elif kind == 'coins': [cyl('coin', .028, .008, mat('gold', '#e8b23a', .25, metal=1), o, (.03 * math.cos(i * 2.4), .03 * math.sin(i * 2.4), .006 + .006 * i)) for i in range(7)]
     elif kind == 'roti': cyl('plate', .15, .014, mat('steel', '#b9bcc2', .25, metal=1), o, (0, 0, .007)); [cyl('roti', .115, .010, mat('roti', '#e3bd80', .9, col2='#a8743c', scale=16), o, (.008 * i, 0, .022 + .011 * i)) for i in range(3)]
     elif kind == 'cup': lathe('cup', [(0, .03, .03), (.01, .038, .038), (.075, .045, .045)], mat('cupm', '#f4f0e6', .3, coat=.5), o); cyl('tea', .038, .004, mat('tea', '#9a5a2c', .2), o, (0, 0, .068))
