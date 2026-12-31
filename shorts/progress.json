@@ -1,6 +1,6 @@
 {
  "next": {
-  "expat": 7,
+  "expat": 8,
   "islamic": 7,
   "comedy": 8
  },
@@ -163,6 +163,14 @@
    "date": "2026-12-31",
    "seconds": 85.4,
    "posted": "19:16"
+  },
+  {
+   "series": "expat",
+   "slug": "ex07-sab-gulabi",
+   "title": "Sab Gulabi Ho Gaya!",
+   "date": "2027-01-01",
+   "seconds": 77.3,
+   "posted": "03:19"
   }
  ]
 }

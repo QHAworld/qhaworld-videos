@@ -163,5 +163,54 @@
   "belly": 0.25,
   "browr": 0.013,
   "blush": "#c4755a"
+ },
+ "gmian": {
+  "skin": "#c98a5e",
+  "cloth": "#f48fb8",
+  "cloth2": "#d9608f",
+  "trouser": "#f9cfdf",
+  "style": "curly",
+  "moustache": 2,
+  "belly": 0.9,
+  "bignose": true,
+  "browr": 0.016,
+  "blush": "#cf7f5c"
+ },
+ "gpardesi": {
+  "skin": "#bd7f55",
+  "cloth": "#ef7fae",
+  "cloth2": "#c94f82",
+  "uniform": true,
+  "trouser": "#e79ab9",
+  "style": "short",
+  "moustache": 1,
+  "belly": 0.1,
+  "browr": 0.013,
+  "blush": "#c4755a"
+ },
+ "gdost": {
+  "skin": "#c48a60",
+  "cloth": "#f7a9c8",
+  "cloth2": "#d9608f",
+  "uniform": true,
+  "trouser": "#dd86aa",
+  "style": "bald",
+  "beard": 0.8,
+  "belly": 1.0,
+  "bignose": true,
+  "browr": 0.015,
+  "blush": "#cf7f5c"
+ },
+ "begumf": {
+  "skin": "#d9a076",
+  "cloth": "#1f7f86",
+  "cloth2": "#e8b23a",
+  "scarf": "#3fa9a4",
+  "lash": true,
+  "lips": "#b23a4a",
+  "earrings": true,
+  "browr": 0.0085,
+  "belly": 0.1,
+  "blush": "#e08a76"
  }
 }

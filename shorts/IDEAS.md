@@ -4,7 +4,7 @@
 5. The room-mate's alarm rings for everybody except the room-mate
 6. Vacation leave approved: he packs four months early
 7. Sending a photo home: borrowing one good jacket for the whole room
-8. The laundry day mix-up: the whole dorm in pink
+15. One blanket and one heater in the desert winter
 9. Counting days on the wall calendar, and the calendar is last year's
 12. Eid far from home: the room becomes a family
 13. The room's tea turn: everybody remembers it was somebody else's
@@ -50,3 +50,4 @@
 - expat: the suitcase is too heavy with presents, so he wears all his own clothes, Ammi thinks he got fat, "you are the present", "then unwrap me, I am melting", ex06, 2026-12-31
 - islamic: Baba leaves a food basket at a neighbour's door at night, stays silent when a friend blames him, next night the boy's own savings are already there, "even my left hand does not know" (Sahih al-Bukhari 660), is06, 2026-12-31
 - comedy: one hour waiting for the pressure cooker to whistle, the invited neighbour listens at the wall, nobody had lit the stove, dm07, 2026-12-31
+- expat: laundry day, the red chunni bought for Begum turns the whole room pink, "duty or a wedding?", "it is my chunni's colour, I am with you", ex07, 2027-01-01

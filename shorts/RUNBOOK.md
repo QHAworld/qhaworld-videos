@@ -149,3 +149,7 @@ islamic: #islamic #islamicstory #islamicreminder #muslim #urdustory #moralstory 
   New person `gwandhi` (neighbour, cream shirt and blue vest; voice of pardesi, so never with pardesi, chowkidar or motu in one film). 15 lines came to 92.5 s: 14 lines are enough when each has 4-6 s.
   New props `cooker` (pressure cooker; `hold` "cooker" with pose lift), `chulha` (cold two-burner stove, burners at x -.15 / .15, a pot stands .098 above its base), `chulhaj` (left burner burning, never drawn yet: preview it first), `maachis` (match box).
   The word "samjho" in a second Urdu line climbed into the first one: make.py now spaces the lines wider when that happens.
+- 2026-12-31 ex07 Sab Gulabi (expat): 17 shots, 14 lines, 77.3 s, 29 MB, speech mean .89, scheduled for 2027-01-01 03:19 (Buffer post 6b36ac34e2ea5b4836768fde). Voices 13 min, film 1 h 15 (one machine restart, resumed), whole run 1 h 45.
+  New looks (same voices and names as the originals, never both in one scene): `gmian`, `gpardesi`, `gdost` (all in pink), `begumf` (begum in teal, because the usual begum wears pink).
+  New props `tubw` (wash tub with white washing) and `tub` (red chunni thrown in) on a table at [0,-.45,.56], `tubp` (all pink, never drawn yet: preview it first), `rassi` (clothes line with pink shirts and the red chunni, at [0,.3,1.75], shot `at:0,.3,1.42,1.75` with `high` 0).
+  An `ask` of 5 Urdu words with Comment fits one line. Changing only `ask` needs just `render` and `check`.

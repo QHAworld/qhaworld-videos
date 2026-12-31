@@ -1,0 +1,446 @@
+{
+ "series": "expat",
+ "slug": "ex07-sab-gulabi",
+ "title": {
+  "ur": "سب گلابی ہو گیا!",
+  "sub": "Sab Gulabi Ho Gaya!"
+ },
+ "ask": {
+  "ur": "کپڑے کون دھوندا اے؟ کمنٹ کرو!",
+  "sub": "Who washes your clothes? Comment!"
+ },
+ "caption": "Ikk laal chunni... te poora kamra gulabi! 😂🌸 Hun duty te jaiye ya baraat te? 🤣\nبیگم دی لال چنی نے سارے کمرے نوں گلابی کر دتا! 😂❤️\n\n#pardesi #gulflife #saudiarabia #expatlife #overseaspakistani #punjabicomedy #desicomedy #funnyvideos #fyp #foryou #viral",
+ "shots": [
+  {
+   "id": "s01",
+   "mood": "party",
+   "scene": "w",
+   "cam": "two",
+   "n": 60,
+   "pose": {
+    "pardesi": "cheer"
+   },
+   "look": {
+    "pardesi": "cam"
+   }
+  },
+  {
+   "id": "s02",
+   "mood": "party",
+   "scene": "w",
+   "cam": "med:pardesi",
+   "who": "pardesi",
+   "hi": "यारो, अज सारे कमरे दे कपड़े मैं धोवांगा!",
+   "ur": "یارو، اج سارے کمرے دے کپڑے میں دھوواں گا!",
+   "sub": "Yaaro, ajj saare kamre de kapde main dhovanga!",
+   "show": [
+    "pardesi"
+   ],
+   "look": {
+    "pardesi": "cam"
+   }
+  },
+  {
+   "id": "s03",
+   "mood": "stare",
+   "scene": "d",
+   "cam": "two",
+   "who": "mian",
+   "hi": "मेरी चिट्टी कमीज़ वी धो दे, कल वड्डे साहब आ रहे ने!",
+   "ur": "میری چٹی قمیض وی دھو دے، کل وڈے صاحب آ رہے نیں!",
+   "sub": "Meri chitti kameez vi dho de, kal wadde sahab aa rahe ne!",
+   "label": "Ustaad",
+   "pose": {
+    "mian": "hips",
+    "dost": "down",
+    "pardesi": "open"
+   },
+   "moods": {
+    "pardesi": "happy"
+   }
+  },
+  {
+   "id": "s04",
+   "mood": "innocent",
+   "scene": "d",
+   "cam": "close:dost",
+   "who": "dost",
+   "hi": "ते मेरी नवीं बनियान वी, पर ज़रा ध्यान नाल धोवीं!",
+   "ur": "تے میری نویں بنیان وی، پر ذرا دھیان نال دھوویں!",
+   "sub": "Te meri navi banyan vi, par zara dhyaan naal dhovin!",
+   "show": [
+    "dost"
+   ],
+   "look": {
+    "dost": "cam"
+   },
+   "pose": {
+    "dost": "open"
+   }
+  },
+  {
+   "id": "s05",
+   "mood": "sneaky",
+   "scene": "w",
+   "cam": "med:pardesi",
+   "who": "pardesi",
+   "hi": "ते नाल ही बेगम वास्ते लई लाल चुन्नी वी धो दिंदा हां!",
+   "ur": "تے نال ای بیگم واسطے لئی لال چنی وی دھو دیندا واں!",
+   "sub": "Te naal hi begum vaaste layi laal chunni vi dho dinda haan!",
+   "show": [
+    "pardesi"
+   ],
+   "look": {
+    "pardesi": "cam"
+   },
+   "pose": {
+    "pardesi": "think"
+   }
+  },
+  {
+   "id": "s06",
+   "mood": "build",
+   "scene": "t1",
+   "cam": "at:0,-.42,.70,.80",
+   "n": 46,
+   "high": 0.42
+  },
+  {
+   "id": "s07",
+   "mood": "shock",
+   "scene": "l",
+   "cam": "at:0,.3,1.42,1.75",
+   "n": 54,
+   "high": 0
+  },
+  {
+   "id": "s08",
+   "mood": "shock",
+   "scene": "g",
+   "cam": "two",
+   "who": "gdost",
+   "hi": "ओए! एह की? मेरी चिट्टी बनियान गुलाबी हो गई!",
+   "ur": "اوئے! ایہہ کی؟ میری چٹی بنیان گلابی ہو گئی!",
+   "sub": "Oye! Eh ki? Meri chitti banyan gulabi ho gayi!",
+   "pose": {
+    "gdost": "cheeks",
+    "gmian": "hips",
+    "gpardesi": "down"
+   },
+   "moods": {
+    "gmian": "stare",
+    "gpardesi": "innocent"
+   }
+  },
+  {
+   "id": "s09",
+   "mood": "angry",
+   "scene": "g",
+   "cam": "close:gmian",
+   "who": "gmian",
+   "hi": "मेरी कमीज़ वी गुलाबी! कल साहब नूं की मुंह दिखावांगा?",
+   "ur": "میری قمیض وی گلابی! کل صاحب نوں کی منہ دکھاواں گا؟",
+   "sub": "Meri kameez vi gulabi! Kal sahab nu ki munh dikhavanga?",
+   "show": [
+    "gmian"
+   ],
+   "look": {
+    "gmian": "cam"
+   },
+   "label": "Ustaad",
+   "pose": {
+    "gmian": "hips"
+   }
+  },
+  {
+   "id": "s10",
+   "mood": "sad",
+   "scene": "g",
+   "cam": "close:gpardesi",
+   "who": "gpardesi",
+   "hi": "माफ़ करो यारो, लाल चुन्नी ने सारा रंग छड्ड दित्ता!",
+   "ur": "معاف کرو یارو، لال چنی نے سارا رنگ چھڈ دتا!",
+   "sub": "Maaf karo yaaro, laal chunni ne saara rang chhadd ditta!",
+   "show": [
+    "gpardesi"
+   ],
+   "look": {
+    "gpardesi": "cam"
+   },
+   "pose": {
+    "gpardesi": "dua"
+   }
+  },
+  {
+   "id": "s11",
+   "mood": "stare",
+   "scene": "g",
+   "cam": "close:gdost",
+   "who": "gdost",
+   "hi": "हुण असीं ड्यूटी ते जावांगे, या किसे दी बरात ते?",
+   "ur": "ہن اسیں ڈیوٹی تے جاواں گے، یا کسے دی برات تے؟",
+   "sub": "Hun assi duty te javange, ya kise di baraat te?",
+   "show": [
+    "gdost"
+   ],
+   "look": {
+    "gdost": "cam"
+   },
+   "pose": {
+    "gdost": "open"
+   }
+  },
+  {
+   "id": "s12",
+   "mood": "party",
+   "scene": "h",
+   "cam": "med:begumf",
+   "who": "begumf",
+   "hi": "हाए! तुसीं सारे गुलाबी क्यों हो? किस दा विआह है?",
+   "ur": "ہائے! تسیں سارے گلابی کیوں او؟ کس دا ویاہ اے؟",
+   "sub": "Haye! Tusi saare gulabi kyon ho? Kis da viyah ae?",
+   "show": [
+    "begumf"
+   ],
+   "look": {
+    "begumf": "cam"
+   },
+   "pose": {
+    "begumf": "phone"
+   },
+   "hold": {
+    "begumf": "phone:r"
+   }
+  },
+  {
+   "id": "s13",
+   "mood": "sad",
+   "scene": "g",
+   "cam": "two",
+   "who": "gpardesi",
+   "hi": "तेरे वास्ते लाल चुन्नी लई सी, ओस ने सानूं वी रंग दित्ता!",
+   "ur": "تیرے واسطے لال چنی لئی سی، اوس نے سانوں وی رنگ دتا!",
+   "sub": "Tere vaaste laal chunni layi si, os ne saanu vi rang ditta!",
+   "pose": {
+    "gpardesi": "phone",
+    "gmian": "hips",
+    "gdost": "cheeks"
+   },
+   "hold": {
+    "gpardesi": "phone:r"
+   },
+   "moods": {
+    "gmian": "stare",
+    "gdost": "innocent"
+   }
+  },
+  {
+   "id": "s14",
+   "mood": "calm",
+   "scene": "h",
+   "cam": "close:begumf",
+   "who": "begumf",
+   "hi": "झल्ले! एह मेरी चुन्नी दा रंग है, समझो मैं तुहाडे नाल हां!",
+   "ur": "جھلے! ایہہ میری چنی دا رنگ اے، سمجھو میں تہاڈے نال آں!",
+   "sub": "Jhalle! Eh meri chunni da rang ae, samjho main tuhade naal haan!",
+   "show": [
+    "begumf"
+   ],
+   "look": {
+    "begumf": "cam"
+   },
+   "pose": {
+    "begumf": "phone"
+   },
+   "hold": {
+    "begumf": "phone:r"
+   }
+  },
+  {
+   "id": "s15",
+   "mood": "happy",
+   "scene": "g",
+   "cam": "close:gpardesi",
+   "who": "gpardesi",
+   "hi": "सच्ची? फिर तां मैं एह कमीज़ कदे नहीं धोवांगा!",
+   "ur": "سچی؟ فیر تے میں ایہہ قمیض کدے نئیں دھوواں گا!",
+   "sub": "Sacchi? Fer taan main eh kameez kade nahi dhovanga!",
+   "show": [
+    "gpardesi"
+   ],
+   "look": {
+    "gpardesi": "cam"
+   },
+   "pose": {
+    "gpardesi": "heart"
+   }
+  },
+  {
+   "id": "s16",
+   "mood": "shock",
+   "scene": "g",
+   "cam": "close:gdost",
+   "who": "gdost",
+   "hi": "कदे नहीं? ओ यार, असीं वी इसे कमरे विच सौंदे हां!",
+   "ur": "کدے نئیں؟ او یار، اسیں وی ایسے کمرے وچ سوندے آں!",
+   "sub": "Kade nahi? O yaar, assi vi ise kamre vich saunde haan!",
+   "show": [
+    "gdost"
+   ],
+   "look": {
+    "gdost": "cam"
+   },
+   "pose": {
+    "gdost": "cheeks"
+   }
+  },
+  {
+   "id": "s17",
+   "mood": "punch",
+   "scene": "g",
+   "cam": "two",
+   "who": "gmian",
+   "hi": "भाभी जी, अगली वार चिट्टी चुन्नी मंगवाणा!",
+   "ur": "بھابھی جی، اگلی وار چٹی چنی منگوانا!",
+   "sub": "Bhabhi ji, agli vaar chitti chunni mangvana!",
+   "label": "Ustaad",
+   "laugh": true,
+   "pose": {
+    "gmian": "dua",
+    "gdost": "open",
+    "gpardesi": "cheeks"
+   },
+   "moods": {
+    "gdost": "party",
+    "gpardesi": "happy"
+   },
+   "look": {
+    "gmian": "cam",
+    "gdost": "cam",
+    "gpardesi": "cam"
+   }
+  }
+ ],
+ "scenes": {
+  "w": {
+   "set": "dorm",
+   "night": true,
+   "chars": {
+    "pardesi": [
+     0,
+     0.05,
+     4
+    ]
+   },
+   "props": [
+    [
+     "table",
+     [
+      0,
+      -0.45,
+      0
+     ]
+    ],
+    [
+     "tubw",
+     [
+      0,
+      -0.45,
+      0.56
+     ]
+    ]
+   ]
+  },
+  "d": {
+   "set": "dorm",
+   "night": true,
+   "chars": {
+    "dost": [
+     -0.7,
+     0.05,
+     20
+    ],
+    "mian": [
+     -0.02,
+     0,
+     0
+    ],
+    "pardesi": [
+     0.74,
+     0.05,
+     -20
+    ]
+   }
+  },
+  "g": {
+   "set": "dorm",
+   "night": true,
+   "chars": {
+    "gdost": [
+     -0.7,
+     0.05,
+     20
+    ],
+    "gmian": [
+     -0.02,
+     0,
+     0
+    ],
+    "gpardesi": [
+     0.74,
+     0.05,
+     -20
+    ]
+   }
+  },
+  "t1": {
+   "set": "dorm",
+   "night": true,
+   "chars": {},
+   "props": [
+    [
+     "table",
+     [
+      0,
+      -0.45,
+      0
+     ]
+    ],
+    [
+     "tub",
+     [
+      0,
+      -0.45,
+      0.56
+     ]
+    ]
+   ]
+  },
+  "l": {
+   "set": "dorm",
+   "night": true,
+   "chars": {},
+   "props": [
+    [
+     "rassi",
+     [
+      0,
+      0.3,
+      1.75
+     ]
+    ]
+   ]
+  },
+  "h": {
+   "set": "living",
+   "night": true,
+   "chars": {
+    "begumf": [
+     0,
+     0,
+     -6
+    ]
+   }
+  }
+ }
+}

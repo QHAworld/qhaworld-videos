@@ -58,5 +58,25 @@
   "name": "Gwandhi",
   "color": "#7ed0ff",
   "ref": "pardesi"
+ },
+ "gmian": {
+  "name": "Mian",
+  "color": "#ffd23f",
+  "ref": "mian"
+ },
+ "gpardesi": {
+  "name": "Pardesi",
+  "color": "#ffd23f",
+  "ref": "pardesi"
+ },
+ "gdost": {
+  "name": "Dost",
+  "color": "#7ed0ff",
+  "ref": "dost"
+ },
+ "begumf": {
+  "name": "Begum",
+  "color": "#ff7eb3",
+  "ref": "begum"
  }
 }

@@ -555,6 +555,27 @@ def prop(kind, **k):
         if kind == 'chulhaj': [ball('chf', (.008, .008, .020), mat('flameb', '#4aa3ff', .5, emit=6.), o, (-.15 + .056 * math.cos(i * .524), .02 + .056 * math.sin(i * .524), .090), seg=10) for i in range(12)]
     elif kind == 'maachis':                                          # closed, unused match box
         box('mb', (.115, .070, .034), mat('gift', '#3f7f9b', .6), o, (0, 0, .018), bev=.003); box('mbl', (.085, .048, .003), mat('gold', '#e8b23a', .25, metal=1), o, (0, 0, .036), bev=0); box('mbs', (.112, .003, .026), mat('leather', '#8a4f2a', .6, noise=.3, scale=60), o, (0, -.036, .018), bev=0)
+    elif kind in ('tubw', 'tub', 'tubp'):                             # blue wash tub on a table: 'tubw' white washing, 'tub' = the same with a red chunni thrown in, 'tubp' = everything came out pink
+        B = mat('tubb', '#2f7fb5', .35, coat=.4); lathe('tb', [(0, .19, .15), (.02, .20, .16), (.17, .27, .21), (.19, .285, .225)], B, o, n=48, sub=1, caps=False, solid=.012); cyl('tbf', .19, .01, B, o, (0, 0, .01)); [ball('tbh', (.045, .03, .016), B, o, (k * .30, 0, .175)) for k in (-1, 1)]
+        pk = kind == 'tubp'; A = mat('wpink' if pk else 'wwhite', '#f48fb8' if pk else '#f6f4ee', .9, .4, noise=.5, scale=60); A2 = mat('wpink2' if pk else 'wwhite2', '#f7b3cd' if pk else '#e3e6ea', .9, .4, noise=.5, scale=60); cyl('tbw', .245, .01, mat('wapink' if pk else 'water', '#ef7fae' if pk else '#bfe0ee', .1), o, (0, 0, .135)).scale = (1, .78, 1)
+        from mathutils import noise as mn
+        for i, (x, y, z, r) in enumerate(((-.13, .03, .17, .10), (.02, .06, .20, .12), (.14, .03, .17, .10), (-.05, -.06, .19, .10), (.09, -.07, .17, .09), (-.16, -.05, .15, .07))):
+            q = ball('tbc', (r, r * .9, r * .75), A if i % 2 else A2, o, (x, y, z), (i, i * .7, i * 1.3), seg=40)
+            for v in q.data.vertices: n = v.co.normalized(); v.co *= 1 + .30 * abs(mn.noise(n * 2.6 + Vector((i * 3., 1, 2)))) + .10 * mn.noise(n * 6 + Vector((i, 4, 2)))
+        W = mat('foam', '#ffffff', .2, coat=.6); rg = random.Random(4); [ball('tbs', rg.uniform(.010, .026), W, o, (.235 * math.cos(a), .180 * math.sin(a), .172 + rg.uniform(0, .02)), seg=14) for a in np.linspace(0, 6.1, 34)]
+        if kind != 'tubw':
+            R = mat('chunni', '#d3122a', .7, .5, noise=.3, scale=90); G = mat('gold', '#e8b23a', .25, metal=1); P = [(-.10, .02, .30), (.0, -.05, .315), (.07, -.13, .285), (.10, -.215, .235), (.115, -.262, .185), (.12, -.262, .11), (.125, -.255, .04)]
+            Rr = [[(x + (u - .5) * (.10 + .022 * i), y - .010 * math.sin(u * 19), z + (.010 * math.sin(u * 19) if i < 4 else 0)) for u in np.linspace(0, 1, 34)] for i, (x, y, z) in enumerate(P)]; V, F = grid(Rr, False, False); mesh('chu', V, F, R, o, sub=1, solid=.008); tubes('chg', [[(x, y - .006, z, 1) for x, y, z in Rr[-1]]], G, .007, o)
+    elif kind == 'rassi':                                            # clothes line 1.7 m wide, everything on it pink, one red chunni in the middle; rope at the origin, clothes hang down .5
+        A = mat('wpink', '#f48fb8', .9, .4); A2 = mat('wpink2', '#f7b3cd', .9, .4); R = mat('chunni', '#d3122a', .7, .5); G = mat('gold', '#e8b23a', .25, metal=1); PG = mat('peg', '#e8c27a', .6); tubes('rs', [[(x, 0, -.02 * (1 - (x / 1.3) ** 2), 1) for x in np.linspace(-1.3, 1.3, 20)]], mat('rope', '#d8cdbb', .8), .006, o)
+        def pan(T1, T2, B2, B1, m, f=5, amp=.014):                   # a hanging piece of cloth between 4 corners (x, z), folds grow to the hem
+            Rr = [[((T1[0] * (1 - u) + T2[0] * u) * (1 - w) + (B1[0] * (1 - u) + B2[0] * u) * w, amp * (.25 + w) * math.sin(u * f * 3.14), (T1[1] * (1 - u) + T2[1] * u) * (1 - w) + (B1[1] * (1 - u) + B2[1] * u) * w) for u in np.linspace(0, 1, 26)] for w in np.linspace(0, 1, 10)]; V, F = grid(Rr, False, False); mesh('pn', V, F, m, o, sub=1, solid=.010)
+        def peg(*X): [box('pg', (.014, .030, .055), PG, o, (x, -.004, -.012), bev=.004) for x in X]
+        for x, m in ((-.56, A), (.56, A2)):                            # shirts
+            pan((x - .15, -.02), (x + .15, -.02), (x + .16, -.50), (x - .16, -.50), m); pan((x - .15, -.02), (x - .12, -.14), (x - .20, -.30), (x - .27, -.24), m, 1); pan((x + .12, -.14), (x + .15, -.02), (x + .27, -.24), (x + .20, -.30), m, 1); peg(x - .12, x + .12)
+            tubes('co', [[(x + .055 * math.cos(a), -.016, -.03 + .035 * math.sin(a), 1) for a in np.linspace(3.14, 6.28, 12)]], mat('wpd', '#d9608f', .8), .009, o); [ball('bn', (.009, .005, .009), mat('wpd', '#d9608f', .8), o, (x, -.026, -.12 - .08 * i), seg=12) for i in range(4)]
+        pan((-.17, -.02), (.17, -.02), (.19, -.60), (-.19, -.60), R, 7); tubes('cg', [[(x, -.016 - .010 * abs(math.sin(x * 40)), -.585, 1) for x in np.linspace(-.185, .185, 40)]], G, .009, o); peg(-.15, .15)
+        for x in (-.245, .245): pan((x - .03, -.02), (x + .03, -.02), (x + .03, -.17), (x - .03, -.17), A2, 1, .004); ball('sk', (.030, .055, .026), A2, o, (x, -.03, -.175)); peg(x)
     elif kind == 'wall':  box('pw', (.10, 2.4, 3.0), mat('mudw', '#c99a6a', .95, noise=.6, scale=8), o, (0, .2, 1.5), bev=.01)
     elif kind == 'table': table((0, 0), **k); [setattr(x, 'parent', o) for x in bpy.data.objects if x.parent is None and x.name.split('.')[0] in ('top', 'tc', 'tl')]
     else: raise SystemExit('unknown prop ' + kind)
