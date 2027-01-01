@@ -1,0 +1,474 @@
+{
+ "series": "expat",
+ "slug": "ex08-purana-calendar",
+ "title": {
+  "ur": "چھٹی کدوں اے؟",
+  "sub": "Chhutti Kadon Ae?"
+ },
+ "ask": {
+  "ur": "تہاڈی چھٹی کدوں اے؟ کمنٹ کرو!",
+  "sub": "When is YOUR leave? Comment!"
+ },
+ "caption": "Poora saal peya ae... ya chhutti kal ae? 😂📅 Calendar dekh ke rona! 🤣\nکیلنڈر پرانا سی، پر بیگم دا انتظار صحیح سی! 😂❤️\n\n#pardesi #gulflife #saudiarabia #expatlife #overseaspakistani #punjabicomedy #desicomedy #funnyvideos #fyp #foryou #viral",
+ "shots": [
+  {
+   "id": "s01",
+   "mood": "sad",
+   "scene": "c",
+   "cam": "two",
+   "n": 60,
+   "pose": {
+    "pardesi": "cheeks"
+   },
+   "look": {
+    "pardesi": "cam"
+   }
+  },
+  {
+   "id": "s02",
+   "mood": "sad",
+   "scene": "c",
+   "cam": "med:pardesi",
+   "who": "pardesi",
+   "hi": "हाए ओए रब्बा! छुट्टी अगली जनवरी नूं है, पूरा साल पिआ है!",
+   "ur": "ہائے اوئے ربا! چھٹی اگلی جنوری نوں اے، پورا سال پیا اے!",
+   "sub": "Haye oye Rabba! Chhutti agli January nu ae, poora saal peya ae!",
+   "show": [
+    "pardesi"
+   ],
+   "look": {
+    "pardesi": "cam"
+   },
+   "pose": {
+    "pardesi": "open"
+   }
+  },
+  {
+   "id": "s03",
+   "mood": "build",
+   "scene": "cw",
+   "cam": "at:0,1.69,1.62,.86",
+   "n": 56,
+   "high": 0
+  },
+  {
+   "id": "s04",
+   "mood": "happy",
+   "scene": "d",
+   "cam": "two",
+   "who": "dost",
+   "hi": "रो ना यार, रोज़ इक खाना कट्टी जा, साल लंघ जाएगा!",
+   "ur": "رو نہ یار، روز اک خانہ کٹی جا، سال لنگھ جائے گا!",
+   "sub": "Ro na yaar, roz ikk khaana katti ja, saal langh jayega!",
+   "pose": {
+    "dost": "open",
+    "pardesi": "down"
+   },
+   "moods": {
+    "pardesi": "sad"
+   }
+  },
+  {
+   "id": "s05",
+   "mood": "sad",
+   "scene": "d",
+   "cam": "close:pardesi",
+   "who": "pardesi",
+   "hi": "साल? मेरे कोलों तां इक दिन वी नहीं लंघदा!",
+   "ur": "سال؟ میرے کولوں تے اک دن وی نئیں لنگھدا!",
+   "sub": "Saal? Mere kolon taan ikk din vi nahi langhda!",
+   "show": [
+    "pardesi"
+   ],
+   "look": {
+    "pardesi": "cam"
+   },
+   "pose": {
+    "pardesi": "heart"
+   }
+  },
+  {
+   "id": "s06",
+   "mood": "party",
+   "scene": "h",
+   "cam": "med:begum",
+   "who": "begum",
+   "hi": "सुणो जी, मैं तुहाडे वास्ते सरसों दा साग बणा रही हां!",
+   "ur": "سنو جی، میں تہاڈے واسطے سرسوں دا ساگ بنا رہی آں!",
+   "sub": "Suno ji, main tuhade vaaste sarson da saag bana rahi haan!",
+   "show": [
+    "begum"
+   ],
+   "look": {
+    "begum": "cam"
+   },
+   "pose": {
+    "begum": "phone"
+   },
+   "hold": {
+    "begum": "phone:r"
+   }
+  },
+  {
+   "id": "s07",
+   "mood": "sad",
+   "scene": "c",
+   "cam": "close:pardesi",
+   "who": "pardesi",
+   "hi": "बेगम, साग अजे ना बणा, मैं तां अगले साल आवांगा!",
+   "ur": "بیگم، ساگ اجے نہ بنا، میں تے اگلے سال آواں گا!",
+   "sub": "Begum, saag aje na bana, main taan agle saal avanga!",
+   "show": [
+    "pardesi"
+   ],
+   "look": {
+    "pardesi": "cam"
+   },
+   "pose": {
+    "pardesi": "phone"
+   },
+   "hold": {
+    "pardesi": "phone:r"
+   }
+  },
+  {
+   "id": "s08",
+   "mood": "angry",
+   "scene": "h",
+   "cam": "close:begum",
+   "who": "begum",
+   "hi": "अगले साल? ते मैं सारे पिंड नूं दावत किस दी दित्ती है?",
+   "ur": "اگلے سال؟ تے میں سارے پنڈ نوں دعوت کس دی دتی اے؟",
+   "sub": "Agle saal? Te main saare pind nu daawat kis di ditti ae?",
+   "show": [
+    "begum"
+   ],
+   "look": {
+    "begum": "cam"
+   },
+   "pose": {
+    "begum": "phone"
+   },
+   "hold": {
+    "begum": "phone:r"
+   }
+  },
+  {
+   "id": "s09",
+   "mood": "stare",
+   "scene": "t",
+   "cam": "two",
+   "who": "mian",
+   "hi": "ओए झल्लेआ, एह कैलंडर तूं किथों लिआंदा सी?",
+   "ur": "اوئے جھلیا، ایہہ کیلنڈر توں کتھوں لیاندا سی؟",
+   "sub": "Oye jhalleya, eh calendar tu kithon leyanda si?",
+   "label": "Ustaad",
+   "pose": {
+    "mian": "hips",
+    "dost": "down",
+    "pardesi": "down"
+   },
+   "moods": {
+    "pardesi": "innocent",
+    "dost": "calm"
+   }
+  },
+  {
+   "id": "s10",
+   "mood": "innocent",
+   "scene": "t",
+   "cam": "close:pardesi",
+   "who": "pardesi",
+   "hi": "दुकान वाले ने मुफ़्त दित्ता सी, बिलकुल नवां है!",
+   "ur": "دکان والے نے مفت دتا سی، بالکل نواں اے!",
+   "sub": "Dukaan vaale ne muft ditta si, bilkul navaan ae!",
+   "show": [
+    "pardesi"
+   ],
+   "look": {
+    "pardesi": "cam"
+   },
+   "pose": {
+    "pardesi": "open"
+   }
+  },
+  {
+   "id": "s11",
+   "mood": "build",
+   "scene": "cr",
+   "cam": "at:0,1.69,1.74,.74",
+   "n": 50,
+   "high": 0
+  },
+  {
+   "id": "s12",
+   "mood": "punch",
+   "scene": "t",
+   "cam": "close:mian",
+   "who": "mian",
+   "hi": "एह पिछले साल दा है! तेरी छुट्टी तां कल है, कल!",
+   "ur": "ایہہ پچھلے سال دا اے! تیری چھٹی تے کل اے، کل!",
+   "sub": "Eh pichhle saal da ae! Teri chhutti taan KAL ae, kal!",
+   "label": "Ustaad",
+   "show": [
+    "mian"
+   ],
+   "look": {
+    "mian": "cam"
+   },
+   "pose": {
+    "mian": "point"
+   }
+  },
+  {
+   "id": "s13",
+   "mood": "shock",
+   "scene": "t",
+   "cam": "two",
+   "who": "pardesi",
+   "hi": "कल? ओए, मैं तां अजे बैग वी नहीं बन्हिआ!",
+   "ur": "کل؟ اوئے، میں تے اجے بیگ وی نئیں بنھیا!",
+   "sub": "Kal?! Oye, main taan aje bag vi nahi banhya!",
+   "pose": {
+    "mian": "hips",
+    "dost": "point",
+    "pardesi": "cheeks"
+   },
+   "moods": {
+    "mian": "happy",
+    "dost": "party"
+   }
+  },
+  {
+   "id": "s14",
+   "mood": "calm",
+   "scene": "c",
+   "cam": "close:pardesi",
+   "who": "pardesi",
+   "hi": "ड्यूटी ते नींद, नींद ते ड्यूटी, साल लंघ गिआ ते पता ही नहीं लग्गा!",
+   "ur": "ڈیوٹی تے نیند، نیند تے ڈیوٹی، سال لنگھ گیا تے پتہ ای نئیں لگا!",
+   "sub": "Duty te neend, neend te duty, saal langh gaya te pata hi nahi lagga!",
+   "show": [
+    "pardesi"
+   ],
+   "look": {
+    "pardesi": "cam"
+   },
+   "pose": {
+    "pardesi": "heart"
+   }
+  },
+  {
+   "id": "s15",
+   "mood": "happy",
+   "scene": "h",
+   "cam": "close:begum",
+   "who": "begum",
+   "hi": "तुहाडा कैलंडर ग़लत सी जी, पर मेरा इंतज़ार सही सी!",
+   "ur": "تہاڈا کیلنڈر غلط سی جی، پر میرا انتظار صحیح سی!",
+   "sub": "Tuhada calendar galat si ji, par mera intezaar sahi si!",
+   "show": [
+    "begum"
+   ],
+   "look": {
+    "begum": "cam"
+   },
+   "pose": {
+    "begum": "phone"
+   },
+   "hold": {
+    "begum": "phone:r"
+   }
+  },
+  {
+   "id": "s16",
+   "mood": "stare",
+   "scene": "e",
+   "cam": "two",
+   "who": "dost",
+   "hi": "यार, हुण एह पुराणा कैलंडर घर क्यों लै के जा रिहा हैं?",
+   "ur": "یار، ہن ایہہ پرانا کیلنڈر گھر کیوں لے کے جا رہیا ایں؟",
+   "sub": "Yaar, hun eh puraana calendar ghar kyon le ke ja reha ain?",
+   "pose": {
+    "dost": "open",
+    "pardesi": "lift"
+   },
+   "hold": {
+    "pardesi": "calh"
+   },
+   "moods": {
+    "pardesi": "sneaky"
+   }
+  },
+  {
+   "id": "s17",
+   "mood": "punch",
+   "scene": "e",
+   "cam": "med:pardesi",
+   "who": "pardesi",
+   "hi": "साहब नूं विखावांगा, मेरी छुट्टी मुक्कण विच अजे पूरा साल है!",
+   "ur": "صاحب نوں وکھاواں گا، میری چھٹی مکن وچ اجے پورا سال اے!",
+   "sub": "Sahab nu vikhavanga, meri chhutti mukkan vich aje poora saal ae!",
+   "show": [
+    "pardesi"
+   ],
+   "look": {
+    "pardesi": "cam"
+   },
+   "pose": {
+    "pardesi": "lift"
+   },
+   "hold": {
+    "pardesi": "calh"
+   },
+   "laugh": true
+  }
+ ],
+ "scenes": {
+  "c": {
+   "set": "dorm",
+   "night": true,
+   "chars": {
+    "pardesi": [
+     0,
+     0.05,
+     4
+    ]
+   },
+   "props": [
+    [
+     "cal",
+     [
+      0.42,
+      1.69,
+      1.62
+     ]
+    ]
+   ]
+  },
+  "cw": {
+   "set": "dorm",
+   "night": true,
+   "chars": {},
+   "props": [
+    [
+     "cal",
+     [
+      0,
+      1.69,
+      1.62
+     ]
+    ]
+   ]
+  },
+  "cr": {
+   "set": "dorm",
+   "night": true,
+   "chars": {},
+   "props": [
+    [
+     "calr",
+     [
+      0,
+      1.69,
+      1.62
+     ]
+    ]
+   ]
+  },
+  "d": {
+   "set": "dorm",
+   "night": true,
+   "chars": {
+    "dost": [
+     -0.42,
+     0,
+     22
+    ],
+    "pardesi": [
+     0.42,
+     0,
+     -22
+    ]
+   },
+   "props": [
+    [
+     "cal",
+     [
+      0,
+      1.69,
+      1.72
+     ]
+    ]
+   ]
+  },
+  "t": {
+   "set": "dorm",
+   "night": true,
+   "chars": {
+    "dost": [
+     -0.7,
+     0.05,
+     20
+    ],
+    "mian": [
+     -0.02,
+     0,
+     0
+    ],
+    "pardesi": [
+     0.74,
+     0.05,
+     -20
+    ]
+   },
+   "props": [
+    [
+     "cal",
+     [
+      0.38,
+      1.69,
+      1.8
+     ]
+    ]
+   ]
+  },
+  "e": {
+   "set": "dorm",
+   "night": true,
+   "chars": {
+    "dost": [
+     -0.42,
+     0,
+     22
+    ],
+    "pardesi": [
+     0.42,
+     0,
+     -22
+    ]
+   },
+   "props": [
+    [
+     "suitcase",
+     [
+      0.02,
+      0.35,
+      0
+     ]
+    ]
+   ]
+  },
+  "h": {
+   "set": "living",
+   "night": true,
+   "chars": {
+    "begum": [
+     0,
+     0,
+     -6
+    ]
+   }
+  }
+ }
+}

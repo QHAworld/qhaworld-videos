@@ -591,6 +591,17 @@ def prop(kind, **k):
         cyl('st', .0235, .011, mat('striker', '#3f8fd0', .25, coat=.6), o, (.055, -.158, .028), bev=.002); cyl('sti', .012, .0115, mat('cline2', '#ffffff', .4), o, (.055, -.158, .0285), bev=.002)
     elif kind == 'rani':                                             # the red carrom queen, drawn big, face to us, for one hand ("rani:r" with pose phone / think)
         cyl('rn', .052, .020, mat('cred', '#c0281e', .45), o, (0, -.014, -.062), (.55, 0, 0), bev=.006); cyl('rg', .038, .022, mat('gold', '#e8b23a', .25, metal=1), o, (0, -.014, -.062), (.55, 0, 0), bev=.003); cyl('ri', .030, .024, mat('cred', '#c0281e', .45), o, (0, -.014, -.062), (.55, 0, 0), bev=.003)
+    elif kind in ('cal', 'calr', 'calh'):                            # wall calendar JANUARY 2026, two days crossed off, face to -y, centre at the origin (dorm wall: [.42, 1.69, 1.62]); 'calr' = the year ringed in red; 'calh' = small, for two hands (pose 'lift')
+        top = o; o = empty('calk', top); o.scale = (.56,) * 3 if kind == 'calh' else (1,) * 3; K1 = mat('calk', '#1d2026', .6); Rd = mat('calr', '#d8281f', .5, emit=.25); Wh = mat('calw', '#fbf8f0', .8, emit=.10)
+        def txt(s0, x, z, sz, m, y=-.0135): c = bpy.data.curves.new('ct', 'FONT'); c.body = s0; c.size = sz; c.extrude = .0008; c.align_x = 'CENTER'; c.align_y = 'CENTER'; c.materials.append(m); q = bpy.data.objects.new('ct', c); q.location = (x, y, z); q.rotation_euler = (math.pi / 2, 0, 0); link(q, o)
+        box('cb', (.62, .014, .80), Wh, o, bev=.004); box('ch', (.62, .018, .25), mat('calb', '#1f6f8c', .5), o, (0, -.001, .275), bev=.004); cyl('cr', .012, .64, mat('steel', '#b9bcc2', .25, metal=1), o, (0, 0, .405), (0, math.pi / 2, 0)); box('cn', (.02, .03, .02), K1, o, (0, .0, .43), bev=.002)
+        txt('2026', 0, .300, .175, mat('caly', '#ffe27a', .5, emit=.35)); txt('JANUARY', 0, .185, .058, mat('calw2', '#ffffff', .6, emit=.3))
+        for j in range(7): txt('SMTWTFS'[j], -.246 + .082 * j, .112, .040, Rd if j == 5 else K1)
+        for d in range(1, 32):
+            j, r = (d + 3) % 7, (d + 3) // 7; x, z = -.246 + .082 * j, .040 - .088 * r; box('cc', (.074, .004, .078), mat('calc', '#e6ecef', .8), o, (x, -.0075, z), bev=.001); txt(str(d), x, z, .042, Rd if j == 5 else K1, -.0105)
+            if d < 3: tubes('cx', [[(x - .032, -.016, z - .032, 1), (x + .032, -.016, z + .032, 1)], [(x - .032, -.016, z + .032, 1), (x + .032, -.016, z - .032, 1)]], Rd, .0055, o)
+        if kind == 'calr': tubes('co', [[(.265 * math.cos(a * .2), -.022, .300 + .092 * math.sin(a * .2), 1) for a in range(33)]], Rd, .009, o)
+        o = top
     elif kind == 'wall':  box('pw', (.10, 2.4, 3.0), mat('mudw', '#c99a6a', .95, noise=.6, scale=8), o, (0, .2, 1.5), bev=.01)
     elif kind == 'table': table((0, 0), **k); [setattr(x, 'parent', o) for x in bpy.data.objects if x.parent is None and x.name.split('.')[0] in ('top', 'tc', 'tl')]
     else: raise SystemExit('unknown prop ' + kind)

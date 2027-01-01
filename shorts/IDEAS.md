@@ -5,7 +5,8 @@
 6. Vacation leave approved: he packs four months early
 7. Sending a photo home: borrowing one good jacket for the whole room
 15. One blanket and one heater in the desert winter
-9. Counting days on the wall calendar, and the calendar is last year's
+16. He learns one dish from Ammi by voice note, and every room-mate adds his own mother's rule
+17. First day back from leave: he misses home, the room has kept his plate and his bed
 12. Eid far from home: the room becomes a family
 13. The room's tea turn: everybody remembers it was somebody else's
 14. He tells home he eats like a king, then the video call shows the pot
@@ -53,3 +54,4 @@
 - expat: laundry day, the red chunni bought for Begum turns the whole room pink, "duty or a wedding?", "it is my chunni's colour, I am with you", ex07, 2027-01-01
 - islamic: an angry customer shouts at Baba over 500 rupees, Baba gives him water and the money, next day it was in his own pocket, "the real strong man is you" (Sahih al-Bukhari 6114), is07, 2027-01-01
 - comedy: the carrom game at midnight ("aim slowly", "more powder", "I will win the Rani"), the watchman listens at the wall, the queen was in the husband's pocket, "the real Rani of this house is Bhabhi", dm08, 2027-01-01
+- expat: he crosses off days on the wall calendar and cries about one more year, but it is last year's calendar and his leave is tomorrow, "your calendar was wrong, my waiting was right", he takes the calendar home to show the boss, ex08, 2027-01-02

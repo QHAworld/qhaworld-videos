@@ -160,3 +160,7 @@ islamic: #islamic #islamicstory #islamicreminder #muslim #urdustory #moralstory 
   New props `carrom` (board with coins, powder and striker, the red queen missing; table at [0,-.4,0], board at [0,-.4,.56], silent shot `at:0,-.42,.58,.66` with `high` 1.5) and `rani` (the red queen; `hold` "rani:r" with pose phone, cam med).
   15 lines of chowkidar, mian and begum gave 91.2 s: write 14. Three people at a table: pose `cheer` is cut at the edge and `open` runs into the neighbours, use `point`, `heart`, `down`.
   Subtitle fix in make.py: lines are also spaced wider when a second line holds kithe/kithon or ghum (they climbed into the first line).
+- 2027-01-01 ex08 Chhutti Kadon Ae (expat): 17 shots, 14 lines, 84.4 s, 32 MB, speech mean .88, scheduled for 2027-01-02 03:25 (Buffer post 6b37f9105491fab3504dd460). Voices 15 min, film 50 min (fast machine), whole run 1 h 25.
+  New props `cal` (wall calendar JANUARY 2026, two days crossed; dorm wall [.42,1.69,1.62], for three people [.38,1.69,1.80]), `calr` (the year ringed in red) and `calh` (small, `hold` "calh" with pose `lift`, cam med or two).
+  Silent shot of it: calendar at [0,1.69,1.62], `at:0,1.69,1.62,.86` with `high` 0.
+  Subtitle fix in make.py: lines are also spaced wider when a second line holds sahih (it climbed into the first line).
