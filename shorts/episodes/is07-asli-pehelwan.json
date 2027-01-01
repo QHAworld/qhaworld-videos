@@ -1,0 +1,447 @@
+{
+ "series": "islamic",
+ "slug": "is07-asli-pehelwan",
+ "title": {
+  "ur": "اصلی پہلوان",
+  "sub": "The Real Strong Man"
+ },
+ "ask": {
+  "ur": "غصے میں آپ کیا کرتے ہیں؟ کمنٹ کریں",
+  "sub": "What do you do when angry? Comment!"
+ },
+ "caption": "He shouted at Baba in front of the whole market. Baba gave him a glass of water... 🌿\nطاقتور وہ ہے جو غصے کے وقت خود پر قابو رکھے 🤲 (مفہومِ حدیث، صحیح بخاری 6114)\n\n#islamic #islamicstory #islamicreminder #muslim #urdustory #moralstory #sabr #sabaq #fyp #foryou #viral",
+ "shots": [
+  {
+   "id": "s01",
+   "mood": "angry",
+   "scene": "m",
+   "cam": "two",
+   "n": 60,
+   "walk": {
+    "mian": [
+     1.45,
+     0.12,
+     0.68,
+     0.12
+    ]
+   },
+   "pose": {
+    "mian": "point"
+   },
+   "moods": {
+    "mian": "angry",
+    "baba": "calm",
+    "beta": "innocent"
+   }
+  },
+  {
+   "id": "s02",
+   "who": "mian",
+   "mood": "angry",
+   "hi": "बाबा जी, आपने मेरे पाँच सौ रुपये कम वापस किए हैं!",
+   "ur": "بابا جی، آپ نے میرے پانچ سو روپے کم واپس کیے ہیں!",
+   "sub": "Baba Ji, you gave me back five hundred rupees too little!",
+   "scene": "m",
+   "cam": "two",
+   "pose": {
+    "mian": "point"
+   },
+   "moods": {
+    "baba": "calm",
+    "beta": "innocent"
+   },
+   "label": "Gahak"
+  },
+  {
+   "id": "s03",
+   "who": "baba",
+   "mood": "calm",
+   "hi": "भाई साहब, मैंने पूरे पैसे गिनकर दिए थे।",
+   "ur": "بھائی صاحب، میں نے پورے پیسے گن کر دیے تھے۔",
+   "sub": "Brother, I counted the money and gave you all of it.",
+   "scene": "m",
+   "cam": "close:baba",
+   "pose": {
+    "baba": "open"
+   },
+   "show": [
+    "baba"
+   ],
+   "look": {
+    "baba": [
+     0.6,
+     -0.7,
+     1.35
+    ]
+   }
+  },
+  {
+   "id": "s04",
+   "who": "mian",
+   "mood": "angry",
+   "hi": "झूठ मत बोलिए! सारा बाज़ार आपको देख रहा है!",
+   "ur": "جھوٹ مت بولیے! سارا بازار آپ کو دیکھ رہا ہے!",
+   "sub": "Do not lie! The whole market is watching you!",
+   "scene": "m",
+   "cam": "close:mian",
+   "pose": {
+    "mian": "point"
+   },
+   "show": [
+    "mian"
+   ],
+   "look": {
+    "mian": [
+     0,
+     -0.6,
+     1.4
+    ]
+   },
+   "label": "Gahak"
+  },
+  {
+   "id": "s05",
+   "who": "beta",
+   "mood": "angry",
+   "hi": "मेरे बाबा झूठ नहीं बोलते! मैं अभी इनको बताता हूं!",
+   "ur": "میرے بابا جھوٹ نہیں بولتے! میں ابھی ان کو بتاتا ہوں!",
+   "sub": "My Baba does not lie! I will show him right now!",
+   "scene": "m",
+   "cam": "close:beta",
+   "pose": {
+    "beta": "hips"
+   },
+   "show": [
+    "beta"
+   ],
+   "look": {
+    "beta": [
+     0.6,
+     -0.7,
+     1.35
+    ]
+   }
+  },
+  {
+   "id": "s06",
+   "who": "baba",
+   "mood": "calm",
+   "hi": "रुक जाओ बेटा। भाई, आप पहले ठंडा पानी पीजिए।",
+   "ur": "رک جاؤ بیٹا۔ بھائی، آپ پہلے ٹھنڈا پانی پیجیے۔",
+   "sub": "Stop, son. Brother, please drink some cold water first.",
+   "scene": "m",
+   "cam": "two",
+   "hold": {
+    "baba": "glass"
+   },
+   "pose": {
+    "baba": "glass"
+   },
+   "moods": {
+    "mian": "angry",
+    "beta": "sad"
+   }
+  },
+  {
+   "id": "s07",
+   "mood": "calm",
+   "scene": "t",
+   "cam": "at:0,-.42,.66,.72",
+   "n": 48,
+   "high": 0.3
+  },
+  {
+   "id": "s08",
+   "who": "baba",
+   "mood": "calm",
+   "hi": "यह पैसे भी रख लीजिए, मगर दिल में ग़ुस्सा मत रखिए।",
+   "ur": "یہ پیسے بھی رکھ لیجیے، مگر دل میں غصہ مت رکھیے۔",
+   "sub": "Keep this money too, but do not keep anger in your heart.",
+   "scene": "m",
+   "cam": "med:baba",
+   "hold": {
+    "baba": "money"
+   },
+   "pose": {
+    "baba": "glass"
+   },
+   "show": [
+    "baba"
+   ],
+   "look": {
+    "baba": [
+     0.6,
+     -0.7,
+     1.35
+    ]
+   }
+  },
+  {
+   "id": "s09",
+   "who": "beta",
+   "mood": "innocent",
+   "hi": "बाबा, आप चुप क्यों रहे? क्या आप उनसे डर गए थे?",
+   "ur": "بابا، آپ چپ کیوں رہے؟ کیا آپ ان سے ڈر گئے تھے؟",
+   "sub": "Baba, why did you stay silent? Were you afraid of him?",
+   "scene": "h",
+   "cam": "two",
+   "pose": {
+    "beta": "open"
+   }
+  },
+  {
+   "id": "s10",
+   "who": "baba",
+   "mood": "calm",
+   "hi": "नहीं बेटा, ग़ुस्सा तो मुझे भी बहुत आया था।",
+   "ur": "نہیں بیٹا، غصہ تو مجھے بھی بہت آیا تھا۔",
+   "sub": "No, son. I was very angry too.",
+   "scene": "h",
+   "cam": "close:baba",
+   "pose": {
+    "baba": "heart"
+   },
+   "show": [
+    "baba"
+   ]
+  },
+  {
+   "id": "s11",
+   "who": "baba",
+   "mood": "calm",
+   "hi": "हदीस में है, ताक़तवर वह नहीं जो दूसरों को पछाड़ दे,",
+   "ur": "حدیث میں ہے، طاقتور وہ نہیں جو دوسروں کو پچھاڑ دے،",
+   "sub": "A hadith teaches: the strong one is not he who beats others down,",
+   "scene": "h",
+   "cam": "two",
+   "pose": {
+    "baba": "open"
+   },
+   "source": "Meaning of the hadith: Sahih al-Bukhari 6114",
+   "moods": {
+    "beta": "innocent"
+   }
+  },
+  {
+   "id": "s12",
+   "who": "baba",
+   "mood": "calm",
+   "hi": "ताक़तवर वह है जो ग़ुस्से के वक़्त ख़ुद पर क़ाबू रखे।",
+   "ur": "طاقتور وہ ہے جو غصے کے وقت خود پر قابو رکھے۔",
+   "sub": "the strong one is he who controls himself when he is angry.",
+   "scene": "h",
+   "cam": "close:baba",
+   "pose": {
+    "baba": "heart"
+   },
+   "show": [
+    "baba"
+   ],
+   "source": "Meaning of the hadith: Sahih al-Bukhari 6114"
+  },
+  {
+   "id": "s13",
+   "mood": "sad",
+   "scene": "r",
+   "cam": "two",
+   "n": 48,
+   "walk": {
+    "mian": [
+     1.45,
+     0.12,
+     0.68,
+     0.12
+    ]
+   },
+   "pose": {
+    "mian": "glass"
+   },
+   "hold": {
+    "mian": "money"
+   },
+   "moods": {
+    "mian": "sad",
+    "baba": "calm",
+    "beta": "stare"
+   }
+  },
+  {
+   "id": "s14",
+   "who": "mian",
+   "mood": "sad",
+   "hi": "बाबा जी, पैसे मेरी ही जेब में थे। मुझे माफ़ कर दीजिए।",
+   "ur": "بابا جی، پیسے میری ہی جیب میں تھے۔ مجھے معاف کر دیجیے۔",
+   "sub": "Baba Ji, the money was in my own pocket. Please forgive me.",
+   "scene": "r",
+   "cam": "med:mian",
+   "pose": {
+    "mian": "glass"
+   },
+   "hold": {
+    "mian": "money"
+   },
+   "show": [
+    "mian"
+   ],
+   "look": {
+    "mian": [
+     0,
+     -0.6,
+     1.4
+    ]
+   },
+   "label": "Gahak"
+  },
+  {
+   "id": "s15",
+   "who": "baba",
+   "mood": "happy",
+   "hi": "भाई, मैंने तो आपको कल ही माफ़ कर दिया था।",
+   "ur": "بھائی، میں نے تو آپ کو کل ہی معاف کر دیا تھا۔",
+   "sub": "Brother, I had already forgiven you yesterday.",
+   "scene": "r",
+   "cam": "two",
+   "pose": {
+    "baba": "heart"
+   },
+   "moods": {
+    "mian": "happy",
+    "beta": "happy"
+   }
+  },
+  {
+   "id": "s16",
+   "who": "beta",
+   "mood": "happy",
+   "hi": "बाबा, आज पता चला, असली पहलवान तो आप हैं!",
+   "ur": "بابا، آج پتا چلا، اصلی پہلوان تو آپ ہیں!",
+   "sub": "Baba, now I know: the real strong man is you!",
+   "scene": "r",
+   "cam": "close:beta",
+   "pose": {
+    "beta": "raise"
+   },
+   "show": [
+    "beta"
+   ],
+   "look": {
+    "beta": [
+     0.2,
+     -0.7,
+     1.35
+    ]
+   }
+  },
+  {
+   "id": "s17",
+   "who": "baba",
+   "mood": "happy",
+   "hi": "ग़ुस्सा आए तो रुक जाइए, पानी पीजिए, और माफ़ कर दीजिए।",
+   "ur": "غصہ آئے تو رک جائیے، پانی پیجیے، اور معاف کر دیجیے۔",
+   "sub": "When you feel angry: stop, drink some water, and forgive.",
+   "scene": "r",
+   "cam": "two",
+   "pose": {
+    "baba": "open"
+   },
+   "moods": {
+    "beta": "happy",
+    "mian": "happy"
+   },
+   "look": {
+    "baba": "cam",
+    "beta": "cam",
+    "mian": "cam"
+   },
+   "tail": 0.9
+  }
+ ],
+ "scenes": {
+  "m": {
+   "set": "market",
+   "chars": {
+    "beta": [
+     -0.68,
+     0,
+     20
+    ],
+    "baba": [
+     0,
+     0.12,
+     0
+    ],
+    "mian": [
+     0.68,
+     0.12,
+     -22
+    ]
+   }
+  },
+  "r": {
+   "set": "market",
+   "chars": {
+    "beta": [
+     -0.68,
+     0,
+     20
+    ],
+    "baba": [
+     0,
+     0.12,
+     0
+    ],
+    "mian": [
+     0.68,
+     0.12,
+     -22
+    ]
+   }
+  },
+  "t": {
+   "set": "market",
+   "chars": {},
+   "props": [
+    [
+     "table",
+     [
+      0,
+      -0.45,
+      0
+     ]
+    ],
+    [
+     "glass",
+     [
+      -0.12,
+      -0.42,
+      0.56
+     ]
+    ],
+    [
+     "money",
+     [
+      0.12,
+      -0.44,
+      0.57
+     ],
+     20
+    ]
+   ]
+  },
+  "h": {
+   "set": "courtyard",
+   "chars": {
+    "baba": [
+     -0.42,
+     -0.05,
+     22
+    ],
+    "beta": [
+     0.42,
+     -0.05,
+     -22
+    ]
+   }
+  }
+ }
+}

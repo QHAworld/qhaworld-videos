@@ -153,3 +153,6 @@ islamic: #islamic #islamicstory #islamicreminder #muslim #urdustory #moralstory 
   New looks (same voices and names as the originals, never both in one scene): `gmian`, `gpardesi`, `gdost` (all in pink), `begumf` (begum in teal, because the usual begum wears pink).
   New props `tubw` (wash tub with white washing) and `tub` (red chunni thrown in) on a table at [0,-.45,.56], `tubp` (all pink, never drawn yet: preview it first), `rassi` (clothes line with pink shirts and the red chunni, at [0,.3,1.75], shot `at:0,.3,1.42,1.75` with `high` 0).
   An `ask` of 5 Urdu words with Comment fits one line. Changing only `ask` needs just `render` and `check`.
+- 2027-01-01 is07 Asli Pehelwan (islamic): 17 shots, 14 lines, 74.6 s, 29 MB, speech mean .89, scheduled 11:14 (Buffer post 6b3700fb7dc5efb273f9c5a9). Voices 12 min, film 35 min (fast machine), whole run 1 h 05.
+  `money` in both hands: `hold` "money" with pose `glass` and `cam` med (film3d.py tilts the notes towards us). "money:r" with pose phone looks as if he eats the notes.
+  Subtitle fix in make.py: the hole inside words like "jaaiye" (alif + hamza ye) is closed.

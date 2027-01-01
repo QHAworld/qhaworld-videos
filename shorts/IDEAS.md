@@ -10,7 +10,6 @@
 13. The room's tea turn: everybody remembers it was somebody else's
 14. He tells home he eats like a king, then the video call shows the pot
 ## islamic (stories, a quotation only if checked in the run)
-4. The angry man who sat down and stayed silent
 7. The borrowed thing that came back late
 9. Thankful with a little: the farmer and the broken cart
 10. Waste at the wedding table
@@ -19,6 +18,8 @@
 13. The wallet found on the bench, and the long wait for its owner
 14. The sick neighbour nobody visited
 15. The shopkeeper's scale: a little more in the customer's bag
+16. The boy who mocked a stammering customer, then had to ask him for help
+17. Two brothers and one umbrella in the rain: each leaves it for the other
 ## comedy
 1. The new mattress: too hard, too soft (neighbour listens)
 3. The wedding ring stuck on the finger, soap and all
@@ -51,3 +52,4 @@
 - islamic: Baba leaves a food basket at a neighbour's door at night, stays silent when a friend blames him, next night the boy's own savings are already there, "even my left hand does not know" (Sahih al-Bukhari 660), is06, 2026-12-31
 - comedy: one hour waiting for the pressure cooker to whistle, the invited neighbour listens at the wall, nobody had lit the stove, dm07, 2026-12-31
 - expat: laundry day, the red chunni bought for Begum turns the whole room pink, "duty or a wedding?", "it is my chunni's colour, I am with you", ex07, 2027-01-01
+- islamic: an angry customer shouts at Baba over 500 rupees, Baba gives him water and the money, next day it was in his own pocket, "the real strong man is you" (Sahih al-Bukhari 6114), is07, 2027-01-01

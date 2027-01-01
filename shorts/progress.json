@@ -1,7 +1,7 @@
 {
  "next": {
   "expat": 8,
-  "islamic": 7,
+  "islamic": 8,
   "comedy": 8
  },
  "waiting": [],
@@ -171,6 +171,15 @@
    "date": "2027-01-01",
    "seconds": 77.3,
    "posted": "03:19"
+  },
+  {
+   "series": "islamic",
+   "slug": "is07-asli-pehelwan",
+   "title": "Asli Pehelwan (The Real Strong Man)",
+   "date": "2027-01-01",
+   "seconds": 74.6,
+   "posted": "11:14",
+   "source": "Sahih al-Bukhari 6114"
   }
  ]
 }
