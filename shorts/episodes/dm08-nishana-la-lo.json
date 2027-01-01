@@ -1,0 +1,409 @@
+{
+ "series": "comedy",
+ "slug": "dm08-nishana-la-lo",
+ "title": {
+  "ur": "نشانہ لا لو جی!",
+  "sub": "Nishana La Lo Ji!"
+ },
+ "caption": "Aaram naal nishana la lo ji! 😂 Chowkidar ne bahar khalo ke ki samjheya? Aakhir tak dekho! 🤣\nآرام نال نشانہ لا لو جی 😂\n\n#punjabicomedy #desicomedy #punjabifunny #doublemeaning #mianbiwi #funnyvideos #comedy #carrom #fyp #foryou #viral",
+ "ask": {
+  "ur": "کیرم کون جتدا اے؟ کمنٹ کرو!",
+  "sub": "Who wins at carrom? Comment!"
+ },
+ "shots": [
+  {
+   "id": "s01",
+   "mood": "happy",
+   "n": 48,
+   "scene": "st",
+   "cam": "two",
+   "pose": {
+    "chowkidar": "hips"
+   },
+   "walk": {
+    "chowkidar": [
+     0.25,
+     0.1,
+     -0.12,
+     0.1
+    ]
+   }
+  },
+  {
+   "id": "s02",
+   "who": "chowkidar",
+   "mood": "happy",
+   "hi": "रात दे बारां वज गए, ते इस घर दी बत्ती अजे वी बलदी है!",
+   "ur": "رات دے باراں وج گئے، تے ایس گھر دی بتی اجے وی بلدی اے!",
+   "sub": "Raat de baran vajj gaye, te is ghar di batti aje vi baldi ae!",
+   "scene": "st",
+   "cam": "close:chowkidar",
+   "pose": {
+    "chowkidar": "point"
+   },
+   "look": {
+    "chowkidar": "cam"
+   }
+  },
+  {
+   "id": "s03",
+   "who": "begum",
+   "mood": "angry",
+   "hi": "जल्दी ना करो जी! पैहलां आराम नाल निशाना ला लओ!",
+   "ur": "جلدی نہ کرو جی! پہلاں آرام نال نشانہ لا لو!",
+   "sub": "Jaldi na karo ji! Pehlan aaram naal nishana la lo!",
+   "scene": "k",
+   "cam": "two",
+   "pose": {
+    "begum": "hips",
+    "mian": "heart"
+   },
+   "moods": {
+    "mian": "sad"
+   }
+  },
+  {
+   "id": "s04",
+   "who": "mian",
+   "mood": "sad",
+   "hi": "बेगम, तूं कोल खलोती होवें, ते मेरी उंगल कंबण लग पैंदी है!",
+   "ur": "بیگم، توں کول کھلوتی ہوویں، تے میری انگل کمبن لگ پیندی اے!",
+   "sub": "Begum, tu kol khaloti hoven, te meri ungal kamban lag paindi ae!",
+   "scene": "k",
+   "cam": "close:mian",
+   "pose": {
+    "mian": "raise"
+   },
+   "show": [
+    "mian"
+   ]
+  },
+  {
+   "id": "s05",
+   "who": "chowkidar",
+   "mood": "shock",
+   "hi": "हाए ओए! अद्धी रात नूं अंदर एह की चल रिहा है?",
+   "ur": "ہائے اوئے! ادھی رات نوں اندر ایہہ کی چل رہیا اے؟",
+   "sub": "Haye oye! Addhi raat nu andar eh ki chal reha ae?",
+   "scene": "w",
+   "cam": "two",
+   "pose": {
+    "chowkidar": "ear"
+   },
+   "look": {
+    "chowkidar": "cam"
+   }
+  },
+  {
+   "id": "s06",
+   "who": "begum",
+   "mood": "sneaky",
+   "hi": "थोड़ा पाउडर होर पाओ जी, फेर आपे तिलकदा जावेगा!",
+   "ur": "تھوڑا پاؤڈر ہور پاؤ جی، فیر آپے تلکدا جاوے گا!",
+   "sub": "Thoda powder hor pao ji, pher aape tilakda javega!",
+   "scene": "k",
+   "cam": "close:begum",
+   "pose": {
+    "begum": "open"
+   },
+   "show": [
+    "begum"
+   ]
+  },
+  {
+   "id": "s07",
+   "who": "chowkidar",
+   "mood": "sneaky",
+   "hi": "तौबा तौबा! पाउडर वी आ गिआ! मेरी तां टोपी ही घुम्म गई!",
+   "ur": "توبہ توبہ! پاؤڈر وی آ گیا! میری تے ٹوپی ای گھم گئی!",
+   "sub": "Tauba tauba! Powder vi aa gaya! Meri taan topi hi ghumm gayi!",
+   "scene": "w",
+   "cam": "close:chowkidar",
+   "pose": {
+    "chowkidar": "ear"
+   },
+   "look": {
+    "chowkidar": "cam"
+   }
+  },
+  {
+   "id": "s08",
+   "who": "begum",
+   "mood": "punch",
+   "hi": "बस जी, तुहाडी वारी मुक्क गई, हुण मेरी वारी है!",
+   "ur": "بس جی، تہاڈی واری مک گئی، ہن میری واری اے!",
+   "sub": "Bas ji, tuhadi vaari mukk gayi, hun meri vaari ae!",
+   "scene": "k",
+   "cam": "two",
+   "pose": {
+    "begum": "point",
+    "mian": "cheeks"
+   },
+   "moods": {
+    "mian": "sad"
+   }
+  },
+  {
+   "id": "s09",
+   "who": "mian",
+   "mood": "punch",
+   "hi": "नहीं नहीं! अज मैं रानी जित्त के ही रहणा है!",
+   "ur": "نئیں نئیں! اج میں رانی جِت کے ای رہنا اے!",
+   "sub": "Nahi nahi! Ajj main Rani jitt ke hi rehna ae!",
+   "scene": "k",
+   "cam": "close:mian",
+   "pose": {
+    "mian": "point"
+   },
+   "show": [
+    "mian"
+   ]
+  },
+  {
+   "id": "s10",
+   "who": "chowkidar",
+   "mood": "angry",
+   "hi": "रानी? भाबी दे हुंदिआं, एह रानी किथों आ गई?",
+   "ur": "رانی؟ بھابھی دے ہوندیاں، ایہہ رانی کتھوں آ گئی؟",
+   "sub": "Rani?! Bhabhi de hundeyan, eh Rani kithon aa gayi?",
+   "scene": "w",
+   "cam": "two",
+   "pose": {
+    "chowkidar": "hips"
+   },
+   "look": {
+    "chowkidar": "cam"
+   }
+  },
+  {
+   "id": "s11",
+   "mood": "build",
+   "n": 54,
+   "scene": "t",
+   "cam": "at:0,-.42,.58,.66",
+   "high": 1.5
+  },
+  {
+   "id": "s12",
+   "who": "mian",
+   "mood": "party",
+   "hi": "आ जा चौकीदारा! असीं तां कैरम खेड रहे हां!",
+   "ur": "آ جا چوکیدارا! اسیں تے کیرم کھیڈ رہے ہاں!",
+   "sub": "Aa ja chowkidara! Assi taan carrom khed rahe haan!",
+   "scene": "e",
+   "cam": "two",
+   "pose": {
+    "mian": "point",
+    "chowkidar": "heart",
+    "begum": "hips"
+   },
+   "moods": {
+    "chowkidar": "shock",
+    "begum": "happy"
+   }
+  },
+  {
+   "id": "s13",
+   "who": "chowkidar",
+   "mood": "stare",
+   "hi": "कैरम? ते मैं बाहर शरम नाल पाणी पाणी हो गिआ!",
+   "ur": "کیرم؟ تے میں باہر شرم نال پانی پانی ہو گیا!",
+   "sub": "Carrom?! Te main bahar sharam naal paani paani ho gaya!",
+   "scene": "e",
+   "cam": "close:chowkidar",
+   "pose": {
+    "chowkidar": "cheeks"
+   },
+   "show": [
+    "chowkidar"
+   ],
+   "look": {
+    "chowkidar": "cam"
+   }
+  },
+  {
+   "id": "s14",
+   "who": "begum",
+   "mood": "angry",
+   "hi": "पर जी, बोर्ड ते रानी है ही नहीं! रानी किथे गई?",
+   "ur": "پر جی، بورڈ تے رانی ہے ای نئیں! رانی کتھے گئی؟",
+   "sub": "Par ji, board te Rani hai hi nahi! Rani kithe gayi?",
+   "scene": "e",
+   "cam": "close:begum",
+   "pose": {
+    "begum": "hips"
+   },
+   "show": [
+    "begum"
+   ]
+  },
+  {
+   "id": "s15",
+   "who": "mian",
+   "mood": "innocent",
+   "hi": "ओ जी, रानी तां आपे ही मेरी जेब विच आ गई सी!",
+   "ur": "او جی، رانی تے آپے ای میری جیب وچ آ گئی سی!",
+   "sub": "O ji, Rani taan aape hi meri jeb vich aa gayi si!",
+   "scene": "e",
+   "cam": "med:mian",
+   "pose": {
+    "mian": "phone"
+   },
+   "hold": {
+    "mian": "rani:r"
+   },
+   "show": [
+    "mian"
+   ],
+   "look": {
+    "mian": "cam"
+   }
+  },
+  {
+   "id": "s17",
+   "who": "chowkidar",
+   "mood": "party",
+   "hi": "इस घर दी असली रानी भाबी है, ते भरा जी तां बस गोटी ने!",
+   "ur": "ایس گھر دی اصلی رانی بھابھی اے، تے بھرا جی تے بس گوٹی نیں!",
+   "sub": "Is ghar di asli Rani Bhabhi ae, te bhra ji taan bas goti ne!",
+   "scene": "e",
+   "cam": "two",
+   "laugh": true,
+   "pose": {
+    "chowkidar": "heart",
+    "mian": "down",
+    "begum": "cheeks"
+   },
+   "moods": {
+    "mian": "sad",
+    "begum": "happy"
+   },
+   "look": {
+    "chowkidar": "cam"
+   }
+  }
+ ],
+ "scenes": {
+  "st": {
+   "set": "street",
+   "night": true,
+   "chars": {
+    "chowkidar": [
+     0,
+     0.1,
+     -6
+    ]
+   },
+   "props": [
+    [
+     "wall",
+     [
+      -0.62,
+      1.0,
+      0
+     ]
+    ]
+   ]
+  },
+  "w": {
+   "set": "street",
+   "night": true,
+   "chars": {
+    "chowkidar": [
+     0.05,
+     0.1,
+     -14
+    ]
+   },
+   "props": [
+    [
+     "wall",
+     [
+      -0.62,
+      1.0,
+      0
+     ]
+    ]
+   ]
+  },
+  "k": {
+   "set": "living",
+   "night": true,
+   "chars": {
+    "mian": [
+     -0.42,
+     -0.05,
+     22
+    ],
+    "begum": [
+     0.42,
+     -0.05,
+     -22
+    ]
+   }
+  },
+  "t": {
+   "set": "living",
+   "night": true,
+   "chars": {},
+   "props": [
+    [
+     "table",
+     [
+      0,
+      -0.4,
+      0
+     ]
+    ],
+    [
+     "carrom",
+     [
+      0,
+      -0.4,
+      0.56
+     ],
+     4
+    ]
+   ]
+  },
+  "e": {
+   "set": "living",
+   "night": true,
+   "chars": {
+    "mian": [
+     -0.68,
+     0.12,
+     20
+    ],
+    "chowkidar": [
+     0,
+     0.12,
+     0
+    ],
+    "begum": [
+     0.68,
+     0.12,
+     -20
+    ]
+   },
+   "props": [
+    [
+     "table",
+     [
+      0,
+      -0.45,
+      0
+     ]
+    ],
+    [
+     "carrom",
+     [
+      0,
+      -0.45,
+      0.56
+     ]
+    ]
+   ]
+  }
+ }
+}

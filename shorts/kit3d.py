@@ -576,6 +576,21 @@ def prop(kind, **k):
             tubes('co', [[(x + .055 * math.cos(a), -.016, -.03 + .035 * math.sin(a), 1) for a in np.linspace(3.14, 6.28, 12)]], mat('wpd', '#d9608f', .8), .009, o); [ball('bn', (.009, .005, .009), mat('wpd', '#d9608f', .8), o, (x, -.026, -.12 - .08 * i), seg=12) for i in range(4)]
         pan((-.17, -.02), (.17, -.02), (.19, -.60), (-.19, -.60), R, 7); tubes('cg', [[(x, -.016 - .010 * abs(math.sin(x * 40)), -.585, 1) for x in np.linspace(-.185, .185, 40)]], G, .009, o); peg(-.15, .15)
         for x in (-.245, .245): pan((x - .03, -.02), (x + .03, -.02), (x + .03, -.17), (x - .03, -.17), A2, 1, .004); ball('sk', (.030, .055, .026), A2, o, (x, -.03, -.175)); peg(x)
+    elif kind == 'carrom':                                           # carrom board for a table (base at the origin, .56): coins scattered, powder, striker; the red queen is MISSING (see 'rani')
+        Y = mat('ply', '#e9c98f', .35, coat=.5, col2='#dfb978', scale=9, wave='X'); W = mat('cframe', '#3a2013', .4, coat=.4); K1 = mat('blackp', '#151517', .4); R = mat('cred', '#c0281e', .45); L = mat('cline', '#2b2320', .6)
+        box('cb', (.50, .50, .02), Y, o, (0, 0, .012), bev=.004)
+        for k in (-1, 1): box('cf', (.56, .032, .046), W, o, (0, k * .262, .024), bev=.008); box('cf', (.032, .56, .046), W, o, (k * .262, 0, .024), bev=.008)
+        for i in (-1, 1):
+            for j in (-1, 1): cyl('cp', .027, .003, K1, o, (i * .216, j * .216, .0225), bev=.0005); cyl('cd', .0125, .002, R, o, (i * .158, j * .158, .0226), bev=.0004)
+        for k in (-1, 1):
+            for q in (.145, .171): box('cl', (.316, .003, .002), L, o, (0, k * q, .0222), bev=0); box('cl', (.003, .316, .002), L, o, (k * q, 0, .0222), bev=0)
+        for r, m in ((.075, L), (.022, R)): tubes('cr', [[(r * math.cos(a), r * math.sin(a), .0222, 1) for a in np.linspace(0, 6.2832, 40)]], m, .0016, o)
+        for x, y, r in ((-.04, -.10, .030), (.09, .03, .022), (-.11, .05, .018)): cyl('pw', r, .0012, mat('powder', '#fbf8f0', .95), o, (x, y, .0226), bev=.0003)
+        A = mat('cwhite', '#f3e3bd', .3, coat=.5); B = mat('cblack', '#2a2022', .3, coat=.5)
+        for i, (x, y) in enumerate(((.015, .035), (-.045, .01), (.05, -.02), (-.02, -.045), (.10, .085), (-.095, .10), (-.13, -.02), (.125, -.06), (.03, .12), (-.07, -.085), (.07, .05))): cyl('cn', .0165, .009, A if i % 2 else B, o, (x, y, .027), bev=.002); cyl('ci', .009, .0095, A if i % 2 else B, o, (x, y, .0275), bev=.002)
+        cyl('st', .0235, .011, mat('striker', '#3f8fd0', .25, coat=.6), o, (.055, -.158, .028), bev=.002); cyl('sti', .012, .0115, mat('cline2', '#ffffff', .4), o, (.055, -.158, .0285), bev=.002)
+    elif kind == 'rani':                                             # the red carrom queen, drawn big, face to us, for one hand ("rani:r" with pose phone / think)
+        cyl('rn', .052, .020, mat('cred', '#c0281e', .45), o, (0, -.014, -.062), (.55, 0, 0), bev=.006); cyl('rg', .038, .022, mat('gold', '#e8b23a', .25, metal=1), o, (0, -.014, -.062), (.55, 0, 0), bev=.003); cyl('ri', .030, .024, mat('cred', '#c0281e', .45), o, (0, -.014, -.062), (.55, 0, 0), bev=.003)
     elif kind == 'wall':  box('pw', (.10, 2.4, 3.0), mat('mudw', '#c99a6a', .95, noise=.6, scale=8), o, (0, .2, 1.5), bev=.01)
     elif kind == 'table': table((0, 0), **k); [setattr(x, 'parent', o) for x in bpy.data.objects if x.parent is None and x.name.split('.')[0] in ('top', 'tc', 'tl')]
     else: raise SystemExit('unknown prop ' + kind)

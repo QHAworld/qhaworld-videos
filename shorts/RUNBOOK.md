@@ -156,3 +156,7 @@ islamic: #islamic #islamicstory #islamicreminder #muslim #urdustory #moralstory 
 - 2027-01-01 is07 Asli Pehelwan (islamic): 17 shots, 14 lines, 74.6 s, 29 MB, speech mean .89, scheduled 11:14 (Buffer post 6b3700fb7dc5efb273f9c5a9). Voices 12 min, film 35 min (fast machine), whole run 1 h 05.
   `money` in both hands: `hold` "money" with pose `glass` and `cam` med (film3d.py tilts the notes towards us). "money:r" with pose phone looks as if he eats the notes.
   Subtitle fix in make.py: the hole inside words like "jaaiye" (alif + hamza ye) is closed.
+- 2027-01-01 dm08 Nishana La Lo Ji (comedy): 16 shots, 14 lines, 86.2 s, 33 MB, speech mean .89, scheduled 19:02 (Buffer post 6b378a6a5871fb99d55e0699). Voices 14 min, film 2 h 15, whole run 3 h.
+  New props `carrom` (board with coins, powder and striker, the red queen missing; table at [0,-.4,0], board at [0,-.4,.56], silent shot `at:0,-.42,.58,.66` with `high` 1.5) and `rani` (the red queen; `hold` "rani:r" with pose phone, cam med).
+  15 lines of chowkidar, mian and begum gave 91.2 s: write 14. Three people at a table: pose `cheer` is cut at the edge and `open` runs into the neighbours, use `point`, `heart`, `down`.
+  Subtitle fix in make.py: lines are also spaced wider when a second line holds kithe/kithon or ghum (they climbed into the first line).

@@ -2,7 +2,7 @@
  "next": {
   "expat": 8,
   "islamic": 8,
-  "comedy": 8
+  "comedy": 9
  },
  "waiting": [],
  "done": [
@@ -180,6 +180,14 @@
    "seconds": 74.6,
    "posted": "11:14",
    "source": "Sahih al-Bukhari 6114"
+  },
+  {
+   "series": "comedy",
+   "slug": "dm08-nishana-la-lo",
+   "title": "Nishana La Lo Ji!",
+   "date": "2027-01-01",
+   "seconds": 86.2,
+   "posted": "19:02"
   }
  ]
 }

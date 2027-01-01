@@ -28,7 +28,6 @@
 9. The tandoor and the first roti
 10. The stuck window on a hot night
 12. The old bed that squeaks (it is the cat)
-13. The carrom game at midnight: "aim slowly, now hit it" (neighbour listens)
 15. The wedding turban: twice too long, he turns and turns while she holds the end
 16. The stiff new door lock: "turn it gently, a little to the left" (neighbour listens)
 ## Used
@@ -53,3 +52,4 @@
 - comedy: one hour waiting for the pressure cooker to whistle, the invited neighbour listens at the wall, nobody had lit the stove, dm07, 2026-12-31
 - expat: laundry day, the red chunni bought for Begum turns the whole room pink, "duty or a wedding?", "it is my chunni's colour, I am with you", ex07, 2027-01-01
 - islamic: an angry customer shouts at Baba over 500 rupees, Baba gives him water and the money, next day it was in his own pocket, "the real strong man is you" (Sahih al-Bukhari 6114), is07, 2027-01-01
+- comedy: the carrom game at midnight ("aim slowly", "more powder", "I will win the Rani"), the watchman listens at the wall, the queen was in the husband's pocket, "the real Rani of this house is Bhabhi", dm08, 2027-01-01
