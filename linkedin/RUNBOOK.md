@@ -50,3 +50,4 @@ Facts must be correct under the CURRENT standards (IFRS/IAS, ISA). If unsure abo
 - 2026-12-30 IAS 36 Impairment of Assets (auto, 19:45, Buffer 6b34ed34897ea29066763862, photo charts.png).
 - 2026-12-31 Working Capital: Managing the Cash Conversion Cycle (auto, 19:45, Buffer 6b363eb4897ea290660884c7, photo topdown.png).
 - 2027-01-01 IFRS 9 Expected Credit Losses on Trade Receivables (auto, 19:45, Buffer 6b379033392b2fb2d3a81938, photo ledger.png).
+- 2027-01-02 ISA 315 (Revised 2019) Identifying and Assessing the Risks of Material Misstatement (auto, 19:45, Buffer 6b38e1be7dc5efb273c5a858, photo audit.png).

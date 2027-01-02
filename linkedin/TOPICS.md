@@ -14,6 +14,7 @@
 - IAS 36 Impairment of Assets: indicators, recoverable amount, CGUs (2026-12-30)
 - Working capital management: receivable days, payable days, inventory days, cash conversion cycle (2026-12-31)
 - IFRS 9 Expected credit losses on trade receivables: simplified approach, provision matrix (2027-01-01)
+- ISA 315 (Revised 2019) Risk assessment: understanding the entity, internal control, inherent risk factors (2027-01-02)
 
 ## Ideas
 - IAS 7 Statement of Cash Flows: indirect method, classification of cash flows
@@ -23,7 +24,6 @@
 - IAS 8 Accounting policies, changes in estimates and errors
 - IAS 38 Intangible Assets: research vs development, capitalisation criteria
 - IAS 21 Foreign currency: functional currency, translation, exchange differences
-- ISA 315 Risk assessment: understanding the entity and its environment
 - Audit evidence: sufficient and appropriate, sources of evidence
 - Audit reports: unmodified, qualified, adverse, disclaimer of opinion
 - Fixed asset register and physical verification
