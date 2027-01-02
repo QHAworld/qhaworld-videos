@@ -212,5 +212,19 @@
   "browr": 0.0085,
   "belly": 0.1,
   "blush": "#e08a76"
+ },
+ "pmian": {
+  "skin": "#c98a5e",
+  "cloth": "#2f8a72",
+  "cloth2": "#e0b04a",
+  "trouser": "#e9e2d2",
+  "style": "bald",
+  "moustache": 2,
+  "belly": 0.9,
+  "bignose": true,
+  "browr": 0.016,
+  "blush": "#cf7f5c",
+  "pagg": "#f0b429",
+  "pagg2": "#b3202e"
  }
 }

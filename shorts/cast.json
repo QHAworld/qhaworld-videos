@@ -78,5 +78,10 @@
   "name": "Begum",
   "color": "#ff7eb3",
   "ref": "begum"
+ },
+ "pmian": {
+  "name": "Mian",
+  "color": "#ffd23f",
+  "ref": "mian"
  }
 }

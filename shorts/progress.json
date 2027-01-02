@@ -2,7 +2,7 @@
  "next": {
   "expat": 9,
   "islamic": 9,
-  "comedy": 9
+  "comedy": 10
  },
  "waiting": [],
  "done": [
@@ -205,6 +205,14 @@
    "seconds": 84.6,
    "posted": "11:23",
    "source": "Jami at-Tirmidhi 1305"
+  },
+  {
+   "series": "comedy",
+   "slug": "dm09-ghumde-jao",
+   "title": "Ghumde Jao Ji!",
+   "date": "2027-01-02",
+   "seconds": 84.8,
+   "posted": "19:25"
   }
  ]
 }

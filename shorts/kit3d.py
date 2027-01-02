@@ -158,6 +158,26 @@ class Char:
             lathe(P + 'drape', [(.97, .16, .15, .01), (.905, .225, .195, .003), (.83, .262, .222), (.74, .282, .240), (.60, .30, .25), (.46, .315, .265), (.34, .325, .275)], sm, s.torso, n=64, sub=1, caps=False, solid=.012, fold=.07, k=11).location.z = -.28
         if sp.get('cap'):
             cm = mat(P + 'cap', sp['cap'], .8, .3, noise=.5, scale=120); o = lathe(P + 'capm', [(.105, .283, .268), (.15, .285, .270), (.24, .262, .248), (.285, .235, .222), (.305, .16, .15), (.310, .01, .01)], cm, H, (0, .012, sp.get('capz', 0)), sub=2); o.rotation_euler.x = -sp.get('captilt', .10)
+        if sp.get('pagg'):                                      # far too big wedding turban wound from a flowered window curtain (colour pagg, flowers pagg2), its end hangs in front of the shoulder with the brass curtain rings on it
+            T = empty(P + 'pagg', H, (0, .015, .035)); T.rotation_euler.x = -.20; Y = mat('pagg', sp['pagg'], .8, .4, noise=.35, scale=90); F2 = mat('paggfl', sp['pagg2'], .8); W2 = mat('paggwh', '#fff6e0', .8); G = mat('gold', '#e8b23a', .25, metal=1)
+            ball(P + 'pgc', (.300, .285, .215), Y, T, (0, 0, .285)); pa = []; N = 8
+            def rad(i): return .262 + .085 * math.sin(math.pi * (i + 1.2) / (N + 1.0))
+            for i in range(N):
+                z = .125 + .048 * i; r = rad(i) if i < 6 else (.235, .135)[i - 6]; tl = (.16, -.13, .11, -.15, .12, -.10, .05, 0)[i]
+                pa.append([(r * math.cos(a), r * .95 * math.sin(a), z + r * tl * math.cos(a) + .006 * math.sin(3 * a + i), 1 + .10 * math.sin(2 * a + i * 1.7)) for a in (2 * math.pi * j / 40 for j in range(42))])
+            tubes(P + 'pgb', pa, Y, .046, T); fl = []; ce = []
+            def flower(c, nrm, q=1.):
+                nrm = nrm.normalized(); u = nrm.cross(Vector((0, 0, 1))).normalized(); v = nrm.cross(u); ce.append([(*(c + nrm * .004), 1), (*(c + nrm * .009), .9)])
+                for k in range(5): a = k * 1.2566; d = (u * math.cos(a) + v * math.sin(a)) * q; fl.append([(*(c + d * .008), .6), (*(c + d * .021), 1.2), (*(c + d * .032), .6)])
+            for i in range(6):
+                z = .125 + .048 * i; r = rad(i) + .044; tl = (.16, -.13, .11, -.15, .12, -.10)[i]
+                for j in range(9): a = 2 * math.pi * (j + .5 * (i % 2)) / 9; flower(Vector((r * math.cos(a), r * .95 * math.sin(a), z + r * tl * math.cos(a))), Vector((math.cos(a), math.sin(a), 0)))
+            fan = [[(x * (.25 + .75 * w), -.02 + .020 * math.sin(x * 62) * w, .46 + .24 * w - .25 * x * x * w) for x in np.linspace(-.17, .17, 40)] for w in np.linspace(0, 1, 9)]; V, F = grid(fan, False, False); mesh(P + 'pgf', V, F, Y, T, sub=1, solid=.010)      # the fan on top
+            tail = [[(.270 + .045 * w + x * (.7 + .3 * w), -.175 - .035 * math.sin(math.pi * w) + .012 * math.sin(x * 75), .17 - .66 * w) for x in np.linspace(-.075, .075, 26)] for w in np.linspace(0, 1, 14)]; V, F = grid(tail, False, False); mesh(P + 'pgt', V, F, Y, H, sub=1, solid=.010)
+            M4 = T.matrix_basis.inverted()
+            for w in (.22, .44, .66, .86): flower(M4 @ Vector((.270 + .045 * w + .02 * (1 if w in (.22, .66) else -1), -.200 - .035 * math.sin(math.pi * w), .17 - .66 * w)), Vector((0, -1, 0)), 1.15)
+            tubes(P + 'pgfl', fl, F2, .013, T); tubes(P + 'pgce', ce, W2, .010, T)
+            tubes(P + 'pgr', [[(.315 + x + .030 * math.cos(a), -.185, -.518 + .030 * math.sin(a), 1) for a in (2 * math.pi * j / 20 for j in range(22))] for x in (-.062, 0, .062)], G, .0065, H)
         if sp.get('earrings'):
             for k in (-1, 1): ball(P + 'er', (.016, .016, .030), mat('gold', '#e8b23a', .25, metal=1), H, (k * .285, -.02, -.10), seg=16)
         if sp.get('glasses'):

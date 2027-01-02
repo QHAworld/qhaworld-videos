@@ -75,7 +75,7 @@ def shot(sh, sc, S, cam, chars, i):
                 for l in c.legs: l.rotation_euler.x = 0
             if mood == 'party': lift += .045 * abs(math.sin(T * 2 * math.pi * 1.5)) * g
             if mood == 'shock': lift += .05 * math.sin(math.pi * min(1, T / .28)) if T < .28 else 0
-            c.root.location = (x, y, lift); c.root.rotation_euler.z = math.radians(rz + 2.0 * wob(sd, T, 3.1)); eff = .012 * math.sin(T * 60) if sh.get('effort') == w else 0
+            c.root.location = (x, y, lift); c.root.rotation_euler.z = math.radians(rz + 360 * sh.get('spin', {}).get(w, 0) * float(ss((f / max(1, n - 1) - .04) / .72)) + 2.0 * wob(sd, T, 3.1)); eff = .012 * math.sin(T * 60) if sh.get('effort') == w else 0
             c.torso.rotation_euler = (math.radians(2.5 * wob(sd + 1, T, 2.7) + 4 * slow + (7 if mood == 'sad' else -4 if mood in ('punch', 'party') else 0) * g) + eff, math.radians(2.0 * wob(sd + 2, T, 3.6)) + eff, 0)
             c.torso.scale = (1 + .006 * math.sin(T * 1.9 + q), 1 + .010 * math.sin(T * 1.9 + q), 1)
             # who is looked at: the speaker looks at the listener (and partly at us), listeners look at the speaker

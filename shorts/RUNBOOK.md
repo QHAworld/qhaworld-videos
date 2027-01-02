@@ -167,3 +167,7 @@ islamic: #islamic #islamicstory #islamicreminder #muslim #urdustory #moralstory 
 - 2027-01-02 is08 Tarazu ka Pathar (islamic): 17 shots, 14 lines, 84.6 s, 31 MB, speech mean .92, scheduled 11:23 (Buffer post 6b3860dd5871fb99d5c09c59). Voices 15 min, film 1 h 30, whole run 2 h 05.
   New props `taraz` (shop balance, heaped rice pan hangs low), `tarazp` (a stone lies in the rice pan, little rice), `tarazk` (weights only), `borio` (open bag of rice), all on a table at [0,-.45,.56]; `bori` (tied bag, `hold` "bori" with pose carry),
   `kankar` (small stone, `hold` "kankar:r" with pose phone, cam med). Silent shots: `at:-.10,-.45,.80,.95` and `at:.12,-.45,.76,.66`. In close shots of one person the balance covers the face: use a copy of the scene without props.
+- 2027-01-02 dm09 Ghumde Jao Ji (comedy): 16 shots, 14 lines, 84.8 s, 36 MB, speech mean .83, scheduled 19:25 (Buffer post 6b38c6ec6f411e80c7f8c064). Voices 14 min, film 1 h 05, whole run 1 h 30.
+  New look `pmian` (mian in a far too big flowered turban with curtain rings on its end; same voice and name, never with mian in one scene). New cast3d keys `pagg`, `pagg2` (turban colour, flower colour; needs style bald).
+  New shot key `spin` {who: turns}: the person turns round on the spot (silent shot, about 64 frames).
+  The turban is wide and high: with three people use x -.75 .04 .73 and `cam` `at:-.06,.12,.76,2.42` with `high` .18 instead of `two` (two cuts it at the edge).

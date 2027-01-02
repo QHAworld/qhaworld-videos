@@ -30,8 +30,10 @@
 9. The tandoor and the first roti
 10. The stuck window on a hot night
 12. The old bed that squeaks (it is the cat)
-15. The wedding turban: twice too long, he turns and turns while she holds the end
 16. The stiff new door lock: "turn it gently, a little to the left" (neighbour listens)
+17. The henna on her hands: "blow slowly, do not touch", he must do everything for her, even her phone
+18. The photo on the wall: "higher, lower, a little left", the nail goes into the neighbour's side
+19. The heavy sofa on the stairs: "lift, push, it will not fit", the door was the wrong one
 ## Used
 - comedy: the pickle jar that would not open (neighbour listens at the wall), dm01, 2026-12-25
 - expat: "I am the manager" on the phone, he is the tea man, and home already knew and is proud, ex01, 2026-12-26
@@ -57,3 +59,4 @@
 - comedy: the carrom game at midnight ("aim slowly", "more powder", "I will win the Rani"), the watchman listens at the wall, the queen was in the husband's pocket, "the real Rani of this house is Bhabhi", dm08, 2027-01-01
 - expat: he crosses off days on the wall calendar and cries about one more year, but it is last year's calendar and his leave is tomorrow, "your calendar was wrong, my waiting was right", he takes the calendar home to show the boss, ex08, 2027-01-02
 - islamic: the boy hides a stone in the rice pan so Baba earns more, the customer fed her guests and went hungry herself, he brings her the rest, next day he weighs extra for everybody (Jami at-Tirmidhi 1305), is08, 2027-01-02
+- comedy: winding the wedding turban ("keep turning", "only half done", "loosen it a little"), the neighbour looks for his curtain and listens at the wall, the turban is his curtain with the rings still on it, dm09, 2027-01-02

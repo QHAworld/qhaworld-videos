@@ -1,0 +1,386 @@
+{
+ "series": "comedy",
+ "slug": "dm09-ghumde-jao",
+ "title": {
+  "ur": "گھمدے جاؤ جی!",
+  "sub": "Ghumde Jao Ji!"
+ },
+ "caption": "Ghumde jao ji, ghumde jao! 😂 Gwandhi ne bahar khalo ke ki samjheya? Aakhir tak dekho! 🤣\nگھمدے جاؤ جی، گھمدے جاؤ 😂\n\n#punjabicomedy #desicomedy #punjabifunny #doublemeaning #mianbiwi #funnyvideos #comedy #viah #fyp #foryou #viral",
+ "ask": {
+  "ur": "پگ کیہڑے رنگ دی؟ کمنٹ کرو!",
+  "sub": "Which turban colour? Comment!"
+ },
+ "shots": [
+  {
+   "id": "s01",
+   "mood": "sneaky",
+   "n": 48,
+   "scene": "st",
+   "cam": "two",
+   "pose": {
+    "gwandhi": "think"
+   },
+   "walk": {
+    "gwandhi": [
+     0.25,
+     0.1,
+     -0.12,
+     0.1
+    ]
+   }
+  },
+  {
+   "id": "s02",
+   "who": "gwandhi",
+   "mood": "sad",
+   "hi": "हवा नाल मेरा नवां परदा छत तों उड्ड गिआ, पता नहीं किथे गिआ!",
+   "ur": "ہوا نال میرا نواں پردہ چھت توں اڈ گیا، پتہ نئیں کتھے گیا!",
+   "sub": "Hava naal mera navan parda chhat ton udd gaya, pata nahi kithe gaya!",
+   "scene": "st",
+   "cam": "close:gwandhi",
+   "pose": {
+    "gwandhi": "open"
+   },
+   "look": {
+    "gwandhi": "cam"
+   }
+  },
+  {
+   "id": "s03",
+   "who": "begum",
+   "mood": "punch",
+   "hi": "घुम्मदे जाओ जी, घुम्मदे जाओ! मैं घुट्ट के फड़िआ होइआ है!",
+   "ur": "گھمدے جاؤ جی، گھمدے جاؤ! میں گھٹ کے پھڑیا ہویا اے!",
+   "sub": "Ghumde jao ji, ghumde jao! Main ghutt ke phadeya hoya ae!",
+   "scene": "k",
+   "cam": "close:begum",
+   "pose": {
+    "begum": "point"
+   },
+   "show": [
+    "begum"
+   ]
+  },
+  {
+   "id": "s04",
+   "who": "mian",
+   "mood": "sad",
+   "hi": "बेगम, मैनूं चक्कर आ रहे ने, होर किन्ना घुम्मणा है?",
+   "ur": "بیگم، مینوں چکر آ رہے نیں، ہور کنا گھمنا اے؟",
+   "sub": "Begum, mainu chakkar aa rahe ne, hor kinna ghummna ae?",
+   "scene": "k",
+   "cam": "close:mian",
+   "pose": {
+    "mian": "cheeks"
+   },
+   "show": [
+    "mian"
+   ]
+  },
+  {
+   "id": "s05",
+   "who": "gwandhi",
+   "mood": "shock",
+   "hi": "हाए ओए! अद्धी रात नूं अंदर एह की चल रिहा है?",
+   "ur": "ہائے اوئے! ادھی رات نوں اندر ایہہ کی چل رہیا اے؟",
+   "sub": "Haye oye! Addhi raat nu andar eh ki chal reha ae?",
+   "scene": "w",
+   "cam": "two",
+   "pose": {
+    "gwandhi": "ear"
+   },
+   "look": {
+    "gwandhi": "cam"
+   }
+  },
+  {
+   "id": "s06",
+   "who": "begum",
+   "mood": "angry",
+   "hi": "अजे तां अद्धा बाकी है जी, दस बारां चक्कर होर लाओ!",
+   "ur": "اجے تے ادھا باقی اے جی، دس باراں چکر ہور لاؤ!",
+   "sub": "Aje taan addha baaki ae ji, das baran chakkar hor lao!",
+   "scene": "k",
+   "cam": "two",
+   "pose": {
+    "begum": "hips",
+    "mian": "heart"
+   },
+   "moods": {
+    "mian": "sad"
+   }
+  },
+  {
+   "id": "s07",
+   "who": "gwandhi",
+   "mood": "sneaky",
+   "hi": "तौबा तौबा! मैनूं तां बाहर खलोते ही चक्कर आ गए!",
+   "ur": "توبہ توبہ! مینوں تے باہر کھلوتے ای چکر آ گئے!",
+   "sub": "Tauba tauba! Mainu taan bahar khalote hi chakkar aa gaye!",
+   "scene": "w",
+   "cam": "close:gwandhi",
+   "pose": {
+    "gwandhi": "ear"
+   },
+   "look": {
+    "gwandhi": "cam"
+   }
+  },
+  {
+   "id": "s08",
+   "who": "mian",
+   "mood": "sad",
+   "hi": "बेगम, थोड़ा ढिल्ला छड्ड, मेरी तां जान निकल चली है!",
+   "ur": "بیگم، تھوڑا ڈھلا چھڈ، میری تے جان نکل چلی اے!",
+   "sub": "Begum, thoda dhilla chhadd, meri taan jaan nikal challi ae!",
+   "scene": "k",
+   "cam": "close:mian",
+   "pose": {
+    "mian": "heart"
+   },
+   "show": [
+    "mian"
+   ]
+  },
+  {
+   "id": "s09",
+   "who": "begum",
+   "mood": "angry",
+   "hi": "ढिल्ला छड्डिआ, तां सारी मेहनत खुल जाएगी!",
+   "ur": "ڈھلا چھڈیا، تے ساری محنت کھل جائے گی!",
+   "sub": "Dhilla chhaddeya, taan saari mehnat khul jayegi!",
+   "scene": "k",
+   "cam": "close:begum",
+   "pose": {
+    "begum": "hips"
+   },
+   "show": [
+    "begum"
+   ]
+  },
+  {
+   "id": "s10",
+   "mood": "happy",
+   "n": 64,
+   "scene": "r",
+   "cam": "at:0,0,1.52,1.25",
+   "high": 0.05,
+   "pose": {
+    "pmian": "hips"
+   },
+   "spin": {
+    "pmian": 1
+   }
+  },
+  {
+   "id": "s11",
+   "who": "pmian",
+   "mood": "party",
+   "hi": "आओ गुआंढी जी, वेखो! विआह वास्ते मेरी पग्ग तियार हो गई!",
+   "ur": "آؤ گوانڈی جی، ویکھو! ویاہ واسطے میری پگ تیار ہو گئی!",
+   "sub": "Aao gwandhi ji, vekho! Viah vaaste meri pagg tiyar ho gayi!",
+   "scene": "e",
+   "cam": "at:-.06,.12,.76,2.42",
+   "high": 0.18,
+   "pose": {
+    "pmian": "point",
+    "gwandhi": "heart",
+    "begum": "hips"
+   },
+   "moods": {
+    "gwandhi": "shock",
+    "begum": "happy"
+   }
+  },
+  {
+   "id": "s12",
+   "who": "gwandhi",
+   "mood": "stare",
+   "hi": "पग्ग? ते मैं बाहर खलो के कुझ होर ही समझिआ सी!",
+   "ur": "پگ؟ تے میں باہر کھلو کے کجھ ہور ای سمجھیا سی!",
+   "sub": "Pagg?! Te main bahar khalo ke kujh hor hi samjheya si!",
+   "scene": "e",
+   "cam": "close:gwandhi",
+   "pose": {
+    "gwandhi": "cheeks"
+   },
+   "show": [
+    "gwandhi"
+   ],
+   "look": {
+    "gwandhi": "cam"
+   }
+  },
+  {
+   "id": "s13",
+   "who": "begum",
+   "mood": "happy",
+   "hi": "कपड़ा वेखो किन्ना सोहणा है, आपे ही साडी छत ते आ गिआ सी!",
+   "ur": "کپڑا ویکھو کنا سوہنا اے، آپے ای ساڈی چھت تے آ گیا سی!",
+   "sub": "Kapda vekho kinna sohna ae, aape hi sadi chhat te aa gaya si!",
+   "scene": "e",
+   "cam": "close:begum",
+   "pose": {
+    "begum": "open"
+   },
+   "show": [
+    "begum"
+   ]
+  },
+  {
+   "id": "s14",
+   "who": "gwandhi",
+   "mood": "angry",
+   "hi": "भाबी जी, एह पग्ग नहीं, एह तां मेरे कमरे दा परदा है!",
+   "ur": "بھابھی جی، ایہہ پگ نئیں، ایہہ تے میرے کمرے دا پردہ اے!",
+   "sub": "Bhabhi ji, eh pagg nahi, eh taan mere kamre da parda ae!",
+   "scene": "e",
+   "cam": "at:-.06,.12,.76,2.42",
+   "high": 0.18,
+   "pose": {
+    "gwandhi": "point",
+    "pmian": "down",
+    "begum": "cheeks"
+   },
+   "moods": {
+    "pmian": "shock",
+    "begum": "innocent"
+   }
+  },
+  {
+   "id": "s15",
+   "who": "pmian",
+   "mood": "innocent",
+   "hi": "मैं वी सोचां, पग्ग दे नाल एह छल्ले काहदे ने!",
+   "ur": "میں وی سوچاں، پگ دے نال ایہہ چھلے کاہدے نیں!",
+   "sub": "Main vi sochaan, pagg de naal eh chhalle kaahde ne!",
+   "scene": "e",
+   "cam": "med:pmian",
+   "pose": {
+    "pmian": "think"
+   },
+   "show": [
+    "pmian"
+   ],
+   "look": {
+    "pmian": "cam"
+   }
+  },
+  {
+   "id": "s16",
+   "who": "gwandhi",
+   "mood": "party",
+   "hi": "चलो जी, विआह ते भरा जी नहीं, मेरा परदा जावेगा!",
+   "ur": "چلو جی، ویاہ تے بھرا جی نئیں، میرا پردہ جاوے گا!",
+   "sub": "Chalo ji, viah te bhra ji nahi, mera parda javega!",
+   "scene": "e",
+   "cam": "at:-.06,.12,.76,2.42",
+   "high": 0.18,
+   "laugh": true,
+   "pose": {
+    "gwandhi": "heart",
+    "pmian": "hips",
+    "begum": "cheeks"
+   },
+   "moods": {
+    "pmian": "happy",
+    "begum": "happy"
+   },
+   "look": {
+    "gwandhi": "cam"
+   }
+  }
+ ],
+ "scenes": {
+  "st": {
+   "set": "street",
+   "night": true,
+   "chars": {
+    "gwandhi": [
+     0,
+     0.1,
+     -6
+    ]
+   },
+   "props": [
+    [
+     "wall",
+     [
+      -0.62,
+      1.0,
+      0
+     ]
+    ]
+   ]
+  },
+  "w": {
+   "set": "street",
+   "night": true,
+   "chars": {
+    "gwandhi": [
+     0.05,
+     0.1,
+     -14
+    ]
+   },
+   "props": [
+    [
+     "wall",
+     [
+      -0.62,
+      1.0,
+      0
+     ]
+    ]
+   ]
+  },
+  "k": {
+   "set": "living",
+   "night": true,
+   "chars": {
+    "mian": [
+     -0.42,
+     -0.05,
+     22
+    ],
+    "begum": [
+     0.42,
+     -0.05,
+     -22
+    ]
+   }
+  },
+  "r": {
+   "set": "living",
+   "night": true,
+   "chars": {
+    "pmian": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "e": {
+   "set": "living",
+   "night": true,
+   "chars": {
+    "pmian": [
+     -0.75,
+     0.12,
+     20
+    ],
+    "gwandhi": [
+     0.04,
+     0.12,
+     0
+    ],
+    "begum": [
+     0.73,
+     0.12,
+     -20
+    ]
+   }
+  }
+ }
+}
