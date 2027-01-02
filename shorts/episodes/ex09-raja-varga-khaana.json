@@ -1,0 +1,457 @@
+{
+ "series": "expat",
+ "slug": "ex09-raja-varga-khaana",
+ "title": {
+  "ur": "راجے ورگا کھانا!",
+  "sub": "Raje Varga Khaana!"
+ },
+ "ask": {
+  "ur": "اج تسیں کی کھادا؟ کمنٹ کرو!",
+  "sub": "What did YOU eat today? Comment!"
+ },
+ "caption": "\"Begum, main taan raje vangu kabab kha reha haan!\" 👑😂 Fer video call khul gayi... 🥔🤣\nدوویں جھوٹھے، پر پیار بالکل سچا! 😂❤️\n\n#pardesi #gulflife #saudiarabia #expatlife #overseaspakistani #punjabicomedy #desicomedy #funnyvideos #fyp #foryou #viral",
+ "shots": [
+  {
+   "id": "s01",
+   "mood": "sad",
+   "scene": "d",
+   "cam": "two",
+   "n": 58,
+   "pose": {
+    "dost": "hips",
+    "pardesi": "cheeks"
+   },
+   "moods": {
+    "dost": "stare",
+    "pardesi": "sad"
+   }
+  },
+  {
+   "id": "s02",
+   "mood": "sad",
+   "scene": "d",
+   "cam": "close:dost",
+   "who": "dost",
+   "hi": "यार, पाणी विच इक आलू! एह सालन है कि तलाब?",
+   "ur": "یار، پانی وچ اک آلو! ایہہ سالن اے کہ تلاب؟",
+   "sub": "Yaar, paani vich ikk aloo! Eh saalan ae ke talaab?",
+   "show": [
+    "dost"
+   ],
+   "look": {
+    "dost": "cam"
+   },
+   "pose": {
+    "dost": "open"
+   }
+  },
+  {
+   "id": "s03",
+   "mood": "build",
+   "scene": "t",
+   "cam": "at:0,-.42,.66,.44",
+   "n": 52,
+   "high": 1.05
+  },
+  {
+   "id": "s04",
+   "mood": "sneaky",
+   "scene": "d",
+   "cam": "two",
+   "who": "pardesi",
+   "hi": "चुप कर यार, घरों बेगम दा फ़ोन आ गिआ है!",
+   "ur": "چپ کر یار، گھروں بیگم دا فون آ گیا اے!",
+   "sub": "Chup kar yaar, gharon Begum da phone aa gaya ae!",
+   "pose": {
+    "pardesi": "phone",
+    "dost": "hips"
+   },
+   "hold": {
+    "pardesi": "phone:r"
+   },
+   "moods": {
+    "dost": "stare"
+   }
+  },
+  {
+   "id": "s05",
+   "mood": "happy",
+   "scene": "h",
+   "cam": "med:begum",
+   "who": "begum",
+   "hi": "सुणो जी, मैं अज गोश्त पकाया है, तुसीं की खाधा?",
+   "ur": "سنو جی، میں اج گوشت پکایا اے، تسیں کی کھادا؟",
+   "sub": "Suno ji, main ajj gosht pakaya ae, tusi ki khaada?",
+   "show": [
+    "begum"
+   ],
+   "look": {
+    "begum": "cam"
+   },
+   "pose": {
+    "begum": "phone"
+   },
+   "hold": {
+    "begum": "phone:r"
+   }
+  },
+  {
+   "id": "s06",
+   "mood": "party",
+   "scene": "d",
+   "cam": "close:pardesi",
+   "who": "pardesi",
+   "hi": "बेगम, मैं तां राजे वांगूं बिरयानी ते कबाब खा रिहा हां!",
+   "ur": "بیگم، میں تے راجے وانگوں بریانی تے کباب کھا رہیا ہاں!",
+   "sub": "Begum, main taan raje vangu biryani te kabab kha reha haan!",
+   "show": [
+    "pardesi"
+   ],
+   "look": {
+    "pardesi": "cam"
+   },
+   "pose": {
+    "pardesi": "phone"
+   },
+   "hold": {
+    "pardesi": "phone:r"
+   }
+  },
+  {
+   "id": "s07",
+   "mood": "stare",
+   "scene": "d",
+   "cam": "close:dost",
+   "who": "dost",
+   "hi": "कबाब? ओए, मैनूं वी विखा, किथे ने कबाब?",
+   "ur": "کباب؟ اوئے، مینوں وی وکھا، کتھے نیں کباب؟",
+   "sub": "Kabab? Oye, mainu vi vikha, kithe ne kabab?",
+   "show": [
+    "dost"
+   ],
+   "look": {
+    "dost": "cam"
+   },
+   "pose": {
+    "dost": "think"
+   }
+  },
+  {
+   "id": "s08",
+   "mood": "sneaky",
+   "scene": "h",
+   "cam": "close:begum",
+   "who": "begum",
+   "hi": "अच्छा जी? ज़रा वीडियो खोलो, मैं वी कबाब वेखणे ने!",
+   "ur": "اچھا جی؟ ذرا ویڈیو کھولو، میں وی کباب ویکھنے نیں!",
+   "sub": "Achha ji? Zara video kholo, main vi kabab vekhne ne!",
+   "show": [
+    "begum"
+   ],
+   "look": {
+    "begum": "cam"
+   },
+   "pose": {
+    "begum": "phone"
+   },
+   "hold": {
+    "begum": "phone:r"
+   }
+  },
+  {
+   "id": "s09",
+   "mood": "shock",
+   "scene": "d",
+   "cam": "two",
+   "who": "pardesi",
+   "hi": "वीडियो? बेगम, एथे नेट बड़ा कमज़ोर है जी!",
+   "ur": "ویڈیو؟ بیگم، ایتھے نیٹ بڑا کمزور اے جی!",
+   "sub": "Video?! Begum, ethe net bada kamzor ae ji!",
+   "pose": {
+    "pardesi": "phone",
+    "dost": "point"
+   },
+   "hold": {
+    "pardesi": "phone:r"
+   },
+   "moods": {
+    "dost": "sneaky"
+   }
+  },
+  {
+   "id": "s10",
+   "mood": "punch",
+   "scene": "c",
+   "cam": "med:dost",
+   "who": "dost",
+   "hi": "भाभी जी, एह वेखो! कबाब तलाब विच डुब्ब गए ने!",
+   "ur": "بھابھی جی، ایہہ ویکھو! کباب تلاب وچ ڈب گئے نیں!",
+   "sub": "Bhabhi ji, eh vekho! Kabab talaab vich dubb gaye ne!",
+   "show": [
+    "dost"
+   ],
+   "look": {
+    "dost": "cam"
+   },
+   "pose": {
+    "dost": "carry"
+   },
+   "hold": {
+    "dost": "alooh"
+   }
+  },
+  {
+   "id": "s11",
+   "mood": "sad",
+   "scene": "h",
+   "cam": "close:begum",
+   "who": "begum",
+   "hi": "तुसीं रोज़ झूठ बोलदे सी? तां ही एने माड़े हो गए हो!",
+   "ur": "تسیں روز جھوٹھ بولدے سی؟ تاں ای اینے ماڑے ہو گئے او!",
+   "sub": "Tusi roz jhooth bolde si? Taan hi enne maade ho gaye ho!",
+   "show": [
+    "begum"
+   ],
+   "look": {
+    "begum": "cam"
+   },
+   "pose": {
+    "begum": "phone"
+   },
+   "hold": {
+    "begum": "phone:r"
+   }
+  },
+  {
+   "id": "s12",
+   "mood": "innocent",
+   "scene": "d",
+   "cam": "close:pardesi",
+   "who": "pardesi",
+   "hi": "पर बेगम, तेरी थाली विच वी तां सुक्की रोटी है!",
+   "ur": "پر بیگم، تیری تھالی وچ وی تے سکی روٹی اے!",
+   "sub": "Par Begum, teri thaali vich vi taan sukki roti ae!",
+   "show": [
+    "pardesi"
+   ],
+   "look": {
+    "pardesi": "cam"
+   },
+   "pose": {
+    "pardesi": "phone"
+   },
+   "hold": {
+    "pardesi": "phone:r"
+   }
+  },
+  {
+   "id": "s13",
+   "mood": "build",
+   "scene": "ht",
+   "cam": "at:.03,-.42,.66,.66",
+   "n": 48,
+   "high": 0.45
+  },
+  {
+   "id": "s14",
+   "mood": "innocent",
+   "scene": "h",
+   "cam": "med:begum",
+   "who": "begum",
+   "hi": "मैं वी झूठ बोलिआ सी जी, गोश्त नहीं, बस अचार है!",
+   "ur": "میں وی جھوٹھ بولیا سی جی، گوشت نئیں، بس اچار اے!",
+   "sub": "Main vi jhooth boleya si ji, gosht nahi, bas achaar ae!",
+   "show": [
+    "begum"
+   ],
+   "look": {
+    "begum": "cam"
+   },
+   "pose": {
+    "begum": "open"
+   }
+  },
+  {
+   "id": "s15",
+   "mood": "calm",
+   "scene": "d",
+   "cam": "close:dost",
+   "who": "dost",
+   "hi": "वाह जी वाह! दोवें झूठे, पर प्यार बिल्कुल सच्चा!",
+   "ur": "واہ جی واہ! دوویں جھوٹھے، پر پیار بالکل سچا!",
+   "sub": "Wah ji wah! Dovein jhoothe, par pyaar bilkul sachcha!",
+   "show": [
+    "dost"
+   ],
+   "look": {
+    "dost": "cam"
+   },
+   "pose": {
+    "dost": "heart"
+   }
+  },
+  {
+   "id": "s16",
+   "mood": "party",
+   "scene": "d",
+   "cam": "two",
+   "who": "pardesi",
+   "hi": "बेगम, छुट्टी ते कबाब खावांगे, अज आलू नूं ही कबाब समझो!",
+   "ur": "بیگم، چھٹی تے کباب کھاواں گے، اج آلو نوں ای کباب سمجھو!",
+   "sub": "Begum, chhutti te kabab khavange, ajj aloo nu hi kabab samjho!",
+   "pose": {
+    "pardesi": "phone",
+    "dost": "cheer"
+   },
+   "hold": {
+    "pardesi": "phone:r"
+   },
+   "moods": {
+    "dost": "party"
+   },
+   "look": {
+    "pardesi": "cam",
+    "dost": "cam"
+   },
+   "laugh": true
+  }
+ ],
+ "scenes": {
+  "d": {
+   "set": "dorm",
+   "night": true,
+   "chars": {
+    "dost": [
+     -0.42,
+     0,
+     22
+    ],
+    "pardesi": [
+     0.42,
+     0,
+     -22
+    ]
+   },
+   "props": [
+    [
+     "table",
+     [
+      0,
+      -0.62,
+      0
+     ]
+    ],
+    [
+     "alooh",
+     [
+      0,
+      -0.58,
+      0.56
+     ]
+    ]
+   ]
+  },
+  "c": {
+   "set": "dorm",
+   "night": true,
+   "chars": {
+    "dost": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "t": {
+   "set": "dorm",
+   "night": true,
+   "chars": {},
+   "props": [
+    [
+     "table",
+     [
+      0,
+      -0.4,
+      0
+     ]
+    ],
+    [
+     "alooh",
+     [
+      0,
+      -0.42,
+      0.56
+     ]
+    ]
+   ]
+  },
+  "h": {
+   "set": "kitchen",
+   "night": true,
+   "chars": {
+    "begum": [
+     0,
+     0,
+     -4
+    ]
+   },
+   "props": [
+    [
+     "table",
+     [
+      0,
+      -0.62,
+      0
+     ]
+    ],
+    [
+     "roti",
+     [
+      -0.16,
+      -0.58,
+      0.56
+     ]
+    ],
+    [
+     "jar",
+     [
+      0.22,
+      -0.56,
+      0.56
+     ]
+    ]
+   ]
+  },
+  "ht": {
+   "set": "kitchen",
+   "night": true,
+   "chars": {},
+   "props": [
+    [
+     "table",
+     [
+      0,
+      -0.4,
+      0
+     ]
+    ],
+    [
+     "roti",
+     [
+      -0.1,
+      -0.44,
+      0.56
+     ]
+    ],
+    [
+     "jar",
+     [
+      0.17,
+      -0.38,
+      0.56
+     ]
+    ]
+   ]
+  }
+ }
+}

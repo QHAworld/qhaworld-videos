@@ -9,7 +9,6 @@
 17. First day back from leave: he misses home, the room has kept his plate and his bed
 12. Eid far from home: the room becomes a family
 13. The room's tea turn: everybody remembers it was somebody else's
-14. He tells home he eats like a king, then the video call shows the pot
 ## islamic (stories, a quotation only if checked in the run)
 7. The borrowed thing that came back late
 9. Thankful with a little: the farmer and the broken cart
@@ -60,3 +59,4 @@
 - expat: he crosses off days on the wall calendar and cries about one more year, but it is last year's calendar and his leave is tomorrow, "your calendar was wrong, my waiting was right", he takes the calendar home to show the boss, ex08, 2027-01-02
 - islamic: the boy hides a stone in the rice pan so Baba earns more, the customer fed her guests and went hungry herself, he brings her the rest, next day he weighs extra for everybody (Jami at-Tirmidhi 1305), is08, 2027-01-02
 - comedy: winding the wedding turban ("keep turning", "only half done", "loosen it a little"), the neighbour looks for his curtain and listens at the wall, the turban is his curtain with the rings still on it, dm09, 2027-01-02
+- expat: one potato in a pot of water, he tells Begum he eats biryani and kabab like a king, the video call shows the pot ("the kababs drowned in the pond"), but her own plate is dry roti and pickle, "both liars, but the love is true", ex09, 2027-01-03

@@ -171,3 +171,7 @@ islamic: #islamic #islamicstory #islamicreminder #muslim #urdustory #moralstory 
   New look `pmian` (mian in a far too big flowered turban with curtain rings on its end; same voice and name, never with mian in one scene). New cast3d keys `pagg`, `pagg2` (turban colour, flower colour; needs style bald).
   New shot key `spin` {who: turns}: the person turns round on the spot (silent shot, about 64 frames).
   The turban is wide and high: with three people use x -.75 .04 .73 and `cam` `at:-.06,.12,.76,2.42` with `high` .18 instead of `two` (two cuts it at the edge).
+- 2027-01-02 ex09 Raje Varga Khaana (expat): 16 shots, 13 lines, 75.2 s, 28 MB, speech mean .89, scheduled for 2027-01-03 03:02 (Buffer post 6b395b688cfcedbdef56744f). Voices 13 min, film 2 h 05, whole run 2 h 35.
+  New prop `alooh` (pot of thin red broth with ONE potato): table at [0,-.4,0], pot at [0,-.42,.56], silent shot `at:0,-.42,.66,.44` with `high` 1.05; or `hold` "alooh" with pose carry, cam med. Dry roti and pickle: `roti` and `jar` on the kitchen table, `at:.03,-.42,.66,.66`, `high` .45.
+  The film stage draws scene by scene, so the SHOT lines do not come in number order.
+  Subtitle fix in make.py: lines are also spaced wider when a second line holds vekh- or gaye (they climbed into the first line).

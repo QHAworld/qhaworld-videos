@@ -1,6 +1,6 @@
 {
  "next": {
-  "expat": 9,
+  "expat": 10,
   "islamic": 9,
   "comedy": 10
  },
@@ -213,6 +213,14 @@
    "date": "2027-01-02",
    "seconds": 84.8,
    "posted": "19:25"
+  },
+  {
+   "series": "expat",
+   "slug": "ex09-raja-varga-khaana",
+   "title": "Raje Varga Khaana!",
+   "date": "2027-01-03",
+   "seconds": 75.2,
+   "posted": "03:02"
   }
  ]
 }
