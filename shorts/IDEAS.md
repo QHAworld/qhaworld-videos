@@ -18,9 +18,10 @@
 12. Backbiting stopped with one sentence
 13. The wallet found on the bench, and the long wait for its owner
 14. The sick neighbour nobody visited
-15. The shopkeeper's scale: a little more in the customer's bag
 16. The boy who mocked a stammering customer, then had to ask him for help
 17. Two brothers and one umbrella in the rain: each leaves it for the other
+18. The boy counts what he gave his mother, she shows what she never counted
+19. The mason's helper paid before his sweat dries
 ## comedy
 1. The new mattress: too hard, too soft (neighbour listens)
 3. The wedding ring stuck on the finger, soap and all
@@ -55,3 +56,4 @@
 - islamic: an angry customer shouts at Baba over 500 rupees, Baba gives him water and the money, next day it was in his own pocket, "the real strong man is you" (Sahih al-Bukhari 6114), is07, 2027-01-01
 - comedy: the carrom game at midnight ("aim slowly", "more powder", "I will win the Rani"), the watchman listens at the wall, the queen was in the husband's pocket, "the real Rani of this house is Bhabhi", dm08, 2027-01-01
 - expat: he crosses off days on the wall calendar and cries about one more year, but it is last year's calendar and his leave is tomorrow, "your calendar was wrong, my waiting was right", he takes the calendar home to show the boss, ex08, 2027-01-02
+- islamic: the boy hides a stone in the rice pan so Baba earns more, the customer fed her guests and went hungry herself, he brings her the rest, next day he weighs extra for everybody (Jami at-Tirmidhi 1305), is08, 2027-01-02

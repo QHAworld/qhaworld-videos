@@ -1,7 +1,7 @@
 {
  "next": {
   "expat": 9,
-  "islamic": 8,
+  "islamic": 9,
   "comedy": 9
  },
  "waiting": [],
@@ -196,6 +196,15 @@
    "date": "2027-01-02",
    "seconds": 84.4,
    "posted": "03:25"
+  },
+  {
+   "series": "islamic",
+   "slug": "is08-tarazu-ka-pathar",
+   "title": "Tarazu ka Pathar (The Stone on the Scale)",
+   "date": "2027-01-02",
+   "seconds": 84.6,
+   "posted": "11:23",
+   "source": "Jami at-Tirmidhi 1305"
   }
  ]
 }

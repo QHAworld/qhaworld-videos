@@ -1,0 +1,545 @@
+{
+ "series": "islamic",
+ "slug": "is08-tarazu-ka-pathar",
+ "title": {
+  "ur": "ترازو کا پتھر",
+  "sub": "The Stone on the Scale"
+ },
+ "ask": {
+  "ur": "آپ بیٹے کو معاف کرتے؟ کمنٹ کریں",
+  "sub": "Would you forgive the boy? Comment!"
+ },
+ "caption": "He hid one small stone on the scale to help his Baba... and somebody went to bed hungry. ⚖️\nجب تولو، تو تھوڑا زیادہ تولو 🤲 (مفہومِ حدیث، جامع ترمذی 1305)\n\n#islamic #islamicstory #islamicreminder #muslim #urdustory #moralstory #imandari #sabaq #fyp #foryou #viral",
+ "shots": [
+  {
+   "id": "s01",
+   "mood": "calm",
+   "scene": "t1",
+   "cam": "at:-.10,-.45,.80,.95",
+   "n": 60,
+   "high": 0.22
+  },
+  {
+   "id": "s02",
+   "mood": "innocent",
+   "who": "beta",
+   "hi": "बाबा, आप हर बार चावल ज़्यादा क्यों डाल देते हैं?",
+   "ur": "بابا، آپ ہر بار چاول زیادہ کیوں ڈال دیتے ہیں؟",
+   "sub": "Baba, why do you always put in extra rice?",
+   "scene": "a",
+   "cam": "two",
+   "pose": {
+    "beta": "open"
+   }
+  },
+  {
+   "id": "s03",
+   "mood": "calm",
+   "who": "baba",
+   "hi": "बेटा, पूरा तोलना ज़रूरी है, और थोड़ा ज़्यादा देना मेहरबानी है।",
+   "ur": "بیٹا، پورا تولنا ضروری ہے، اور تھوڑا زیادہ دینا مہربانی ہے۔",
+   "sub": "Son, full weight is a duty, and a little extra is kindness.",
+   "scene": "a",
+   "cam": "close:baba",
+   "pose": {
+    "baba": "heart"
+   },
+   "show": [
+    "baba"
+   ]
+  },
+  {
+   "id": "s04",
+   "mood": "happy",
+   "who": "baba",
+   "hi": "तुम दुकान देखो, मैं थोड़ी देर में वापस आता हूं।",
+   "ur": "تم دکان دیکھو، میں تھوڑی دیر میں واپس آتا ہوں۔",
+   "sub": "Look after the shop, I will be back in a little while.",
+   "scene": "a",
+   "cam": "two",
+   "pose": {
+    "baba": "point"
+   },
+   "moods": {
+    "beta": "happy"
+   }
+  },
+  {
+   "id": "s05",
+   "mood": "happy",
+   "who": "ammi",
+   "hi": "बेटा, दो किलो चावल तोल दो, मेहमान आए हैं।",
+   "ur": "بیٹا، دو کلو چاول تول دو، مہمان آئے ہیں۔",
+   "sub": "Son, weigh me two kilos of rice, I have guests.",
+   "scene": "k",
+   "cam": "two",
+   "pose": {
+    "ammi": "open"
+   },
+   "moods": {
+    "beta": "happy"
+   },
+   "label": "Naseem Khala"
+  },
+  {
+   "id": "s06",
+   "mood": "sneaky",
+   "who": "beta",
+   "hi": "एक पत्थर साथ रख दूंगा, तो बाबा को फ़ायदा होगा!",
+   "ur": "ایک پتھر ساتھ رکھ دوں گا، تو بابا کو فائدہ ہوگا!",
+   "sub": "I will add one stone to the pan, and Baba will earn more!",
+   "scene": "kc",
+   "cam": "med:beta",
+   "pose": {
+    "beta": "phone"
+   },
+   "hold": {
+    "beta": "kankar:r"
+   },
+   "show": [
+    "beta"
+   ],
+   "look": {
+    "beta": "cam"
+   }
+  },
+  {
+   "id": "s07",
+   "mood": "build",
+   "scene": "t2",
+   "cam": "at:.12,-.45,.76,.66",
+   "n": 54,
+   "high": 0.26
+  },
+  {
+   "id": "s08",
+   "mood": "stare",
+   "who": "baba",
+   "hi": "बेटा, चावल के साथ यह पत्थर किसने रखा था?",
+   "ur": "بیٹا، چاول کے ساتھ یہ پتھر کس نے رکھا تھا؟",
+   "sub": "Son, who put this stone in with the rice?",
+   "scene": "ac",
+   "cam": "med:baba",
+   "pose": {
+    "baba": "phone"
+   },
+   "hold": {
+    "baba": "kankar:r"
+   },
+   "show": [
+    "baba"
+   ]
+  },
+  {
+   "id": "s09",
+   "mood": "sad",
+   "who": "beta",
+   "hi": "मैंने रखा था बाबा, ताकि आपको ज़्यादा पैसे मिलें।",
+   "ur": "میں نے رکھا تھا بابا، تاکہ آپ کو زیادہ پیسے ملیں۔",
+   "sub": "I did, Baba, so that you would earn more money.",
+   "scene": "ac",
+   "cam": "close:beta",
+   "pose": {
+    "beta": "heart"
+   },
+   "show": [
+    "beta"
+   ]
+  },
+  {
+   "id": "s10",
+   "mood": "calm",
+   "who": "baba",
+   "hi": "हदीस में है, जब तोलो, तो थोड़ा ज़्यादा तोलो।",
+   "ur": "حدیث میں ہے، جب تولو، تو تھوڑا زیادہ تولو۔",
+   "sub": "A hadith teaches: when you weigh, weigh a little more.",
+   "scene": "a",
+   "cam": "two",
+   "pose": {
+    "baba": "open"
+   },
+   "moods": {
+    "beta": "sad"
+   },
+   "source": "Meaning of the hadith: Jami at-Tirmidhi 1305"
+  },
+  {
+   "id": "s11",
+   "mood": "sad",
+   "who": "beta",
+   "hi": "ख़ाला, मैंने चावल कम तोले थे, यह बाक़ी लीजिए।",
+   "ur": "خالہ، میں نے چاول کم تولے تھے، یہ باقی لیجیے۔",
+   "sub": "Auntie, I gave you too little rice. Please take the rest.",
+   "scene": "d",
+   "cam": "two",
+   "pose": {
+    "beta": "carry"
+   },
+   "hold": {
+    "beta": "bori"
+   },
+   "moods": {
+    "ammi": "innocent",
+    "baba": "calm"
+   }
+  },
+  {
+   "id": "s12",
+   "mood": "sad",
+   "who": "ammi",
+   "hi": "अच्छा बेटा, इसीलिए मेहमानों के बाद मेरे लिए कुछ न बचा।",
+   "ur": "اچھا بیٹا، اسی لیے مہمانوں کے بعد میرے لیے کچھ نہ بچا۔",
+   "sub": "So that is why nothing was left for me after the guests ate.",
+   "scene": "d",
+   "cam": "close:ammi",
+   "pose": {
+    "ammi": "open"
+   },
+   "show": [
+    "ammi"
+   ],
+   "label": "Naseem Khala"
+  },
+  {
+   "id": "s13",
+   "mood": "sad",
+   "who": "beta",
+   "hi": "ख़ाला, आप मेरी वजह से भूखी रहीं? मुझे माफ़ कर दीजिए!",
+   "ur": "خالہ، آپ میری وجہ سے بھوکی رہیں؟ مجھے معاف کر دیجیے!",
+   "sub": "You stayed hungry because of me? Please forgive me!",
+   "scene": "d",
+   "cam": "close:beta",
+   "pose": {
+    "beta": "carry"
+   },
+   "hold": {
+    "beta": "bori"
+   },
+   "show": [
+    "beta"
+   ]
+  },
+  {
+   "id": "s14",
+   "mood": "happy",
+   "who": "ammi",
+   "hi": "तुम सच बताने आए हो बेटा, अल्लाह तुम्हें ख़ुश रखे।",
+   "ur": "تم سچ بتانے آئے ہو بیٹا، اللہ تمہیں خوش رکھے۔",
+   "sub": "You came to tell the truth, son. May Allah keep you happy.",
+   "scene": "d",
+   "cam": "two",
+   "pose": {
+    "ammi": "dua",
+    "beta": "carry"
+   },
+   "hold": {
+    "beta": "bori"
+   },
+   "moods": {
+    "beta": "happy",
+    "baba": "happy"
+   },
+   "label": "Naseem Khala"
+  },
+  {
+   "id": "s15",
+   "mood": "happy",
+   "who": "karim",
+   "hi": "अरे बेटा, तुमने तो चावल बहुत ज़्यादा डाल दिए!",
+   "ur": "ارے بیٹا، تم نے تو چاول بہت زیادہ ڈال دیے!",
+   "sub": "Oh son, you have put in far too much rice!",
+   "scene": "e",
+   "cam": "two",
+   "pose": {
+    "karim": "open"
+   },
+   "moods": {
+    "beta": "happy",
+    "baba": "happy"
+   },
+   "label": "Karim Chacha"
+  },
+  {
+   "id": "s16",
+   "mood": "happy",
+   "who": "beta",
+   "hi": "करीम चाचा, हमारी दुकान पर ऐसे ही तोलते हैं!",
+   "ur": "کریم چاچا، ہماری دکان پر ایسے ہی تولتے ہیں!",
+   "sub": "Uncle Karim, this is how we weigh in our shop!",
+   "scene": "ec",
+   "cam": "close:beta",
+   "pose": {
+    "beta": "raise"
+   },
+   "show": [
+    "beta"
+   ],
+   "look": {
+    "beta": [
+     0.6,
+     -0.7,
+     1.35
+    ]
+   }
+  },
+  {
+   "id": "s17",
+   "mood": "happy",
+   "who": "baba",
+   "hi": "पूरा तोलिए, थोड़ा ज़्यादा दीजिए, बरकत अल्लाह देता है।",
+   "ur": "پورا تولیے، تھوڑا زیادہ دیجیے، برکت اللہ دیتا ہے۔",
+   "sub": "Weigh in full, give a little extra. Blessing comes from Allah.",
+   "scene": "e",
+   "cam": "two",
+   "pose": {
+    "baba": "open"
+   },
+   "moods": {
+    "beta": "happy",
+    "karim": "happy"
+   },
+   "look": {
+    "baba": "cam",
+    "beta": "cam",
+    "karim": "cam"
+   },
+   "tail": 0.9
+  }
+ ],
+ "scenes": {
+  "t1": {
+   "set": "market",
+   "chars": {},
+   "props": [
+    [
+     "table",
+     [
+      0,
+      -0.45,
+      0
+     ]
+    ],
+    [
+     "taraz",
+     [
+      0,
+      -0.45,
+      0.56
+     ]
+    ],
+    [
+     "borio",
+     [
+      -0.4,
+      -0.36,
+      0.56
+     ]
+    ]
+   ]
+  },
+  "t2": {
+   "set": "market",
+   "chars": {},
+   "props": [
+    [
+     "table",
+     [
+      0,
+      -0.45,
+      0
+     ]
+    ],
+    [
+     "tarazp",
+     [
+      0,
+      -0.45,
+      0.56
+     ]
+    ],
+    [
+     "borio",
+     [
+      -0.4,
+      -0.36,
+      0.56
+     ]
+    ]
+   ]
+  },
+  "a": {
+   "set": "market",
+   "chars": {
+    "baba": [
+     -0.42,
+     0,
+     22
+    ],
+    "beta": [
+     0.42,
+     0,
+     -22
+    ]
+   },
+   "props": [
+    [
+     "table",
+     [
+      0,
+      -0.45,
+      0
+     ]
+    ],
+    [
+     "taraz",
+     [
+      0,
+      -0.45,
+      0.56
+     ]
+    ]
+   ]
+  },
+  "k": {
+   "set": "market",
+   "chars": {
+    "beta": [
+     -0.42,
+     0,
+     22
+    ],
+    "ammi": [
+     0.42,
+     0,
+     -22
+    ]
+   },
+   "props": [
+    [
+     "table",
+     [
+      0,
+      -0.45,
+      0
+     ]
+    ],
+    [
+     "tarazk",
+     [
+      0,
+      -0.45,
+      0.56
+     ]
+    ]
+   ]
+  },
+  "d": {
+   "set": "street",
+   "chars": {
+    "baba": [
+     -0.68,
+     0.12,
+     20
+    ],
+    "beta": [
+     0,
+     -0.02,
+     0
+    ],
+    "ammi": [
+     0.68,
+     0.12,
+     -22
+    ]
+   }
+  },
+  "e": {
+   "set": "market",
+   "chars": {
+    "baba": [
+     -0.68,
+     0.1,
+     20
+    ],
+    "beta": [
+     0,
+     0,
+     0
+    ],
+    "karim": [
+     0.68,
+     0.1,
+     -22
+    ]
+   },
+   "props": [
+    [
+     "table",
+     [
+      0,
+      -0.45,
+      0
+     ]
+    ],
+    [
+     "taraz",
+     [
+      0,
+      -0.45,
+      0.56
+     ]
+    ]
+   ]
+  },
+  "ac": {
+   "set": "market",
+   "chars": {
+    "baba": [
+     -0.42,
+     0,
+     22
+    ],
+    "beta": [
+     0.42,
+     0,
+     -22
+    ]
+   }
+  },
+  "kc": {
+   "set": "market",
+   "chars": {
+    "beta": [
+     -0.42,
+     0,
+     22
+    ],
+    "ammi": [
+     0.42,
+     0,
+     -22
+    ]
+   }
+  },
+  "ec": {
+   "set": "market",
+   "chars": {
+    "baba": [
+     -0.68,
+     0.1,
+     20
+    ],
+    "beta": [
+     0,
+     0,
+     0
+    ],
+    "karim": [
+     0.68,
+     0.1,
+     -22
+    ]
+   }
+  }
+ }
+}

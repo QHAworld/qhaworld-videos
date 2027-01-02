@@ -348,6 +348,17 @@ def crumple(o, loc, r, seed):                                      # crumpled ba
     from mathutils import noise as mn
     P = mat('news', '#efeadc', .9, col2='#8f8c86', scale=95, wave='Z'); q = ball('news', r, P, o, loc, (seed, seed * .7, seed * 1.3), seg=26); q.data.polygons.foreach_set('use_smooth', [False] * len(q.data.polygons))
     for v in q.data.vertices: n = v.co.normalized(); s = Vector((seed * 1.7, seed * .3, 2.)); v.co *= 1 + .34 * mn.noise(n * 2.3 + s) + .26 * abs(mn.noise(n * 5. + s)) - .05
+def kankar(o, loc, r):                                             # small grey stone
+    from mathutils import noise as mn
+    q = ball('kankar', (r, r * .85, r * .78), mat('stonep', '#8d8a84', .95, noise=.9, scale=28, col2='#6f6a63'), o, loc, seg=30)
+    for v in q.data.vertices: v.co *= 1 + .24 * mn.noise(v.co.normalized() * 1.7 + Vector((3.1, .4, 1.2)))
+def rice(o, loc, r, h, seed):                                      # heap of rice with loose grains on it
+    W = mat('rice', '#f3ead3', .8, noise=.4, scale=120); f = lambda q: h * (1 - q * q) ** .8 if q < 1 else 0; lathe('ri', [(f(q), r * q + .001, r * q + .001) for q in (1, .92, .8, .65, .5, .35, .2, .08, 0)], W, o, loc)
+    rg = random.Random(seed); V = []; F = []
+    for i in range(420):
+        q = math.sqrt(rg.random()) * .97; a = rg.uniform(0, 6.283); c = Vector((r * q * math.cos(a), r * q * math.sin(a), f(q) + .0015)); d = Vector((rg.gauss(0, 1), rg.gauss(0, 1), rg.gauss(0, .35))).normalized(); u = d.cross(Vector((0, 0, 1))).normalized(); w = d.cross(u); n = len(V)
+        V += [tuple(c + d * .0075), tuple(c + u * .0021), tuple(c + w * .0021), tuple(c - u * .0021), tuple(c - w * .0021), tuple(c - d * .0075)]; F += [(n, n + 1 + k, n + 1 + (k + 1) % 4) for k in range(4)] + [(n + 5, n + 1 + (k + 1) % 4, n + 1 + k) for k in range(4)]
+    mesh('grains', V, F, mat('grain', '#fbf6e6', .6), o, loc)
 def prop(kind, **k):
     o = empty('prop_' + kind)
     if kind == 'jar':
@@ -424,6 +435,21 @@ def prop(kind, **k):
         from mathutils import noise as mn
         q = ball('stone', (.165, .135, .115), mat('stonep', '#8d8a84', .95, noise=.9, scale=28, col2='#6f6a63'), o, (0, 0, .10), seg=40)
         for v in q.data.vertices: n = v.co.normalized(); v.co *= 1 + .20 * mn.noise(n * 1.7 + Vector((3.1, .4, 1.2))) + .07 * mn.noise(n * 5) - .10 * max(0, n.z - .75)
+    elif kind in ('taraz', 'tarazp', 'tarazk'):                      # shop balance for a table (base at the origin, .56): iron weights left, rice right. 'taraz' = generous, heaped rice pan hangs low; 'tarazp' = a stone cheats in the rice pan, little rice, beam level; 'tarazk' = weights only, rice pan empty
+        B = mat('brass', '#c99a3a', .3, metal=1); I = mat('iron', '#2b2e34', .5, metal=.6); lathe('tzb', [(0, .105, .085), (.014, .105, .085), (.030, .050, .045), (.045, .018, .018)], B, o); cyl('tzp', .012, .40, B, o, (0, 0, .225)); ball('tzk', .024, B, o, (0, 0, .440), seg=20)
+        t = {'taraz': .20, 'tarazp': 0., 'tarazk': -.24}[kind]; L = .215; tubes('tzm', [[(-L * math.cos(t), 0, .405 + L * math.sin(t), .8), (0, 0, .412, 1.35), (L * math.cos(t), 0, .405 - L * math.sin(t), .8)]], B, .011, o)
+        for sd in (-1, 1):
+            x = sd * L * math.cos(t); z = .405 - sd * L * math.sin(t); pz = z - .270; tubes('tzc', [[(x, 0, z, 1), (x + .112 * math.cos(a), .112 * math.sin(a), pz + .026, 1)] for a in (1.57, 3.67, 5.76)], B, .0032, o)
+            lathe('tzn', [(0, .045, .045), (.006, .085, .085), (.026, .116, .116), (.030, .118, .118)], B, o, (x, 0, pz), solid=.004, caps=False); cyl('tzq', .070, .006, B, o, (x, 0, pz + .004))
+            if sd < 0: cyl('wt', .052, .050, I, o, (x, 0, pz + .034)); cyl('wt', .036, .036, I, o, (x, 0, pz + .077)); ball('wk', .014, I, o, (x, 0, pz + .104), seg=16)
+            elif kind != 'tarazk': rice(o, (x, 0, pz + .010), .104, .095 if kind == 'taraz' else .040, 5)
+            if sd > 0 and kind == 'tarazp': kankar(o, (x - .005, -.030, pz + .070), .042)
+    elif kind == 'kankar': kankar(o, (0, -.025, -.045), .060)                # the small cheating stone for one hand ("kankar:r" with pose phone / think)
+    elif kind in ('bori', 'borio'):                                  # small cloth bag of rice: 'bori' tied (hold with pose carry), 'borio' open and full, for a table
+        C = mat('jute', '#d9bd86', .95, noise=.5, scale=90, col2='#b9975c'); R = mat('cordr', '#a8402f', .7); op = kind == 'borio'
+        lathe('bo', [(0, .07, .06), (.012, .100, .085), (.07, .122, .102), (.13, .112, .094)] + ([(.165, .100, .088), (.185, .112, .100), (.178, .118, .106)] if op else [(.170, .060, .052), (.185, .034, .032), (.200, .046, .042), (.235, .072, .064), (.240, .060, .052)]), C, o, fold=.045, k=9)
+        if op: rice(o, (0, 0, .165), .096, .050, 9)
+        else: lathe('boc', [(.178, .038, .036), (.186, .043, .040), (.194, .038, .036)], R, o)
     elif kind == 'candle':                                           # burning candle in a small brass holder
         G = mat('brass', '#c99a3a', .3, metal=1); cyl('cdp', .075, .014, G, o, (0, 0, .007)); cyl('cdc', .036, .035, G, o, (0, 0, .028)); cyl('cd', .026, .16, mat('wax', '#f6ead0', .5, emit=.25), o, (0, 0, .115)); tubes('cdw', [[(0, 0, .19, 1), (.003, 0, .212, .8)]], mat('blackp', '#151517', .4), .004, o)
         ball('cdf', (.017, .017, .040), mat('flame', '#ffb23a', .5, emit=6.), o, (.002, 0, .245), seg=16); ball('cdf2', (.009, .010, .022), mat('flame2', '#fff3c0', .5, emit=10.), o, (.002, -.010, .234), seg=12)

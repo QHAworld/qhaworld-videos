@@ -164,3 +164,6 @@ islamic: #islamic #islamicstory #islamicreminder #muslim #urdustory #moralstory 
   New props `cal` (wall calendar JANUARY 2026, two days crossed; dorm wall [.42,1.69,1.62], for three people [.38,1.69,1.80]), `calr` (the year ringed in red) and `calh` (small, `hold` "calh" with pose `lift`, cam med or two).
   Silent shot of it: calendar at [0,1.69,1.62], `at:0,1.69,1.62,.86` with `high` 0.
   Subtitle fix in make.py: lines are also spaced wider when a second line holds sahih (it climbed into the first line).
+- 2027-01-02 is08 Tarazu ka Pathar (islamic): 17 shots, 14 lines, 84.6 s, 31 MB, speech mean .92, scheduled 11:23 (Buffer post 6b3860dd5871fb99d5c09c59). Voices 15 min, film 1 h 30, whole run 2 h 05.
+  New props `taraz` (shop balance, heaped rice pan hangs low), `tarazp` (a stone lies in the rice pan, little rice), `tarazk` (weights only), `borio` (open bag of rice), all on a table at [0,-.45,.56]; `bori` (tied bag, `hold` "bori" with pose carry),
+  `kankar` (small stone, `hold` "kankar:r" with pose phone, cam med). Silent shots: `at:-.10,-.45,.80,.95` and `at:.12,-.45,.76,.66`. In close shots of one person the balance covers the face: use a copy of the scene without props.
